@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="enrolling_page_unfolded_inner_padding">38dp</dimen>
+    <dimen name="enrolling_page_unfolded_outer_padding">48dp</dimen>
+    <dimen name="face_preview_frame_bottom_spacing">80dp</dimen>
+    <item name="face_preview_scale" format="float" type="dimen">1.0</item>
+    <item name="face_preview_translate_x" format="float" type="dimen">-130</item>
+    <item name="face_preview_translate_y" format="float" type="dimen">-300</item>
+    <dimen name="unfolded_min_size">600dp</dimen>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Not in stock: there AOSP's masculine text was deduped into fr-rCA before Google's
+         override. The static overlay keeps AOSP's, so repeat the fr-rCA text. -->
+    <string name="identity_check_promo_card_watch_summary">Mises à jour : &lt;ul&gt;&lt;li&gt; Lorsque vous connectez une Pixel Watch 3 ou un modèle plus récent, vous pouvez utiliser vos données biométriques ou votre NIP pour accéder aux applis lorsque vous n\'êtes pas dans un endroit de confiance. &lt;/li&gt;&lt;li&gt; D\'autres moyens de confirmer votre identité et de sécuriser les applis sur votre appareil pourraient s\'ajouter plus tard à la Vérification d\'identité. &lt;a href=https://support.google.com/android?p=identity_check&gt;En savoir plus sur les lieux et les moments où votre protection est assurée&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="safety_center_app_security_footer">Play Protect vérifie régulièrement que vos applis et votre appareil ne présentent aucun comportement nuisible. Vous serez informé de tout risque de sécurité détecté.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">امتحان مجدد</string>
+    <string name="face_enroll_partial_dialog_message">"همه چیز آماده است، اما برخی‌از زوایای چهره ضبط نشده است.
+
+می‌توانید بعداً «قفل‌گشایی با چهره» را دوباره در «تنظیمات» تنظیم کنید."</string>
+    <string name="face_enroll_partial_dialog_title">«قفل‌گشایی با چهره» راه‌اندازی شد</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">مهلت راه‌اندازی «قفل‌گشایی با چهره» تمام شد</string>
+    <string name="face_enroll_timeout_dialog_title">مشکل دارید؟</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"صورت خود را در مرکز دایره نگه دارید و در حالی که سرتان را کج می‌کنید مستقیماً به تلفنتان نگاه کنید.
+
+اگر در حرکت دادن سر مشکل دارید، «راه‌اندازی سریع» را امتحان کنید. «راه‌اندازی سریع» به حرکت سر کمتری نیاز دارد، اما در ابتدا می‌تواند منجر به‌دقت کمتر در تشخیص چهره شود."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">اکنون دوباره امتحان کنید یا «قفل‌گشایی با چهره» را بعداً در «تنظیمات» راه‌اندازی کنید</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">امتحان کردن «راه‌اندازی سریع»</string>
+    <string name="face_enrolling_cancel">لغو</string>
+    <string name="face_enrolling_center_head_circle">سرتان را در مرکز دایره قرار دهید</string>
+    <string name="face_enrolling_do_it_later">بعداً انجام دادن</string>
+    <string name="face_enrolling_error_dialog_message">مشکلی پیش آمد. لطفاً بعداً دوباره امتحان کنید.</string>
+    <string name="face_enrolling_error_dialog_ok">تأیید</string>
+    <string name="face_enrolling_error_dialog_title">ثبت کامل نشد</string>
+    <string name="face_enrolling_low_quality_dialog_message">جزئیات چهره واضح نبود. از نور کم، سایه، یا نور پس‌زمینه قوی اجتناب کنید.</string>
+    <string name="face_enrolling_low_quality_dialog_title">نورپردازی را تنظیم کنید و ثابت نگه دارید</string>
+    <string name="face_enrolling_multiple_faces_subtitle">در هر بار فقط می‌توان یک چهره راه‌اندازی کرد</string>
+    <string name="face_enrolling_multiple_faces_title">چهره دیگری شناسایی شد</string>
+    <string name="face_enrolling_poor_gaze">مستقیم‌تر به تلفن نگاه کنید</string>
+    <string name="face_enrolling_posture_changed_message">برای راه‌اندازی «قفل‌گشایی با چهره»، تلفن باید در حالت تاشده یا باز باقی بماند</string>
+    <string name="face_enrolling_sensor_dirty">بخش بالایی صفحه‌نمایش ازجمله نوار سیاه را تمیز کنید.</string>
+    <string name="face_enrolling_stay_still">چند ثانیه ثابت بمانید</string>
+    <string name="face_enrolling_tilt_head_down">سرتان را کمی به‌پایین کج کنید</string>
+    <string name="face_enrolling_tilt_head_to_arrow">سرتان را کمی به‌سمت پیکان کج کنید</string>
+    <string name="face_enrolling_tilt_head_up">سرتان را کمی به‌بالا کج کنید</string>
+    <string name="face_enrolling_title_accessibility">تلفن را روبه‌روی صورتتان نگه دارید</string>
+    <string name="face_enrolling_title_accessibility_progress">همچنان مستقیماً به تلفن نگاه کنید</string>
+    <string name="face_enrolling_too_close">تلفن را دورتر ببرید</string>
+    <string name="face_enrolling_too_dark">چهره‌تان دیده نمی‌شود. نورپردازی بهتری را امتحان کنید.</string>
+    <string name="face_enrolling_too_far">تلفن را نزدیک‌تر بیاورید</string>
+    <string name="face_enrolling_too_high">تلفن را پایین‌تر ببرید</string>
+    <string name="face_enrolling_too_left">تلفن را به‌سمت راست حرکت دهید</string>
+    <string name="face_enrolling_too_low">تلفن را بالاتر ببرید</string>
+    <string name="face_enrolling_too_right">تلفن را به‌سمت چپ حرکت دهید</string>
+</resources>

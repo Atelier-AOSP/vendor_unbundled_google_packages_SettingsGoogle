@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Обидете се повторно</string>
+    <string name="face_enroll_partial_dialog_message">"Готови сте, но некои агли од вашиот лик не беа снимени.
+
+Може повторно да се обидете да поставите „Отклучување со лик“ во „Поставки“."</string>
+    <string name="face_enroll_partial_dialog_title">„Отклучувањето со лик“ е поставено</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Времето за поставување „Отклучување со лик“ истече</string>
+    <string name="face_enroll_timeout_dialog_title">Наидовте на проблем?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Задржете го ликот среде кругот и гледајте директно во телефонот додека ја навалувате главата.
+
+Ако имате тешкотии да ја движите главата, пробајте со „Брзо поставување“. За „Брзо поставување“ не се потребни многу движења со главата, но првично може да доведе до понепрецизно препознавање на ликот."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Обидете се повторно сега или поставете „Отклучување со лик“ подоцна во „Поставки“</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Испробајте „Брзо поставување“</string>
+    <string name="face_enrolling_cancel">Откажи</string>
+    <string name="face_enrolling_center_head_circle">Поставете ја главата среде кругот</string>
+    <string name="face_enrolling_do_it_later">Остави за подоцна</string>
+    <string name="face_enrolling_error_dialog_message">Нешто тргна наопаку. Обидете се повторно подоцна.</string>
+    <string name="face_enrolling_error_dialog_ok">Во ред</string>
+    <string name="face_enrolling_error_dialog_title">Регистрацијата не е завршена</string>
+    <string name="face_enrolling_low_quality_dialog_message">Деталите за ликот беа нејасни. Избегнувајте слаба светлина, сенки или силно заднинско осветлување.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Приспособете го осветлувањето и не мрдајте</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Не може да се постават повеќе ликови истовремено</string>
+    <string name="face_enrolling_multiple_faces_title">Откриен е друг лик</string>
+    <string name="face_enrolling_poor_gaze">Гледајте подиректно во телефонот</string>
+    <string name="face_enrolling_posture_changed_message">Телефонот мора да остане затворен или отворен за да се постави „Отклучување со лик“</string>
+    <string name="face_enrolling_sensor_dirty">Исчистете го врвот на екранот, вклучувајќи ја црната лента.</string>
+    <string name="face_enrolling_stay_still">Не мрдајте неколку секунди</string>
+    <string name="face_enrolling_tilt_head_down">Наведнете ја главата</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Навалете ја главата кон стрелката</string>
+    <string name="face_enrolling_tilt_head_up">Исправете ја главата</string>
+    <string name="face_enrolling_title_accessibility">Држете го телефонот пред лицето</string>
+    <string name="face_enrolling_title_accessibility_progress">Гледајте директно во телефонот</string>
+    <string name="face_enrolling_too_close">Оддалечете го телефонот</string>
+    <string name="face_enrolling_too_dark">Не ви се гледа ликот. Одете на поосветлено место.</string>
+    <string name="face_enrolling_too_far">Доближете го телефонот</string>
+    <string name="face_enrolling_too_high">Поместете го телефонот пониско</string>
+    <string name="face_enrolling_too_left">Поместете го телефонот надесно</string>
+    <string name="face_enrolling_too_low">Поместете го телефонот повисоко</string>
+    <string name="face_enrolling_too_right">Поместете го телефонот налево</string>
+</resources>

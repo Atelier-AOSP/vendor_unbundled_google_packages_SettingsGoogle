@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Torna-ho a provar</string>
+    <string name="face_enroll_partial_dialog_message">"Ja has acabat, però alguns angles de la cara no s'han capturat.
+
+Pots provar de tornar a configurar Desbloqueig facial més tard a Configuració."</string>
+    <string name="face_enroll_partial_dialog_title">Desbloqueig facial està configurat</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Temps esgotat per configurar Desbloqueig facial</string>
+    <string name="face_enroll_timeout_dialog_title">Tens problemes?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantén la cara al centre del cercle i mira directament al telèfon mentre inclines el cap.
+
+Si no pots moure el cap, prova la configuració ràpida. Requereix menys moviment de cap, però pot provocar que el reconeixement fàcil sigui menys precís al principi."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Torna-ho a provar ara o configura Desbloqueig facial més tard a Configuració</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Prova la configuració ràpida</string>
+    <string name="face_enrolling_cancel">Cancel·la</string>
+    <string name="face_enrolling_center_head_circle">Centra el cap al cercle</string>
+    <string name="face_enrolling_do_it_later">Fes-ho més tard</string>
+    <string name="face_enrolling_error_dialog_message">Hi ha hagut un error. Torna-ho a provar més tard.</string>
+    <string name="face_enrolling_error_dialog_ok">"D'acord"</string>
+    <string name="face_enrolling_error_dialog_title">"No s'ha completat el registre"</string>
+    <string name="face_enrolling_low_quality_dialog_message">Els detalls de la cara no han quedat nítids. Evita la llum tènue, les ombres o la llum de fons intensa.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Ajusta la il·luminació i no et moguis</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Només es pot configurar una cara alhora</string>
+    <string name="face_enrolling_multiple_faces_title">"S'ha detectat una altra cara"</string>
+    <string name="face_enrolling_poor_gaze">Mira més directament al telèfon</string>
+    <string name="face_enrolling_posture_changed_message">Mantén el telèfon plegat o desplegat per configurar Desbloqueig facial</string>
+    <string name="face_enrolling_sensor_dirty">Neteja la part superior de la pantalla, inclosa la barra negra.</string>
+    <string name="face_enrolling_stay_still">No et moguis durant uns segons</string>
+    <string name="face_enrolling_tilt_head_down">Inclina el cap cap avall</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Inclina el cap cap a la fletxa</string>
+    <string name="face_enrolling_tilt_head_up">Inclina el cap cap amunt</string>
+    <string name="face_enrolling_title_accessibility">Subjecta el telèfon davant de la cara</string>
+    <string name="face_enrolling_title_accessibility_progress">Continua mirant directament al telèfon</string>
+    <string name="face_enrolling_too_close">Allunya més el telèfon</string>
+    <string name="face_enrolling_too_dark">"No se't veu la cara. Prova amb una il·luminació millor."</string>
+    <string name="face_enrolling_too_far">Apropa el telèfon</string>
+    <string name="face_enrolling_too_high">Mou el telèfon més avall</string>
+    <string name="face_enrolling_too_left">Mou el telèfon cap a la dreta</string>
+    <string name="face_enrolling_too_low">Mou el telèfon més amunt</string>
+    <string name="face_enrolling_too_right">"Mou el telèfon cap a l'esquerra"</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">当手机平稳不动且屏幕朝上时，系统就会降低振动强度</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">当平板电脑平稳不动且屏幕朝上时，系统就会降低振动强度</string>
+    <string name="adaptive_charging_footer" product="default">为了延长电池寿命，手机会记住您的日常充电习惯，等到您需要时再充满电。</string>
+    <string name="adaptive_charging_footer" product="tablet">为了延长电池寿命，平板电脑会记住您的日常充电习惯，等到您需要时再充满电。</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">为延长电池寿命，手机插入基座期间，电池充电进程在电量达到 90% 时已暂停</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">为延长电池寿命，平板电脑插入基座期间，电池充电进程在电量达到 90% 时已暂停</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">为延长电池寿命，手机插入基座期间，电池充电进程会在电量达到 90% 时暂停</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">为延长电池寿命，平板电脑插入基座期间，电池充电进程会在电量达到 90% 时暂停</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">为保护电池，下次手机插入基座期间，电池充电进程会在电量达到 90% 时暂停</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">为保护电池，下次平板电脑插入基座期间，电池充电进程会在电量达到 90% 时暂停</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">为保护电池，手机插入基座期间，电池充电进程在电量达到 %1$s 时已暂停</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">为保护电池，平板电脑插入基座期间，电池充电进程在电量达到 %1$s 时已暂停</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">现在，当您拿起手机或点按屏幕时，可以通过刷脸来解锁手机。</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">现在，当您拿起平板电脑或点按屏幕时，可以通过刷脸来解锁平板电脑。</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">当手机连接到充电器时，此功能会自动开启并在短时间内保持开启状态</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">当平板电脑连接到充电器时，此功能会自动开启并在短时间内保持开启状态</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">现在，您可以通过刷脸来解锁手机或验证身份，以便登录应用或批准购买交易等</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">现在您可以用脸部解锁平板电脑或在需要时验证自己的身份，例如在登录应用或批准购买交易时</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"现在，您可以通过刷脸来解锁手机或验证身份，以便登录应用或批准购买交易等。
+
+光线充足并且未戴口罩或墨镜时，人脸解锁功能的效果最好。"</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"现在您可以通过刷脸来解锁平板电脑或在需要时验证自己的身份，例如在登录应用或批准购买交易时。
+
+当光线充足并且您未戴口罩或墨镜时，人脸解锁功能的效果最好。"</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">现在，当您拿起手机或点按屏幕时，可以通过刷脸来解锁手机。\n\n当光线充足并且您未戴口罩或墨镜时，人脸解锁功能的效果最好。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">现在，当您拿起平板电脑或点按屏幕时，可以用脸部解锁平板电脑。\n\n当光线充足并且您未戴口罩或墨镜时，人脸解锁功能的效果最好。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">现在，当您拿起手机或点按屏幕时，可以通过刷脸来解锁手机。要使用人脸解锁功能，手机必须处于折叠状态。\n\n当光线充足并且您未戴口罩或墨镜时，人脸解锁功能的效果最好。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">现在，当您拿起平板电脑或点按屏幕时，可以通过刷脸来解锁平板电脑。要使用人脸解锁功能，平板电脑必须处于折叠状态。\n\n当光线充足并且您未戴口罩或墨镜时，人脸解锁功能的效果最好。</string>
+    <string name="suw_warranty_description" product="default">如需查看您的有限保修信息，请选择此设备的购买地所属的国家/地区。&lt;br />&lt;br />您也可以依次前往&lt;b>设置 > 关于手机 > 有限保修&lt;/b>，或者在 g.co/devicewarranty 上查看保修信息。</string>
+    <string name="suw_warranty_description" product="tablet">如需查看您的有限保修信息，请选择此设备的购买地所属的国家/地区。&lt;br />&lt;br />您也可以依次前往&lt;b>设置 > 关于本机 > 有限保修&lt;/b>，或者在 g.co/devicewarranty 上查看保修信息。</string>
+    <string name="suw_warranty_description_content" product="default">如需查看您的有限保修信息，请选择此设备的购买地所属的国家/地区。您也可以前往“设置”，选择“关于手机”，然后选择“有限保修”，或者在 g.co/devicewarranty 上查看保修信息。</string>
+    <string name="suw_warranty_description_content" product="tablet">如需查看您的有限保修信息，请选择此设备的购买地所属的国家/地区。您也可以前往“设置”，选择“关于本机”，然后选择“有限保修”，或者在 g.co/devicewarranty 上查看保修信息。</string>
+    <string name="unified_battery_saver_page_intro" product="default">节省电量，延长手机充电后的电池续航时间</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">节省电量，以帮助延长平板电脑在每次充电后的续航能力</string>
+</resources>

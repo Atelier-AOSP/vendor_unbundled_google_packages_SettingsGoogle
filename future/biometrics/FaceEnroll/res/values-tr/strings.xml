@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Tekrar dene</string>
+    <string name="face_enroll_partial_dialog_message">"Artık hazırsınız, ancak yüzünüzün bazı açılardan fotoğrafı çekilemedi.
+
+Yüz Tanıma Kilidi'ni daha sonra Ayarlar'da kurabilirsiniz."</string>
+    <string name="face_enroll_partial_dialog_title">"Yüz Tanıma Kilidi'ni ayarlama tamamlandı"</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Yüz Tanıma Kilidi kurulumu zaman aşımına uğradı</string>
+    <string name="face_enroll_timeout_dialog_title">Sorun mu yaşıyorsunuz?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Başınızı hafif eğik eğerek yüzünüz dairenin merkezinde olacak şekilde doğrudan telefonunuza bakın.
+
+Başınızı hareket ettirmekte güçlük yaşıyorsanız Hızlı Kurulum'u deneyin. Hızlı Kurulum daha az baş hareketi gerektirir ancak ilk denemede yüz tanıma başarısı aynı oranda olmayabilir."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">"Şimdi tekrar deneyin veya Yüz Tanıma Kilidi'ni daha sonra Ayarlar'da kurun"</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Hızlı kurulumu dene</string>
+    <string name="face_enrolling_cancel">İptal</string>
+    <string name="face_enrolling_center_head_circle">Başınızı çemberin ortasına getirin</string>
+    <string name="face_enrolling_do_it_later">Daha sonra yap</string>
+    <string name="face_enrolling_error_dialog_message">Bir hata oluştu. Lütfen daha sonra tekrar deneyin.</string>
+    <string name="face_enrolling_error_dialog_ok">Tamam</string>
+    <string name="face_enrolling_error_dialog_title">Kayıt işlemi tamamlanmadı</string>
+    <string name="face_enrolling_low_quality_dialog_message">Yüz ayrıntıları net değil. Loş ışık, gölgeler veya güçlü arka ışık kullanmayın.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Işık ayarını yapın ve telefonu sabit tutun</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Aynı anda yalnızca tek bir yüz ayarlanabilir</string>
+    <string name="face_enrolling_multiple_faces_title">Başka bir yüz algılandı</string>
+    <string name="face_enrolling_poor_gaze">Telefonunuza daha doğrudan bakın</string>
+    <string name="face_enrolling_posture_changed_message">Yüz Tanıma Kilidini ayarlamak için telefonun katlanmış durumda veya açık durması gerekir</string>
+    <string name="face_enrolling_sensor_dirty">Siyah çubuk da dahil olmak üzere ekranınızın üst kısmını temizleyin.</string>
+    <string name="face_enrolling_stay_still">Birkaç saniye hareket etmeyin</string>
+    <string name="face_enrolling_tilt_head_down">Başınızı aşağıya eğin</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Başınızı ok yönünde eğin</string>
+    <string name="face_enrolling_tilt_head_up">Başınızı yukarı kaldırın</string>
+    <string name="face_enrolling_title_accessibility">Telefonunuzu yüzünüzün önünde tutun</string>
+    <string name="face_enrolling_title_accessibility_progress">Doğrudan telefonunuza bakmaya devam edin</string>
+    <string name="face_enrolling_too_close">Telefonunuzu uzaklaştırın</string>
+    <string name="face_enrolling_too_dark">Yüzünüz görünmüyor. Daha iyi ışıkta deneyin.</string>
+    <string name="face_enrolling_too_far">Telefonunuzu yakınlaştırın</string>
+    <string name="face_enrolling_too_high">Telefonunuzu aşağı doğru hareket ettirin</string>
+    <string name="face_enrolling_too_left">Telefonunuzu sağa doğru hareket ettirin</string>
+    <string name="face_enrolling_too_low">Telefonunuzu yukarı doğru hareket ettirin</string>
+    <string name="face_enrolling_too_right">Telefonunuzu sola doğru hareket ettirin</string>
+</resources>

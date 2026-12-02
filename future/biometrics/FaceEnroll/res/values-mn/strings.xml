@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Дахин оролдох</string>
+    <string name="face_enroll_partial_dialog_message">"Та бэлэн болсон хэдий ч таны царайн зарим өнцгийн зургийг аваагүй байна.
+
+Та дараа нь Тохиргоо хэсэгт Царайгаар түгжээ тайлах онцлогийг тохируулахаар оролдох боломжтой."</string>
+    <string name="face_enroll_partial_dialog_title">Царайгаар түгжээ тайлахыг тохирууллаа</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Царайгаар түгжээ тайлах онцлогийн тохируулга завсарласан</string>
+    <string name="face_enroll_timeout_dialog_title">Асуудал гарсан уу?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Нүүрээ дугуй хүрээний голд байлгаж, толгойгоо гилжийлгэнгээ утас руугаа эгц харна уу.
+
+Хэрэв танд толгойгоо хөдөлгөхөд асуудал гарвал Хурдан тохируулгыг туршиж үзнэ үү. Хурдан тохируулга нь толгойн хөдөлгөөн бага шаарддаг хэдий ч эхэндээ царайг таних явц оновчгүй байж магадгүй."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Одоо дахин оролдох эсвэл дараа нь Тохиргооноос Царайгаар түгжээ тайлах онцлогийг тохируулна уу</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Хурдан тохируулгыг туршиж үзэх</string>
+    <string name="face_enrolling_cancel">Цуцлах</string>
+    <string name="face_enrolling_center_head_circle">Толгойгоо тойргийн дотор голлуулна уу</string>
+    <string name="face_enrolling_do_it_later">Дараа хийх</string>
+    <string name="face_enrolling_error_dialog_message">Алдаа гарлаа. Дараа дахин оролдоно уу.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Бүртгүүлж чадсангүй</string>
+    <string name="face_enrolling_low_quality_dialog_message">Царайн деталь тодорхойгүй байсан. Бүдэг гэрэл, сүүдэр, ар талын хүчтэй гэрэлтүүлгээс зайлсхийнэ үү.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Гэрэлтүүлгийг тохируулж, хөдөлгөөнгүй барина уу</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Нэг удаад зөвхөн нэг царай тохируулах боломжтой</string>
+    <string name="face_enrolling_multiple_faces_title">Өөр царай илэрсэн байна</string>
+    <string name="face_enrolling_poor_gaze">Утас руугаа аль болох эгц харна уу</string>
+    <string name="face_enrolling_posture_changed_message">Царайгаар түгжээ тайлахыг тохируулахын тулд утас эвхсэн эсвэл дэлгэсэн хэвээр байх ёстой</string>
+    <string name="face_enrolling_sensor_dirty">Хар хэсэг зэрэг дэлгэцийнхээ дээд хэсгийг цэвэрлэнэ үү.</string>
+    <string name="face_enrolling_stay_still">Хэдэн секундийн турш хөдөлгөөнгүй байна уу</string>
+    <string name="face_enrolling_tilt_head_down">Толгойгоо доош болгоно уу</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Толгойгоо сумны зүгт хазайлгана уу</string>
+    <string name="face_enrolling_tilt_head_up">Толгойгоо дээш гэдийлгэнэ үү</string>
+    <string name="face_enrolling_title_accessibility">Утсаа нүүрнийхээ урд барина уу</string>
+    <string name="face_enrolling_title_accessibility_progress">Утас руугаа эгц харсан хэвээр байна уу</string>
+    <string name="face_enrolling_too_close">Утсаа холдуулна уу</string>
+    <string name="face_enrolling_too_dark">Таны царай харагдахгүй байна. Гэрэлтүүлэг нэмж үз.</string>
+    <string name="face_enrolling_too_far">Утсаа ойртуулна уу</string>
+    <string name="face_enrolling_too_high">Утсаа доошлуулна уу</string>
+    <string name="face_enrolling_too_left">Утсаа баруун тийш болгоно уу</string>
+    <string name="face_enrolling_too_low">Утсаа дээшлүүлнэ үү</string>
+    <string name="face_enrolling_too_right">Утсаа зүүн тийш болгоно уу</string>
+</resources>

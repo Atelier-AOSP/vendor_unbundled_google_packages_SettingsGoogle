@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
+    <string name="owner_info_settings_edit_text_hint">მაგ., ნიკას Pixel.</string>
+
+    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
+    <string name="security_settings_face_preference_summary_none">შეეხეთ სახით განბლოკვის დასაყენებლად</string>
+
+    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message">შემდეგ ეკრანზე შეატრიალეთ თავი, რომ სახე ყველა კუთხიდან გადაიღოთ</string>
+
+    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
+    <string name="security_settings_face_enroll_introduction_accessibility">დაყენება შეზღუდული მხედველობით ან თავის მოძრაობით</string>
+
+    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">მოითხოვს გახელილ თვალებს</string>
+
+    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_info_title">გაითვალისწინეთ</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_glasses">სათვალე ან მკრთალად შეფერილი მზის სათვალე დასაშვებია.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">თუ თქვენი ბავშვი, ჩვეულებრივ, სათვალეს ატარებს, მას სახით ამოცნობის დაყენების დროსაც შეუძლია მისი გამოყენება.</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_how_title">მუშაობის პრინციპი</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_title">ამას თქვენ აკონტროლებთ</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_title">თქვენ და თქვენი ბავშვი აკონტროლებთ ყველაფერს</string>
+
+    <!-- Message shown in face enrollment dialog once enrollment is completed -->
+    <string name="security_settings_face_enroll_finish_title">ყველაფერი რიგზეა!</string>
+
+    <!-- Description shown on face settings page. -->
+    <string name="security_settings_face_description">დამატებითი მოხერხებულობისთვის დააყენეთ ანაბეჭდით განბლოკვა სარეზერვო საშუალებად იმ შემთხვევებისთვის, როდესაც ნიღაბს ატარებთ ან ბნელ სივრცეში იმყოფებით.\n\nთქვენი სახე მხოლოდ მოწყობილობაზე ინახება და არასდროს ეგზავნება Google-ს.</string>
+
+    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
+
+    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=22] -->
+    <string name="security_settings_work_fingerprint_preference_title">Pixel Imprint სამსახურისთვის</string>
+
+    <!-- message shown in summary field when no fingerprints are registered -->
+    <string name="security_settings_fingerprint_preference_summary_none">შეეხეთ თითის ანაბეჭდის დასაყენებლად</string>
+
+    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
+    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">Nexus Imprint-ით განბლოკვა</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">Pixel Imprint ქმნის თქვენი თითის ანაბეჭდის უნიკალურ მოდელს, თქვენი ვინაობის დასადასტურებლად. დაყენებისას ამ თითის ანაბეჭდის მოდელის შესაქმნელად თითის ანაბეჭდი სხვადასხვა რაკურსიდან უნდა გადაიღოთ.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">Pixel Imprint ქმნის თქვენი ბავშვის თითის ანაბეჭდის უნიკალურ მოდელს, მისი ვინაობის დასადასტურებლად. დაყენების პროცესში თითის ანაბეჭდის ამ მოდელის შესაქმნელად საჭირო იქნება თითის ანაბეჭდის სურათების გადაღება სხვადასხვა რაკურსიდან.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">შეიტყვეთ მეტი Pixel თითის ანაბეჭდის განბლოკვის შესახებ აქ: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;.</string>
+
+    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
+    <string name="security_settings_biometric_preference_summary_none_enrolled">შეეხეთ დასაყენებლად</string>
+
+    <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
+    <string name="private_space_retry_summary">Google ანგარიშით კერძო სივრცით სარგებლობისთვის შედით თქვენს ანგარიშში</string>
+
+    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
+    <string name="suggested_fingerprint_lock_settings_title">Pixel Imprint-ის გამოყენება</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + ნიმუში</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_pin">Nexus Imprint + PIN-კოდი</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_password">Nexus Imprint + პაროლი</string>
+
+    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
+    <string name="fingerprint_unlock_skip_fingerprint">Nexus Imprint-ის გარეშე გაგრძელება</string>
+
+    <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
+    <string name="wifi_subscription_summary">OpenRoaming გამოწერის ნახვა ან შეცვლა</string>
+
+    <!-- Dark theme screen, description of Dark theme feature. [CHAR LIMIT=NONE] -->
+    <string name="dark_ui_text">მუქი თემა იყენებს შავ ფონს იმისთვის, რომ თქვენმა ბატარეამ დიდხანს გაძლოს. მუქი თემის განრიგი ეკრანის გამორთვის შემდეგ გააქტიურდება.</string>
+
+    <string name="dark_ui_text_force_invert">გამოიყენეთ მუქი ფონი, რათა შეამციროთ ბატარეის მოხმარება და გახადეთ თქვენი ეკრანი უფრო კომფორტულად სანახავი. გამორთული ეკრანისას შეიცვლება თქვენი თემა, თუ გაქვთ განრიგი.</string>
+
+    <!-- Summary for the top level wallpapers settings [CHAR LIMIT=NONE]-->
+    <string name="wallpaper_dashboard_summary">ფერები, თემატური ხატულები, აპების ბადე</string>
+
+    <!-- Title of the communal settings under Settings > Communal [CHAR LIMIT=30] -->
+    <string name="communal_settings_title">ჰაბის რეჟიმი</string>
+
+    <!-- Summary of the communal settings under Settings > Communal [CHAR LIMIT=50] -->
+    <string name="communal_settings_summary">სამაგრისა და ჩაკეტილი ეკრანის პარამეტრები</string>
+
+    <!-- Radio button text for 'launch assistant' action. This is one of multiple actions the user can select from the three finger tap customization radio group. The action if selected will launch the Assistant when a three-finger tap is performed on a touchpad. [CHAR LIMIT=35] -->
+    <string name="three_finger_tap_launch_gemini">Gemini-ს გაშვება</string>
+
+    <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
+    <string name="accessibility_disability_support_title">Google-ის შშმ პირთა მხარდაჭერის გუნდთან დაკავშირება</string>
+
+    <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
+    <string name="hac_disclaimer_message">შესაძლოა გაზარდოს აუდიოს ხმა, რათა გააუმჯობესოს თავსებადობა ინდუქციურ მარყუჟებთან და შეამციროს არასასურველი ხმაური</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_talkback">ეკრანის წამკითხველი, გახმოვანება, გახმოვანება, ხმოვანი დახმარება, უსინათლო, მხედველობადაქვეითებული, ტექსტის გახმოვანება (TTS), ტექსტის გახმოვანება, გახმოვანებული უკუკავშირი</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Live Caption”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_live_caption">სუბტიტრები, დახურული სუბტიტრები, სუბტიტრები, მყისიერი ტრანსკრიფცია, სმენის სირთულე, სმენის დაქვეითება, კომუნიკაციური წვდომის მომსახურება რეალურ დროში (CART), მეტყველების გარდაქმნა ტექსტად, სუბტიტრი</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_live_transcribe">სუბტიტრები, დახურული სუბტიტრები, დახ. სუბტ., ავტოსუბტიტრები, სმენადაქვეითებული, სმენის დაკარგვა, კომუნიკაციური წვდომის მომსახურება რეალურ დროში (CART), მეტყველების გარდაქმნა ტექსტად, სუბტიტრი</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Sound Notifications”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_sound_notifications">შეტყობინებები, სმენადაქვეითებული, სმენის დაკარგვა, ცნობება</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Sound Amplifier”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_sound_amplifier">პირადი მოხმარების ხმის გამაძლიერებელი პროდუქტი (PSAP,) გაძლიერება, ხმის გაძლიერება, სმენადაქვეითებული, სმენის დაკარგვა, გაძლიერება</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Select to Speak”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_select_to_speak">ტექსტის მოსმენა, ხმამაღლა წაკითხვა, ეკრანის გახმოვანება, ეკრანის წამკითხველი, დისლექსია, მონიშვნა წარმოსათქმელად</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Accessibility Menu”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_accessibility_menu">მოტორული, სწრაფი მენიუ, დამხმარე მენიუ, შეხება, უნარი, ართრიტი, RSI, ინსულტი, ტრემორი, გაფანტული სკლეროზი, ცერებრული დამბლა, ღილაკი, აპარატურა, დაჭერა, განმეორებითი დაძაბვის დაზიანება, ხელი, ტკივილი, ადაპტირებული, დახმარება</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Switch Access”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_switch_access">ძრავა, გადამრთველი, ხელი, დამხმარე ტექნოლოგია (AT), დამხმარე ტექნოლოგია, პარალიზი, ამიოტროფული გვერდითი სკლეროზი (ALS), სკანირება, ნაბიჯების სკანირება</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_voice_access">ხმა, ხმოვანი მართვა, ძრავა, ხელი, მიკროფონი, მიკროფონი, კარნახი, საუბარი, მართვა</string>
+
+    <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
+    <string name="battery_tip_smart_battery_summary">ადაპტაციური ბატარეის ჩართვა</string>
+
+    <!-- Title for the smart battery manager preference [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_manager_title">ადაპტაციური პარამეტრები</string>
+
+    <!-- Title for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_title">ადაპტაციური ბატარეა</string>
+
+    <!-- Footer for the aosp smart battery page -->
+    <string name="smart_battery_footer">ბატარეის მუშაობის გასახანგრძლივებლად ადაპტაციურმა ბატარეამ, შესაძლოა, შეამციროს ეფექტურობა და ფონური აქტივობა. გარკვეული შეტყობინებები, შესაძლოა, დაგვიანდეს.</string>
+
+    <!-- Summary for battery manager when it is on -->
+    <string name="battery_manager_summary">ახანგრძლივებს ბატარეის მუშაობას და ახდენს დატენვის ოპტიმიზაციას</string>
+
+    <!-- Summary for battery manager when it is on. [CHAR LIMIT=NONE] -->
+    <string name="battery_manager_summary_unsupported">ზრდის ბატარეის მუშაობის ხანგრძლივობას</string>
+
+    <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
+    <string name="battery_missing_link_message">შეიტყვეთ მეტი</string>
+
+    <!-- Summary text of the "back up data" setting -->
+    <string name="backup_data_summary">აპების მონაცემების, Wi-Fi-ს პაროლებისა და სხვა პარამეტრების სარეზერვო ასლების შექმნა Google-ის სერვერებზე</string>
+
+    <!-- Dialog title for confirmation to erase full backup data from server -->
+    <string name="fullbackup_erase_dialog_message">გსურთ, შეწყდეს მოწყობილობის მონაცემებისა (მათ შორის, Wi-Fi-ს პაროლებისა და საუბრის ისტორიის) და აპების მონაცემების (მათ შორის, აპების მიერ შენახული პარამეტრებისა და ფაილების) სარეზერვო ასლების შექმნა და, ამასთანავე, წაიშალოს Google Drive-ში არსებული ყველა ასლი?</string>
+
+    <!-- Summary for explanation of what full app data backup means. Manufacturers may wish to overlay this resource with their own text  -->
+    <string name="fullbackup_data_summary">Google Drive-ში მოწყობილობის მონაცემებისა (მათ შორის, Wi-Fi-ს პაროლებისა და საუბრის ისტორიის) და აპების მონაცემების (მათ შორის, აპების მიერ შენახული პარამეტრებისა და ფაილების) სარეზერვო ასლების ავტომატურად შექმნა.\n\nსარეზერვო ასლების ავტომატურად შექმნის ჩართვის შემთხვევაში, მოწყობილობისა და აპების მონაცემები პერიოდულად შეინახება Google Drive-ზე არსებულ პირად საქაღალდეში. აპების მონაცემები გულისხმობს ამა თუ იმ აპის მიერ შენახულ ნებისმიერ მონაცემს (დამოკიდებულია დეველოპერის პარამეტრებზე). ეს შეიძლება იყოს ისეთი კონფიდენციალური მონაცემებიც, როგორიცაა კონტაქტები, შეტყობინებები და ფოტოები.\n\nსარეზერვო მონაცემები Drive-ზე თქვენთვის გამოყოფილ მეხსიერების კვოტაზე გავლენას არ იქონიებს. დიდი ზომის ფაილები, ან ფაილები, რომლებიც დეველოპერების მიერ სერვისიდან გამოირიცხა, არ დაკოპირდება.</string>
+
+    <!-- Summary for Apps & Notification settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="app_and_notification_dashboard_summary">ასისტენტი, ბოლოდროინდელი აპები, ნაგულისხმევი აპები</string>
+
+    <string name="keywords_gesture">ჟესტები, მოძრაობები</string>
+
+    <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="sound_dashboard_summary">ხმა და ჰაპტიკა</string>
+
+    <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
+         select what the USB connection for this device should be used for. This choice
+         is for transferring files via MTP. -->
+    <string name="usb_use_file_transfers">ფაილის გადატანა / Android Auto</string>
+
+    <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="display_dashboard_summary">მუქი თემა, შრიფტის ზომა, შეხება</string>
+
+    <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
+    <string name="automatic_storage_manager_settings">გონიერი მეხსიერება</string>
+
+    <!-- Used as wall of text to describe the feature. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_text">სარეზერვო ასლების მქონე ფოტოებისა და ვიდეოების ამოშლა. ამ ფაილების პოვნას Google Photos-ში შეძლებთ.</string>
+
+    <!-- Dropdown preference title for dropdown describing how many days of data to retain.-->
+    <string name="automatic_storage_manager_days_title">დარეზ. ფოტო/ვიდეოების ამოშლა</string>
+
+    <!-- Preference title for the automatic storage manager toggle. [CHAR LIMIT=60]-->
+    <string name="automatic_storage_manager_preference_title">გონიერი მეხსიერება</string>
+
+    <!-- Used in the storage manager settings screen to control turning on/off the feature entirely [CHAR LIMIT=60] -->
+    <string name="automatic_storage_manager_primary_switch_title">ჭკვიანი მეხსიერების გამოყენება</string>
+
+    <!-- Summary text for double twist for camera mode  [CHAR LIMIT=160]-->
+    <string name="double_twist_for_camera_mode_summary">Pixel კამერაში სელფის რეჟიმის ჩასართავად და გამოსართავად აპით სარგებლობისას ორმაგად მოატრიალეთ მოწყობილობა.</string>
+
+    <!-- Warning when activating the automatic storage manager on legacy devices. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_activation_warning">როცა ინტერნეტთან დაკავშირებული იქნებით, ფოტოები და ვიდეოები მაინც იქნება ხელმისაწვდომი იმ ხარისხით, რომელიც სარეზერვო ასლებისთვის აირჩიეთ</string>
+
+    <!-- Warning for when the automatic storage manager is turned off. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_deactivation_warning">გსურთ, გამორთოთ გონიერი მეხსიერება? \n\nგონიერი მეხსიერება ვერ გამოათავისუფლებს ხელმისაწვდომ სივრცეს, როცა ის თითქმის სავსეა.</string>
+
+    <!-- Title for preference showing the primary account on the device [CHAR LIMIT=60]-->
+    <string name="my_device_info_account_preference_title">Google ანგარიში</string>
+
+    <!-- Title of the 'Content Capture' feature toggle in the Settings -> Privacy screen [CHAR LIMIT=none]-->
+    <string name="content_capture">პერსონალიზება აპების მონაცემების გამოყენებით</string>
+
+    <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_title">შეტყობინება რეალურ დროში (RTT)</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_no_visible">ხილვადი არ არის</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_visible_during_call">ზარის დროს ხილვადი</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_always_visible">ყოველთვის ხილვადი</string>
+
+    <!-- Default summary of the subpage of content protection settings. Will be overlaid by OEM. -->
+    <string name="content_protection_preference_subpage_summary">სკანირება მიმდინარეობს ფარულად თქვენს მოწყობილობაზე, ამოწმებს რა აპში აქტივობას ფიშინგის ან სხვა მავნე ქცევის კუთხით. თუ მსგავსი ქცევა გამოვლინდა, ზოგიერთი აპის ინფორმაცია გაეგზავნება Google Play Protect-ს, რათა გადამოწმდეს საფრთხე და ეცნობოთ აპის მომხმარებლებს.</string>
+
+    <!-- Default information at the bottom of the subpage of content protection settings. Will be overlaid by OEM. -->
+    <string name="content_protection_preference_subpage_info">ეს არის უსაფრთხოებასთან დაკავშირებული დაცული ფუნქცია. Google-თან არ გაზიარდება მოწყობილობის ან პერსონალური ინფორმაცია. \n\nფიშინგი წარმოადგენს ავტორიზაციის მონაცემების ან სხვა პერსონალური ინფორმაციის მოპარვის მცდელობას.</string>
+
+    <!--Text for Stylus Pointer Icon preference -->
+    <string name="show_stylus_pointer_icon">აპებმა აჩვენოს მანიშენებელი კურსორის გადატარებისას</string>
+
+    <!-- Title on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_issue_card_title">იდენტობის შემოწმება და Pixel Watch</string>
+
+    <!-- Summary on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_issue_card_summary">დაკავშირებული Pixel Watch-ით იდენტობის შემოწმების ფუნქცია თქვენს მოწყობილობაზე ამატებს ვინაობის დადასტურებისა და აპებზე არასასურველი წვდომის თავიდან არიდების დამატებით საშუალებებს</string>
+
+    <!-- Title for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_promo_card_title">იდენტობის შემოწმება და Pixel Watch</string>
+
+    <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_promo_card_watch_summary">განახლებები: &lt;ul&gt;&lt;li&gt;Pixel Watch 3-თან ან უფრო ახალ მოდელთან დაკავშირება საშუალებას გაძლევთ, აპებზე წვდომისთვის გამოიყენოთ ბიომეტრიული მონაცემები ან თქვენი PIN-კოდი, როდესაც არ ხართ სანდო ადგილას. &lt;/li&gt;&lt;li&gt;დროთა განმავლობაში იდენტობის შემოწმების ფუნქციამ შეიძლება თქვენი ვინაობის დადასტურებისა და თქვენს მოწყობილობაზე აპების დაცვის დამატებითი საშუალებები დაამატოს. &lt;a href=https://support.google.com/android?p=identity_check&gt;შეიტყვეთ მეტი იმის შესახებ, თუ როდის და სად ხართ დაცული&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+
+    <!-- Title for promo notification for Identity Check integration with watch ranging -->
+    <string name="identity_check_watch_notification_title">იდენტობის შემოწმება და თქვენი Pixel Watch</string>
+
+    <!-- Summary for promo notification for Identity Check integration with watch ranging -->
+    <string name="identity_check_watch_notification_summary">დაკავშირებული Pixel Watch-ით იდენტობის შემოწმების ფუნქცია თქვენს მოწყობილობაზე ამატებს ვინაობის დადასტურებისა და აპებზე არასასურველი წვდომის თავიდან არიდების დამატებით საშუალებებს</string>
+
+    <!-- Safety Center app security subpage summary [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_summary">Play Protect სკანირება ჩართულია</string>
+
+    <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_footer">Play Protect რეგულარულად ამოწმებს თქვენს აპებსა და მოწყობილობას მავნე ქმედებების გამოსავლენად. უსაფრთხოებასთან დაკავშირებული პრობლემების აღმოჩენის შემთხვევაში თქვენ მიიღებთ შეტყობინებას.</string>
+
+    <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_search_terms">აპების უსაფრთხოება, Play Protect, Google Play Protect, აპების უსაფრთხოება</string>
+
+    <!-- Safety Center account security subpage summary [CHAR LIMIT=NONE] -->
+    <string name="safety_center_account_security_summary">Google ანგარიში დაცულია</string>
+
+    <!-- Safety Center account security source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_account_security_search_terms">Google-ის უსაფრთხოების შემოწმება, Google-ის უსაფრთხოება, უსაფრთხოების შემოწმება, ანგარიშის უსაფრთხოება, Google ანგარიშის უსაფრთხოება, Google ანგარიში</string>
+
+    <!-- Safety Center device finder source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_device_finder_search_terms">საძიებო ცენტრი, მოწყობილობების მოძიება, ჩემი მოწყობილობის პოვნა, დაკარგული მოწყობილობა</string>
+
+    <!-- Safety Center system component update search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_system_component_update_search_terms">განახლებები, განახლება, სისტემის განახლება, სისტემის განახლებები, Google Play სისტემის განახლება, Play სისტემის განახლება</string>
+</resources>

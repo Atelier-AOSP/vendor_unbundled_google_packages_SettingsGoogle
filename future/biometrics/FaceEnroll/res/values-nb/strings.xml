@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Prøv på nytt</string>
+    <string name="face_enroll_partial_dialog_message">"Alt er klart, men noen vinkler av ansiktet ditt ble ikke registrert.
+
+Du kan prøve å konfigurere ansiktslås igjen senere i innstillingene."</string>
+    <string name="face_enroll_partial_dialog_title">Ansiktslås er konfigurert</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Konfigureringen av ansiktslås ble tidsavbrutt</string>
+    <string name="face_enroll_timeout_dialog_title">Har du problemer?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Hold ansiktet midt i sirkelen, og se rett på telefonen mens du vipper hodet.
+
+Hvis du har problemer med å bevege hodet, kan du prøve rask konfigurering. Rask konfigurering krever mindre hodebevegelse, men kan føre til mindre nøyaktig ansiktsgjenkjenning i begynnelsen."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Prøv på nytt nå, eller konfigurer ansiktslås senere i innstillingene</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Prøv rask konfigurering</string>
+    <string name="face_enrolling_cancel">Avbryt</string>
+    <string name="face_enrolling_center_head_circle">Hold hodet midt i sirkelen</string>
+    <string name="face_enrolling_do_it_later">Gjør det senere</string>
+    <string name="face_enrolling_error_dialog_message">Noe gikk galt. Prøv på nytt senere.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Registreringen er ikke fullført</string>
+    <string name="face_enrolling_low_quality_dialog_message">Ansiktsdetaljene var uklare. Unngå svakt lys, skygger eller sterkt bakgrunnslys.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Juster belysningen, og hold enheten i ro</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Bare ett ansikt kan konfigureres om gangen</string>
+    <string name="face_enrolling_multiple_faces_title">Et annet ansikt er registrert</string>
+    <string name="face_enrolling_poor_gaze">Se mer direkte på telefonen</string>
+    <string name="face_enrolling_posture_changed_message">Telefonen må fortsette å være lagt sammen eller åpen for å konfigurere ansiktslås</string>
+    <string name="face_enrolling_sensor_dirty">Rengjør den øverste delen av skjermen, inkludert den svarte linjen.</string>
+    <string name="face_enrolling_stay_still">Hold deg i ro i noen sekunder</string>
+    <string name="face_enrolling_tilt_head_down">Senk ansiktet litt</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Vri hodet mot pilen</string>
+    <string name="face_enrolling_tilt_head_up">Løft ansiktet litt</string>
+    <string name="face_enrolling_title_accessibility">Hold telefonen foran ansiktet</string>
+    <string name="face_enrolling_title_accessibility_progress">Fortsett å se direkte på telefonen</string>
+    <string name="face_enrolling_too_close">Flytt telefonen lenger unna</string>
+    <string name="face_enrolling_too_dark">Kan ikke se ansiktet ditt. Prøv bedre belysning.</string>
+    <string name="face_enrolling_too_far">Flytt telefonen nærmere</string>
+    <string name="face_enrolling_too_high">Flytt telefonen lavere</string>
+    <string name="face_enrolling_too_left">Flytt telefonen til høyre</string>
+    <string name="face_enrolling_too_low">Flytt telefonen høyere</string>
+    <string name="face_enrolling_too_right">Flytt telefonen til venstre</string>
+</resources>

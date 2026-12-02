@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">ამცირებს ვიბრაციის სიძლიერეს, როცა თქვენი ტელეფონი უძრავია და ეკრანი მიმართულია ზემოთ</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">ამცირებს ვიბრაციის სიძლიერეს, როცა თქვენი ტაბლეტი უძრავია და მიმართულია ზემოთ</string>
+    <string name="adaptive_charging_footer" product="default">ბატარეის მუშაობის გახანგრძლივების მიზნით თქვენი ტელეფონი შეისწავლის თქვენს დატენვის რუტინას და მოიცდის, სანამ სრულად დატენვა დაგჭირდებათ.</string>
+    <string name="adaptive_charging_footer" product="tablet">ბატარეის მუშაობის გახანგრძლივების მიზნით თქვენი ტაბლეტი შეისწავლის თქვენს დატენვის რუტინას და მოიცდის, სანამ სრულად დატენვა დაგჭირდებათ.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">ბატარეის ხანგრძლივობის გაზრდის მიზნით, დატენვა შეჩერებულია 90%-ზე, სანამ თქვენი ტელეფონი ჩამაგრებულია</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">ბატარეის ხანგრძლივობის გაზრდის მიზნით, დატენვა შეჩერებულია 90%-ზე, სანამ თქვენი ტაბლეტი ჩამაგრებულია</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">ბატარეის ხანგრძლივობის გაზრდის მიზნით, დატენვა შეჩერდება 90%-ზე, სანამ თქვენი ტელეფონი ჩამაგრებულია</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">ბატარეის ხანგრძლივობის გაზრდის მიზნით დატენვა შეჩერდება 90%-ზე, სანამ თქვენი ტაბლეტი ჩამაგრებულია</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">შემდეგ ჯერზე, როდესაც თქვენი ტელეფონი ჩამაგრებულია, ბატარეის დაცვის მიზნით, დატენვა შეჩერდება 90%-ზე.</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">შემდეგ ჯერზე, როდესაც თქვენი ტაბლეტი ჩამაგრებულია, ბატარეის დაცვის მიზნით, დატენვა შეჩერდება 90%-ზე.</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">თქვენი ბატარეის დასაცავად, დატენვა დაპაუზებულია %1$s-ზე, სანამ თქვენი ტელეფონი ჩამაგრებულია</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">თქვენი ბატარეის დასაცავად, დატენვა დაპაუზებულია %1$s-ზე, სანამ თქვენი ტაბლეტი ჩამაგრებულია</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">დღეიდან, როცა ხელში აიღებთ თქვენს ტელეფონს ან შეეხებით ეკრანს, შეძლებთ სახით განბლოკვას.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">დღეიდან, როცა ხელში აიღებთ თქვენს ტაბლეტს ან შეეხებით ეკრანს, შეძლებთ სახით განბლოკვას.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">ავტომატურად ჩაირთვება ცოტა ხნით, როდესაც თქვენი ტელეფონი დამტენზე იქნება შეერთებული</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">ავტომატურად ჩაირთვება ცოტა ხნით, როდესაც თქვენი ტაბლეტი დამტენზე იქნება შეერთებული</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">ახლა უკვე შეგიძლიათ სახის გამოყენება ტელეფონის განსაბლოკად ან ვინაობის დასადასტურებლად აპებში შესვლის ან შენაძენის დადასტურების დროს</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">ახლა უკვე შეგიძლიათ სახის გამოყენება ტაბლეტის განსაბლოკად ან ვინაობის დასადასტურებლად აპებში შესვლის ან შენაძენის დადასტურების დროს</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"ახლა უკვე შეგიძლიათ სახის გამოყენება თქვენი ტელეფონის განსაბლოკად ან ვინაობის დასადასტურებლად, მაგალითად, აპებში შესვლისას ან შენაძენის დადასტურებისას.
+
+სახით განბლოკვა ეფექტურად მუშაობს, როცა საკმარისი განათებაა და არ გიკეთიათ ნიღაბი ან მზის სათვალე."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"ახლა უკვე შეგიძლიათ სახის გამოყენება თქვენი ტაბლეტის განსაბლოკად ან ვინაობის დასადასტურებლად, მაგალითად, აპებში შესვლისას ან შენაძენის დადასტურებისას.
+
+სახით განბლოკვა ეფექტურად მუშაობს, როცა საკმარისი განათებაა და არ გიკეთიათ ნიღაბი ან მზის სათვალე."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">ამიერიდან, როცა ხელში აიღებთ თქვენს ტელეფონს ან შეეხებით ეკრანს, შეძლებთ სახით განბლოკვას.\n\nსახით განბლოკვა საუკეთესოდ მუშაობს, როცა განათება საკმარისია და ნიღაბს ან მზის სათვალეს არ ატარებთ.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">ამიერიდან, როცა ხელში აიღებთ თქვენს ტაბლეტს ან შეეხებით ეკრანს, შეძლებთ სახით განბლოკვას.\n\nსახით განბლოკვა საუკეთესოდ მუშაობს, როცა განათება საკმარისია და ნიღაბს ან მზის სათვალეს არ ატარებთ.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">დღეიდან, როცა ხელში აიღებთ თქვენს ტელეფონს ან შეეხებით ეკრანს, შეძლებთ სახით განბლოკვას. სახით განსაბლოკად თქვენი ტელეფონი უნდა იყოს დაკეცილი.\n\nსახით განბლოკვა ეფექტურად მუშაობს, როცა საკმარისი განათებაა და არ გიკეთიათ ნიღაბი ან მზის სათვალე.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">დღეიდან, როცა ხელში აიღებთ თქვენს ტაბლეტს ან შეეხებით ეკრანს, შეძლებთ სახით განბლოკვას. სახით განსაბლოკად თქვენი ტაბლეტი უნდა იყოს დაკეცილი.\n\nსახით განბლოკვა ეფექტურად მუშაობს, როცა საკმარისი განათებაა და არ გიკეთიათ ნიღაბი ან მზის სათვალე.</string>
+    <string name="suw_warranty_description" product="default">თქვენი შეზღუდული გარანტიის სანახავად აირჩიეთ ქვეყანა, რომელშიც იყიდეთ ეს მოწყობილობა.&lt;br />&lt;br />გარანტია ასევე, ხელმისაწვდომია აქ: &lt;b>პარამეტრები > ტელეფონის შესახებ > შეზღუდული გარანტია&lt;/b> და მისამართზე: g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">თქვენი შეზღუდული გარანტიის სანახავად აირჩიეთ ქვეყანა, რომელშიც იყიდეთ ეს მოწყობილობა.&lt;br />&lt;br />გარანტია ასევე, ხელმისაწვდომია აქ: &lt;b>პარამეტრები > ტაბლეტის შესახებ > შეზღუდული გარანტია&lt;/b> და მისამართზე: g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">თქვენი შეზღუდული გარანტიის სანახავად აირჩიეთ ქვეყანა, რომელშიც იყიდეთ ეს მოწყობილობა. გარანტია, ასევე, ხელმისაწვდომია აქ: პარამეტრები > ტელეფონის შესახებ > შეზღუდულ გარანტია, ან მისამართზე: g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">თქვენი შეზღუდული გარანტიის სანახავად აირჩიეთ ქვეყანა, რომელშიც იყიდეთ ეს მოწყობილობა. გარანტია, ასევე, ხელმისაწვდომია აქ: პარამეტრები > ტაბლეტის შესახებ > შეზღუდულ გარანტია, ან მისამართზე: g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">დაზოგეთ ენერგია, რაც ხელს შეუწყობს თქვენი ტელეფონის ბატარეის უფრო ხანგრძლივად მუშაობას დამუხტვებს შორის</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">დაზოგეთ ენერგია, რაც ხელს შეუწყობს თქვენი ტაბლეტის ბატარეის უფრო ხანგრძლივად მუშაობას დამუხტვებს შორის</string>
+</resources>

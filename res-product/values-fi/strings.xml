@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Vähentää värinän voimakkuutta puhelimen ollessa paikoillaan näyttö ylöspäin</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Vähentää värinän voimakkuutta tabletin ollessa paikoillaan näyttö ylöspäin</string>
+    <string name="adaptive_charging_footer" product="default">Puhelin oppii, miten yleensä lataat sitä, ja odottaa kunnes tarvitset täyden latauksen, jotta akku kestäisi pidempään.</string>
+    <string name="adaptive_charging_footer" product="tablet">Tabletti oppii, miten yleensä lataat sitä, ja odottaa kunnes tarvitset täyden latauksen, jotta akku kestäisi pidempään.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Lataus on keskeytetty 90 %:iin akunkäyttöiän pidentämiseksi, kun puhelin on lataustelineessä</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Lataus on keskeytetty 90 %:iin akunkäyttöiän pidentämiseksi, kun tabletti on lataustelineessä</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Lataus keskeytetään 90 %:iin akunkäyttöiän pidentämiseksi, kun puhelin on lataustelineessä</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Lataus keskeytetään 90 %:iin akunkäyttöiän pidentämiseksi, kun tabletti on lataustelineessä</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Lataus keskeytetään 90 %:iin akun suojaamiseksi seuraavan kerran, kun puhelin on lataustelineessä</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Lataus keskeytetään 90 %:iin akun suojaamiseksi seuraavan kerran, kun tabletti on lataustelineessä</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Akun suojaamiseksi lataaminen keskeytetään, kun virtaa on %1$s ja puhelin on lataustelineessä</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Akun suojaamiseksi lataaminen keskeytetään, kun virtaa on %1$s ja tabletti on lataustelineessä</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Voit nyt avata puhelimen lukituksen kasvoillasi, kun nostat sen tai napautat näyttöä.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Voit nyt avata tabletin lukituksen kasvoillasi, kun nostat sen tai napautat sen näyttöä.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Menee automaattisesti päälle hetkeksi, kun puhelin on laturissa</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Menee automaattisesti päälle hetkeksi, kun tabletti on laturissa</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Voit nyt käyttää kasvojasi puhelimen lukituksen avaamiseen tai henkilöllisyyden todentamiseen esim. kirjautuessasi sovelluksiin tai hyväksyessäsi ostoksen</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Voit nyt käyttää kasvojasi tabletin lukituksen avaamiseen tai henkilöllisyyden todentamiseen esim. kirjautuessasi sovelluksiin tai hyväksyessäsi ostoksen</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Voit nyt käyttää kasvojasi puhelimen lukituksen avaamiseen tai henkilöllisyyden todentamiseen esim. kirjautuessasi sovelluksiin tai hyväksyessäsi ostoksen.
+
+Kasvojentunnistusavaus toimii parhaiten, kun ympäristö on sopivan valoisa eikä kasvoillasi ole maskia tai tummia laseja."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Voit nyt käyttää kasvojasi tabletin lukituksen avaamiseen tai henkilöllisyyden todentamiseen esim. kirjautuessasi sovelluksiin tai hyväksyessäsi ostoksen.
+
+Kasvojentunnistusavaus toimii parhaiten, kun ympäristö on sopivan valoisa eikä kasvoillasi ole maskia tai tummia laseja."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Voit nyt avata puhelimen lukituksen kasvoillasi, kun nostat sen tai napautat näyttöä.\n\nKasvojentunnistusavaus toimii parhaiten, kun ympäristö on sopivan valoisa eikä kasvoillasi ole maskia tai tummia laseja.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Voit nyt avata tabletin lukituksen kasvoillasi, kun nostat sen tai napautat sen näyttöä.\n\nKasvojentunnistusavaus toimii parhaiten, kun ympäristö on sopivan valoisa eikä kasvoillasi ole maskia tai tummia laseja.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Voit nyt avata puhelimen lukituksen kasvoillasi, kun nostat sen tai napautat sen näyttöä. Taita puhelin kasvojentunnistusavausta varten.\n\nKasvojentunnistusavaus toimii parhaiten, kun ympäristö on sopivan valoisa eikä kasvoillasi ole maskia tai tummia laseja.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Voit nyt avata tabletin lukituksen kasvoillasi, kun nostat sen tai napautat sen näyttöä. Taita tabletti kasvojentunnistusavausta varten.\n\nKasvojentunnistusavaus toimii parhaiten, kun ympäristö on sopivan valoisa eikä kasvoillasi ole maskia tai tummia laseja.</string>
+    <string name="suw_warranty_description" product="default">Jos haluat nähdä rajoitetun takuusi tiedot, valitse maa, josta ostit laitteen.&lt;br />&lt;br />Löydät takuutiedot myös valitsemalla &lt;b>Asetukset > Tietoa puhelimesta > Rajoitettu takuu&lt;/b> tai menemällä osoitteeseen g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Jos haluat nähdä rajoitetun takuusi tiedot, valitse maa, josta ostit laitteen.&lt;br />&lt;br />Löydät takuutiedot myös valitsemalla &lt;b>Asetukset > Tietoa tabletista > Rajoitettu takuu&lt;/b> tai menemällä osoitteeseen g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Jos haluat nähdä rajoitetun takuusi tiedot, valitse maa, josta ostit laitteen. Löydät takuutiedot myös valitsemalla \"Asetukset\", \"Tietoa puhelimesta\" ja sitten \"Rajoitettu takuu\" tai menemällä osoitteeseen g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Jos haluat nähdä rajoitetun takuusi tiedot, valitse maa, josta ostit laitteen. Löydät takuutiedot myös valitsemalla \"Asetukset\", \"Tietoa tabletista\" ja sitten \"Rajoitettu takuu\" tai menemällä osoitteeseen g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Säästä virtaa ja auta puhelimen akkua kestämään pidempään latausten välillä</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Säästä virtaa ja auta tabletin akkua kestämään pidempään latausten välillä</string>
+</resources>

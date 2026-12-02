@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">다시 시도</string>
+    <string name="face_enroll_partial_dialog_message">"설정이 완료되었습니다. 그러나 일부 각도에서 얼굴이 촬영되지 않았습니다.
+
+나중에 설정에서 얼굴 인식 잠금 해제를 다시 설정할 수 있습니다."</string>
+    <string name="face_enroll_partial_dialog_title">얼굴 인식 잠금 해제 설정됨</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">얼굴 인식 잠금 해제 설정 시간 초과</string>
+    <string name="face_enroll_timeout_dialog_title">문제가 있으신가요?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"얼굴이 원 중앙에 오게 한 후 머리를 기울이면서 휴대전화를 바라보세요.
+
+머리를 움직이는 데 문제가 있다면 빠른 설정을 사용해 보세요. 빠른 설정을 사용하면 머리를 덜 움직여도 되지만, 처음에는 얼굴 인식의 정확도가 낮을 수 있습니다."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">지금 다시 해보거나 나중에 설정에서 얼굴 인식 잠금 해제를 설정하세요.</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">빠른 설정 사용해 보기</string>
+    <string name="face_enrolling_cancel">취소</string>
+    <string name="face_enrolling_center_head_circle">얼굴을 원의 중앙에 맞춰 주세요</string>
+    <string name="face_enrolling_do_it_later">나중에</string>
+    <string name="face_enrolling_error_dialog_message">문제가 발생했습니다. 나중에 다시 시도해 주세요.</string>
+    <string name="face_enrolling_error_dialog_ok">확인</string>
+    <string name="face_enrolling_error_dialog_title">등록을 완료할 수 없음</string>
+    <string name="face_enrolling_low_quality_dialog_message">얼굴 디테일이 선명하지 않습니다. 어두운 조명, 그림자, 강한 역광은 피하세요.</string>
+    <string name="face_enrolling_low_quality_dialog_title">밝기를 조정하고 움직이지 마세요</string>
+    <string name="face_enrolling_multiple_faces_subtitle">한 번에 하나의 얼굴만 설정할 수 있습니다</string>
+    <string name="face_enrolling_multiple_faces_title">다른 얼굴이 감지되었습니다</string>
+    <string name="face_enrolling_poor_gaze">휴대전화를 좀 더 정면으로 바라보세요</string>
+    <string name="face_enrolling_posture_changed_message">얼굴 인식 잠금 해제를 설정하려면 휴대전화가 접은 상태 또는 펼친 상태여야 합니다.</string>
+    <string name="face_enrolling_sensor_dirty">검은색 바를 포함해 화면 상단을 깨끗하게 닦아 주세요.</string>
+    <string name="face_enrolling_stay_still">몇 초 동안 가만히 계세요.</string>
+    <string name="face_enrolling_tilt_head_down">고개를 아래로 살짝 낮춰 주세요</string>
+    <string name="face_enrolling_tilt_head_to_arrow">고개를 화살표 방향으로 살짝 기울여 주세요.</string>
+    <string name="face_enrolling_tilt_head_up">고개를 위로 살짝 들어 주세요</string>
+    <string name="face_enrolling_title_accessibility">휴대전화가 내 얼굴을 향하도록 잡습니다</string>
+    <string name="face_enrolling_title_accessibility_progress">휴대전화를 계속해서 똑바로 바라보세요</string>
+    <string name="face_enrolling_too_close">휴대전화를 얼굴에서 더 멀리 두세요</string>
+    <string name="face_enrolling_too_dark">얼굴이 보이지 않습니다. 조명을 더 밝게 해 보세요</string>
+    <string name="face_enrolling_too_far">휴대전화를 얼굴로 더 가까이 가져오세요</string>
+    <string name="face_enrolling_too_high">휴대전화를 아래로 이동하세요</string>
+    <string name="face_enrolling_too_left">휴대전화를 오른쪽으로 이동하세요</string>
+    <string name="face_enrolling_too_low">휴대전화를 위로 이동하세요</string>
+    <string name="face_enrolling_too_right">휴대전화를 왼쪽으로 이동하세요</string>
+</resources>

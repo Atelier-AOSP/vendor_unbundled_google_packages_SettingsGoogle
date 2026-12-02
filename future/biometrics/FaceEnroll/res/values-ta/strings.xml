@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">மீண்டும் முயல்க</string>
+    <string name="face_enroll_partial_dialog_message">"எல்லாம் நிறைவடைந்தது. ஆனால் உங்கள் முகத்தின் சில கோணங்கள் படமெடுக்கப்படவில்லை.
+
+அமைப்புகளில் 'முகம் காட்டித் திறத்தல்' அம்சத்தைப் பிறகு மீண்டும் அமைக்கலாம்."</string>
+    <string name="face_enroll_partial_dialog_title">"'முகம் காட்டித் திறத்தல்' அம்சம் அமைக்கப்பட்டது"</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">"'முகம் காட்டித் திறத்தல்' அமைவுக்கான நேரம் முடிந்தது"</string>
+    <string name="face_enroll_timeout_dialog_title">சிக்கல் உள்ளதா?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"உங்கள் தலையைச் சாய்க்கும்போது வட்டத்தின் மையத்தில் உங்கள் முகம் தெரியுமாறு வைத்து மொபைலை நேராகப் பார்க்கவும்.
+
+உங்கள் தலையைச் சாய்ப்பதில் ஏதேனும் சிக்கலை எதிர்கொண்டால் விரைவு அமைவைப் பயன்படுத்திப் பாருங்கள். விரைவு அமைவுக்குத் தலையைக் குறைந்தளவில் அசைத்தாலே போதும். ஆனால் முதலில் முகம் கண்டறிதல் தரத்தின் துல்லியத்தன்மையை இது குறைக்கலாம்."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">"இப்போதே மீண்டும் முயலுங்கள் அல்லது அமைப்புகளில் 'முகம் காட்டித் திறத்தல்' அம்சத்தைப் பிறகு அமையுங்கள்"</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">விரைவு அமைவைப் பயன்படுத்துக</string>
+    <string name="face_enrolling_cancel">ரத்துசெய்</string>
+    <string name="face_enrolling_center_head_circle">வட்டத்திற்குள் உங்கள் தலை தெரியும்படி காட்டவும்</string>
+    <string name="face_enrolling_do_it_later">இப்போது வேண்டாம்</string>
+    <string name="face_enrolling_error_dialog_message">ஏதோ தவறாகிவிட்டது. பிறகு முயலவும்.</string>
+    <string name="face_enrolling_error_dialog_ok">சரி</string>
+    <string name="face_enrolling_error_dialog_title">பதிவுசெய்தல் நிறைவடையவில்லை</string>
+    <string name="face_enrolling_low_quality_dialog_message">முக விவரங்கள் தெளிவாக இல்லை. குறைவான வெளிச்சம், நிழல்கள் அல்லது அதிகப் பின்புல ஒளியைத் தவிர்க்கவும்.</string>
+    <string name="face_enrolling_low_quality_dialog_title">லைட்டிங்கைச் சரிசெய்து அசைக்காமல் பிடிக்கவும்</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ஒரே நேரத்தில் ஒரு முகத்தை மட்டுமே அமைக்க முடியும்</string>
+    <string name="face_enrolling_multiple_faces_title">மற்றொரு முகம் கண்டறியப்பட்டுள்ளது</string>
+    <string name="face_enrolling_poor_gaze">மொபைலை நேராகப் பார்க்கவும்</string>
+    <string name="face_enrolling_posture_changed_message">முகம் காட்டித் திறத்தல் அம்சத்தை அமைக்க மொபைல் மடக்கப்பட்டோ விரிக்கப்பட்டோ இருக்க வேண்டும்</string>
+    <string name="face_enrolling_sensor_dirty">திரையின் மேற்புறத்தை (கருப்புப் பட்டி உட்பட) சுத்தம் செய்யவும்.</string>
+    <string name="face_enrolling_stay_still">ஒருசில வினாடிகளுக்கு முகத்தை அப்படியே வைத்திருக்கவும்</string>
+    <string name="face_enrolling_tilt_head_down">உங்கள் தலையைக் கீழே சாய்க்கவும்</string>
+    <string name="face_enrolling_tilt_head_to_arrow">அம்புக்குறியை நோக்கி உங்கள் தலையைச் சாய்க்கவும்</string>
+    <string name="face_enrolling_tilt_head_up">உங்கள் தலையை மேலே தூக்கவும்</string>
+    <string name="face_enrolling_title_accessibility">உங்கள் மொபைலை முகத்திற்கு முன் நேராகப் பிடிக்கவும்</string>
+    <string name="face_enrolling_title_accessibility_progress">உங்கள் மொபைலைத் தொடர்ந்து நேராகப் பார்க்கவும்</string>
+    <string name="face_enrolling_too_close">உங்கள் மொபைலைச் சற்று தூரமாக நகர்த்தவும்</string>
+    <string name="face_enrolling_too_dark">முகம் தெரியவில்லை. நல்ல வெளிச்சத்தில் முயலவும்.</string>
+    <string name="face_enrolling_too_far">உங்கள் மொபைலைச் சற்று அருகே கொண்டுவரவும்</string>
+    <string name="face_enrolling_too_high">உங்கள் மொபைலைக் கீழே நகர்த்தவும்</string>
+    <string name="face_enrolling_too_left">உங்கள் மொபைலை வலதுபுறம் நகர்த்தவும்</string>
+    <string name="face_enrolling_too_low">உங்கள் மொபைலை மேலே நகர்த்தவும்</string>
+    <string name="face_enrolling_too_right">உங்கள் மொபைலை இடதுபுறம் நகர்த்தவும்</string>
+</resources>

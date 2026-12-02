@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">ထပ်စမ်းကြည့်ရန်</string>
+    <string name="face_enroll_partial_dialog_message">"အားလုံးအဆင်သင့်ဖြစ်သော်လည်း သင့်မျက်နှာ၏ ရှုထောင့်အချို့ကို ရိုက်ကူး၍မရပါ။
+
+မျက်နှာပြ လော့ခ်ဖွင့်ခြင်းကို ဆက်တင်များတွင် နောက်မှ ထပ်မံထည့်သွင်းနိုင်ပါသည်။"</string>
+    <string name="face_enroll_partial_dialog_title">မျက်နှာပြ လော့ခ်ဖွင့်ခြင်းကို ထည့်သွင်းလိုက်သည်</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">မျက်နှာပြ လော့ခ်ဖွင့်ခြင်းထည့်သွင်းချိန် ကုန်သွားပါပြီ</string>
+    <string name="face_enroll_timeout_dialog_title">အခက်အခဲ ရှိပါသလား</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"စက်ဝိုင်းအလယ်၌ မျက်နှာထားပြီး ခေါင်းကို အသာအယာ လှည့်လည်ပေးစဉ် သင့်ဖုန်းကို တည့်တည့်ကြည့်ပါ။
+
+ခေါင်းလှုပ်ရန် အခက်အခဲရှိနေပါက ‘အမြန် စနစ်ထည့်သွင်းခြင်း’ ကို စမ်းကြည့်ပါ။ ‘အမြန် စနစ်ထည့်သွင်းခြင်း’ သည် ခေါင်းလှုပ်ရှားမှု အနည်းငယ်သာ လိုအပ်သော်လည်း စစချင်းတွင် မျက်နှာမှတ်မိနိုင်ရန် တိကျမှန်ကန်မှု လျော့နည်းစေနိုင်သည်။"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ယခု ထပ်စမ်းကြည့်ပါ (သို့) မျက်နှာပြ လော့ခ်ဖွင့်ခြင်းကို ဆက်တင်များတွင် နောက်မှ ထည့်သွင်းပါ</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">အမြန် စနစ်ထည့်သွင်းကြည့်ရန်</string>
+    <string name="face_enrolling_cancel">မလုပ်တော့</string>
+    <string name="face_enrolling_center_head_circle">မျက်နှာကို စက်ဝိုင်းအလယ်တွင် ထားပါ</string>
+    <string name="face_enrolling_do_it_later">နောက်မှလုပ်ရန်</string>
+    <string name="face_enrolling_error_dialog_message">တစ်ခုခု မှားသွားသည်။ နောက်မှ ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">စာရင်းသွင်းမှု မပြီးစီးခဲ့ပါ</string>
+    <string name="face_enrolling_low_quality_dialog_message">မျက်နှာအသေးစိတ် မရှင်းလင်းပါ။ အလင်းမှိန်ခြင်း၊ အရိပ်ကျခြင်း (သို့) နောက်ခံအလင်းများခြင်းကို ရှောင်ပါ။</string>
+    <string name="face_enrolling_low_quality_dialog_title">အလင်းချိန်ညှိပြီး ငြိမ်ငြိမ်ကိုင်ထားပါ</string>
+    <string name="face_enrolling_multiple_faces_subtitle">တစ်ကြိမ်လျှင် မျက်နှာတစ်ခုသာ စနစ်ထည့်သွင်းနိုင်သည်</string>
+    <string name="face_enrolling_multiple_faces_title">နောက်မျက်နှာတစ်ခုကို တွေ့ရှိရသည်</string>
+    <string name="face_enrolling_poor_gaze">သင့်ဖုန်းကို တည့်တည့်ကြည့်ပါ</string>
+    <string name="face_enrolling_posture_changed_message">‘မျက်နှာပြ လော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းရန် ဖုန်းကို ခေါက်ထား (သို့) ဖြန့်ထားရပါမည်</string>
+    <string name="face_enrolling_sensor_dirty">အနက်ရောင်ဘားအပါအဝင် ဖန်သားပြင်ထိပ်ကို သန့်ရှင်းရေး လုပ်ပါ။</string>
+    <string name="face_enrolling_stay_still">စက္ကန့်အနည်းငယ်ကြာထားပါ</string>
+    <string name="face_enrolling_tilt_head_down">ခေါင်းအနည်းငယ်ငုံ့ပါ</string>
+    <string name="face_enrolling_tilt_head_to_arrow">သင့်ခေါင်းကို မြားဆီသို့လှည့်ပါ</string>
+    <string name="face_enrolling_tilt_head_up">ခေါင်းအနည်းငယ်မော့ပါ</string>
+    <string name="face_enrolling_title_accessibility">ဖုန်းကို သင့်မျက်နှာရှေ့တွင် ကိုင်ထားပါ</string>
+    <string name="face_enrolling_title_accessibility_progress">သင့်ဖုန်းကို တည့်တည့်ဆက်ကြည့်ပါ</string>
+    <string name="face_enrolling_too_close">သင့်ဖုန်းကို နည်းနည်းခွာပေးပါ</string>
+    <string name="face_enrolling_too_dark">သင့်မျက်နှာမမြင်ရပါ။ ပိုလင်းသည့်နေရာတွင် စမ်းပါ။</string>
+    <string name="face_enrolling_too_far">သင့်ဖုန်းကို နည်းနည်းကပ်ပေးပါ</string>
+    <string name="face_enrolling_too_high">သင့်ဖုန်းကို အောက်နည်းနည်း ရွှေ့ပါ</string>
+    <string name="face_enrolling_too_left">သင့်ဖုန်းကို ညာဘက်သို့ ရွှေ့ပါ</string>
+    <string name="face_enrolling_too_low">သင့်ဖုန်းကို အပေါ်နည်းနည်း ရွှေ့ပါ</string>
+    <string name="face_enrolling_too_right">သင့်ဖုန်းကို ဘယ်ဘက်သို့ ရွှေ့ပါ</string>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">În ecranul următor, ține telefonul la nivelul ochilor</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">În ecranul următor, ține tableta la nivelul ochilor</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Când folosești funcția Deblocare facială, capul tău trebuie să fie chiar în fața telefonului.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Când folosești funcția Deblocare facială, capul tău trebuie să fie direct în fața tabletei.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Folosește-ți fața ca să deblochezi telefonul sau să îți confirmi identitatea, de exemplu, când te conectezi la aplicații sau aprobi o achiziție.</string>
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Folosește-ți fața ca să deblochezi tableta sau să îți confirmi identitatea, de exemplu, când te conectezi la aplicații sau aprobi o achiziție.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Dacă privești spre telefon, îl poți debloca și când nu dorești. În plus, telefonul poate fi deblocat de cineva care seamănă mult cu tine, cum ar fi un frate sau o soră geamănă, sau dacă cineva îl ține în fața ta.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Dacă privești spre tabletă, o poți debloca și când nu dorești. În plus, tableta poate fi deblocată de cineva care seamănă mult cu tine, cum ar fi un frate sau o soră geamănă, sau dacă cineva o ține în fața ta.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">Dacă privește spre telefon, îl poate debloca și când nu dorește. În plus, telefonul poate fi deblocat de cineva care seamănă mult cu copilul tău, cum ar fi un frate sau o soră geamănă, sau dacă cineva îl ține în fața sa.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">Dacă privește spre tabletă, o poate debloca și când nu dorește. În plus, tableta poate fi deblocată de cineva care seamănă mult cu copilul tău, cum ar fi un frate sau o soră geamănă, sau dacă cineva o ține în fața sa.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Deblocarea telefonului folosind fața copilului poate fi mai puțin sigură decât un model, un cod PIN sau o parolă puternică</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Deblocarea tabletei folosind fața copilului poate fi mai puțin sigură decât un model, un cod PIN sau o parolă puternică</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Este posibil ca deblocarea telefonului folosind chipul să fie mai puțin sigură decât un model, un cod PIN sau o parolă puternică</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">Este posibil ca deblocarea tabletei folosind fața să fie mai puțin sigură decât un model, un cod PIN sau o parolă puternică</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">Deblocarea facială poate solicita să ții ochii deschiși pentru a debloca telefonul sau pentru a-ți confirma identitatea. Poți activa oricând această opțiune în Setări.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">Deblocarea facială poate solicita să ții ochii deschiși pentru a debloca tableta sau pentru a-ți confirma identitatea. Poți activa oricând această opțiune în Setări.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">Deblocarea facială poate solicita ca ochii copilului tău să fie deschiși pentru a-i debloca telefonul sau pentru a-i confirma identitatea. Tu și copilul tău puteți activa oricând această opțiune în Setări.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Deblocarea facială poate solicita ca ochii copilului tău să fie deschiși pentru a-i debloca tableta sau pentru a-i confirma identitatea. Tu și copilul tău puteți activa oricând această opțiune în Setări.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Deblocarea facială creează un model unic al feței tale pentru a-ți confirma identitatea. Pentru a crea acest model facial în timpul configurării, fotografiază-ți fața din diferite unghiuri.\n\nCând folosești Deblocarea facială, imaginile sunt utilizate pentru a-ți actualiza modelul facial. Imaginile folosite pentru a crea modelul facial nu sunt stocate niciodată, dar modelul este stocat în siguranță pe telefon și nu-l părăsește niciodată. Toată procesarea are loc în siguranță pe telefonul tău.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Deblocarea facială creează un model unic al feței tale pentru a-ți confirma identitatea. Pentru a crea acest model facial în timpul configurării, fotografiază-ți fața din diferite unghiuri.\n\nCând folosești Deblocarea facială, imaginile sunt utilizate pentru a-ți actualiza modelul facial. Imaginile folosite pentru a crea modelul facial nu sunt stocate niciodată, dar modelul este stocat în siguranță pe tabletă și nu o părăsește niciodată. Toată procesarea are loc în siguranță pe tableta ta.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">Deblocarea facială creează un model unic al feței copilului tău pentru a-i confirma identitatea. Pentru a crea acest model facial în timpul configurării, copilul își va fotografia fața din diferite unghiuri.\n\nCând folosește Deblocarea facială, imaginile sunt utilizate pentru a-i actualiza modelul facial. Imaginile folosite pentru a-i crea modelul facial nu sunt stocate, dar modelul facial este stocat în siguranță pe telefon și nu părăsește niciodată dispozitivul. Toată procesarea are loc în siguranță pe telefon.</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">Deblocarea facială creează un model unic al feței copilului tău pentru a-i confirma identitatea. Pentru a crea acest model facial în timpul configurării, copilul își va fotografia fața din diferite unghiuri.\n\nCând folosește Deblocarea facială, imaginile sunt utilizate pentru a-i actualiza modelul facial. Imaginile folosite pentru a-i crea modelul facial nu sunt stocate, dar modelul facial este stocat în siguranță pe tabletă și nu o părăsește niciodată. Toată procesarea are loc în siguranță pe tabletă.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">Poți să ștergi modelul facial sau să dezactivezi Deblocarea facială oricând din Setări. Modelele faciale sunt stocate pe telefon până când le ștergi.&lt;br&gt;&lt;br&gt;Află mai multe la &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">Poți să ștergi modelul facial sau să dezactivezi Deblocarea facială oricând din Setări. Modelele faciale sunt stocate pe tabletă până când le ștergi.&lt;br&gt;&lt;br&gt;Află mai multe la &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">Tu și copilul tău puteți să ștergeți modelul său facial sau să dezactivați Deblocarea facială oricând din Setări. Modelele faciale sunt stocate pe telefon până când le ștergi.&lt;br&gt;&lt;br&gt;Află mai multe la &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">Tu și copilul tău puteți să ștergeți modelul său facial sau să dezactivați Deblocarea facială oricând din Setări. Modelele faciale sunt stocate pe tabletă până când le ștergi.&lt;br&gt;&lt;br&gt;Află mai multe la &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Folosește-ți chipul ca să deblochezi telefonul sau să îți confirmi identitatea, de exemplu, când te conectezi la aplicații sau aprobi o achiziție.\n\nReține:\npoți avea un singur chip configurat la un moment dat. Pentru a adăuga un alt chip, șterge-l pe cel actual.\n\nDacă privești spre telefon, îl poți debloca și când nu dorești.\n\nTelefonul poate fi deblocat de cineva care seamănă mult cu tine, cum ar fi un frate sau o soră geamănă.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Când folosești Pixel Imprint, imaginile sunt folosite pentru a-ți actualiza modelul de amprentă. Imaginile folosite pentru a-ți crea modelul de amprentă nu sunt stocate niciodată, dar modelul este stocat în siguranță pe telefon și nu-l părăsește niciodată. Toată procesarea are loc în siguranță pe telefonul tău.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="default">Când folosește Pixel Imprint, imaginile sunt folosite pentru a-i actualiza modelul de amprentă. Imaginile folosite pentru a crea modelul de amprentă al copilului nu se stochează niciodată, dar modelul de amprentă este stocat în siguranță pe telefon și nu-l părăsește niciodată. Toată procesarea are loc în siguranță pe telefon.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">Poți să ștergi modelul de amprentă sau să dezactivezi Pixel Imprint oricând din Setări. Modelele de amprentă sunt stocate pe telefon până când le ștergi.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">Poți să ștergi modelul de amprentă sau să dezactivezi Pixel Imprint oricând din Setări. Modelele de amprentă sunt stocate pe tabletă până când le ștergi.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">Tu și copilul tău puteți să ștergeți modelul său de amprentă sau să dezactivați Pixel Imprint oricând din Setări. Modelele de amprentă sunt stocate pe telefon până când le ștergeți.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">Tu și copilul tău puteți să ștergeți modelul său de amprentă sau să dezactivați Pixel Imprint oricând din Setări. Modelele de amprentă sunt stocate pe tabletă până când le ștergeți.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">Cu Nexus Imprint, îți poți folosi amprenta ca să autorizezi achiziții sau să te conectezi la aplicații.\n\nAi grijă ce amprente adaugi. Aceste acțiuni sunt posibile folosind orice amprentă adăugată.\n\nNotă: nu îți poți folosi amprenta ca să deblochezi acest dispozitiv. Pentru informații suplimentare, contactează administratorul organizației.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">Bateria adaptabilă optimizează în permanență modul în care aplicațiile folosesc bateria, pe baza datelor despre utilizarea telefonului. Pentru a mări autonomia bateriei, poate să reducă performanța și să întârzie notificările.</string>
+
+    <string name="smart_battery_summary" product="tablet">Bateria adaptabilă optimizează în permanență modul în care aplicațiile folosesc bateria, pe baza datelor despre utilizarea tabletei. Pentru a mări autonomia bateriei, poate să reducă performanța și să întârzie notificările.</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Afișare și atingere</string>
+
+    <!-- Introduction title shown in face enrollment when when asking for parental consent for the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_consent_introduction_title" product="default">Permite Deblocarea facială</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Configurează Deblocarea facială</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">Află mai multe despre Deblocarea facială</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">Pentru confort sporit, configurează Deblocarea facială ca opțiune de rezervă pentru când ai degetele ude sau reci.\n\nAmprentele tale sunt stocate numai pe dispozitiv și nu sunt trimise niciodată la Google.</string>
+</resources>

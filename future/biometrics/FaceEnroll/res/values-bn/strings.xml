@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">আবার চেষ্টা করুন</string>
+    <string name="face_enroll_partial_dialog_message">"আপনি একদম রেডি, তবে আপনার মুখ কয়েকটি অ্যাঙ্গেল থেকে ক্যাপচার করা যায়নি।
+
+আপনি সেটিংসে গিয়ে পরে 'ফেস আনলক' আবার সেট-আপ করে দেখতে পারেন।"</string>
+    <string name="face_enroll_partial_dialog_title">"'ফেস আনলক' সেট-আপ করা হয়ে গেছে"</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">"'ফেস আনলক' সেট-আপ টাইম-আউট হয়ে গেছে"</string>
+    <string name="face_enroll_timeout_dialog_title">কোনও সমস্যা হচ্ছে?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"আপনার মাথা টিল্ট করার সময় মুখ বৃত্তের মধ্যে রেখে সরাসরি ফোনের দিকে তাকান।
+
+মাথা সরাতে গিয়ে কোনও সমস্যার সম্মুখীন হলে, 'দ্রুত সেট-আপ' ব্যবহার করে দেখুন। 'দ্রুত সেট-আপ'-এর ক্ষেত্রে বেশি মাথা নাড়ানোর প্রয়োজন হয় না কিন্তু প্রথমে মুখ শনাক্তকরণ সঠিকভাবে নাও হতে পারে।"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">"এখনই আবার চেষ্টা করুন অথবা সেটিংসে গিয়ে পরে 'ফেস আনলক' ফিচার সেট-আপ করুন"</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">"'ফাস্ট সেট-আপ' চেষ্টা করুন"</string>
+    <string name="face_enrolling_cancel">বাতিল করুন</string>
+    <string name="face_enrolling_center_head_circle">আপনার মাথা সার্কেলের মাঝে রাখুন</string>
+    <string name="face_enrolling_do_it_later">এটি পরে করুন</string>
+    <string name="face_enrolling_error_dialog_message">কোনও সমস্যা হয়েছে। পরে আবার চেষ্টা করুন।</string>
+    <string name="face_enrolling_error_dialog_ok">ঠিক আছে</string>
+    <string name="face_enrolling_error_dialog_title">এনরোল করা যায়নি</string>
+    <string name="face_enrolling_low_quality_dialog_message">মুখের বিবরণ স্পষ্ট ছিল না। কম আলো, ছায়া বা শক্তিশালী ব্যাকলাইটিং এড়িয়ে চলুন।</string>
+    <string name="face_enrolling_low_quality_dialog_title">আলো অ্যাডজাস্ট করুন এবং স্থিরভাবে ধরে থাকুন</string>
+    <string name="face_enrolling_multiple_faces_subtitle">একটি নির্দিষ্ট সময়ে শুধুমাত্র একটি মুখ সেট আপ করা যাবে</string>
+    <string name="face_enrolling_multiple_faces_title">অন্য মুখ শনাক্ত হয়েছে</string>
+    <string name="face_enrolling_poor_gaze">আপনার ফোনে আরও সরাসরিভাবে তাকান</string>
+    <string name="face_enrolling_posture_changed_message">"'ফেস আনলক' সেট-আপ করতে ফোনটি অবশ্যই ফোল্ড বা আনফোল্ড করে রাখতে হবে"</string>
+    <string name="face_enrolling_sensor_dirty">কালো বার সহ আপনার স্ক্রিনের উপরের অংশ পরিষ্কার করুন।</string>
+    <string name="face_enrolling_stay_still">কয়েক সেকেন্ডের জন্য স্থির হয়ে থাকুন</string>
+    <string name="face_enrolling_tilt_head_down">আপনার মাথা নিচের দিকে টিল্ট করুন</string>
+    <string name="face_enrolling_tilt_head_to_arrow">আপনার মাথা তীরচিহ্নের দিকে টিল্ট করুন</string>
+    <string name="face_enrolling_tilt_head_up">আপনার মাথা উপরের দিকে টিল্ট করুন</string>
+    <string name="face_enrolling_title_accessibility">আপনার মুখের সামনে ফোনটি ধরে রাখুন</string>
+    <string name="face_enrolling_title_accessibility_progress">সরাসরি আপনার ফোনের দিকে তাকিয়ে থাকুন</string>
+    <string name="face_enrolling_too_close">আপনার ফোন আরও দূরে সরান</string>
+    <string name="face_enrolling_too_dark">আপনার মুখ দেখা যাচ্ছে না। আরও ভালো লাইটিং দরকার।</string>
+    <string name="face_enrolling_too_far">আপনার ফোন আরও কাছে নিয়ে আসুন</string>
+    <string name="face_enrolling_too_high">আপনার ফোনটি নিচে নামান</string>
+    <string name="face_enrolling_too_left">আপনার ফোন ডানদিকে সরান</string>
+    <string name="face_enrolling_too_low">আপনার ফোন আরও উঁচুতে তুলুন</string>
+    <string name="face_enrolling_too_right">আপনার ফোন বাঁদিকে সরান</string>
+</resources>

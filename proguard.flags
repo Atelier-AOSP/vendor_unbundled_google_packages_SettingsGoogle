@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: Apache-2.0
+
+# AOSP's Settings_proguard_flags only covers com.android.settings*. Keep the
+# same entry points in com.google.android.settings*, which are reached from
+# XML (android:fragment, layouts) or by name.
+
+-keep public class com.google.android.settings*.** extends androidx.fragment.app.Fragment {
+    void <init>();
+}
+
+-keepclassmembers class com.google.android.settings*.** extends android.app.Activity {
+    public void *(android.view.View);
+    public void *(android.view.MenuItem);
+}
+
+-keep public class com.google.android.settings*.** extends android.view.View {
+    public <init>(android.content.Context);
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+    void set*(***);
+    *** get*();
+}
+
+-keepclasseswithmembers class com.google.android.settings*.** {
+    public <init>(android.content.Context, android.util.AttributeSet);
+}
+-keepclasseswithmembers class com.google.android.settings*.** {
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+}
+-keepclasseswithmembers class com.google.android.settings*.** {
+    public <init>(android.content.Context, android.util.AttributeSet, int, int);
+}
+
+# Loaded by name through DynamicClassLoader.
+-keep class com.google.android.settings.biometrics.usudfps.feature.UsudfpsExtPreferencesProvider {
+    public <init>(android.content.Context);
+}
+-keep class com.google.android.settings.biometrics.usudfps.feature.ScreenProtectorInvoker {
+    public <init>();
+}

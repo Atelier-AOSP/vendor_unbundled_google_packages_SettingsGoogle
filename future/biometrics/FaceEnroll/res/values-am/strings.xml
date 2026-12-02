@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">እንደገና ይሞክሩ።</string>
+    <string name="face_enroll_partial_dialog_message">"ጨርሰዋል፣ ነገር ግን አንዳንድ የመልክዎ ማዕዘኖች አልተነሱም።
+
+በኋላ በቅንብሮች ውስጥ እንደገና በመልክ መክፈትን ለማዋቀር መሞከር ይችላሉ።"</string>
+    <string name="face_enroll_partial_dialog_title">በመልክ መክፈት ተዋቅሯል</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">በመልክ የመክፈት ውቅረት የእረፍት ጊዜ</string>
+    <string name="face_enroll_timeout_dialog_title">ችግር እያጋጠመዎት ነው?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"ፊትዎን በክበቡ መሃል ላይ ያቆዩት እና ጭንቅላትዎን ዘንበል እያደረጉ በቀጥታ ስልክዎን ይመልከቱ።
+
+ጭንቅላትዎን ለማንቀሳቀስ ከተቸገሩ፣ ፈጣን ውቅረትን ይሞክሩ። ፈጣን ውቅረት ያነሰ የጭንቅላት እንቅስቃሴ ያስፈልገዋል፣ ነገር ግን መጀመሪያ ላይ የፊት ለይቶ ማወቂያን ትክክለኛነት ያነሰ እንዲሆን ሊያደርግ ይችላል።"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">አሁን እንደገና ይሞክሩ ወይም በኋላ ላይ በቅንብሮች ውስጥ በመልክ መክፈትን ያዋቅሩ</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">ፈጣን ቅንብርን ይሞክሩ</string>
+    <string name="face_enrolling_cancel">ይቅር</string>
+    <string name="face_enrolling_center_head_circle">ክቡ ውስጥ የእርስዎ ጭንቅላት መሃል ለመሃል ያድርጉት</string>
+    <string name="face_enrolling_do_it_later">በኋላ ላይ አድርገው</string>
+    <string name="face_enrolling_error_dialog_message">የሆነ ችግር ተፈጥሯል። እባክዎ ቆይተው እንደገና ይሞክሩ።</string>
+    <string name="face_enrolling_error_dialog_ok">እሺ</string>
+    <string name="face_enrolling_error_dialog_title">ምዝገባ አልተጠናቀቀም</string>
+    <string name="face_enrolling_low_quality_dialog_message">የመልክ ዝርዝሮች ግልፅ አልነበሩም። ደብዛዛ ብርሃን፣ ጥላዎች ወይም ጠንካራ የኋላ ብርሃንን ያስወግዱ።</string>
+    <string name="face_enrolling_low_quality_dialog_title">ብርሃንን ያስተካክሉ እና በተረረጋጋ ሁኔታ ይያዙ</string>
+    <string name="face_enrolling_multiple_faces_subtitle">በአንድ ጊዜ ሊቀናበር የሚችለው አንድ መልክ ብቻ ነው</string>
+    <string name="face_enrolling_multiple_faces_title">ሌላ መልክ ተገኝቷል</string>
+    <string name="face_enrolling_poor_gaze">ስልክዎ ይበልጥ በቀጥታ ይመልከቱ</string>
+    <string name="face_enrolling_posture_changed_message">በመልክ መክፈትን ለማቀናበር ስልኩ እንደታጠፈ ወይም እንደተዘረጋ መቆየት አለበት</string>
+    <string name="face_enrolling_sensor_dirty">የማያ ገጽዎን አናት ያጽዱት፣ ጥቁር አሞሌውን ጨምሮ።</string>
+    <string name="face_enrolling_stay_still">ለጥቂት ሰከንዶች ያህል ሳይንቀሳቀሱ ይቆዩ</string>
+    <string name="face_enrolling_tilt_head_down">ጭንቅላትዎን ወደታች ያጋድሉት</string>
+    <string name="face_enrolling_tilt_head_to_arrow">ጭንቅላትዎን ወደ ቀስቱ ያጋድሉት</string>
+    <string name="face_enrolling_tilt_head_up">ጭንቅላትዎን ወደላይ ያጋድሉት</string>
+    <string name="face_enrolling_title_accessibility">ስልክዎን ከእርስዎ ፊት ትይዩ ይያዙ</string>
+    <string name="face_enrolling_title_accessibility_progress">ስልክዎን በቀጥታ ማየቱን ይቀጥሉ</string>
+    <string name="face_enrolling_too_close">ስልክዎን ያርቁ</string>
+    <string name="face_enrolling_too_dark">የእርስዎን ፊት መመልከት አልተቻለም። የተሻለ ብርሃን ያለበትን ይሞክሩ።</string>
+    <string name="face_enrolling_too_far">ስልክዎን ያቅርቡ</string>
+    <string name="face_enrolling_too_high">ስልክዎን ዝቅ ያድርጉ</string>
+    <string name="face_enrolling_too_left">ስልክዎን ወደ ቀኝ ያንቀሳቅሱ</string>
+    <string name="face_enrolling_too_low">ስልክዎን ከፍ ያድርጉ</string>
+    <string name="face_enrolling_too_right">ስልክዎን ወደ ግራ ያንቀሳቅሱ</string>
+</resources>

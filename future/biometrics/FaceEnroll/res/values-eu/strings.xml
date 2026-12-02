@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Saiatu berriro</string>
+    <string name="face_enroll_partial_dialog_message">"Prest zaude, baina aurpegiaren angelu batzuk ez dira detektatu.
+
+Geroago, berriro saia zaitezke Aurpegi bidez desblokeatzea konfiguratzen, Ezarpenak atalean."</string>
+    <string name="face_enroll_partial_dialog_title">Konfiguratu da Aurpegi bidez desblokeatzea</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Gainditu da Aurpegi bidez desblokeatzea konfiguratzeko denbora-muga</string>
+    <string name="face_enroll_timeout_dialog_title">Arazoak dituzu?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantendu aurpegia zirkuluaren erdian eta begiratu zuzenean telefonoari burua okertu gabe.
+
+Burua mugitzeko arazorik baduzu, probatu bizkor konfiguratzeko aukera. Aukera horrekin, burua ez da hainbeste mugitu behar, baina baliteke hasiera batean aurpegi-hautematea hain zehatza ez izatea."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Saiatu berriro orain edo konfiguratu Aurpegi bidez desblokeatzea geroago Ezarpenak atalean</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Probatu konfigurazio bizkorra</string>
+    <string name="face_enrolling_cancel">Utzi</string>
+    <string name="face_enrolling_center_head_circle">Kokatu burua zirkuluaren erdian</string>
+    <string name="face_enrolling_do_it_later">Geroago</string>
+    <string name="face_enrolling_error_dialog_message">Arazoren bat izan da. Saiatu berriro geroago.</string>
+    <string name="face_enrolling_error_dialog_ok">Ados</string>
+    <string name="face_enrolling_error_dialog_title">Ez da erregistratu</string>
+    <string name="face_enrolling_low_quality_dialog_message">Aurpegiaren xehetasunak ez zeuden argi. Saihestu argi gutxiko eremuak, itzalak edo atzean argi gehiegi edukitzea.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Doitu argiztapena eta ez mugitu</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Aurpegiak banan-banan konfiguratu behar dira</string>
+    <string name="face_enrolling_multiple_faces_title">Beste aurpegi bat hauteman da</string>
+    <string name="face_enrolling_poor_gaze">Begiratu zuzenago telefonoari</string>
+    <string name="face_enrolling_posture_changed_message">Aurpegi bidez desblokeatzea konfiguratzeko, tolestu edo zabaldu telefonoa</string>
+    <string name="face_enrolling_sensor_dirty">Garbitu pantailaren goialdea, barra beltza barne.</string>
+    <string name="face_enrolling_stay_still">Egon geldi segundo batzuez</string>
+    <string name="face_enrolling_tilt_head_down">Okertu burua beherantz</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Okertu burua gezirantz</string>
+    <string name="face_enrolling_tilt_head_up">Okertu burua gorantz</string>
+    <string name="face_enrolling_title_accessibility">Eutsi telefonoari aurpegiaren aurrean</string>
+    <string name="face_enrolling_title_accessibility_progress">Jarraitu zuzen begiratzen telefonoari</string>
+    <string name="face_enrolling_too_close">Aldendu telefonoa</string>
+    <string name="face_enrolling_too_dark">Ez da hauteman aurpegia. Erabili argiztapen hobea.</string>
+    <string name="face_enrolling_too_far">Hurbildu telefonoa</string>
+    <string name="face_enrolling_too_high">Mugitu telefonoa beherantz</string>
+    <string name="face_enrolling_too_left">Mugitu telefonoa eskuinerantz</string>
+    <string name="face_enrolling_too_low">Mugitu telefonoa gorantz</string>
+    <string name="face_enrolling_too_right">Mugitu telefonoa ezkerrerantz</string>
+</resources>

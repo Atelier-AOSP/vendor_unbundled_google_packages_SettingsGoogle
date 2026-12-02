@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Samazina vibrāciju stiprumu, kamēr tālrunis ir nekustīgs un ekrāns ir pavērsts augšup.</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Samazina vibrāciju stiprumu, kamēr planšetdators ir nekustīgs un ekrāns ir pavērsts augšup.</string>
+    <string name="adaptive_charging_footer" product="default">Lai paildzinātu akumulatora darbmūžu, tālrunis apgūst jūsu uzlādes paradumus un gaida, līdz būs nepieciešama pilnīga uzlāde.</string>
+    <string name="adaptive_charging_footer" product="tablet">Lai paildzinātu akumulatora darbmūžu, planšetdators apgūst jūsu uzlādes paradumus un gaida, līdz būs nepieciešama pilnīga uzlāde.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Lai paildzinātu akumulatora darbmūžu, uzlāde tiek apturēta pie 90%, kad tālrunis ir dokots.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Lai paildzinātu akumulatora darbmūžu, uzlāde tiek apturēta pie 90%, kad planšetdators ir dokots.</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Lai paildzinātu akumulatora darbmūžu, uzlāde tiks apturēta pie 90%, kad tālrunis būs dokots.</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Lai paildzinātu akumulatora darbmūžu, uzlāde tiks apturēta pie 90%, kad planšetdators būs dokots.</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Nākamajā reizē, kad tālrunis būs dokots, uzlāde tiks apturēta pie 90%, lai aizsargātu akumulatoru.</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Nākamajā reizē, kad planšetdators būs dokots, uzlāde tiks apturēta pie 90%, lai aizsargātu akumulatoru.</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Lai taupītu akumulatora enerģiju, uzlāde tiek pārtraukta, sasniedzot %1$s uzlādes līmeni, kad tālrunis ir dokots.</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Lai taupītu akumulatora enerģiju, uzlāde tiek pārtraukta, sasniedzot %1$s uzlādes līmeni, kad planšetdators ir dokots.</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Tagad, paņemot tālruni vai pieskaroties tā ekrānam, varat izmantot autorizāciju pēc sejas.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Tagad, paņemot planšetdatoru vai pieskaroties tā ekrānam, varat izmantot autorizāciju pēc sejas.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Tiks automātiski ieslēgta uz neilgu laiku, kad tālrunis būs pievienots lādētājam.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Tiks automātiski ieslēgta uz neilgu laiku, kad planšetdators būs pievienots lādētājam.</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Tagad varat izmantot seju, lai atbloķētu tālruni vai apstiprinātu savu identitāti, piemēram, pierakstoties lietotnēs vai apstiprinot pirkumu.</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Tagad varat izmantot seju, lai atbloķētu planšetdatoru vai apstiprinātu savu identitāti, piemēram, pierakstoties lietotnēs vai apstiprinot pirkumu.</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Tagad varat izmantot autorizāciju pēc sejas, lai atbloķētu tālruni vai apstiprinātu savu identitāti, piemēram, pierakstoties lietotnēs vai apstiprinot pirkumu.
+
+Autorizācija pēc sejas vislabāk darbojas, ja ir pietiekams apgaismojums un jūs nevalkājat masku vai tumšas brilles."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Tagad varat izmantot autorizāciju pēc sejas, lai atbloķētu planšetdatoru vai apstiprinātu savu identitāti, piemēram, pierakstoties lietotnēs vai apstiprinot pirkumu.
+
+Autorizācija pēc sejas vislabāk darbojas, ja ir pietiekams apgaismojums un jūs nevalkājat masku vai tumšas brilles."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Tagad, paņemot tālruni vai pieskaroties ekrānam, varat izmantot seju, lai atbloķētu tālruni.\n\nAutorizācija pēc sejas vislabāk darbojas, ja ir pietiekams apgaismojums un jūs nevalkājat masku vai tumšas brilles.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Tagad, paņemot planšetdatoru vai pieskaroties ekrānam, varat izmantot seju, lai atbloķētu planšetdatoru.\n\nAutorizācija pēc sejas vislabāk darbojas, ja ir pietiekams apgaismojums un jūs nevalkājat masku vai tumšas brilles.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Tagad, paņemot tālruni vai pieskaroties tā ekrānam, varat izmantot autorizāciju pēc sejas. Tālrunim jābūt salocītam, lai varētu izmantot autorizāciju pēc sejas.\n\nAutorizācija pēc sejas vislabāk darbojas, ja ir pietiekams apgaismojums un jūs nevalkājat masku vai tumšas brilles.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Tagad, paņemot planšetdatoru vai pieskaroties tā ekrānam, varat izmantot autorizāciju pēc sejas. Planšetdatoram jābūt salocītam, lai varētu izmantot autorizāciju pēc sejas.\n\nAutorizācija pēc sejas vislabāk darbojas, ja ir pietiekams apgaismojums un jūs nevalkājat masku vai tumšas brilles.</string>
+    <string name="suw_warranty_description" product="default">Lai skatītu ierobežoto garantiju, atlasiet valsti, kurā iegādājāties šo ierīci.&lt;br />&lt;br />Garantiju varat skatīt arī, atverot sadaļu &lt;b>Iestatījumi > Par tālruni > Ierobežotā garantija&lt;/b> vai apmeklējot vietni g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Lai skatītu ierobežoto garantiju, atlasiet valsti, kurā iegādājāties šo ierīci.&lt;br />&lt;br />Garantiju varat skatīt arī, atverot sadaļu &lt;b>Iestatījumi > Par planšetdatoru > Ierobežotā garantija&lt;/b> vai apmeklējot vietni g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Lai skatītu ierobežoto garantiju, atlasiet valsti, kurā iegādājāties šo ierīci. Garantiju varat skatīt arī, atverot sadaļu “Iestatījumi” un pēc tam — sadaļas “Par tālruni” un “Ierobežotā garantija” vai apmeklējot vietni g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Lai skatītu ierobežoto garantiju, atlasiet valsti, kurā iegādājāties šo ierīci. Garantiju varat skatīt arī, atverot sadaļu “Iestatījumi” un pēc tam — sadaļas “Par planšetdatoru” un “Ierobežotā garantija” vai apmeklējot vietni g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Ietaupiet enerģiju, lai tālruni varētu ilgāk izmantot no vienas akumulatora uzlādes reizes līdz otrai.</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Ietaupiet enerģiju, lai planšetdatoru varētu ilgāk izmantot no vienas akumulatora uzlādes reizes līdz otrai.</string>
+</resources>

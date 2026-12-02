@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Кайталоо</string>
+    <string name="face_enroll_partial_dialog_message">"Баары даяр, бирок жүзүңүз толук тартылбай калды.
+
+Жүзүнөн таанып ачуу функциясын кийинчерээк тууралап алсаңыз болот."</string>
+    <string name="face_enroll_partial_dialog_title">Жүзүнөн таанып ачуу туураланды</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Жүзүнөн таанып ачууну тууралоо убактысы бүтүп калды</string>
+    <string name="face_enroll_timeout_dialog_title">Кыйналып жатасызбы?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Жүзүңүз тегеректин ортосунда болсун. Башыңызды кыйшайтып жатканда телефонго түз караңыз. 
+
+Эгер башыңызды кыймылдата албай жатсаңыз, Ыкчам орнотуп көрүңүз. Бул учурда башыңызды көп кыйшайтпайсыз, бирок жүзүнөн таануу так эмес болушу мүмкүн."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Азыр кайра аракет кылып же Жүзүнөн таанып ачуу функциясын кийинчерээк тууралап алыңыз</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Ыкчам орнотууну колдонуп көрүү</string>
+    <string name="face_enrolling_cancel">Жок</string>
+    <string name="face_enrolling_center_head_circle">Жүзүңүздү тегеректин ортосуна алып келиңиз</string>
+    <string name="face_enrolling_do_it_later">Азыр эмес</string>
+    <string name="face_enrolling_error_dialog_message">Бир жерден ката кетти. Кийинчерээк кайталап көрүңүз.</string>
+    <string name="face_enrolling_error_dialog_ok">Макул</string>
+    <string name="face_enrolling_error_dialog_title">Жүз кошулган жок</string>
+    <string name="face_enrolling_low_quality_dialog_message">Жүзүңүз жакшы тартылган жок. Күңүрт жерде, өтө жарыкта жана көлөкөдө турбаңыз.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Жарыкты тууралап, кыймылдатпай туруңуз</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Бир убакта бир жүздү гана жөндөөгө болот</string>
+    <string name="face_enrolling_multiple_faces_title">Башка жүз аныкталды</string>
+    <string name="face_enrolling_poor_gaze">Телефонуңузду караңыз</string>
+    <string name="face_enrolling_posture_changed_message">Жүзүнөн таанып ачуу функциясын коюу үчүн телефонуңуз бүктөлүп же ачылып турушу керек</string>
+    <string name="face_enrolling_sensor_dirty">Экраныңыздын жогору жагын, анын ичинде тилкени да тазалаңыз.</string>
+    <string name="face_enrolling_stay_still">Бир нече секунд кыймылдабай туруңуз</string>
+    <string name="face_enrolling_tilt_head_down">Башыңызды бир аз эңкейтиңиз</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Башыңызды жебеге карай эңкейтиңиз</string>
+    <string name="face_enrolling_tilt_head_up">Башыңызды өйдө көтөрүңүз</string>
+    <string name="face_enrolling_title_accessibility">Телефонду жүзүңүздүн алдына алып келиңиз</string>
+    <string name="face_enrolling_title_accessibility_progress">Телефонуңузга түз карап туруңуз</string>
+    <string name="face_enrolling_too_close">Телефонуңузду алыстатыңыз</string>
+    <string name="face_enrolling_too_dark">Жүзүңүз көрүнбөй жатат. Жарыгыраак жерге туруңуз.</string>
+    <string name="face_enrolling_too_far">Телефонуңузду жакындатыңыз</string>
+    <string name="face_enrolling_too_high">Телефонуңузду ылдый жылдырыңыз</string>
+    <string name="face_enrolling_too_left">Телефонуңузду оңго жылдырыңыз</string>
+    <string name="face_enrolling_too_low">Телефонуңузду өйдө жылдырыңыз</string>
+    <string name="face_enrolling_too_right">Телефонуңузду солго жылдырыңыз</string>
+</resources>

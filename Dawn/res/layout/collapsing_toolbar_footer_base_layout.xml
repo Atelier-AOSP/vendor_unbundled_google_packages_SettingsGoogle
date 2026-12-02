@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.google.android.settings.dawn.CollapsingToolbar
+        android:id="@+id/onboarding_collapsing_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/footer_frame"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <FrameLayout
+        android:id="@+id/footer_frame"
+        android:background="?android:attr/colorBackground"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:paddingTop="@dimen/full_btn_padding_top"
+            android:paddingBottom="@dimen/full_btn_padding_bottom"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/full_btn_padding_start_end"
+            android:paddingEnd="@dimen/full_btn_padding_start_end">
+            <Button
+                android:id="@+id/button_dynamic"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                style="@style/Widget.Dawn.Button.Outline"/>
+            <Button
+                android:id="@+id/button_always_on"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Dawn.Button.Full"/>
+        </LinearLayout>
+        <View
+            android:id="@+id/footer_divider"
+            android:layout_gravity="right"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

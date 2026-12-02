@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">නැවත උත්සාහ කරන්න</string>
+    <string name="face_enroll_partial_dialog_message">"ඔබ සියල්ල සුදානම් ය, නමුත් ඔබේ මුහුණේ සමහර කෝණ ග්‍රහණය කර නොගන්නා ලදි.
+
+සැකසීම්වලදී ඔබට නැවත මුහුණෙන් අගුලු හැරීම පිහිටුවීමට උත්සාහ කළ හැක."</string>
+    <string name="face_enroll_partial_dialog_title">මුහුණෙන් අගුළු හැරීම පිහිටුවා ඇත</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">මුහුණෙන් අගුළු හැරීම පිහිටුවීම කාල නිමා විය</string>
+    <string name="face_enroll_timeout_dialog_title">ගැටලු තිබේ ද?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"ඔබේ මුහුණ රවුමේ මැද තබාගෙන ඔබේ හිස ඇල කරන අතරේ ඔබේ දුරකථනය දෙස කෙළින්ම බලන්න.
+
+ඔබට ඔබේ හිස චලනය කිරීමේ ගැටලුවක් තිබේ නම්, වේගවත් සැකසුම උත්සාහ කරන්න. වේගවත් සැකසුම සඳහා අඩු හිස චලනයක් අවශ්‍ය වන නමුත් පළමුවෙන් අඩුවෙන් නිරවද්‍ය මුහුණු හඳුනාගැනීමේ ප්‍රතිඵලයක් ඇති විය හැක."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">දැන් නැවත උත්සාහ කරන්න හෝ පසුව සැකසීම් තුළ මුහුණෙන් අගුළු හැරීම පිහිටුවන්න</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">වේගවත් පිහිටුවීම උත්සාහ කරන්න</string>
+    <string name="face_enrolling_cancel">අවලංගු කරන්න</string>
+    <string name="face_enrolling_center_head_circle">රවුමේ ඔබගේ හිස කේන්ද්‍රගත කරන්න</string>
+    <string name="face_enrolling_do_it_later">එය පසුව කරන්න</string>
+    <string name="face_enrolling_error_dialog_message">යමක් වැරදී ඇත. පසුව නැවත උත්සාහ කරන්න.</string>
+    <string name="face_enrolling_error_dialog_ok">හරි</string>
+    <string name="face_enrolling_error_dialog_title">ලියාපදිංචිය සම්පූර්ණ නොකරන ලදි</string>
+    <string name="face_enrolling_low_quality_dialog_message">මුහුණේ විස්තර අපැහැදිලි විය. අඳුරු ආලෝකය, සෙවනැලි හෝ ශක්තිමත් පසුතල ආලෝකය වළක්වා ගන්න.</string>
+    <string name="face_enrolling_low_quality_dialog_title">ආලෝකය සකස් කර ස්ථාවරව අල්ලාගෙන සිටින්න</string>
+    <string name="face_enrolling_multiple_faces_subtitle">වරකට එක් මුහුණක් පමණක් පිහිටුවිය හැකිය</string>
+    <string name="face_enrolling_multiple_faces_title">තවත් මුහුණක් අනාවරණය කර ගන්නා ලදි</string>
+    <string name="face_enrolling_poor_gaze">ඔබගේ දුරකථනය දෙස තවත් ඍජුව බලන්න</string>
+    <string name="face_enrolling_posture_changed_message">මුහුණෙන් අගුළු හැරීම පිහිටුවීමට දුරකථනය නමා හෝ දිග හැර තිබිය යුතු යි</string>
+    <string name="face_enrolling_sensor_dirty">කළු තීරුව ඇතුළුව, ඔබගේ තිරයෙහි ඉහළ පිරිසිදු කරන්න</string>
+    <string name="face_enrolling_stay_still">තත්පර කිහිපයක් නිශ්චලව සිටින්න</string>
+    <string name="face_enrolling_tilt_head_down">ඔබගේ හිස පහළට ඇල කරන්න</string>
+    <string name="face_enrolling_tilt_head_to_arrow">ඔබගේ හිස ඊතලය දෙසට ඇල කරන්න</string>
+    <string name="face_enrolling_tilt_head_up">ඔබගේ හිස ඉහළට ඇල කරන්න</string>
+    <string name="face_enrolling_title_accessibility">ඔබේ දුරකථනය ඔබේ මුහුණ ඉදිරියෙන් අල්ලා ගන්න</string>
+    <string name="face_enrolling_title_accessibility_progress">ඔබේ උපාංගය දෙස සෘජුව බලාගෙන සිටින්න</string>
+    <string name="face_enrolling_too_close">ඔබේ දුරකථනය තවත් ඈතට ගෙන යන්න</string>
+    <string name="face_enrolling_too_dark">ඔබේ මුහුණ දැකිය නොහැක. වඩා හොඳ ආලෝකකරණයක් උත්සාහ කරන්න.</string>
+    <string name="face_enrolling_too_far">ඔබේ දුරකථනය සමීපයට ගෙන යන්න</string>
+    <string name="face_enrolling_too_high">ඔබේ දුරකථනය පහළට චලනය කරන්න</string>
+    <string name="face_enrolling_too_left">ඔබේ දුරකථනය දකුණට චලනය කරන්න</string>
+    <string name="face_enrolling_too_low">ඔබේ දුරකථනය ඉහළට චලනය කරන්න</string>
+    <string name="face_enrolling_too_right">ඔබේ දුරකථනය වමට චලනය කරන්න</string>
+</resources>

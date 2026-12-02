@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">Все отпечатки пальцев будут удалены. Вам потребуется снова добавить их, чтобы разблокировать устройство и подтверждать личность по отпечатку пальца.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">Все отпечатки пальцев будут удалены. Вам потребуется снова добавить их, чтобы разблокировать планшет и подтверждать личность по отпечатку пальца.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Теперь вы можете использовать отпечаток пальца, чтобы разблокировать телефон и подтверждать личность. Для большего удобства можно добавить ещё один отпечаток.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Теперь вы можете использовать отпечаток пальца, чтобы разблокировать планшет и подтверждать личность. Для большего удобства можно добавить ещё один отпечаток.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">Вы можете в любой момент удалить модель лица или отключить фейсконтроль в настройках. Модели лица будут храниться на телефоне, пока вы их не удалите.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">Вы можете в любой момент удалить модель лица или отключить фейсконтроль в настройках. Модели лица будут храниться на планшете, пока вы их не удалите.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Используйте фейсконтроль для разблокировки телефона и подтверждения личности в приложениях.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Используйте распознавание лица для разблокировки планшета и подтверждения личности в приложениях.</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Используйте отпечаток пальца, чтобы разблокировать телефон и подтверждать личность в приложениях.</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Используйте отпечаток пальца, чтобы разблокировать планшет и подтверждать личность в приложениях.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">ಪುನಃ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="face_enroll_partial_dialog_message">"ನೀವು ಸಂಪೂರ್ಣ ಸಿದ್ಧರಾಗಿದ್ದೀರಿ, ಆದರೆ ನಿಮ್ಮ ಮುಖದ ಕೆಲವು ಕೋನಗಳನ್ನು ಸೆರೆಹಿಡಿಯಲಾಗಿಲ್ಲ.
+
+ನೀವು ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಸೆಟಪ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಬಹುದು."</string>
+    <string name="face_enroll_partial_dialog_title">ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಸೆಟಪ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಸೆಟಪ್‌ನ ಅವಧಿ ಮೀರಿದೆ</string>
+    <string name="face_enroll_timeout_dialog_title">ಸಮಸ್ಯೆ ಇದೆಯೇ?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"ನಿಮ್ಮ ಮುಖವನ್ನು ವೃತ್ತದ ಮಧ್ಯದಲ್ಲಿರಿಸಿ ಮತ್ತು ನಿಮ್ಮ ತಲೆಯನ್ನು ಓರೆಯಾಗಿಸಿ ನೇರವಾಗಿ ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ನೋಡಿ.
+
+ನಿಮ್ಮ ತಲೆಯನ್ನು ಅಲುಗಾಡಿಸಲು ನಿಮಗೆ ಸಮಸ್ಯೆಯಾಗುತ್ತಿದ್ದರೆ, ಫಾಸ್ಟ್ ಸೆಟಪ್ ಅನ್ನು ಪ್ರಯತ್ನಿಸಿ ನೋಡಿ. ಫಾಸ್ಟ್ ಸೆಟಪ್‌ಗಾಗಿ ತಲೆಯನ್ನು ಕಡಿಮೆ ಅಲುಗಾಡಿಸುವ ಅಗತ್ಯವಿರುತ್ತದೆ ಆದರೆ ಇದು ಮೊದಲಿಗೆ ಕಡಿಮೆ ನಿಖರತೆಯ ಮುಖ ಗುರುತಿಸುವಿಕೆಗೆ ಕಾರಣವಾಗಬಹುದು."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ಇದೀಗ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಸೆಟಪ್ ಮಾಡಿ</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">ಫಾಸ್ಟ್ ಸೆಟಪ್ ಅನ್ನು ಬಳಸಿ ನೊಡಿ</string>
+    <string name="face_enrolling_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="face_enrolling_center_head_circle">ನಿಮ್ಮ ತಲೆಯನ್ನು ವೃತ್ತದ ಮಧ್ಯದಲ್ಲಿ ಇರಿಸಿ</string>
+    <string name="face_enrolling_do_it_later">ನಂತರ ಮಾಡಿ</string>
+    <string name="face_enrolling_error_dialog_message">ಏನೋ ತಪ್ಪಾಗಿದೆ. ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="face_enrolling_error_dialog_ok">ಸರಿ</string>
+    <string name="face_enrolling_error_dialog_title">ನೋಂದಣಿ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ</string>
+    <string name="face_enrolling_low_quality_dialog_message">ಮುಖದ ವಿವರಗಳು ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ. ಮಂದ ಬೆಳಕು, ನೆರಳುಗಳು ಅಥವಾ ಅತಿಯಾದ ಬ್ಯಾಕ್‌ಲೈಟಿಂಗ್ ಅನ್ನು ತಪ್ಪಿಸಿ.</string>
+    <string name="face_enrolling_low_quality_dialog_title">ಲೈಟಿಂಗ್ ಅಡ್ಜಸ್ಟ್ ಮಾಡಿ ಮತ್ತು ಸ್ಥಿರವಾಗಿ ಹೋಲ್ಡ್ ಮಾಡಿ</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ಒಂದು ಬಾರಿಗೆ ಒಂದೇ ಮುಖವನ್ನು ಮಾತ್ರ ಸೆಟಪ್ ಮಾಡಬಹುದು</string>
+    <string name="face_enrolling_multiple_faces_title">ಮತ್ತೊಂದು ಮುಖ ಪತ್ತೆಯಾಗಿದೆ</string>
+    <string name="face_enrolling_poor_gaze">ನಿಮ್ಮ ಫೋನ್ ಕಡೆಗೆ ನೇರವಾಗಿ ನೋಡಿ</string>
+    <string name="face_enrolling_posture_changed_message">ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಸೆಟಪ್ ಮಾಡಲು ಫೋನ್ ಫೋಲ್ಡ್ ಅಥವಾ ಅನ್‌ಫೋಲ್ಡ್ ಆಗಿರಬೇಕು</string>
+    <string name="face_enrolling_sensor_dirty">ಬ್ಲ್ಯಾಕ್ ಬಾರ್ ಸೇರಿದಂತೆ ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಮೇಲ್ಭಾಗವನ್ನು ತೆರವುಗೊಳಿಸಿ.</string>
+    <string name="face_enrolling_stay_still">ಕೆಲವು ಸೆಕೆಂಡುಗಳವರೆಗೆ ಹಾಗೇ ಇರಿ</string>
+    <string name="face_enrolling_tilt_head_down">ನಿಮ್ಮ ತಲೆಯನ್ನು ಕೆಳಕ್ಕೆ ವಾಲಿಸಿ</string>
+    <string name="face_enrolling_tilt_head_to_arrow">ನಿಮ್ಮ ತಲೆಯನ್ನು ಬಾಣದ ಕಡೆಗೆ ತಿರುಗಿಸಿ</string>
+    <string name="face_enrolling_tilt_head_up">ನಿಮ್ಮ ತಲೆಯನ್ನು ಮೇಲಕ್ಕೆ ವಾಲಿಸಿ</string>
+    <string name="face_enrolling_title_accessibility">ಫೋನ್ ಅನ್ನು ನಿಮ್ಮ ಮುಖದ ಮುಂದೆ ಹಿಡಿದುಕೊಳ್ಳಿ</string>
+    <string name="face_enrolling_title_accessibility_progress">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ನೇರವಾಗಿ ನೋಡುತ್ತಿರಿ</string>
+    <string name="face_enrolling_too_close">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಇನ್ನೂ ದೂರಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="face_enrolling_too_dark">ಮುಖ ಕಾಣಿಸುತ್ತಿಲ್ಲ. ಉತ್ತಮ ಬೆಳಕಿರುವಲ್ಲಿಗೆ ಹೋಗಿ</string>
+    <string name="face_enrolling_too_far">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಹತ್ತಿರಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="face_enrolling_too_high">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಕೆಳಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="face_enrolling_too_left">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಬಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="face_enrolling_too_low">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಮೇಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="face_enrolling_too_right">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಎಡಕ್ಕೆ ಸರಿಸಿ</string>
+</resources>

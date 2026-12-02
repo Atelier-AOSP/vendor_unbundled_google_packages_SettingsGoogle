@@ -1,0 +1,13 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "SFPSLib",
+    srcs: ["src/**/*.kt"],
+    use_resource_processor: true,
+    static_libs: [
+        "BiometricsCommonLib",
+        "com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-java",
+    ],
+}

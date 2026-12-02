@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Esikrinini esilandelayo, bamba ifoni yakho iqondane namehlo</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Esikrinini esilandelayo, bamba ithebulethi yakho iqondane namehlo</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Uma usebenzisa Ukuvula Ngobuso, ikhanda lakho kungenzeka kumele liqonde kakhulu phambi kwefoni yakho.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Uma usebenzisa Ukuvula Ngobuso, ikhanda lakho kungenzeka kumele liqonde kakhulu phambi kwethebulethi yakho.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Sebenzisa ubuso bakho ukuze uvule ifoni yakho noma uqinisekise ukuthi nguwe, njengalapho ungena ngemvume kuma-app noma ukugunyaza ukuthenga.</string>
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Sebenzisa ubuso bakho ukuvula ithebulethi yakho noma ukuqinisekisa ukuthi nguwe, njengalapho ungena ngemvume kuma-app noma lapho ugunyaza ukuthenga.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Ukubheka efonini kungayivula ngisho noma ungahlosile. Ifoni yakho ingaphinda ivulwe ngomunye umuntu ofana ncamashi nawe, njengowakini oyiwele, noma uma othile eyibambela ebusweni bakho.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Ukubheka kwithebulethi kungayivula ngisho noma ungahlosile. Ifoni yakho ingabuye ivulwe ngomunye umuntu ofana ncamashi nawe, njengowakini ofana nawe, noma uma othile eyiphakamisela ebusweni bakho.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">Ukubheka efonini kungayivula ngisho noma ingahlosile. Ifoni yayo ingaphinda ivulwe ngomunye umuntu ofana ncamashi nayo, njengowakubo onjengayo, noma uma othile eyibambela ebusweni bayo.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">Ukubheka kwithebulethi kungayivula ngisho noma ingahlosile. Ifoni yayo ingabuye ivulwe ngomunye umuntu ofana ncamashi nayo, njengowakubo ofana nayo, noma uma othile eyiphakamisela ebusweni bayo.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Ukusebenzisa ubuso bengane yakho ukuze uvule ifoni yayo kungase kuvikeleke kancane kunephethini eqinile noma iphasiwedi.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Ukusebenzisa ubuso bengane yakho ukuze uvule ithebulethi yayo kungase kuvikeleke kancane kunephethini eqinile, Iphinikhodi, noma iphasiwedi.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Ukusebenzisa ubuso bakho ukuze uvule ifoni yakho kungase kungavikeleki kakhulu kunephetheni eqinile, Iphinikhodi, noma iphasiwedi.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">Ukusebenzisa ubuso bakho ukuze uvule ithebulethi yakho kungase kungavikeleki kakhulu kunephetheni eqinile, Iphinikhodi, noma iphasiwedi.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">Ukuvula Ngobuso kungadinga ukuthi amehlo akho avuleke ukuze uvule ifoni noma uqinisekise ukuthi nguwe. Ungavula lokhu ongakhetha kokho nganoma yisiphi isikhathi Kumasethingi.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">Ukuvula Ngobuso kungadinga ukuthi amehlo akho avuleke ukuze uvule ithebulethi noma uqinisekise ukuthi nguwe. Ungavula lokhu ongakhetha kokho nganoma yisiphi isikhathi Kumasethingi.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">Ukuvula Ngobuso kungadinga ukuthi amehlo engane yakho avuleke ukuze ivule ifoni noma iqinisekise ukuthi yiyo. Wena nengane yakho ningavula lokhu okungakhethwa kukho noma kunini Kumasethingi.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Ukuvula Ngobuso kungadinga ukuthi amehlo engane yakho avuleke ukuze ivule ithebulethi noma iqinisekise ukuthi yiyo. Wena nengane yakho ningavula lokhu okungakhethwa kukho noma kunini Kumasethingi.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Ukuvula Ngobuso kusungula imodeli ehlukile yobuso bakho ukuqinisekisa ukuthi uwena. Ukuze usungule le modeli yobuso phakathi nokusetha, uzothatha imifanekiso yobuso bakho kuma engeli ahlukile.\n\nUma usebenzisa Ukuvula Ngobuso, imifanekiso isetshenziselwa ukuvuselela imodeli yakho yobuso. Izithombe ezisetshenziselwe ukudala imodeli yobuso bakho azilokothi zigcinwe, kodwa imodeli yobuso igcinwa ngokuphephile kwifoni yakho futhi ayilokothi ishiye ifoni. Konke ukucubungula kwenzeka ngokuphepha kwifoni yakho.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Ukuvula Ngobuso kusungula imodeli ehlukile yobuso bakho ukuqinisekisa ukuthi uwena. Ukuze usungule le modeli yobuso phakathi nokusetha, uzothatha imifanekiso yobuso bakho kuma engeli ahlukile.\n\nUma usebenzisa Ukuvula Ngobuso, imifanekiso isetshenziselwa ukuvuselela imodeli yakho yobuso. Imifanekiso esetshenziselwe ukwenza imodeli yobuso bakho ayigcinwa, kodwa imodeli yobuso igcinwa ngokuphephile kwithebulethi yakho futhi ayilokothi ishiye ithebulethi. Konke ukucubungula kwenzeka ngokuvikelekile kwithebulethi yakho.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">Ukuvula Ngobuso kusungula imodeli ehlukile yobuso bengane yakho ukuqinisekisa ukuthi yiyo. Ukuze usungule le modeli yobuso ngesikhathi sokusetha, ingane yakho izothatha imifanekiso yobuso bayo ngezindlela ezihlukile.\n\nLapho isebenzisa Ukuvula Ngobuso, imifanekiso isetshenziselwa ukuvuselela imodeli yayo yobuso. Imifanekiso esetshenziselwe ukusungula imodeli yobuso bayo ayigcinwa, kodwa imodeli yobuso igcinwa ngokuphephile kwifoni yayo futhi ayilokothi ishiye ifoni. Konke ukucubungula kwenzeka ngokuphepha kwifoni.</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">Ukuvula Ngobuso kusungula imodeli ehlukile yobuso bengane yakho ukuqinisekisa ukuthi yiyo. Ukuze usungule le modeli yobuso ngesikhathi sokusetha, ingane yakho izothatha imifanekiso yobuso bayo ngezindlela ezihlukile.\n\nLapho isebenzisa Ukuvula Ngobuso, imifanekiso isetshenziselwa ukuvuselela imodeli yayo yobuso. Imifanekiso esetshenziselwe ukusungula imodeli yobuso bayo ayigcinwa, kodwa imodeli yobuso igcinwa ngokuphephile kuthebulethi futhi ayilokothi ishiye ithebulethi. Konke ukucubungula kwenzeka ngokuvikelekile kuthebulethi yakho.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">Ungasusa imodeli yobuso bakho noma uvale Ukuvula Ngobuso noma nini Kumasethingi. Amamodeli obuso agcinwa kwifoni uze uwasule.&lt;br&gt;&lt;br&gt;Funda kabanzi ku-&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">Ungasusa imodeli yobuso bakho noma uvale Ukuvula Ngobuso noma nini Kumasethingi. Amamodeli obuso agcinwa kwithebulethi uze uwasule.&lt;br&gt;&lt;br&gt;Funda kabanzi ku-&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">Wena nengane yakho ningasula imodeli yobuso bayo noma nivale Ukuvula Ngobuso noma kunini Kumasethingi. Amamodeli obuso agcinwa kwifoni uze uwasule.&lt;br&gt;&lt;br&gt;Funda kabanzi ku-&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">Wena nengane yakho ningasula imodeli yobuso bayo noma nivale Ukuvula Ngobuso noma kunini Kumasethingi. Amamodeli obuso agcinwa kwithebulethi uze uwasule.&lt;br&gt;&lt;br&gt;Funda kabanzi ku-&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Sebenzisa ubuso bakho ukuze uvule ifoni yakho noma uqinisekise ukuthi nguwe, njengalapho ungena ngemvume kuma-app noma ugunyaza ukuthenga.\n\nKhumbula:\nUngasetha ubuso obubodwa ngesikhathi. Faka obunye ubuso, usule obamanje.\n\nUkubuka ifoni yakho kungayivula ungaqondile.\n\nOmunye umuntu ofana nawe angakwazi ukuvula ifoni yakho, njengozalana naye ofana nawe.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Uma usebenzisa i-Pixel Imprint, izithombe zisetshenziselwa ukubuyekeza imodeli yakho yesigxivizo somunwe. Imifanekiso esetshenziselwe ukusungula imodeli yesigxivizo somunwe wakho ayilokothi igcinwe, kodwa imodeli yesigxivizo somunwe igcinwa ngokuphephile kufoni yakho futhi ayilokothi ishiye ifoni. Konke ukucubungula kwenzeka ngokuphepha kufoni yakho.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="tablet">Uma usebenzisa i-Pixel Imprint, izithombe zisetshenziselwa ukubuyekeza imodeli yakho yesigxivizo somunwe. Imifanekiso esetshenziselwe ukusungula imodeli yesigxivizo somunwe wakho ayilokothi igcinwe, kodwa imodeli yesigxivizo somunwe igcinwa ngokuphephile kwithebulethi yakho futhi ayilokothi ishiye ithebulethi. Konke ukucubungula kwenzeka ngokuvikelekile kuthebulethi yakho.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="default">Uma isebenzisa i-Pixel Imprint, imifanekiso isetshenziselwa ukubuyekeza imodeli yayo yesigxivizo somunwe. Imifanekiso esetshenziselwe ukusungula imodeli yesigxivizo somunwe yengane yakho ayilokothi igcinwe, kodwa imodeli yesigxivizo seminwe igcinwa ngokuphephile kwifoni futhi ayilokothi ishiye ifoni. Konke ukucubungula kwenzeka ngokuphepha kwifoni.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="tablet">Uma isebenzisa i-Pixel Imprint, imifanekiso isetshenziselwa ukubuyekeza imodeli yayo yesigxivizo somunwe. Imifanekiso esetshenziselwe ukusungula imodeli yesigxivizo somunwe wakho ayilokothi igcinwe, kodwa imodeli yesigxivizo somunwe igcinwa ngokuphephile kwithebulethi yakho futhi ayilokothi ishiye ithebulethi. Konke ukucubungula kwenzeka ngokuvikelekile kuthebulethi yakho.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">Ungasula amamodeli akho esigxivizo somunwe, noma uvale i-Pixel Imprint noma kunini Kumasethingi. Amamodeli esigxivizo somunwe namamodeli kugcinwa kwifoni kuze kube yilapho uzisula.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">Ungasula amamodeli akho esigxivizo somunwe, noma uvale i-Pixel Imprint noma kunini Kumasethingi. Amamodeli esigxivizo somunwe agcinwa kwithebulethi kuze kube yilapho uwasula.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">Wena nengane yakho ningasula imodeli yayo yesigxivizo sominwe, noma nivale i-Pixel Imprint noma kunini Kumasethingi. Amamodeli esigxivizo somunwe agcinwa efonini aze asulwe.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">Wena nengane yakho ningasula imodeli yayo yesigxivizo sominwe, noma nivale i-Pixel Imprint noma kunini Kumasethingi. Amamodeli esigxivizo somunwe agcinwa kuthebulethi aze asulwe.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">NgeNexus Imprint, ungasebenzisa izigxivizo zeminwe zakho ukuze ugunyaze ukuthenga noma ungene ngemvume kuma-app okusebenza.\n\nQaphela ukuthi wengeza izigxivizo zeminwe kabani. Noma iziphi izigxivizo zeminwe ezifakiwe zizokwazi ukwenza lezi zinto.\n\nQaphela: Awukwazi ukusebenzisa izigxivizo zakho zeminwe ukuze uvule le divayisi. Ukuze uthole eminye imininingwane, xhumana nomphathi wenhlangano yakho.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">I-Adaptive Battery ifunda ekusetshenzisweni kwefoni yakho ukuthuthukisa ngokuqhubekayo ukuthi ama-app ayisebenzisa kanjani ibhethri. Ukuze kunwetshwe impilo yebhethri, kungehlisa ukusebenza futhi kulibaziseke izaziso</string>
+
+    <string name="smart_battery_summary" product="tablet">I-Adaptive Battery ifunda ekusetshenzisweni kwethebhulethi yakho ukuthuthukisa ngokuqhubekayo ukuthi ama-app ayisebenzisa kanjani ibhethri. Ukuze kunwetshwe impilo yebhethri, kungehlisa ukusebenza futhi kulibaziseke izaziso</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Bonisa futhi uthinte</string>
+
+    <!-- Introduction title shown in face enrollment when when asking for parental consent for the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_consent_introduction_title" product="default">Vumela Ukuvula ngobuso</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Setha Ukuvula Ngobuso</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">Funda kabanzi mayelana Nokuvula ngobuso</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">Ukuze kube lula kakhudlwana, setha Ukuvula Ngobuso kube ikhophi yasenqolobaneni ukuze usebenzise kona uma iminwe imanzi noma ibanda.\n\nIsigxivizo somunwe wakho silondolozwa kudivayisi yakho kuphela futhi akwenzeki nhlobo sithunyelwe kuGoogle.</string>
+</resources>

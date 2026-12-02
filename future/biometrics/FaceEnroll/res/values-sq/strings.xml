@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Provo përsëri</string>
+    <string name="face_enroll_partial_dialog_message">"Je plotësisht gati, por disa kënde të fytyrës sate nuk u regjistruan.
+
+Mund të provosh ta konfigurosh përsëri më vonë \"Shkyçjen me fytyrë\" te \"Cilësimet\"."</string>
+    <string name="face_enroll_partial_dialog_title">\"Shkyçja me fytyrë\" është konfiguruar</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Konfigurimit të \"Shkyçjes me fytyrë\" i mbaroi koha</string>
+    <string name="face_enroll_timeout_dialog_title">Ke probleme?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mbaje fytyrë në qendër të rrethit dhe shiko drejtpërdrejt te telefoni ndërkohë që e anon kokën.
+
+Nëse ke probleme me lëvizjen e kokës, provo \"Konfigurimin e shpejtë\". \"Konfigurimi i shpejtë\" kërkon më pak lëvizje të kokës, gjë që mund të sjellë një njohje më pak të saktë të fytyrës në fillim."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Provo përsëri tani ose konfiguroje \"Shkyçjen me fytyrë\" më vonë te \"Cilësimet\"</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Provo konfigurimin e shpejtë</string>
+    <string name="face_enrolling_cancel">Anulo</string>
+    <string name="face_enrolling_center_head_circle">Mbaje kokën në mes të rrethit</string>
+    <string name="face_enrolling_do_it_later">Bëje më vonë</string>
+    <string name="face_enrolling_error_dialog_message">Ndodhi një gabim. Provo përsëri më vonë.</string>
+    <string name="face_enrolling_error_dialog_ok">Në rregull</string>
+    <string name="face_enrolling_error_dialog_title">Regjistrimi nuk përfundoi</string>
+    <string name="face_enrolling_low_quality_dialog_message">Detajet e fytyrës ishin të paqarta. Shmang dritën e zbehtë, hijet ose ndriçimin e fortë nga prapa.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Rregullo ndriçimin dhe mbaje të palëvizur</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Mund të konfigurohet vetëm një fytyrë çdo herë</string>
+    <string name="face_enrolling_multiple_faces_title">Është zbuluar një fytyrë tjetër</string>
+    <string name="face_enrolling_poor_gaze">Shiko më drejtpërdrejt telefonin</string>
+    <string name="face_enrolling_posture_changed_message">Telefoni duhet të qëndrojë i palosur ose i shpalosur për konfigurimin e \"Shkyçjes me fytyrë\"</string>
+    <string name="face_enrolling_sensor_dirty">Pastro kreun e ekranit, duke përfshirë shiritin e zi.</string>
+    <string name="face_enrolling_stay_still">Qëndro pa lëvizur për pak sekonda</string>
+    <string name="face_enrolling_tilt_head_down">Anoje kokën poshtë</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Anoje kokën drejt shigjetës</string>
+    <string name="face_enrolling_tilt_head_up">Anoje kokën lart</string>
+    <string name="face_enrolling_title_accessibility">Mbaje telefonin përpara fytyrës sate</string>
+    <string name="face_enrolling_title_accessibility_progress">Vazhdo të shikosh drejtpërdrejt te telefoni</string>
+    <string name="face_enrolling_too_close">Largoje më shumë telefonin</string>
+    <string name="face_enrolling_too_dark">Fytyra jote nuk shfaqet. Provo ndriçim më të mirë.</string>
+    <string name="face_enrolling_too_far">Afroje më shumë telefonin</string>
+    <string name="face_enrolling_too_high">Lëvize më poshtë telefonin</string>
+    <string name="face_enrolling_too_left">Lëvize telefonin në të djathtë</string>
+    <string name="face_enrolling_too_low">Lëvize më lart telefonin</string>
+    <string name="face_enrolling_too_right">Lëvize telefonin në të majtë</string>
+</resources>

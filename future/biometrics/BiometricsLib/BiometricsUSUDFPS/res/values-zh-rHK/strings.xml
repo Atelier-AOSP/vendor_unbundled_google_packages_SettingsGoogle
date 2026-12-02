@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">你現可使用指紋解鎖手機或驗證身分。建議新增其他指紋，操作裝置更方便。</string>
+    <string name="enroll_usudfps_fingertip_title_simple">用指尖輕觸</string>
+    <string name="enroll_usudfps_left_edge_title_simple">輕觸左側邊緣</string>
+    <string name="enroll_usudfps_right_edge_title_simple">輕觸右側邊緣</string>
+    <string name="find_usudfps_subtitle_simple">下一個畫面會出現指紋感應器</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">貼好螢幕保護貼後設定</string>
+    <string name="fingerprint_acquired_immobile_simple">每次稍微調整</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">有效的 QR 碼</string>
+    <string name="fingerprint_sp_qr_code_error">此 QR 碼不適用於未認證的螢幕保護貼</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">你有一張 %s。\n請先貼上，然後設定「指紋解鎖」。</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"你有一張 %1$s %2$s。
+請先貼上，然後設定「指紋解鎖」。"</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">將掃瞄方框對準螢幕保護貼包裝上的二維碼</string>
+    <string name="fingerprint_sp_title_got_it">成功了！</string>
+    <string name="fingerprint_sp_title_scan_qr_code">掃瞄二維碼</string>
+    <string name="protector_edu_subtitle">螢幕保護貼會影響指紋識別效能。如要在使用螢幕保護貼的情況下獲取最佳的「指紋解鎖」效能：</string>
+    <string name="screen_protector_edu_apply_instruction">在可能的情況下，在設定「指紋解鎖」前貼上螢幕保護貼，並按平任何氣泡。如需在設定後貼上，請稍後使用裝置相機掃瞄二維碼。</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;詳情請參閱 g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">使用已通過 Made for Google 認證的螢幕保護貼</string>
+    <string name="screen_protector_edu_no_qr_code">沒有二維碼</string>
+    <string name="screen_protector_edu_scan_it_later">稍後掃瞄</string>
+    <string name="screen_protector_edu_scan_qr_code">掃瞄二維碼</string>
+    <string name="screen_protector_edu_title">掃瞄螢幕保護貼包裝上的二維碼</string>
+    <string name="screen_protector_no_qr_code_msg">如果螢幕保護貼有 Made For Google 認證，包裝上會有二維碼。其他螢幕保護貼可能會干擾感應器，導致感應器無法順利運作。\n\n詳情請參閱 g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">知道了</string>
+    <string name="screen_protector_no_qr_code_title">看不到二維碼？</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">確認</string>
+    <string name="security_settings_udfps_screen_protector_description_none">沒有螢幕保護貼</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">螢幕保護貼</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">為改善指紋識別功能，請先移除螢幕保護貼，然後關閉螢幕保護貼優化功能</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">移除螢幕保護貼</string>
+    <string name="security_settings_udfps_screen_protector_title">螢幕保護貼優化功能</string>
+    <string name="sp_apply_dialog_button_got_it">知道了</string>
+    <string name="sp_apply_dialog_msg_incompatible">螢幕保護貼可能與手機不兼容。如要確認，請更新手機至 Android 的最新版本，然後再試一次。</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">QR 碼無效</string>
+    <string name="sp_apply_dialog_msg_main_user_only">只有裝置擁有者才能執行此操作</string>
+    <string name="sp_apply_title_product_combined">是「%s」嗎？</string>
+    <string name="sp_apply_title_product_separated">是「%1$s」的「%2$s」嗎？</string>
+    <string name="sp_apply_yes_button">是</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">Inte nu</string>
+    <string name="delete_all_fps_dialog_delete_button">Ställ in nu</string>
+    <string name="delete_all_fps_dialog_title">Vill du ställa in fingeravtryckslås?</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">Lägg till ett till fingeravtryck</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Ju mer du använder fingeravtryckslåset, desto bättre blir det. Och du kan lägga till ännu fler fingeravtryck.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Ju mer du använder fingeravtryckslåset, desto bättre blir det. Och du kan lägga till ännu fler fingeravtryck för smidigare användning.</string>
+    <string name="fingerprint_enroll_finish_title">Det ser bra ut!</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Ett fingeravtryck har lagts till</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">Fingeravtryckssensorn finns på nästa skärm. För att få större flexibilitet bör du ställa in minst ett finger på varje hand.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Torka av skärmen för att bli av med alla fläckar. På så sätt kan du ta tydligare bilder av fingeravtrycket.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Rengör skärmen innan du fortsätter</string>
+    <string name="frr_notification_button_got_it">OK</string>
+    <string name="frr_notification_description">Du får bäst prestanda om du gör så här:</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Läs mer&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">Använd ett skärmskydd som är Made For Google-certifierat. Andra skärmskydd kan störa sensorn och förhindra att den fungerar tillförlitligt.</string>
+    <string name="frr_notification_non_mfg_sp_title">Använd ett certifierat skärmskydd</string>
+    <string name="frr_notification_reset_fingerprint_button">Radera och konfigurera fingeravtryckslås</string>
+    <string name="frr_notification_reset_fingerprint_description">Detta kan ibland lösa problemet, särskilt om du nyligen har lagt till eller tagit bort ett skärmskydd</string>
+    <string name="frr_notification_reset_fingerprint_title">Konfigurera fingeravtryckslås igen</string>
+    <string name="frr_notification_screen_protector_description">Det kan påverka fingeravtrycksigenkänningen. Använd ett skärmskydd som är Made For Google-certifierat. Andra skärmskydd kan störa sensorn och förhindra att den fungerar tillförlitligt.</string>
+    <string name="frr_notification_screen_protector_title">Om du använder ett skärmskydd …</string>
+    <string name="frr_notification_set_face_unlock_description">Använd ansiktslåset när fingeravtrycket inte känns igen, som när fingrarna är blöta</string>
+    <string name="frr_notification_set_face_unlock_title">Ställ in ansiktslås</string>
+    <string name="frr_notification_title">Har du problem med fingeravtryckslåset?</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">Läs mer på &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Ditt ansikte lagras endast på enheten och skickas aldrig till Google</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">För bästa resultat bör du konfigurera ansiktslås tillsammans med fingeravtryckslås</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Säkert och praktiskt</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Om du har ett skärmskydd ska du sätta på det innan du ställer in ditt fingeravtryck för att det ska fungera så bra som möjligt.\n\nAnvänd ett skärmskydd som har certifieringen Made For Google för bästa möjliga resultat. Fingeravtrycket kanske inte registreras med andra skärmskydd.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Fingeravtrycken lagras endast på enheten och skickas aldrig till Google</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">För bästa resultat bör du lägga till minst två fingeravtryck och konfigurera ansiktslås</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Läs mer på &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Förloppsindikator. Dubbeltryck för att %2$s.</string>
+    <string name="security_settings_udfps_enroll_start_message_new">Håll fingret på sensorn tills du känner en vibration. Ställ bara in ett finger i taget.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">Håll fingret mot sensorn tills förloppsindikatorn fylls. Ställ bara in ett finger i taget.</string>
+</resources>

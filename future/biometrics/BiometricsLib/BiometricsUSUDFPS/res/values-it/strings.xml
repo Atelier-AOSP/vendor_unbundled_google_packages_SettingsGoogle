@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Ora puoi usare l\'impronta per sbloccare lo smartphone o confermare la tua identità. Per la massima flessibilità, aggiungi un\'altra impronta.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Tocca il sensore di impronte digitali</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Tocca il bordo sinistro</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Tocca il bordo destro</string>
+    <string name="find_usudfps_subtitle_simple">Il sensore di impronte digitali si trova nella schermata successiva</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Configura con protezione per lo schermo</string>
+    <string name="fingerprint_acquired_immobile_simple">Sposta leggermente il dito ogni volta</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Codice QR valido</string>
+    <string name="fingerprint_sp_qr_code_error">Questo codice QR non è associato a una protezione per lo schermo certificata</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Hai una protezione per lo schermo %s.\nApplicala prima di configurare lo Sblocco con l\'Impronta.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Hai una protezione per lo schermo %1$s %2$s.
+ Applicala prima di configurare lo Sblocco con l'Impronta."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Posiziona il codice sulla confezione della protezione per lo schermo all\'interno dell\'inquadratura</string>
+    <string name="fingerprint_sp_title_got_it">Ok</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Scansiona il codice QR</string>
+    <string name="protector_edu_subtitle">Una protezione per lo schermo può interferire con il riconoscimento delle impronte. Per migliorare le prestazioni dello Sblocco con l\'Impronta con una protezione per lo schermo:</string>
+    <string name="screen_protector_edu_apply_instruction">Se possibile, applica la protezione per lo schermo prima di configurare lo Sblocco con l\'Impronta ed elimina eventuali bolle. Se devi applicarla dopo la configurazione, scansiona il codice QR in un secondo momento con la fotocamera.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Scopri di più all\'indirizzo g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Usa una protezione per lo schermo con certificazione Made For Google</string>
+    <string name="screen_protector_edu_no_qr_code">Nessun codice QR</string>
+    <string name="screen_protector_edu_scan_it_later">Scansiona dopo</string>
+    <string name="screen_protector_edu_scan_qr_code">Scansiona codice QR</string>
+    <string name="screen_protector_edu_title">Scansiona il codice QR sulla confezione della protezione per lo schermo</string>
+    <string name="screen_protector_no_qr_code_msg">Le protezioni per lo schermo con la certificazione Made For Google hanno un codice QR sulla confezione. Altre protezioni per lo schermo potrebbero interferire con il sensore e impedirne il corretto funzionamento.\n\nScopri di più all\'indirizzo g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Ok</string>
+    <string name="screen_protector_no_qr_code_title">Non c\'è un codice QR?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Conferma</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Nessuna protezione per lo schermo</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Protezione per lo schermo</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Per migliorare il riconoscimento delle impronte, rimuovi la protezione per lo schermo prima di disattivarne l\'ottimizzazione</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Rimuovi protezione per lo schermo</string>
+    <string name="security_settings_udfps_screen_protector_title">Ottimizza per la protezione per lo schermo</string>
+    <string name="sp_apply_dialog_button_got_it">Ok</string>
+    <string name="sp_apply_dialog_msg_incompatible">La protezione per lo schermo potrebbe non essere compatibile con lo smartphone. Per averne la certezza, aggiorna lo smartphone all\'ultima versione di Android e riprova.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Codice QR non valido</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Solo il proprietario del dispositivo può eseguire questa azione</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Sì</string>
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">A következő képernyőnél tartsa szemmagasságban a telefonját</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">A következő képernyőn tartsa szemmagasságban a táblagépét</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Az Arcalapú feloldás használatához szükséges lehet, hogy a telefon közvetlenül az arca előtt legyen.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Az Arcalapú feloldás használatához szükséges lehet, hogy a táblagép közvetlenül az arca előtt legyen.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Használhatja az Arcalapú feloldás funkciót telefonja zárolásának feloldásához vagy személyazonossága igazolásához (például alkalmazásokba való bejelentkezés vagy vásárlás jóváhagyása során).</string>
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Használhatja ujjlenyomatát táblagépe zárolásának feloldásához vagy személyazonossága igazolásához (például alkalmazásokba való bejelentkezés vagy vásárlás jóváhagyása során).</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">A telefonjára nézve akkor is feloldhatja az eszközt, ha nem szeretné. A telefont olyasvalaki is feloldhatja, aki nagyon hasonlít Önre, például az egypetéjű ikertestvére; vagy aki az Ön arca elé tartja a telefont.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">A táblagépére nézve akkor is feloldhatja az eszközt, ha nem szeretné. A táblagépet olyasvalaki is feloldhatja, aki nagyon hasonlít Önre, például az egypetéjű ikertestvére; vagy aki az Ön arca elé tartja a telefont.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">A telefonjára nézve gyermeke akkor is feloldhatja az eszközt, ha nem szeretné. A telefont olyasvalaki is feloldhatja, aki nagyon hasonlít gyermekére, például az egypetéjű ikertestvére; vagy aki az Ön gyermekének arca elé tartja a telefont.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">A táblagépére nézve gyermeke akkor is feloldhatja az eszközt, ha nem szeretné. A táblagépet olyasvalaki is feloldhatja, aki nagyon hasonlít gyermekére, például az egypetéjű ikertestvére; vagy aki az Ön gyermekének arca elé tartja a telefont.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Ha gyermeke az arcát használja a telefonja feloldásához, az kevésbé biztonságos lehet, mint egy erős minta, PIN-kód vagy jelszó.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Ha gyermeke az arcát használja a táblagépe feloldásához, az kevésbé biztonságos lehet, mint egy erős minta, PIN-kód vagy jelszó.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Előfordulhat, hogy a telefon arcalapú feloldása kevésbé biztonságos, mint egy bonyolult minta, PIN-kód vagy jelszó.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">Előfordulhat, hogy a táblagép arcalapú feloldása kevésbé biztonságos, mint egy bonyolult minta, PIN-kód vagy jelszó.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">Az Arcalapú feloldás funkció megkövetelheti, hogy az Ön szeme nyitva legyen a telefon zárolásának feloldásához vagy a személyazonosság igazolásához. Bármikor kikapcsolhatja ezt a Beállítások menüben.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">Az Arcalapú feloldás funkció megkövetelheti, hogy az Ön szeme nyitva legyen a táblagép zárolásának feloldásához vagy a személyazonosság igazolásához. Bármikor kikapcsolhatja ezt a Beállítások menüben.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">Az Arcalapú feloldás funkció megkövetelheti, hogy gyermeke szeme nyitva legyen a telefon zárolásának feloldásához vagy a személyazonosság igazolásához. Ön és gyermeke bármikor kikapcsolhatják ezt a Beállítások menüben.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Az Arcalapú feloldás funkció megkövetelheti, hogy gyermeke szeme nyitva legyen a táblagép zárolásának feloldásához vagy a személyazonosság igazolásához. Ön és gyermeke bármikor kikapcsolhatják ezt a Beállítások menüben.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Az Arcalapú feloldás egyéni modellt hoz létre az Ön arcáról a személyazonossága ellenőrzéséhez. Az arcmodellnek a beállítás során való létrehozásához képeket kell készítenie az arcáról különböző szögekből.\n\nAz Arcalapú feloldás használatakor a rendszer felhasználja a képeket az arcmodell frissítésére. Az arcmodell elkészítéséhez használt képeket nem, de magát az arcmodellt biztonságosan tárolja a telefon, és az arcmodell sosem kerül ki a telefonról. A feldolgozás teljes mértékben és biztonságos módon a telefonon történik.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Az Arcalapú feloldás egyéni modellt hoz létre az Ön arcáról a személyazonossága ellenőrzéséhez. Az arcmodellnek a beállítás során való létrehozásához képeket kell készítenie az arcáról különböző szögekből.\n\nAz Arcalapú feloldás használatakor a rendszer felhasználja a képeket az arcmodell frissítésére. Az arcmodell elkészítéséhez használt képeket nem, magát az arcmodellt viszont biztonságosan tárolja a táblagép, és az arcmodell soha nem kerül ki róla. A feldolgozás teljes mértékben és biztonságos módon a táblagépen történik.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">Az Arcalapú feloldás egyéni modellt hoz létre az Ön gyermekének arcáról a személyazonossága ellenőrzéséhez. Az arcmodellnek a beállítás során való létrehozásához gyermekének képeket kell készítenie az arcáról különböző szögekből.\n\nAmikor gyermeke az Arcalapú feloldást használja, a rendszer felhasználja a képeket az arcmodellje frissítésére. Az arcmodell elkészítéséhez használt képeket nem, de magát az arcmodellt biztonságosan tárolja a telefon, és az arcmodell sosem kerül ki róla. A feldolgozás teljes mértékben és biztonságos módon a telefonon történik.</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">Az Arcalapú feloldás egyéni modellt hoz létre az Ön gyermekének arcáról a személyazonossága ellenőrzéséhez. Az arcmodellnek a beállítás során való létrehozásához gyermekének képeket kell készítenie az arcáról különböző szögekből.\n\nAmikor gyermeke az Arcalapú feloldást használja, a rendszer felhasználja a képeket az arcmodellje frissítésére. Az arcmodell elkészítéséhez használt képeket egyáltalán nem, magát az arcmodellt pedig biztonságosan tárolja a táblagép, és az arcmodell sosem kerül ki róla. A feldolgozás teljes mértékben és biztonságos módon a táblagépen történik.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">A Beállításokban bármikor törölheti az arcmodelljét, illetve kikapcsolhatja az Arcalapú feloldást. A telefon addig tárolja az arcmodelleket, amíg Ön nem törli őket.&lt;br&gt;&lt;br&gt;További információ: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">A Beállításokban bármikor törölheti az arcmodelljét, illetve kikapcsolhatja az Arcalapú feloldást. A táblagép addig tárolja az arcmodelleket, amíg Ön nem törli őket.&lt;br&gt;&lt;br&gt;További információ: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">A Beállításokban Ön és gyermeke bármikor törölheti gyermeke arcmodelljét, illetve kikapcsolhatja az Arcalapú feloldást. A telefon az arcmodelleket törlésükig tárolja.&lt;br&gt;&lt;br&gt;További információ: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">A Beállításokban Ön és gyermeke bármikor törölheti gyermeke arcmodelljét, illetve kikapcsolhatja az Arcalapú feloldást. A táblagép az arcmodelleket törlésükig tárolja.&lt;br&gt;&lt;br&gt;További információ: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Használhatja az arcát is telefonja zárolásának feloldásához, valamint személyazonossága igazolásához, például alkalmazásokba való bejelentkezés vagy vásárlás jóváhagyása során.\n\nNe feledje:\nEgyszerre csak egy arcot állíthat be. Másik arc hozzáadásához törölnie kell a jelenlegit.\n\nHa ránéz a telefonjára, azzal akkor is feloldhatja a zárolását, ha nem áll szándékában.\n\nElőfordulhat, hogy telefonját az Önre nagyon hasonlító személyek is feloldhatják, például adott esetben az egypetéjű ikertestvére.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">A Pixel Imprint használatakor a rendszer felhasználja a képeket az ujjlenyomatmodell frissítésére. Az ujjlenyomatmodell elkészítéséhez használt képeket nem, de magát az ujjlenyomatmodellt biztonságosan tárolja a telefon, és az ujjlenyomatmodell sosem kerül ki a telefonról. A feldolgozás teljes mértékben és biztonságos módon a telefonon történik.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">A Beállítások menüben bármikor törölheti az ujjlenyomatmodellt, továbbá kikapcsolhatja a Pixel Imprint funkciót. A telefon addig tárolja az ujjlenyomatmodelleket, amíg Ön nem törli őket.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">A Beállítások menüben bármikor törölheti az ujjlenyomatmodellt, továbbá kikapcsolhatja a Pixel Imprint funkciót. A táblagép addig tárolja az ujjlenyomatmodelleket, amíg Ön nem törli őket.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">A Beállításokban Ön és gyermeke bármikor törölheti gyermeke ujjlenyomatmodelljét, illetve kikapcsolhatja a Pixel Imprint funkciót. A telefon addig tárolja az ujjlenyomatmodelleket, amíg Ön vagy gyermeke nem törli őket.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">A Beállításokban Ön és gyermeke bármikor törölheti gyermeke ujjlenyomatmodelljét, illetve kikapcsolhatja a Pixel Imprint funkciót. A táblagép addig tárolja az ujjlenyomatmodelleket, amíg Ön vagy gyermeke nem törli őket.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">A Nexus Imprint használata esetén ujjlenyomatával vásárlásokat engedélyezhet, illetve bejelentkezhet alkalmazásokba.\n\nBármely hozzáadott ujjlenyomat képes mindezek végrehajtására, ezért fontolja meg, hogy kinek az ujjlenyomatát adja hozzá.\n\nMegjegyzés: Az ujjlenyomat az eszköz feloldására nem használható. Ha további információt szeretne kapni, forduljon szervezete rendszergazdájához.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">Az Alkalmazkodó akkumulátor tanul a telefon használata során, hogy folyamatosan optimalizálhassa az alkalmazások akkumulátorhasználatát. Az akkumulátoros üzemidő meghosszabbítása érdekében csökkentheti a teljesítményt és késleltetheti az értesítéseket.</string>
+
+    <string name="smart_battery_summary" product="tablet">Az Alkalmazkodó akkumulátor tanul a táblagép használata során, hogy folyamatosan optimalizálhassa az alkalmazások akkumulátorhasználatát. Az akkumulátoros üzemidő meghosszabbítása érdekében csökkentheti a teljesítményt és késleltetheti az értesítéseket.</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Megjelenítés és érintés</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Az Arcalapú feloldás beállítása</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">További információ az arcalapú feloldásról</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">A nagyobb kényelem érdekében állítsa be az Arcalapú feloldást tartalék megoldásként arra az esetre, ha nedvesek vagy hidegek az ujjai.\n\nAz ujjlenyomatait csak az eszköz tárolja, és soha nem küldi el a Google-nak.</string>
+</resources>

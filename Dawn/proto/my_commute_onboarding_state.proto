@@ -1,0 +1,18 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+// Reconstructed from the generated lite class in stock SettingsGoogle. The
+// file and proto package names are not recoverable; the message, field name,
+// number and type are.
+syntax = "proto3";
+
+package com.google.android.settings.dawn.proto;
+
+option java_package = "com.google.android.settings.dawn.proto";
+option java_multiple_files = true;
+
+// Stored in the my_commute_onboarding file by OnboardingStateRepository.
+message MyCommuteOnboardingState {
+  map<string, int64> completion_timestamps_by_gaia_id = 1;
+}

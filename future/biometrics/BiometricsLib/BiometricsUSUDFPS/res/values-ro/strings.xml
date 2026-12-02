@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Acum îți poți folosi amprenta pentru a-ți debloca telefonul sau pentru a-ți confirma identitatea. Pentru cea mai mare flexibilitate, adaugă altă amprentă.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Atinge vârful degetului</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Atinge marginea stângă</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Atinge marginea dreaptă</string>
+    <string name="find_usudfps_subtitle_simple">Senzorul de amprentă va fi pe ecranul următor</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Configurează cu protecție pentru ecran</string>
+    <string name="fingerprint_acquired_immobile_simple">Ajustează ușor de fiecare dată</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Cod QR valid</string>
+    <string name="fingerprint_sp_qr_code_error">Codul QR nu corespunde unei protecții pentru ecran certificate</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Ai o protecție pentru ecran %s.\nAplic-o înainte să configurezi Deblocarea cu amprenta.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Ai o protecție pentru ecran %1$s %2$s.
+ Aplic-o înainte să configurezi Deblocarea cu amprenta."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Poziționează codul de pe ambalajul protecției pentru ecran în cadru</string>
+    <string name="fingerprint_sp_title_got_it">OK!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Scanează codul QR</string>
+    <string name="protector_edu_subtitle">Protecția pentru ecran poate afecta recunoașterea amprentelor. Pentru funcționarea optimă a Deblocării cu amprenta când folosești o protecție pentru ecran:</string>
+    <string name="screen_protector_edu_apply_instruction">Când este posibil, aplică protecția pentru ecran înainte să configurezi Deblocarea cu amprenta și elimină bulele. Dacă trebuie să o aplici după configurare, scanează codul QR mai târziu cu camera foto.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Află mai multe la g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Folosește o protecție pentru ecran cu certificarea Made for Google</string>
+    <string name="screen_protector_edu_no_qr_code">Fără cod QR</string>
+    <string name="screen_protector_edu_scan_it_later">Mai târziu</string>
+    <string name="screen_protector_edu_scan_qr_code">Scanează codul QR</string>
+    <string name="screen_protector_edu_title">Scanează codul QR de pe ambalajul protecției pentru ecran</string>
+    <string name="screen_protector_no_qr_code_msg">O protecție pentru ecran cu certificarea Made for Google are un cod QR pe ambalaj. Alte protecții pentru ecran pot să interfereze cu senzorul și să împiedice funcționarea optimă a acestuia.\n\nAflă mai multe la g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">OK</string>
+    <string name="screen_protector_no_qr_code_title">Nu ai găsit un cod QR?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Confirmă</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Fără protecție pentru ecran</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s⁠</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Protecție pentru ecran</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Pentru a îmbunătăți recunoașterea amprentelor, scoate protecția pentru ecran înainte să dezactivezi optimizarea cu protecția pentru ecran</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Elimină protecția pentru ecran</string>
+    <string name="security_settings_udfps_screen_protector_title">Optimizează cu protecția pentru ecran</string>
+    <string name="sp_apply_dialog_button_got_it">OK</string>
+    <string name="sp_apply_dialog_msg_incompatible">Este posibil ca protecția pentru ecran să nu fie compatibilă cu telefonul. Pentru a te asigura, actualizează telefonul la cea mai recentă versiune Android și încearcă din nou.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Cod QR nevalid</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Această acțiune poate fi folosită numai de proprietarul dispozitivului</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Da</string>
+</resources>

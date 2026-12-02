@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="onboarding_finish_title"
+    android:persistent="false"
+    android:title="@string/onboarding_finish_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="onboarding_finish_intro"
+        android:title="@string/onboarding_finish_introduction"/>
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="onboarding_finish_transit_card_intro"
+        android:title="@string/onboarding_finish_set_transit_card_introduction"/>
+
+    <com.google.android.settings.dawn.CustomizedThemeIllustrationPreference
+        android:key="onboarding_finish_preview"
+        settings:dynamicColor="true"
+        settings:lottie_rawRes="@raw/dawn_all_set"/>
+</PreferenceScreen>

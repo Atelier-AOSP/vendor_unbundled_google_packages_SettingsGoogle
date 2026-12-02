@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Qayta urinish</string>
+    <string name="face_enroll_partial_dialog_message">"Hammasi tayyor, lekin yuzingizning ayrim burchaklari suratga olinmadi.
+
+Keyinroq Sozlamalar orqali yuz bilan ochishni qayta sozlashingiz mumkin."</string>
+    <string name="face_enroll_partial_dialog_title">Yuz bilan ochish sozlandi</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Yuz bilan ochishni sozlash vaqti tugadi</string>
+    <string name="face_enroll_timeout_dialog_title">Muammoga duch keldingizmi?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Yuzingizni doira markazida tuting va boshni egayotganda telefonga tik qarang.
+
+Agar boshingizni harakatlantirishda muammoga duch kelsangiz, Tezkor sozlashni sinang. Tezkor sozlash boshning kamroq harakatini talab qiladi, lekin dastlab yuzni tanish aniqligi kamayishi mumkin."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Hozir qaytadan urining yoki keyinroq Sozlamalar orqali yuz bilan ochishni sozlashingiz mumkin</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Tezkor sozlashni sinang</string>
+    <string name="face_enrolling_cancel">Bekor qilish</string>
+    <string name="face_enrolling_center_head_circle">Yuzingizni aylana markaziga joylang</string>
+    <string name="face_enrolling_do_it_later">Keyinroq</string>
+    <string name="face_enrolling_error_dialog_message">Nimadir xato ketdi. Keyinroq qayta urining.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Yuz qayd qilinmadi</string>
+    <string name="face_enrolling_low_quality_dialog_message">Yuz tuzilishi noaniq edi. Xira yorugʻlikdan, orqadan yorqin yoritgichdan foydalanmang va soyada turmang.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Yorugʻlikni sozlang va qurilmani qimirlatmang</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Bir vaqtda faqat bitta yuzni sozlash mumkinn</string>
+    <string name="face_enrolling_multiple_faces_title">Boshqa yuz aniqlandi</string>
+    <string name="face_enrolling_poor_gaze">Telefonga tik qarab turing</string>
+    <string name="face_enrolling_posture_changed_message">Yuz bilan ochishni sozlash uchun telefon buklangan yoki buklanmagan boʻlishi kerak</string>
+    <string name="face_enrolling_sensor_dirty">Ekranning yuqori qismini, shuningdek, qora panelni ham tozalang.</string>
+    <string name="face_enrolling_stay_still">Yana bir necha soniya shunday turing</string>
+    <string name="face_enrolling_tilt_head_down">Boshingizni pastga eging</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Boshingizni strelka yoʻnalishida eging</string>
+    <string name="face_enrolling_tilt_head_up">Boshingizni koʻtaring</string>
+    <string name="face_enrolling_title_accessibility">Telefonni yuzingiz qarshisida tuting</string>
+    <string name="face_enrolling_title_accessibility_progress">Telefonga tik qarab turing</string>
+    <string name="face_enrolling_too_close">Telefonni uzoqroqqa oling</string>
+    <string name="face_enrolling_too_dark">Yuzingiz koʻrinmayapti. Biroz yoriting.</string>
+    <string name="face_enrolling_too_far">Telefonni yaqinroqqa oling</string>
+    <string name="face_enrolling_too_high">Telefonni pastroqqa tushiring</string>
+    <string name="face_enrolling_too_left">Telefonni oʻngga suring</string>
+    <string name="face_enrolling_too_low">Telefonni yuqoriroq koʻtaring</string>
+    <string name="face_enrolling_too_right">Telefonni chapga suring</string>
+</resources>

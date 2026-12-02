@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Skúsiť znova</string>
+    <string name="face_enroll_partial_dialog_message">"Všetko je nastavené, ale vaša tvár nebola z niektorých uhlov nasnímaná.
+
+Odomknutie tvárou sa môžete opäť pokúsiť nastaviť v Nastaveniach."</string>
+    <string name="face_enroll_partial_dialog_title">Odomknutie tvárou je nastavené</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Čas nastavenia odomknutia tvárou vypršal</string>
+    <string name="face_enroll_timeout_dialog_title">Nedarí sa vám?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Snažte sa udržať tvár v strede kruhu, pozerajte priamo na telefón a nakláňajte hlavu.
+
+Ak máte problém hýbať hlavou, vyskúšajte možnosť rýchleho nastavenia. Táto funkcia vyžaduje menej výrazné pohyby hlavy, ale rozpoznanie tváre môže byť spočiatku menej presné."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Skúste to znova alebo nastavte odomknutie tvárou neskôr v Nastaveniach</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Vyskúšať rýchle nastavenie</string>
+    <string name="face_enrolling_cancel">Zrušiť</string>
+    <string name="face_enrolling_center_head_circle">Umiestnite tvár do stredu kruhu</string>
+    <string name="face_enrolling_do_it_later">Neskôr</string>
+    <string name="face_enrolling_error_dialog_message">Niečo sa pokazilo. Skúste to neskôr.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Registrácia nebola dokončená</string>
+    <string name="face_enrolling_low_quality_dialog_message">Podrobnosti tváre boli nejasné. Vyhnite sa slabému svetlu, tieňom alebo silnému protisvetlu.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Upravte osvetlenie a nehýbte sa</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Naraz sa dá nastaviť iba jedna tvár</string>
+    <string name="face_enrolling_multiple_faces_title">Bola rozpoznaná iná tvár</string>
+    <string name="face_enrolling_poor_gaze">Pozrite sa na telefón priamejšie</string>
+    <string name="face_enrolling_posture_changed_message">Počas nastavovania odomknutia tvárou musí byť telefón stále zložený alebo rozložený</string>
+    <string name="face_enrolling_sensor_dirty">Vyčistite hornú časť obrazovky vrátane čierneho panela.</string>
+    <string name="face_enrolling_stay_still">Niekoľko sekúnd sa nehýbte</string>
+    <string name="face_enrolling_tilt_head_down">Nakloňte hlavu nadol</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Nakloňte hlavu k šípke</string>
+    <string name="face_enrolling_tilt_head_up">Nakloňte hlavu nahor</string>
+    <string name="face_enrolling_title_accessibility">Držte telefón pred svojou tvárou</string>
+    <string name="face_enrolling_title_accessibility_progress">Stále sa pozerajte priamo na telefón</string>
+    <string name="face_enrolling_too_close">Oddiaľte telefón</string>
+    <string name="face_enrolling_too_dark">Tvár nie je vidieť. Je potrebné lepšie osvetlenie.</string>
+    <string name="face_enrolling_too_far">Priblížte telefón</string>
+    <string name="face_enrolling_too_high">Posuňte telefón nižšie</string>
+    <string name="face_enrolling_too_left">Posuňte telefón doprava</string>
+    <string name="face_enrolling_too_low">Posuňte telefón vyššie</string>
+    <string name="face_enrolling_too_right">Posuňte telefón doľava</string>
+</resources>

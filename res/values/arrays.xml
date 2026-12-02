@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string-array name="allowlist_hide_background_in_battery_usage">
+        <item>com.google.android.GoogleCamera</item>
+    </string-array>
+
+    <string-array name="allowlist_hide_entry_in_battery_usage">
+        <item>com.google.android.gms.persistent</item>
+    </string-array>
+
+    <integer-array name="allowlist_hide_system_compenents_in_battery_usage">
+        <item>16</item>
+    </integer-array>
+
+    <string-array name="allowlist_ignore_screen_on_time_in_battery_usage">
+        <item>android.service.dreams.DreamActivity</item>
+    </string-array>
+
+    <string-array name="allowlist_others_custom_compenent_names_in_battery_usage">
+        <item>GPU</item>
+        <item>TPU</item>
+    </string-array>
+
+    <integer-array name="allowlist_others_system_compenents_in_battery_usage">
+        <item>4</item>
+        <item>5</item>
+        <item>9</item>
+        <item>13</item>
+        <item>17</item>
+    </integer-array>
+
+    <string-array name="config_preinstalled_dream_components"/>
+    <array name="face_enroll_primary_buckets"/>
+
+    <string-array name="face_unlock_bypass">
+        <item>.surfaceContainer:@sud_system_surface_container_light</item>
+        <item>.primary:@sud_system_primary_light</item>
+        <item>.onSecondary:@sud_system_on_secondary_light</item>
+        <item>.outline:@sud_system_outline_light</item>
+    </string-array>
+
+    <string-array name="global_locales" translatable="false">
+        <item>en</item>
+        <item>de</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>it</item>
+        <item>pt</item>
+        <item>hi</item>
+        <item>ja</item>
+        <item>zh-Hans</item>
+        <item>zh-Hant</item>
+    </string-array>
+
+    <string-array name="japan_locales" translatable="false">
+        <item>ja</item>
+    </string-array>
+
+    <string-array name="tts_locales" translatable="false">
+        <item>en</item>
+        <item>de</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>it</item>
+        <item>ja</item>
+    </string-array>
+
+    <string-array name="united_states_locales" translatable="false">
+        <item>en-US</item>
+        <item>es-US</item>
+    </string-array>
+
+    <string-array name="vibration_provider_known_signers">
+        <item>0309056598995FD5C6297B4D45052ABC7E690D20D4DF732237D05A5115DEB68F</item>
+        <item>D20FAD18F8D6D2AAC1C46C74B8CE8E29E7269F3677FEF9CE5BB27D8E8171F2B6</item>
+    </string-array>
+
+    <array name="wlc_icon_bg_colors">
+        <item>@color/bt_color_bg_1</item>
+        <item>@color/bt_color_bg_2</item>
+        <item>@color/bt_color_bg_3</item>
+        <item>@color/bt_color_bg_4</item>
+        <item>@color/bt_color_bg_5</item>
+        <item>@color/bt_color_bg_6</item>
+        <item>@color/bt_color_bg_7</item>
+    </array>
+
+    <array name="wlc_icon_fg_colors">
+        <item>@color/bt_color_icon_1</item>
+        <item>@color/bt_color_icon_2</item>
+        <item>@color/bt_color_icon_3</item>
+        <item>@color/bt_color_icon_4</item>
+        <item>@color/bt_color_icon_5</item>
+        <item>@color/bt_color_icon_6</item>
+        <item>@color/bt_color_icon_7</item>
+    </array>
+</resources>

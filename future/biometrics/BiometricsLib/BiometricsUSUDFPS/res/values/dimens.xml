@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="quickstart_qr_code_scanner_landscape_padding_horizontal">64dp</dimen>
+    <dimen name="quickstart_qr_code_scanner_landscape_top_margin">8dp</dimen>
+    <dimen name="quickstart_qr_code_scanner_pin_pairing_landscape_bottom_margin">8dp</dimen>
+    <dimen name="quickstart_qr_code_scanner_pin_pairing_top_margin">16dp</dimen>
+    <dimen name="sp_qr_checkbox_size">156dp</dimen>
+    <dimen name="sp_qr_code_scanner_corner_radius">28dp</dimen>
+    <dimen name="sp_qr_code_scanner_padding_horizontal">56dp</dimen>
+    <dimen name="sp_qr_preview_min_size">@dimen/sp_qr_checkbox_size</dimen>
+</resources>

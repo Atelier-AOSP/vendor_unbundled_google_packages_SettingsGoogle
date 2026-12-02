@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.google.android.settings.biometrics.usudfps">
+
+    <application>
+        <activity
+            android:name="com.google.android.settings.biometrics.usudfps.ui.view.SpSetupActivity"
+            android:enableOnBackInvokedCallback="false"
+            android:enabled="true"
+            android:exported="false"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.usudfps.ui.view.SpApplyActivity"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:noHistory="true"
+            android:theme="@style/GlifV4Theme.DayNight">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:host="pixel"
+                    android:scheme="mfg-sp"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
+    <string name="owner_info_settings_edit_text_hint">‏برای مثال، Ali’s Pixel (پیکسل علی)</string>
+
+    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
+    <string name="security_settings_face_preference_summary_none">برای راه‌اندازی چهره، تک‌ضرب بزنید</string>
+
+    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message">در صفحه بعد، سرتان را بچرخانید تا همه زوایای صورتتان را ثبت کند</string>
+
+    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
+    <string name="security_settings_face_enroll_introduction_accessibility">راه‌اندازی برای افراد با دید/حرکت سر محدود</string>
+
+    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">به چشمان باز نیاز دارد</string>
+
+    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_info_title">به‌خاطر داشته باشید</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_glasses">عینک یا عینک دودی با کمی سایه‌روشن قابل قبول است.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">اگر فرزندتان معمولاً از عینک استفاده می‌کند، می‌تواند درطول راه‌اندازی آن را به چشم بزند.</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_how_title">روش کار</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_title">کنترل در دست شما است</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_title">کنترل دراختیار شما و فرزندتان است</string>
+
+    <!-- Dialog message for dialog which shows when face cannot be enrolled due to being idle too long. -->
+    <string name="security_settings_face_enroll_error_timeout_dialog_message">مهلت ثبت چهره به پایان رسید. دوباره امتحان کنید.</string>
+
+    <!-- Message shown in face enrollment dialog once enrollment is completed -->
+    <string name="security_settings_face_enroll_finish_title">خوب به نظر می‌رسد!</string>
+
+    <!-- Description shown on face settings page. -->
+    <string name="security_settings_face_description">‏برای راحتی بیشتر، «قفل‌گشایی با اثر انگشت» را به‌عنوان روش پشتیبان برای مواقعی که ماسک زده‌اید یا در محیط تاریک هستید راه‌اندازی کنید.\n\nچهره شما فقط در دستگاه ذخیره می‌شود و هرگز به Google ارسال نمی‌شود.</string>
+
+    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
+
+    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=22] -->
+    <string name="security_settings_work_fingerprint_preference_title">‏Pixel Imprint برای نمایه کاری</string>
+
+    <!-- message shown in summary field when no fingerprints are registered -->
+    <string name="security_settings_fingerprint_preference_summary_none">برای راه‌اندازی اثر انگشت تک‌ضرب بزنید</string>
+
+    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
+    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">‏باز کردن با Nexus Imprint</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">‏Pixel Imprint مدلی بی‌همتا از اثر انگشتتان ایجاد می‌کند که برای تأیید هویتتان استفاده می‌شود. برای ایجاد این مدل اثر انگشت درحین راه‌اندازی، چند تصویر از اثر انگشتتان در موقعیت‌های مختلف می‌گیرید.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">‏Pixel Imprint مدلی بی‌همتا از اثر انگشت فرزندتان ایجاد می‌کند که برای تأیید هویت او استفاده می‌شود. برای ایجاد این مدل اثر انگشت درحین راه‌اندازی، فرزندتان چند تصویر از اثر انگشتش در موقعیت‌های مختلف می‌گیرد.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">‏درباره «قفل‌گشایی با اثر انگشت Pixel» در &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt; اطلاعات بیشتری کسب کنید.</string>
+
+    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
+    <string name="security_settings_biometric_preference_summary_none_enrolled">برای راه‌اندازی، تک‌ضرب بزنید</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">در پشت تلفن قرار دارد. از انگشت اشاره استفاده کنید.</string>
+
+    <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
+    <string name="private_space_retry_summary">‏به سیستم «حساب Google» مدنظرتان برای استفاده با فضای خصوصی وارد شوید</string>
+
+    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
+    <string name="suggested_fingerprint_lock_settings_title">‏استفاده از Pixel Imprint</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_pattern">‏Nexus Imprint + الگو</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_pin">‏Nexus Imprint + پین</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_password">‏Nexus Imprint + گذرواژه</string>
+
+    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
+    <string name="fingerprint_unlock_skip_fingerprint">‏ادامه بدون Nexus Imprint</string>
+
+    <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
+    <string name="wifi_subscription_summary">‏مشاهده یا تغییر اشتراک OpenRoaming</string>
+
+    <!-- Dark theme screen, description of Dark theme feature. [CHAR LIMIT=NONE] -->
+    <string name="dark_ui_text">«زمینه تاریک» از پس‌زمینه‌ای سیاه استفاده می‌کند تا شارژ باتری برای مدت طولانی‌تری حفظ شود. «زمینه تاریک» تا زمانی که صفحه خاموش باشد، زمان انتظاری برای روشن شدن تنظیم می‌کند.</string>
+
+    <string name="dark_ui_text_force_invert">برای مشاهده راحت‌تر صفحه‌نمایش و کاهش مصرف باتری، از پس‌زمینه تیره استفاده کنید. اگر برنامه زمانی داشته باشید، وقتی صفحه‌نمایش خاموش باشد زمینه شما تغییر خواهد کرد.</string>
+
+    <!-- Summary for the top level wallpapers settings [CHAR LIMIT=NONE]-->
+    <string name="wallpaper_dashboard_summary">رنگ‌ها، نمادهای موضوعی، شبکه برنامه‌ها</string>
+
+    <!-- Title of the communal settings under Settings > Communal [CHAR LIMIT=30] -->
+    <string name="communal_settings_title">حالت متصل</string>
+
+    <!-- Summary of the communal settings under Settings > Communal [CHAR LIMIT=50] -->
+    <string name="communal_settings_summary">گزینه‌های پایه و صفحه قفل</string>
+
+    <!-- Radio button text for 'launch assistant' action. This is one of multiple actions the user can select from the three finger tap customization radio group. The action if selected will launch the Assistant when a three-finger tap is performed on a touchpad. [CHAR LIMIT=35] -->
+    <string name="three_finger_tap_launch_gemini">‏راه‌اندازی Gemini</string>
+
+    <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
+    <string name="accessibility_disability_support_title">‏تماس با «تیم پشتیبانی از ناتوانان در Google»</string>
+
+    <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
+    <string name="hac_disclaimer_message">ممکن است میزان صدا را برای بهبود سازگاری با تله‌کویل‌ها و کاهش نوفه ناخواسته افزایش دهد</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_talkback">‏صفحه‌خوان، صدا گذاری، صداگذاری، دستیار صوتی، نابینا، کم‌بینا، TTS، نوشتار به گفتار، بازخورد گفتاری</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Live Caption”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_live_caption">‏زیرنویس، زیرنویس ناشنوایان، CC، ترانویسی هم‌زمان، کم‌شنوا، ازدست دادن شنوایی، ترجمه هم‌زمان، گفتار به نوشتار، زیرنوشت</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_live_transcribe">‏زیرنویس، زیرنویس ناشنوایان، CC، زیرنویس زنده ناشنوایان، کم‌شنوا، ازدست دادن شنوایی، CART، گفتار به نوشتار، زیرنویس</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Sound Notifications”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_sound_notifications">اعلان‌ها، کم‌شنوا، ازدست دادن شنوایی، اعلان کردن</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Sound Amplifier”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_sound_amplifier">‏PSAP، تقویت کردن، ‏تقویت کردن صدا، کم‌شنوا، ازدست دادن شنوایی، تقویت</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Select to Speak”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_select_to_speak">شنیدن نوشتار، بلند خواندن، خواندن صفحه‌نمایش، صفحه‌خوان، خوانش‌پریشی، انتخاب برای شنیدن</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Accessibility Menu”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_accessibility_menu">حرکتی، منوِ سریع، منوِ یاری‌رسان، لمس، دست‌ورزی، ورم مفاصل، آرآس‌آی، سکته، رعشه، اسکلروز چندگانه، فلج مغزی، دکمه، سخت‌افزار، فشردن، آسیب فشار تکراری، دست، درد، مخصوص معلولین، کمک</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Switch Access”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_switch_access">‏حرکت، کلید، دست، AT، فناوری یاری‌رسان، فلج، ALS، اسکن کردن، اسکن مرحله‌ای</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_voice_access">گفتار، دستورات صوتی، حرکت، دست، میکروفون، میکروفون، تایپ صوتی، صحبت، کنترل</string>
+
+    <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
+    <string name="battery_tip_smart_battery_summary">روشن کردن «باتری تطبیق‌پذیر»</string>
+
+    <!-- Title for the smart battery manager preference [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_manager_title">اولویت‌های تطبیقی</string>
+
+    <!-- Title for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_title">باتری تطبیق‌پذیر</string>
+
+    <!-- Footer for the aosp smart battery page -->
+    <string name="smart_battery_footer">برای افزایش عمر باتری، «باتری تطبیق‌پذیر» می‌تواند عملکرد و فعالیت پس‌زمینه را کاهش دهد. ممکن است بعضی‌از اعلان‌ها تأخیر داشته باشد.</string>
+
+    <!-- Summary for battery manager when it is on -->
+    <string name="battery_manager_summary">افزایش عمر باتری و بهینه‌سازی شارژ</string>
+
+    <!-- Summary for battery manager when it is on. [CHAR LIMIT=NONE] -->
+    <string name="battery_manager_summary_unsupported">افزایش عمر باتری</string>
+
+    <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
+    <string name="battery_missing_link_message">بیشتر بدانید</string>
+
+    <!-- Summary text of the "back up data" setting -->
+    <string name="backup_data_summary">‏پشتیبان‌گیری از داده‌های برنامه، گذرواژه‌های Wi-Fi و سایر تنظیمات در سرورهای Google</string>
+
+    <!-- Dialog title for confirmation to erase full backup data from server -->
+    <string name="fullbackup_erase_dialog_message">‏پشتیبان‌گیری از داده‌های دستگاه (مانند گذرواژه‌های Wi-Fi و سابقه تماس) و داده‌های برنامه (مثل تنظیمات و فایل‌های ذخیره‌شده توسط برنامه‌ها) متوقف شود و همچنین همه رونوشت‌ها در Google Drive پاک شوند؟</string>
+
+    <!-- Summary for explanation of what full app data backup means. Manufacturers may wish to overlay this resource with their own text  -->
+    <string name="fullbackup_data_summary">‏پشتیبان‌گیری خودکار از داده‌های دستگاه (مانند گذرواژه‌های Wi-Fi و سابقه تماس) و داده‌های برنامه (مثل تنظیمات و فایل‌های ذخیره‌شده توسط برنامه‌ها) در Google Drive.‏\n\nوقتی پشتیبان‌گیری خودکار را روشن می‌کنید، داده‌های دستگاه و برنامه به‌صورت دوره‌ای در یک پوشه خصوصی در Google Drive ذخیره می‌‌شود. داده‌های برنامه می‌تواند هر داده‌ای باشد که برنامه (براساس تنظیمات تولیدکننده) ذخیره کرده است، از جمله داده‌های بالقوه حساس مانند مخاطبین، پیام‌ها و عکس‌ها.\n\nداده‌های پشتیبان‌گیری شده در سهمیه فضای ذخیره‌سازی Drive شما حساب نمی‌شوند. فایل‌های بزرگ یا فایل‌هایی که بنابر انتخاب تولیدکننده در سرویس وارد نمی‌شوند، پشتیبان‌گیری نمی‌شوند.</string>
+
+    <!-- Summary for Apps & Notification settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="app_and_notification_dashboard_summary">دستیار، برنامه‌های اخیر، برنامه‌های پیش‌فرض</string>
+
+    <string name="keywords_gesture">اشاره، حرکت‌ها</string>
+
+    <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="sound_dashboard_summary">میزان صدا و فناوری لمسی</string>
+
+    <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
+         select what the USB connection for this device should be used for. This choice
+         is for transferring files via MTP. -->
+    <string name="usb_use_file_transfers">‏انتقال فایل / Android Auto</string>
+
+    <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="display_dashboard_summary">زمینه تیره، اندازه قلم، لمس</string>
+
+    <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
+    <string name="automatic_storage_manager_settings">ذخیره‌سازی هوشمند</string>
+
+    <!-- Used as wall of text to describe the feature. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_text">‏زمانی که حافظه‌تان تقریباً پر است، عکس‌ها و ویدیوهای پشتیبان‌گیری‌شده پاک می‌شود. همچنان می‌توانید در Google photos آن‌ها را پیدا کنید.</string>
+
+    <!-- Dropdown preference title for dropdown describing how many days of data to retain.-->
+    <string name="automatic_storage_manager_days_title">حذف عکس‌ها و ویدیوهای پشتیبان‌گیری‌شده</string>
+
+    <!-- Preference title for the automatic storage manager toggle. [CHAR LIMIT=60]-->
+    <string name="automatic_storage_manager_preference_title">ذخیره‌سازی هوشمند</string>
+
+    <!-- Used in the storage manager settings screen to control turning on/off the feature entirely [CHAR LIMIT=60] -->
+    <string name="automatic_storage_manager_primary_switch_title">استفاده از ذخیره‌سازی هوشمند</string>
+
+    <!-- Summary text for double twist for camera mode  [CHAR LIMIT=160]-->
+    <string name="double_twist_for_camera_mode_summary">‏برای رفتن به حالت سلفی و خارج شدن از آن در «دوربین Pixel»، وقتی‌که در برنامه هستید دستگاه را دو بار بچرخانید.</string>
+
+    <!-- Warning when activating the automatic storage manager on legacy devices. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_activation_warning">وقتی به اینترنت متصل باشید، همچنان می‌توانید به عکس‌ها و ویدیوها با کیفیتی که برای پشتیبان‌گیری انتخاب کرده‌اید دسترسی داشته باشید</string>
+
+    <!-- Warning for when the automatic storage manager is turned off. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_deactivation_warning">«ذخیره‌سازی هوشمند» خاموش شود؟ \n\nزمانی‌که فضای ذخیره‌سازی شما تقریباً پر است، «ذخیره‌سازی هوشمند» فضا آزاد نمی‌کند.</string>
+
+    <!-- Title for preference showing the primary account on the device [CHAR LIMIT=60]-->
+    <string name="my_device_info_account_preference_title">‏حساب Google</string>
+
+    <!-- Title of the 'Content Capture' feature toggle in the Settings -> Privacy screen [CHAR LIMIT=none]-->
+    <string name="content_capture">شخصی‌سازی با استفاده از داده‌های برنامه</string>
+
+    <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_title">‏نوشتار هم‌زمان (RTT)</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_no_visible">نمایان نیست</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_visible_during_call">نمایان درحین تماس</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_always_visible">همیشه نمایان</string>
+
+    <!-- Default summary of the subpage of content protection settings. Will be overlaid by OEM. -->
+    <string name="content_protection_preference_subpage_summary">‏اسکن به‌صورت خصوصی روی دستگاهتان اجرا می‌شود و فعالیت برنامه‌ها را ازنظر رمزگیری یا سایر رفتارهای گمراه‌کننده بررسی می‌کند. درصورت شناسایی، برخی‌از اطلاعات برنامه برای تأیید تهدید و ارسال هشدار به کاربران برنامه به «سپر ایمنی Google Play» ارسال می‌شود.</string>
+
+    <!-- Default information at the bottom of the subpage of content protection settings. Will be overlaid by OEM. -->
+    <string name="content_protection_preference_subpage_info">‏این یک ویژگی امنیتی محافظت‌شده است. هیچ‌گونه اطلاعات دستگاه یا اطلاعات شخصی با Google هم‌رسانی نمی‌شود. \n\nرمزگیری تلاشی برای سرقت اعتبارنامه ورود به سیستم یا سایر اطلاعات شخصی است.</string>
+
+    <!--Text for Stylus Pointer Icon preference -->
+    <string name="show_stylus_pointer_icon">اجازه دادن به برنامه‌ها برای نمایش اشاره‌گر درحین نگه داشتن اشاره‌گر</string>
+
+    <!-- Title on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_issue_card_title">‏«احراز هویت» و Pixel Watch</string>
+
+    <!-- Summary on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_issue_card_summary">‏اگر Pixel Watch را متصل کنید، «احراز هویت» روش‌های بیشتری برای درستی‌سنجی هویت شما اضافه می‌کند تا از دسترسی ناخواسته به برنامه‌ها جلوگیری شود</string>
+
+    <!-- Title for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_promo_card_title">‏«احراز هویت» و Pixel Watch</string>
+
+    <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_promo_card_watch_summary">‏به‌روزرسانی‌ها: &lt;ul&gt;&lt;li&gt;با متصل کردن Pixel Watch 3 یا مدل‌های جدیدتر، می‌توانید وقتی‌که در جای مطمئنی نیستید از زیست‌سنجشی یا پین خود برای دسترسی به برنامه‌ها استفاده کنید. &lt;/li&gt;&lt;li&gt;به مرور زمان، «احراز هویت» ممکن است روش‌های بیشتری برای درستی‌سنجی کردن هویت شما و ایمن نگه داشتن برنامه‌ها در دستگاهتان اضافه کند. &lt;a href=https://support.google.com/android?p=identity_check&gt;درباره زمان و مکانی که محافظت می‌شوید بیشتر بدانید&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+
+    <!-- Title for promo notification for Identity Check integration with watch ranging -->
+    <string name="identity_check_watch_notification_title">‏«احراز هویت» و Pixel Watch</string>
+
+    <!-- Summary for promo notification for Identity Check integration with watch ranging -->
+    <string name="identity_check_watch_notification_summary">‏اگر Pixel Watch را متصل کنید، «احراز هویت» روش‌های بیشتری برای درستی‌سنجی هویت شما اضافه می‌کند تا از دسترسی ناخواسته به برنامه‌ها جلوگیری شود</string>
+
+    <!-- Safety Center app security subpage summary [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_summary">‏اسکن «سپر ایمنی Play» روشن است</string>
+
+    <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_footer">‏«سپر ایمنی Play» به‌طور منظم برنامه‌ها و دستگاهتان را ازنظر رفتارهای مضر بررسی می‌کند. خطرات امنیتی پیداشده به شما اطلاع داده خواهند شد.</string>
+
+    <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_search_terms">‏امنیت برنامه، سپر ایمنی Play، سپر ایمنی Google Play، ایمنی برنامه</string>
+
+    <!-- Safety Center account security subpage summary [CHAR LIMIT=NONE] -->
+    <string name="safety_center_account_security_summary">‏از «حساب Google» محافظت می‌شود</string>
+
+    <!-- Safety Center account security source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_account_security_search_terms">‏بازبینی امنیتی Google، امنیت Google، بازبینی امنیتی، امنیت حساب، امنیت حساب Google، حساب Google</string>
+
+    <!-- Safety Center device finder source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_device_finder_search_terms">کانون جست‌وجو، پیدا کردن دستگاه‌ها، پیدا کردن دستگاهم، دستگاه گم‌شده</string>
+
+    <!-- Safety Center system component update search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_system_component_update_search_terms">‏به‌روزرسانی‌ها، به‌روزرسانی، به‌روزرسانی سیستم، به‌روزرسانی‌های سیستم، به‌روزرسانی سیستم Google Play، به‌روزرسانی سیستم Play</string>
+</resources>

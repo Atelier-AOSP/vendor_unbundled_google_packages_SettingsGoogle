@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Пробај поново</string>
+    <string name="face_enroll_partial_dialog_message">"Спремни сте, али неки углови лица нису снимљени.
+
+Можете касније да пробате да поново подесите откључавање лицем у Подешавањима."</string>
+    <string name="face_enroll_partial_dialog_title">Откључавање лицем је подешено</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Време за подешавање откључавања лицем је истекло</string>
+    <string name="face_enroll_timeout_dialog_title">Имате проблема?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Нека вам лице буде у центру круга и гледајте право у телефон док нагињете главу.
+
+Ако имате потешкоћа при померању главе, испробајте брзо подешавање. Брзо подешавање захтева мање покрета главом, али у почетку може довести до мање прецизног препознавања лица."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Пробајте поново или подесите откључавање лицем касније у Подешавањима</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Испробај брзо подешавање</string>
+    <string name="face_enrolling_cancel">Откажи</string>
+    <string name="face_enrolling_center_head_circle">Поставите главу у центар круга</string>
+    <string name="face_enrolling_do_it_later">Урадићу то касније</string>
+    <string name="face_enrolling_error_dialog_message">Дошло је до грешке. Пробајте поново касније.</string>
+    <string name="face_enrolling_error_dialog_ok">Важи</string>
+    <string name="face_enrolling_error_dialog_title">Регистрација није завршена</string>
+    <string name="face_enrolling_low_quality_dialog_message">Детаљи лица су нејасни. Избегавајте пригушено светло, сенке или јако позадинско осветљење.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Прилагодите осветљење и будите мирни</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Можете да подешавате само једно по једно лице</string>
+    <string name="face_enrolling_multiple_faces_title">Откривено је друго лице</string>
+    <string name="face_enrolling_poor_gaze">Гледајте право у телефон</string>
+    <string name="face_enrolling_posture_changed_message">За подешавање откључавања лицем телефон мора остати затворен или отворен</string>
+    <string name="face_enrolling_sensor_dirty">Очистите горњи део екрана, укључујући црну траку.</string>
+    <string name="face_enrolling_stay_still">Не померајте се неколико секунди</string>
+    <string name="face_enrolling_tilt_head_down">Нагните главу надоле</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Нагните главу ка стрелици</string>
+    <string name="face_enrolling_tilt_head_up">Нагните главу нагоре</string>
+    <string name="face_enrolling_title_accessibility">Држите телефон испред лица</string>
+    <string name="face_enrolling_title_accessibility_progress">Наставите да гледате право у телефон</string>
+    <string name="face_enrolling_too_close">Удаљите телефон још мало</string>
+    <string name="face_enrolling_too_dark">Не види се лице. Побољшајте осветљење.</string>
+    <string name="face_enrolling_too_far">Приближите телефон</string>
+    <string name="face_enrolling_too_high">Померите телефон надоле</string>
+    <string name="face_enrolling_too_left">Померите телефон надесно</string>
+    <string name="face_enrolling_too_low">Померите телефон нагоре</string>
+    <string name="face_enrolling_too_right">Померите телефон налево</string>
+</resources>

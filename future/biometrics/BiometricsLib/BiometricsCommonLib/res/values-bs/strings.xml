@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">Ne sada</string>
+    <string name="delete_all_fps_dialog_delete_button">Postavi sada</string>
+    <string name="delete_all_fps_dialog_title">Postaviti otključavanje otiskom prsta?</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">Dodajte još jedan otisak prsta</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Što više koristite otključavanje otiskom prsta, to ono postaje bolje. I možete dodati još više otisaka prstiju.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Što više koristite otključavanje otiskom prsta, to ono postaje bolje. I možete dodati još više otisaka prstiju radi dodatne praktičnosti.</string>
+    <string name="fingerprint_enroll_finish_title">Izgleda dobro!</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Dodan je 1 otisak prsta</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">Senzor za otisak prsta će se prikazati na sljedećem ekranu. Za najveću fleksibilnost postavite najmanje 1 otisak prsta na svakoj ruci.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Obrišite ekran da uklonite tragove, mrlje ili fleke. Na ovaj način se lakše snima jasnija slika otiska prsta.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Obrišite ekran prije nego što nastavite</string>
+    <string name="frr_notification_button_got_it">Razumijem</string>
+    <string name="frr_notification_description">Za najbolje performanse slijedite ove savjete:</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Saznajte više&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">Koristite zaštitu ekrana koja ima certifikat Proizvedeno za Google. Druge zaštite ekrana mogu ometati senzor i spriječiti njegov pouzdan rad.</string>
+    <string name="frr_notification_non_mfg_sp_title">Koristite certificiranu zaštitu ekrana</string>
+    <string name="frr_notification_reset_fingerprint_button">Izbrišite i postavite otključavanje otiskom prsta</string>
+    <string name="frr_notification_reset_fingerprint_description">Ovo ponekad može riješiti probleme, naročito ako ste nedavno stavili ili skinuli zaštitu ekrana</string>
+    <string name="frr_notification_reset_fingerprint_title">Ponovo postavite otključavanje otiskom prsta</string>
+    <string name="frr_notification_screen_protector_description">Može uticati na prepoznavanje otiska prsta. Koristite zaštitu ekrana koja ima certifikat Proizvedeno za Google. Druge zaštite ekrana mogu ometati senzor i spriječiti njegov pouzdan rad.</string>
+    <string name="frr_notification_screen_protector_title">Prilikom korištenja zaštite ekrana…</string>
+    <string name="frr_notification_set_face_unlock_description">Koristite otključavanje licem kada se otisak prsta ne prepozna, naprimjer kada su vam prsti mokri</string>
+    <string name="frr_notification_set_face_unlock_title">Postavite otključavanje licem</string>
+    <string name="frr_notification_title">Imate li problem s otključavanjem otiskom prsta?</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">Saznajte više na &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Model lica se pohranjuje samo na uređaju i nikada se ne šalje Googleu</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Za najbolje iskustvo postavite otključavanje licem uz otključavanje otiskom prsta</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Sigurno i korisno</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Ako imate zaštitu ekrana, stavite je prije postavljanja otiska prsta radi najboljih performansi.\n\nRadi najboljih rezultata koristite zaštitu ekrana koja ima certifikat Proizvedeno za Google. Moguće je da vaš otisak prsta neće funkcionirati s drugim zaštitama ekrana.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Otisci prstiju se pohranjuju samo na uređaju i nikad se ne šalju Googleu</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Za najbolje iskustvo dodajte 2 ili više otisaka prstiju i postavite otključavanje licem</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Saznajte više na &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Traka napretka. Izvršavanje radnje %2$s dvostrukim dodirom.</string>
+    <string name="security_settings_udfps_enroll_start_message_new">Držite prst ravno na senzoru dok ne osjetite vibraciju. Uvijek postavljajte samo po jedan prst.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">Držite prst ravno na senzoru dok se traka napretka ne ispuni. Uvijek postavljajte samo po jedan prst.</string>
+</resources>

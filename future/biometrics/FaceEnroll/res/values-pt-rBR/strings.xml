@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Tentar novamente</string>
+    <string name="face_enroll_partial_dialog_message">"Tudo pronto, mas alguns ângulos do seu rosto não foram capturados.
+
+Tente ajustar o desbloqueio facial novamente nas Configurações."</string>
+    <string name="face_enroll_partial_dialog_title">O desbloqueio facial foi configurado</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">A configuração do desbloqueio facial expirou</string>
+    <string name="face_enroll_timeout_dialog_title">Está com problemas?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantenha seu rosto no centro do círculo e olhe diretamente para o celular enquanto inclina sua cabeça.
+
+Se tiver problemas ao mover a cabeça, tente a configuração rápida. Esse recurso exige menos movimentos da cabeça, mas pode resultar em um reconhecimento facial menos preciso no início."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Tente de novo agora ou defina o desbloqueio facial mais tarde nas Configurações</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Configuração rápida</string>
+    <string name="face_enrolling_cancel">Cancelar</string>
+    <string name="face_enrolling_center_head_circle">Centralize sua cabeça no círculo</string>
+    <string name="face_enrolling_do_it_later">Mais tarde</string>
+    <string name="face_enrolling_error_dialog_message">Algo deu errado. Tente novamente mais tarde.</string>
+    <string name="face_enrolling_error_dialog_ok">Ok</string>
+    <string name="face_enrolling_error_dialog_title">O registro não foi concluído</string>
+    <string name="face_enrolling_low_quality_dialog_message">Os detalhes do rosto não estavam claros. Evite luzes fracas, sombras ou iluminação de fundo.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Ajuste a iluminação e fique imóvel</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Só é possível configurar um rosto por vez</string>
+    <string name="face_enrolling_multiple_faces_title">Outro rosto foi detectado</string>
+    <string name="face_enrolling_poor_gaze">Olhe diretamente para o smartphone</string>
+    <string name="face_enrolling_posture_changed_message">Deixe o celular fechado ou aberto para configurar o desbloqueio facial</string>
+    <string name="face_enrolling_sensor_dirty">Limpe a parte de cima da tela, inclusive a barra preta.</string>
+    <string name="face_enrolling_stay_still">Mantenha a câmera parada por alguns segundos</string>
+    <string name="face_enrolling_tilt_head_down">Abaixe a cabeça</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Incline a cabeça em direção à seta</string>
+    <string name="face_enrolling_tilt_head_up">Levante a cabeça</string>
+    <string name="face_enrolling_title_accessibility">Segure o celular na frente do seu rosto</string>
+    <string name="face_enrolling_title_accessibility_progress">Continue olhando diretamente para o celular</string>
+    <string name="face_enrolling_too_close">Afaste mais o celular</string>
+    <string name="face_enrolling_too_dark">Rosto não detectado. Use uma iluminação melhor.</string>
+    <string name="face_enrolling_too_far">Aproxime o celular</string>
+    <string name="face_enrolling_too_high">Mova o celular para baixo</string>
+    <string name="face_enrolling_too_left">Mova o celular para a direita</string>
+    <string name="face_enrolling_too_low">Mova o celular para cima</string>
+    <string name="face_enrolling_too_right">Mova o celular para a esquerda</string>
+</resources>

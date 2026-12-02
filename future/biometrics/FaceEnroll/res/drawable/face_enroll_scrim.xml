@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <path android:pathData="M150,150m-150,0a150,150 0,1 1,300 0a150,150 0,1 1,-300 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="150"
+                android:centerY="150"
+                android:gradientRadius="150"
+                android:type="radial">
+                <item
+                    android:color="#00000000"
+                    android:offset="0.525"/>
+                <item
+                    android:color="#33000000"
+                    android:offset="0.625"/>
+                <item
+                    android:color="#80000000"
+                    android:offset="0.75"/>
+                <item
+                    android:color="#cc000000"
+                    android:offset="0.95"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

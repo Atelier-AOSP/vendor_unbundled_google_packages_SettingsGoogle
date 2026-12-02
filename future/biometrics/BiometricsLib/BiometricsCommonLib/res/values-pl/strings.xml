@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">Nie teraz</string>
+    <string name="delete_all_fps_dialog_delete_button">Skonfiguruj teraz</string>
+    <string name="delete_all_fps_dialog_title">Skonfigurować odblokowywanie odciskiem palca?</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">Dodaj kolejny odcisk palca</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Im częściej używasz odblokowywania odciskiem palca, tym lepiej ono działa. Możesz też dodać więcej odcisków palców.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Im częściej używasz odblokowywania odciskiem palca, tym lepiej ono działa. Możesz też dodać więcej odcisków palców, aby zwiększyć komfort obsługi.</string>
+    <string name="fingerprint_enroll_finish_title">Wszystko OK</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Dodano 1 odcisk palca</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">Czytnik linii papilarnych pojawi się na następnym ekranie. Aby uzyskać jak największy komfort obsługi, skonfiguruj co najmniej 1 odcisk palca każdej dłoni.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Wytrzyj ekran, aby usunąć wszelkie smugi i plamy. Pozwoli to uzyskać wyraźniejszy odczyt odcisku palca.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Zanim przejdziesz dalej, wyczyść ekran</string>
+    <string name="frr_notification_button_got_it">OK</string>
+    <string name="frr_notification_description">Aby zapewnić optymalne działanie, postępuj zgodnie z tymi wskazówkami:</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Więcej informacji&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">Używaj certyfikowanej osłony ekranu z oznaczeniem Made for Google. Inne osłony ekranu mogą zakłócać działanie czytnika i uniemożliwiać jego prawidłową pracę.</string>
+    <string name="frr_notification_non_mfg_sp_title">Używaj certyfikowanej osłony ekranu</string>
+    <string name="frr_notification_reset_fingerprint_button">Usuń i skonfiguruj odblokowywanie odciskiem palca</string>
+    <string name="frr_notification_reset_fingerprint_description">Czasami może to rozwiązać problem, zwłaszcza jeśli ostatnio założono lub zdjęto osłonę ekranu</string>
+    <string name="frr_notification_reset_fingerprint_title">Skonfiguruj ponownie odblokowywanie odciskiem palca</string>
+    <string name="frr_notification_screen_protector_description">Może to wpłynąć na rozpoznawanie odcisków palców. Używaj certyfikowanej osłony ekranu z oznaczeniem Made for Google. Inne osłony ekranu mogą zakłócać działanie czytnika i uniemożliwiać jego prawidłową pracę.</string>
+    <string name="frr_notification_screen_protector_title">Jeśli używasz osłony ekranu…</string>
+    <string name="frr_notification_set_face_unlock_description">Jeśli odcisk palca nie jest rozpoznawany, bo masz na przykład mokre palce, użyj funkcji rozpoznawania twarzy</string>
+    <string name="frr_notification_set_face_unlock_title">Skonfiguruj rozpoznawanie twarzy</string>
+    <string name="frr_notification_title">Masz problem z odblokowywaniem odciskiem palca?</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">Więcej informacji znajdziesz na stronie &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Modele twarzy są przechowywane tylko na urządzeniu i nigdy nie są wysyłane do Google</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Dla jak najlepszych efektów skonfiguruj rozpoznawanie twarzy i odblokowywanie odciskiem palca</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Bezpieczne i przydatne</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Jeśli zamierzasz używać osłony ekranu, nałóż ją przed skonfigurowaniem odcisku palca.\n\nNajlepsze efekty daje osłona ekranu z oznaczeniem „Made for Google”. W przypadku innych osłon ekranu Twój odcisk palca może nie zadziałać.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Odciski palców są przechowywane tylko na urządzeniu i nigdy nie są wysyłane do Google</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Dla jak najlepszych efektów dodaj co najmniej 2 odciski palców i skonfiguruj rozpoznawanie twarzy</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Więcej informacji znajdziesz na stronie &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Pasek postępu. Kliknij dwukrotnie, aby wykonać działanie %2$s.</string>
+    <string name="security_settings_udfps_enroll_start_message_new">Trzymaj palec na czytniku do chwili, aż poczujesz wibracje. Skonfiguruj tylko 1 odcisk palca naraz.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">Trzymaj palec na czytniku tak długo, aż pasek postępu się wypełni. Skonfiguruj tylko 1 odcisk palca naraz.</string>
+</resources>

@@ -1,0 +1,17 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock builds com.google.android.settings.robustopenclosedetection as its own
+// Java library with its own R package, but its directory and module name are
+// not recoverable; this location and name were chosen for the reconstruction.
+android_library {
+    name: "SettingsGoogle-RobustOpenCloseDetection",
+    srcs: ["src/**/*.java"],
+    use_resource_processor: true,
+    resource_dirs: ["res"],
+    static_libs: [
+        "Settings-core",
+    ],
+    manifest: "AndroidManifest.xml",
+}

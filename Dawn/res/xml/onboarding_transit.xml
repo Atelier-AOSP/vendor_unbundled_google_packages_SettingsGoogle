@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="onboarding_permissions_title"
+    android:persistent="false"
+    android:title="@string/onboarding_confirm_permissions">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="onboarding_transit_mode_settings_introduction"
+        android:title="@string/onboarding_transit_mode_settings_introduction"/>
+
+    <com.google.android.settings.dawn.CustomizedZeroStatePreference
+        android:key="onboarding_transit_preview"
+        android:icon="@drawable/dawn_ic_train"/>
+
+    <PreferenceCategory
+        android:key="onboarding_volume_category"
+        android:title="@string/onboarding_transit_mode_setting_category"
+        settings:selectable="false">
+
+        <com.android.settingslib.widget.TopIntroPreference
+            android:key="onboarding_transit_volume_intro"
+            android:title="@string/onboarding_transit_mode_volume_introduction"/>
+
+        <com.android.settingslib.widget.SegmentedButtonPreference android:key="onboarding_segment_button"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="onboarding_bluetooth_category"
+        settings:selectable="false">
+
+        <SwitchPreferenceCompat
+            android:key="onboarding_bluetooth_switch"
+            android:title="@string/onboarding_transit_mode_bluetooth_title"
+            android:summary="@string/onboarding_transit_mode_bluetooth_text"/>
+    </PreferenceCategory>
+
+    <com.google.android.settings.dawn.DividerPreference
+        android:key="category_divider"
+        settings:selectable="false"/>
+
+    <com.google.android.settings.dawn.CustomizedFooterPreference
+        android:key="onboarding_transit_mode_introduction"
+        android:title="@string/onboarding_transit_mode_introduction"
+        android:selectable="false"/>
+</PreferenceScreen>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Когда откроется следующий экран, держите телефон на уровне глаз.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Когда откроется следующий экран, держите планшет на уровне глаз</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Для разблокировки с помощью фейсконтроля ваше лицо должно находиться прямо напротив экрана телефона</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Для разблокировки с помощью фейсконтроля ваше лицо должно находиться прямо напротив экрана планшета.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Используйте фейсконтроль, чтобы снимать блокировку с телефона и подтверждать свою личность, например для входа в приложения и одобрения покупок.</string>
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Используйте фейсконтроль, чтобы снимать блокировку с планшета или подтверждать свою личность, например для входа в приложения и одобрения покупок.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Если вы посмотрите на телефон, он может разблокироваться, даже когда вы этого не хотите. Также это может произойти, если устройством воспользуется кто-то очень похожий на вас, например близнец, или телефон поднесут к вашему лицу.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Вы можете случайно разблокировать планшет, посмотрев на него. Планшет также можно будет разблокировать, если им воспользуется кто-то очень похожий на вас, например ваш близнец, или планшет поднесут к вашему лицу.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">Ребенок может случайно разблокировать телефон, посмотрев на него. Телефон также можно будет разблокировать, если им воспользуется кто-то очень похожий, например близнец, или телефон поднесут к лицу ребенка.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">Ребенок может случайно разблокировать планшет, посмотрев на него. Планшет также можно будет разблокировать, если им воспользуется кто-то очень похожий, например близнец, или планшет поднесут к лицу ребенка.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Фейсконтроль может быть менее надежным способом защиты телефона ребенка, чем графический ключ, PIN-код или пароль.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Фейсконтроль может быть менее надежным способом защиты планшета ребенка, чем графический ключ, PIN-код или пароль.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Фейсконтроль может быть менее надежным способом защиты телефона, чем графический ключ, PIN-код или пароль.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">Фейсконтроль может быть менее надежным способом защиты планшета, чем графический ключ, PIN-код или пароль.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">В любой момент в настройках фейсконтроля вы можете запретить разблокировку телефона или подтверждение вашей личности, если ваши глаза закрыты.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">В любой момент в настройках фейсконтроля вы можете запретить разблокировку планшета или подтверждение вашей личности, если ваши глаза закрыты.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">В любой момент в настройках фейсконтроля вы или ваш ребенок можете запретить разблокировку телефона или подтверждение личности ребенка, если его глаза закрыты.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">В любой момент в настройках фейсконтроля вы или ваш ребенок можете запретить разблокировку планшета или подтверждение личности ребенка, если его глаза закрыты.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Чтобы подтвердждать, что это действительно вы, функция фейсконтроля создаст уникальную модель вашего лица. Для этого во время настройки вам понадобится сделать снимки лица с разных ракурсов.\n\nКогда вы используете фейсконтроль, полученные изображения используются для обновления модели лица. Фотографии, на основе которых создавалась модель, не сохраняются, а сама она хранится на телефоне и никуда не отправляется. Обработка данных происходит безопасно и только на вашем телефоне.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Функция фейсконтроля использует уникальную модель вашего лица для аутентификации. Чтобы создать такую модель, вам понадобится сделать снимки лица с разных ракурсов.\n\nМодель обновляется, когда при использовании фейсконтроля создаются новые снимки. Они не сохраняются, а модель лица хранится на планшете и никуда не отправляется. Обработка данных происходит только на вашем планшете.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">Фейсконтроль использует уникальную модель лица ребенка, чтобы подтверждать, что перед ним именно он. Чтобы создать модель, ребенку нужно сделать снимки лица с разных ракурсов.\n\nКогда ребенок проходит фейсконтроль, модель обновляется с учетом новых снимков. Эти снимки не сохраняются, а сама модель надежно хранится на телефоне и никогда никуда не передается. Обработка всех данных выполняется на телефоне ребенка.</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">Фейсконтроль использует уникальную модель лица ребенка, чтобы подтверждать, что перед ним именно он. Чтобы создать модель, ребенку нужно сделать снимки лица с разных ракурсов.\n\nКогда ребенок проходит фейсконтроль, модель обновляется с учетом новых снимков. Эти снимки не сохраняются, а сама модель надежно хранится на планшете и никогда никуда не передается. Обработка всех данных выполняется на планшете ребенка.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">Вы можете в любой момент удалить свою модель лица или отключить фейсконтроль в настройках. Модели хранятся на телефоне, пока вы их не удалите.&lt;br&gt;&lt;br&gt;Подробнее: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">Вы можете в любой момент удалить свою модель лица или отключить фейсконтроль в настройках. Модели хранятся на планшете, пока вы их не удалите.&lt;br&gt;&lt;br&gt;Подробнее: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">Вы и ваш ребенок можете в любой момент удалить его модель лица или отключить фейсконтроль в настройках. Модели хранятся на телефоне ребенка, пока не будут удалены.&lt;br&gt;&lt;br&gt;Подробнее: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">Вы и ваш ребенок можете в любой момент удалить его модель лица или отключить фейсконтроль в настройках. Модели хранятся на планшете ребенка, пока не будут удалены.&lt;br&gt;&lt;br&gt;Подробнее: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Используйте фейсконтроль, чтобы снимать блокировку телефона или подтверждать личность, например при входе в приложения и одобрении покупок.\n\nВажно!\nФункция может одновременно распознавать только одно лицо. Чтобы добавить новую модель лица, сначала удалите предыдущую.\n\nВы можете случайно разблокировать телефон, посмотрев на него.\n\nУстройство также может быть разблокировано, если им воспользуется кто-то очень похожий на вас, например ваш близнец.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Изображения, создаваемые во время работы функции Pixel Imprint, будут использоваться для обновления модели. Они не сохраняются, а модель отпечатка хранится на телефоне и никуда не отправляется. Обработка данных происходит только на вашем телефоне.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="tablet">Изображения, создаваемые во время работы функции Pixel Imprint, будут использоваться для обновления модели. Они не сохраняются, а модель отпечатка хранится на планшете и никуда не отправляется. Обработка данных происходит только на вашем планшете.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="default">Изображения, создаваемые во время работы функции Pixel Imprint, будут использоваться для обновления модели. Они не сохраняются, а модель отпечатка хранится на телефоне и никуда не отправляется. Обработка данных происходит только на телефоне ребенка.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="tablet">Изображения, создаваемые во время работы функции Pixel Imprint, будут использоваться для обновления модели. Они не сохраняются, а модель отпечатка хранится на планшете и никуда не отправляется. Обработка данных происходит только на планшете ребенка.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">Вы можете в любой момент удалить модель отпечатка или отключить функцию Pixel Imprint в настройках. Модели хранятся на телефоне, пока вы их не удалите.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">Вы можете в любой момент удалить модель отпечатка или отключить функцию Pixel Imprint в настройках. Модели хранятся на планшете, пока вы их не удалите.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">Вы и ваш ребенок можете в любой момент удалить его модель отпечатка пальца или отключить функцию Pixel Imprint в настройках. Модели хранятся на телефоне ребенка, пока не будут удалены.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">Вы и ваш ребенок можете в любой момент удалить его модель отпечатка пальца или отключить функцию Pixel Imprint в настройках. Модели хранятся на планшете ребенка, пока не будут удалены.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">Nexus Imprint позволяет подтверждать покупки и входить в приложения по отпечатку пальца.\n\nБудьте осторожны при добавлении отпечатков других пользователей. Они также смогут выполнять указанные выше действия.\n\nОбратите внимание, что это устройство нельзя разблокировать по отпечатку пальца. За подробной информацией обратитесь к администратору вашей организации.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">Адаптивное энергопотребление изучает особенности использования телефона и оптимизирует то, как приложения расходуют заряд батареи. Функция позволяет продлить время работы от батареи, но при этом уведомления могут приходить с задержкой, а производительность телефона – снижаться.</string>
+
+    <string name="smart_battery_summary" product="tablet">Адаптивное энергопотребление изучает особенности использования планшета и оптимизирует то, как приложения расходуют заряд батареи. Эта функция позволяет продлить время работы от батареи, но при этом производительность планшета может снижаться, а уведомления могут приходить с задержкой.</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Экран и сенсорное управление</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Настройте фейсконтроль</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">Подробнее о фейсконтроле…</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">Для удобства настройте фейсконтроль на случай, если ваши пальцы будут влажными или холодными.\n\nОтпечатки пальцев хранятся только на устройстве и никогда не отправляются в Google.</string>
+</resources>

@@ -1,0 +1,41 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Standalone face enroll app (system uid), R package
+// com.google.android.settings.future.biometrics.faceenroll. Settings starts it with the
+// ENROLL action and it hands over to Settings' CONFIRM_FACE_ENROLLMENT screen. Only devices
+// that ship it add it to PRODUCT_PACKAGES.
+android_app {
+    name: "SettingsGoogleFutureFaceEnroll",
+    srcs: [
+        "src/**/*.java",
+        // biometrics.face.SquareFrameLayout, Utils and anim.Cutout, shared with SettingsGoogle.
+        ":SettingsGoogle-face-common-srcs",
+    ],
+    use_resource_processor: true,
+    static_libs: [
+        "SystemUIUnfoldLib",
+        "androidx.appcompat_appcompat",
+        "androidx.window_window",
+        "settings-protos-lite",
+        "setupcompat",
+        "setupdesign",
+    ],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    privileged: true,
+    required: [
+        "TrafficLightFaceOverlay",
+        "preinstalled-packages-tuscany.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-tuscany.xml",
+    src: "preinstalled-packages-tuscany.xml",
+    sub_dir: "sysconfig",
+    system_ext_specific: true,
+}

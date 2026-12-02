@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:persistent="false"
+    android:title="@string/transit_mode_settings_title"
+    android:key="transit_mode_settings_title">
+    <PreferenceCategory
+        android:title="@string/transit_mode_volume_settings_category"
+        android:key="transit_mode_volume_settings_category"
+        settings:selectable="false">
+        <com.android.settingslib.widget.SegmentedButtonPreference android:key="transit_mode_segment_button"/>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/transit_mode_connectivity_settings_category"
+        android:key="transit_mode_connectivity_settings_category"
+        settings:selectable="false">
+        <SwitchPreferenceCompat
+            android:title="@string/onboarding_transit_mode_bluetooth_title"
+            android:key="transit_mode_bluetooth_switch"
+            android:summary="@string/onboarding_transit_mode_bluetooth_text"/>
+    </PreferenceCategory>
+    <com.android.settingslib.widget.FooterPreference
+        android:title="@string/transit_mode_footer_introduction"
+        android:selectable="false"
+        android:key="transit_mode_footer"/>
+</PreferenceScreen>

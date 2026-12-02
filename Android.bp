@@ -1,0 +1,142 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "SettingsGoogle-core",
+    defaults: ["SettingsLib-search-defaults"],
+    // Stock builds localepicker as its own library with the
+    // com.google.android.settings.localepicker R, but its module name isn't recoverable.
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+        "src/**/*.aidl",
+        "proto/app_wakelock_stats.proto",
+        "proto/power_monitor_metrics.proto",
+    ],
+    proto: {
+        type: "lite",
+        local_include_dirs: ["proto"],
+    },
+    use_resource_processor: true,
+    resource_dirs: [
+        "res",
+        "res-product",
+    ],
+    static_libs: [
+        "BiometricsCommonLib",
+        "GoogleWifiTrackerLib",
+        "PixelDisplaySettingsLib",
+        "Settings-core",
+        "SettingsGoogle-RobustOpenCloseDetection",
+        "SettingsGoogle-SimpleMode",
+        "SettingsGoogle-featureavailability-proto-lite",
+        "SettingsGoogleLib",
+        "android.frameworks.stats-V2-java",
+        "androidx.compose.runtime_runtime",
+        "columbus-lib",
+        "com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-java",
+        "googlebattery-lib",
+        "grpc-java-binder",
+        "hierarchysnapshotter",
+        "reversecharging-lib",
+    ],
+    javacflags: [
+        "-Acom.android.settingslib.search.processor.package=com.google.android.settings.search",
+    ],
+    manifest: "AndroidManifest-res.xml",
+}
+
+android_app {
+    name: "SettingsGoogle",
+    defaults: [
+        "platform_app_defaults",
+        "Settings_optimized_defaults",
+    ],
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    privileged: true,
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    },
+    required: [
+        "privapp_whitelist_com.android.settings",
+        "settings-platform-compat-config",
+    ],
+    static_libs: [
+        "SettingsGoogle-Dawn",
+        "SettingsGoogle-Emoney",
+        "SettingsGoogle-GeneralAccess",
+    ] + select(soong_config_variable("settings_google", "fingerprint_sensor"), {
+        // Stock links only the sensor library of the device. Set it from the
+        // product: $(call soong_config_set,settings_google,fingerprint_sensor,<value>).
+        "udfps": ["UDFPSLib"],
+        "usudfps": ["UsUDFPSLib"],
+        "sfps": ["SFPSLib"],
+        // Unset: one APK for every sensor.
+        default: [
+            "SFPSLib",
+            "UDFPSLib",
+            "UsUDFPSLib",
+        ],
+    }),
+    resource_dirs: [],
+    use_resource_processor: true,
+    uses_libs: ["org.apache.http.legacy"],
+    overrides: [
+        "Settings",
+    ],
+}
+
+// Face classes stock compiles into both SettingsGoogle and SettingsGoogleFutureFaceEnroll.
+filegroup {
+    name: "SettingsGoogle-face-common-srcs",
+    srcs: [
+        "src/com/google/android/settings/biometrics/face/SquareFrameLayout.java",
+        "src/com/google/android/settings/biometrics/face/Utils.java",
+        "src/com/google/android/settings/biometrics/face/anim/Cutout.java",
+    ],
+}
+
+// Pixel Troubleshooting feature availability service, used for the Bluetooth
+// diagnosis dialogs. Stock links the generated lite and gRPC classes.
+genrule {
+    name: "SettingsGoogle-featureavailability-grpc-lite",
+    tools: [
+        "aprotoc",
+        "protoc-gen-grpc-java-plugin",
+        "soong_zip",
+    ],
+    cmd: "mkdir -p $(genDir)/gen && " +
+        "$(location aprotoc) -Ivendor/unbundled_google/packages/SettingsGoogle/proto " +
+        "--plugin=protoc-gen-grpc-java=$(location protoc-gen-grpc-java-plugin) " +
+        "--grpc-java_out=lite:$(genDir)/gen $(in) && " +
+        "$(location soong_zip) -o $(out) -C $(genDir)/gen -D $(genDir)/gen",
+    srcs: ["proto/feature_availability_service.proto"],
+    out: ["protos.srcjar"],
+}
+
+java_library {
+    name: "SettingsGoogle-featureavailability-proto-lite",
+    proto: {
+        type: "lite",
+        local_include_dirs: ["proto"],
+    },
+    srcs: [
+        ":SettingsGoogle-featureavailability-grpc-lite",
+        "proto/feature_availability_service.proto",
+    ],
+    libs: ["javax_annotation-api_1.3.2"],
+    static_libs: [
+        "grpc-java-api",
+        "grpc-java-context",
+        "grpc-java-core",
+        "grpc-java-core-internal",
+        "grpc-java-core-util",
+        "grpc-java-protobuf-lite",
+        "grpc-java-stub",
+        "guava",
+        "libprotobuf-java-lite",
+    ],
+}

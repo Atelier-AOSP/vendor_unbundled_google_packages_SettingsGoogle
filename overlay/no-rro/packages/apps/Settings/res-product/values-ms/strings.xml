@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Pada skrin seterusnya, pegang telefon pada aras mata</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Pada skrin seterusnya, pegang tablet anda pada paras mata</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Apabila menggunakan Buka Kunci Wajah, kepala anda mungkin perlu berada betul-betul di hadapan telefon.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Apabila menggunakan Buka Kunci Wajah, kepala anda mungkin perlu berada betul-betul di hadapan tablet anda.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Gunakan wajah untuk membuka kunci telefon atau mengesahkan identiti anda, seperti ketika anda log masuk ke apl atau meluluskan pembelian.</string>
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Gunakan wajah anda untuk membuka kunci tablet anda atau mengesahkan identiti anda, seperti ketika anda log masuk ke apl atau meluluskan pembelian.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Tindakan melihat telefon boleh membuka kunci telefon itu meskipun anda tidak bermaksud untuk berbuat demikian. Telefon anda juga boleh dibuka kunci oleh seseorang yang berwajah seiras anda, seperti adik-beradik seiras, atau jika seseorang menghalakan telefon rapat ke wajah anda.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Tindakan melihat tablet boleh membuka kunci tablet itu meskipun anda tidak bermaksud untuk berbuat demikian. Tablet anda juga boleh dibuka kunci oleh seseorang yang berwajah seiras anda, seperti adik-beradik seiras, atau jika seseorang menghalakan tablet rapat ke wajah anda.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">Tindakan melihat telefon boleh membuka kunci telefon itu meskipun anak anda tidak bermaksud untuk berbuat demikian. Telefon anak anda juga boleh dibuka kunci oleh seseorang yang berwajah seiras anak anda, seperti adik-beradik seiras, atau jika seseorang menghalakan telefon rapat ke wajah anak anda.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">Tindakan melihat tablet boleh membuka kunci tablet itu meskipun anak anda tidak bermaksud untuk berbuat demikian. Tablet anak anda juga boleh dibuka kunci oleh seseorang yang berwajah seiras anak anda, seperti adik-beradik seiras, atau jika seseorang menghalakan tablet rapat ke wajah anak anda.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Penggunaan wajah anak anda untuk membuka kunci telefon anak anda mungkin kurang selamat berbanding dengan corak, PIN atau kata laluan yang kukuh.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Penggunaan wajah anak anda untuk membuka kunci tablet anak anda mungkin kurang selamat berbanding dengan corak, PIN atau kata laluan yang kukuh.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Penggunaan wajah anda untuk membuka kunci telefon anda mungkin kurang selamat berbanding dengan corak, PIN atau kata laluan yang kukuh</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">Penggunaan wajah anda untuk membuka kunci tablet anda mungkin kurang selamat berbanding dengan corak, PIN atau kata laluan yang kukuh</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">Buka Kunci Wajah memerlukan mata anda dibuka untuk membuka kunci telefon atau mengesahkan identiti anda. Anda boleh menghidupkan pilihan ini pada bila-bila masa dalam Tetapan.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">Buka Kunci Wajah memerlukan mata anda dibuka untuk membuka kunci tablet atau mengesahkan identiti anda. Anda boleh menghidupkan pilihan ini pada bila-bila masa dalam Tetapan.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">Buka Kunci Wajah memerlukan mata anak anda dibuka untuk membuka kunci telefon atau mengesahkan identiti anak anda. Anda dan anak anda boleh menghidupkan pilihan ini pada bila-bila masa dalam Tetapan.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Buka Kunci Wajah memerlukan mata anak anda dibuka untuk membuka kunci tablet atau mengesahkan identiti anak anda. Anda dan anak anda boleh menghidupkan pilihan ini pada bila-bila masa dalam Tetapan.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Buka Kunci Wajah menghasilkan model unik wajah anda untuk mengesahkan identiti anda. Untuk menghasilkan model wajah ini semasa persediaan, anda akan mengambil imej wajah dari sudut yang berbeza.\n\nApabila anda menggunakan Buka Kunci Wajah, imej akan digunakan untuk mengemaskinikan model wajah anda. Imej yang digunakan untuk menghasilkan model wajah tidak akan disimpan tetapi model wajah disimpan dengan selamat pada telefon dan tidak akan keluar daripada telefon. Semua pemprosesan berlaku dengan selamat pada telefon anda.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Buka Kunci Wajah menghasilkan model unik wajah anda untuk mengesahkan identiti anda. Untuk menghasilkan model wajah ini semasa persediaan, anda akan mengambil imej wajah anda dari sudut yang berbeza.\n\nApabila anda menggunakan Buka Kunci Wajah, imej akan digunakan untuk mengemaskinikan model wajah anda. Imej yang digunakan untuk menghasilkan model wajah anda tidak akan disimpan tetapi model wajah disimpan dengan selamat pada tablet anda dan tidak akan meninggalkan tablet itu. Semua pemprosesan berlaku dengan selamat pada tablet anda.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">Buka Kunci Wajah menghasilkan model unik wajah anak anda untuk mengesahkan identiti anak anda. Untuk menghasilkan model wajah ini semasa persediaan, anak anda akan mengambil imej wajahnya dari sudut yang berbeza.\n\nApabila anak anda menggunakan Buka Kunci Wajah, imej digunakan untuk mengemas kini model wajah anak anda. Imej yang digunakan untuk menghasilkan model wajah anak anda tidak disimpan, tetapi model wajah disimpan dengan selamat pada telefon dan tidak akan keluar daripada telefon itu. Semua pemprosesan berlaku dengan selamat pada telefon.</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">Buka Kunci Wajah menghasilkan model unik wajah anak anda untuk mengesahkan identiti anak anda. Untuk menghasilkan model wajah ini semasa persediaan, anak anda akan mengambil imej wajahnya dari sudut yang berbeza.\n\nApabila anak anda menggunakan Buka Kunci Wajah, imej digunakan untuk mengemas kini model wajah anak anda. Imej yang digunakan untuk menghasilkan model wajah anak anda tidak disimpan, tetapi model wajah disimpan dengan selamat pada tablet dan tidak akan keluar daripada tablet. Semua pemprosesan berlaku dengan selamat pada tablet.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">Anda boleh memadamkan model wajah anda atau mematikan Buka Kunci Wajah pada bila-bila masa dalam Tetapan. Model wajah disimpan pada telefon sehingga anda memadamkan model wajah tersebut.&lt;br&gt;&lt;br&gt;Ketahui lebih lanjut di &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">Anda boleh memadamkan model wajah anda atau mematikan Buka Kunci Wajah pada bila-bila masa dalam Tetapan. Model wajah disimpan pada tablet sehingga anda memadamkan model tersebut.&lt;br&gt;&lt;br&gt;Ketahui lebih lanjut di &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">Anda dan anak anda boleh memadamkan model wajah anak anda atau mematikan Buka Kunci Wajah pada bila-bila masa dalam Tetapan. Model wajah disimpan pada telefon sehingga dipadamkan.&lt;br&gt;&lt;br&gt;Ketahui lebih lanjut di &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">Anda dan anak anda boleh memadamkan model wajah anak anda atau mematikan Buka Kunci Wajah pada bila-bila masa dalam Tetapan. Model wajah disimpan pada tablet sehingga dipadamkan.&lt;br&gt;&lt;br&gt;Ketahui lebih lanjut di &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Gunakan wajah anda untuk membuka kunci telefon anda atau mengesahkan identiti anda ketika anda log masuk ke apl atau meluluskan pembelian.\n\nJangan lupa:\nAnda hanya boleh menyediakan satu wajah pada satu masa. Untuk menambahkan wajah lain, padamkan wajah semasa.\n\nTindakan melihat telefon boleh membuka kunci telefon itu walaupun anda tidak bermaksud untuk berbuat sedemikian.\n\nTelefon anda boleh dibuka kunci oleh seseorang yang mirip anda, seperti adik-beradik yang berwajah seiras.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Apabila anda menggunakan Pixel Imprint, imej digunakan untuk mengemas kini model cap jari anda. Imej yang digunakan untuk menghasilkan model cap jari anda tidak akan disimpan, tetapi model cap jari disimpan dengan selamat pada telefon anda dan tidak akan keluar daripada telefon. Semua pemprosesan berlaku dengan selamat pada telefon anda.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="default">Apabila anak anda menggunakan Pixel Imprint, imej digunakan untuk mengemas kini model cap jari anak anda. Imej yang digunakan untuk menghasilkan model cap jari anak anda tidak akan disimpan, tetapi model cap jari disimpan dengan selamat pada telefon dan tidak akan keluar daripada telefon. Semua pemprosesan berlaku dengan selamat pada telefon.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">Anda boleh memadamkan model cap jari anda atau mematikan Pixel Imprint pada bila-bila masa dalam Tetapan. Model cap jari akan disimpan pada telefon sehingga anda memadamkan model tersebut.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">Anda boleh memadamkan model cap jari anda atau mematikan Pixel Imprint pada bila-bila masa dalam Tetapan. Model cap jari akan disimpan pada tablet sehingga anda memadamkan model tersebut.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">Anda dan anak anda boleh memadamkan model cap jari anak anda atau mematikan Pixel Imprint pada bila-bila masa dalam Tetapan. Model cap jari akan disimpan dalam telefon sehingga model itu dipadamkan.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">Anda dan anak anda boleh memadamkan model cap jari anak anda atau mematikan Pixel Imprint pada bila-bila masa dalam Tetapan. Model cap jari akan disimpan pada tablet sehingga model itu dipadamkan.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">Dengan Nexus Imprint, anda boleh menggunakan cap jari untuk membenarkan pembelian atau log masuk ke apl.\n\nBerhati-hati tentang cap jari yang anda tambahkan. Sebarang cap jari yang ditambahkan akan dapat melakukan perkara ini.\n\nPerhatian: Anda tidak boleh menggunakan cap jari untuk membuka kunci peranti ini. Untuk mendapatkan maklumat lanjut, hubungi pentadbir organisasi anda.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">Bateri Boleh Suai mempelajari penggunaan telefon untuk terus mengoptimumkan cara apl menggunakan bateri. Untuk melanjutkan hayat bateri, ciri ini mungkin mengurangkan prestasi dan melewatkan pemberitahuan.</string>
+
+    <string name="smart_battery_summary" product="tablet">Bateri Boleh Suai mempelajari daripada penggunaan tablet anda untuk terus mengoptimumkan cara apl menggunakan bateri. Untuk melanjutkan hayat bateri, ciri ini mungkin mengurangkan prestasi dan melewatkan pemberitahuan.</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Paparan &amp; sentuhan</string>
+
+    <!-- Introduction title shown in face enrollment when when asking for parental consent for the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_consent_introduction_title" product="default">Benarkan Buka Kunci Wajah</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Sediakan Buka Kunci Wajah</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">Ketahui perihal Buka Kunci Wajah dengan lebih lanjut</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">Untuk kemudahan tambahan, sediakan Buka Kunci Wajah sebagai sandaran apabila jari anda basah atau sejuk.\n\nCap jari anda hanya disimpan pada peranti dan tidak akan dihantar kepada Google.</string>
+</resources>

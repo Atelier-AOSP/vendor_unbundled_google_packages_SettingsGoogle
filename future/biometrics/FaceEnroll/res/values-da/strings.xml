@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Prøv igen</string>
+    <string name="face_enroll_partial_dialog_message">"Ansigtsoplåsning er konfigureret, men dit ansigt er ikke blevet scannet fra alle vinkler.
+
+Du kan prøve at konfigurere Ansigtsoplåsning igen senere i Indstillinger."</string>
+    <string name="face_enroll_partial_dialog_title">Ansigtsoplåsning er konfigureret</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Der opstod timeout for konfigurationen af Ansigtsoplåsning</string>
+    <string name="face_enroll_timeout_dialog_title">Oplever du problemer?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Hold dit ansigt i midten af cirklen, og kig direkte på din telefon, mens du lægger hovedet på skrå.
+
+Hvis du har svært ved at bevæge dit hoved, kan du prøve hurtig konfiguration. Hurtig konfiguration forudsætter en mindre grad af hovedbevægelser, men kan medføre mindre nøjagtig ansigtsgenkendelse til at starte med."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Prøv igen nu, eller konfigurer Ansigtsoplåsning senere i Indstillinger</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Prøv hurtig konfiguration</string>
+    <string name="face_enrolling_cancel">Annuller</string>
+    <string name="face_enrolling_center_head_circle">Placer dit ansigt midt i cirklen</string>
+    <string name="face_enrolling_do_it_later">Gør det senere</string>
+    <string name="face_enrolling_error_dialog_message">Noget gik galt. Prøv igen senere.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Registreringen kunne ikke gennemføres</string>
+    <string name="face_enrolling_low_quality_dialog_message">Ansigtet er utydeligt. Undgå svag belysning, skygger eller kraftig baggrundsbelysning.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Juster belysningen, og hold enheden stille</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Der kan kun konfigureres ét ansigt ad gangen</string>
+    <string name="face_enrolling_multiple_faces_title">Der blev registreret et andet ansigt</string>
+    <string name="face_enrolling_poor_gaze">Kig mere direkte på din telefon</string>
+    <string name="face_enrolling_posture_changed_message">Telefonen skal forblive sammenfoldet eller foldet ud for at konfigurere Ansigtsoplåsning</string>
+    <string name="face_enrolling_sensor_dirty">Rengør toppen af din skærm, inkl. den sorte bjælke.</string>
+    <string name="face_enrolling_stay_still">Undlad at bevæge dig i et par sekunder</string>
+    <string name="face_enrolling_tilt_head_down">Drej dit hoved nedad</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Drej dit hoved mod pilen</string>
+    <string name="face_enrolling_tilt_head_up">Drej dit hoved opad</string>
+    <string name="face_enrolling_title_accessibility">Hold telefonen op foran dit ansigt</string>
+    <string name="face_enrolling_title_accessibility_progress">Fortsæt med at kigge direkte på din telefon</string>
+    <string name="face_enrolling_too_close">Flyt din telefon længere væk</string>
+    <string name="face_enrolling_too_dark">Kan ikke registrere ansigt. Prøv bedre belysning.</string>
+    <string name="face_enrolling_too_far">Flyt din telefon tættere på</string>
+    <string name="face_enrolling_too_high">Flyt din telefon længere ned</string>
+    <string name="face_enrolling_too_left">Flyt din telefon til højre</string>
+    <string name="face_enrolling_too_low">Flyt din telefon højere op</string>
+    <string name="face_enrolling_too_right">Flyt din telefon til venstre</string>
+</resources>

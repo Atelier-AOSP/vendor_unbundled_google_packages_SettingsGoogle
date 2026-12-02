@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.android.settings"
+    coreApp="true"
+    android:sharedUserId="android.uid.system">
+
+    <!-- Settings Intelligence -->
+    <queries>
+        <package android:name="com.google.android.settings.intelligence"/>
+    </queries>
+
+    <!-- Dock setup -->
+    <permission
+        android:name="com.google.android.settings.setup.dock.RUN_DOCK_SETUP"
+        android:protectionLevel="signature|privileged"/>
+
+    <!-- Routines -->
+    <permission
+        android:name="com.google.android.settings.routines.ROUTINES_ACTIONS"
+        android:protectionLevel="signature|privileged"/>
+
+    <!-- Future logging. Stock declares it, but nothing in stock uses it. -->
+    <permission
+        android:name="com.google.android.settings.future.logging.RESTRICTED_SEND_FUTURE_LOGS"
+        android:protectionLevel="signature|privileged"/>
+
+    <!-- Adaptive Charging -->
+    <permission
+        android:name="com.google.android.settings.fuelgauge.BATTERY_SETTING"
+        android:protectionLevel="signature|privileged"/>
+
+    <!-- Battery usage -->
+    <permission
+        android:name="com.google.android.settings.fuelgauge.READ_BATTERY_USAGE_DATA"
+        android:protectionLevel="normal"/>
+
+    <!-- Biometrics -->
+    <permission
+        android:name="com.google.android.settings.biometrics.face.POSTURE_GUIDANCE"
+        android:protectionLevel="signature|privileged"/>
+
+    <!-- Vibration -->
+    <permission
+        android:name="com.google.android.settings.accessibility.ADAPTIVE_VIBRATION"
+        android:knownCerts="@array/vibration_provider_known_signers"
+        android:permissionFlags="allowedInPrivateComputeCore"
+        android:protectionLevel="signature|privileged|knownSigner"/>
+
+    <!-- Stock declares these. The system uid Settings runs as holds them anyway. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.settings.routines.ROUTINES_ACTIONS"/>
+    <uses-permission android:name="com.google.android.settings.intelligence.BATTERY_DATA"/>
+    <uses-permission android:name="com.google.android.settings.setup.dock.RUN_DOCK_SETUP"/>
+    <uses-permission android:name="android.permission.MANAGE_ACTIVITY_TASKS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+
+    <!-- Pixel VPN -->
+    <uses-permission android:name="com.google.android.wildlife.permission.VPN_APP_EXCLUSION_LAUNCH"/>
+    <uses-permission android:name="com.google.android.wildlife.permission.ADVANCED_VPN_CONFIG"/>
+
+    <!-- Speed Boost -->
+    <uses-permission android:name="com.google.android.apps.scone.speedboost.settings.READ_PREFERENCES"/>
+
+    <!-- Battery usage -->
+    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES"/>
+
+    <!-- Search -->
+    <protected-broadcast android:name="com.google.android.settings.PRE_INDEX_SEARCH"/>
+
+    <!-- Stock names the GeneralAccess application. Only the app manifest replaces
+         Settings-core's, so the result doesn't depend on library merge order. -->
+    <application
+        android:name="com.google.android.settings.generalaccess.SettingsGoogleGeneralAccessApplication"
+        tools:replace="android:name">
+
+        <uses-library android:name="org.apache.http.legacy"/>
+
+        <!-- Reset options -->
+        <activity
+            android:name="com.google.android.settings.GoogleResetDashboardActivity"
+            android:exported="false">
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.system.GoogleResetDashboardFragment"/>
+        </activity>
+
+        <!-- External settings -->
+        <provider
+            android:name="com.google.android.settings.external.ExternalSettingsProvider"
+            android:authorities="com.google.android.settings.external"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:multiprocess="false"/>
+
+        <!-- Locale Picker -->
+        <activity
+            android:name="com.google.android.settings.localepicker.SetupSystemLocalePickerActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask">
+            <intent-filter android:priority="1">
+                <action android:name="com.google.android.settings.localepicker.LOCALE_REGION_PICKER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.localepicker.SetupRegionAndNumberingSystemActivity"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.android.settings.localepicker.REGIONAND_PICKER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.localepicker.SetupRegionSearchActivity"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.android.settings.localepicker.SETUP_REGION_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name="com.google.android.settings.localepicker.LocalePickerSetupWizardEventsReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.setupwizard.SETUP_WIZARD_FINISHED"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Battery Saver -->
+        <activity
+            android:label="@string/smart_battery_title"
+            android:name="com.google.android.settings.fuelgauge.batterysaver.AdaptiveBatteryTrampoline"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.fuelgauge.batterysaver.AdaptiveBatteryTrampoline"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_battery"/>
+            <meta-data
+                android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                android:value="true"/>
+        </activity>
+
+        <activity
+            android:label="@string/battery_schedule_title"
+            android:name="com.google.android.settings.fuelgauge.batterysaver.BatterySaverScheduleTrampoline"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.fuelgauge.batterysaver.BatterySaverScheduleTrampoline"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_battery"/>
+            <meta-data
+                android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                android:value="true"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.security.SecurityAdvancedSettingsActivity"
+            android:exported="true"
+            android:label="@string/security_advanced_settings"
+            android:taskAffinity="com.android.settings.root">
+            <intent-filter android:priority="1">
+                <action android:name="com.google.android.settings.security.SECURITY_ADVANCED_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.security.SecurityAdvancedSettings"/>
+        </activity>
+
+        <!-- Dock setup -->
+        <activity
+            android:name="com.google.android.settings.dream.DreamSetupActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@drawable/ic_screen_saver"
+            android:immersive="true"
+            android:label="@string/dream_setup_title"
+            android:permission="com.google.android.settings.setup.dock.RUN_DOCK_SETUP"
+            android:theme="@style/SudThemeGlif.DayNight">
+            <intent-filter>
+                <action android:name="com.android.settings.action.SCREEN_SAVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.is_supported"
+                android:resource="@bool/dream_setup_supported"/>
+            <meta-data
+                android:name="com.android.settings.title"
+                android:resource="@string/dream_setup_title"/>
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/dream_setup_description"/>
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true"/>
+        </activity>
+
+        <!-- Warranty -->
+        <activity
+            android:name="com.google.android.settings.warranty.WarrantyActivity"
+            android:exported="false"
+            android:label="@string/limited_warranty_title">
+            <intent-filter>
+                <action android:name="android.settings.WARRANTY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.warranty.WarrantyFragment"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.warranty.WarrantyDetailsActivity"
+            android:exported="false"
+            android:label="@string/limited_warranty_title">
+            <intent-filter>
+                <action android:name="android.settings.WARRANTY_DETAILS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.warranty.WarrantyDetailsFragment"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.warranty.SuwWarrantyActivity"
+            android:exported="true"
+            android:theme="@style/SudThemeGlif.DayNight">
+            <intent-filter>
+                <action android:name="com.google.android.settings.warranty.SUW_DIGITAL_WARRANTY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Battery usage -->
+        <provider
+            android:name="com.google.android.settings.fuelgauge.BatteryUsageContentProvider"
+            android:authorities="com.google.android.settings.fuelgauge.provider"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="com.google.android.settings.intelligence.BATTERY_DATA"/>
+
+        <activity
+            android:name="com.google.android.settings.fuelgauge.PowerBackgroundUsageDetailTrampoline"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="com.google.android.settings.fuelgauge.PowerBackgroundUsageDetailTrampoline"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.fuelgauge.PowerUsageAdvancedActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="@string/advanced_battery_preference_title"
+            android:launchMode="singleTask"
+            android:permission="com.google.android.settings.intelligence.BATTERY_DATA">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.LAUNCH_POWER_USAGE_ADVANCED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.fuelgauge.batteryusage.PowerUsageAdvanced"/>
+        </activity>
+
+        <provider
+            android:name="com.google.android.settings.fuelgauge.CommandContentProvider"
+            android:authorities="com.android.settings.fuelgauge.provider.command"
+            android:exported="true"
+            android:multiprocess="false"/>
+
+        <provider
+            android:name="com.google.android.settings.fuelgauge.EnterpriseContentProvider"
+            android:authorities="com.android.settings.fuelgauge.battery_usage_state"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="com.google.android.settings.fuelgauge.READ_BATTERY_USAGE_DATA"/>
+
+        <!-- Retail demo -->
+        <activity
+            android:name="com.google.android.settings.retaildemo.RetailDemoLocaleUpdateActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.RETAIL_DEMO_LOCALE_SETUP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Battery Share -->
+        <activity
+            android:name="com.google.android.settings.fuelgauge.reversecharging.ReverseChargingTrampoline"
+            android:exported="true"
+            android:permission="android.permission.BATTERY_STATS"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.REVERSE_CHARGING_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.fuelgauge.reversecharging.BottomSheetActivity"
+            android:clearTaskOnLaunch="true"
+            android:configChanges="orientation"
+            android:documentLaunchMode="never"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:finishOnTaskLaunch="true"
+            android:launchMode="singleInstance"
+            android:permission="android.permission.BATTERY_STATS"
+            android:relinquishTaskIdentity="true"
+            android:resizeableActivity="false"
+            android:screenOrientation="portrait"
+            android:supportsPictureInPicture="false"
+            android:theme="@style/BottomSheetStyle">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.REVERSE_CHARGING_BOTTOM_SHEET"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.fuelgauge.reversecharging.ReverseChargingToolTrampoline"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter android:priority="1">
+                <action android:name="com.google.android.settings.fuelgauge.REVERSE_CHARGING_TOOL_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Software Updates -->
+        <activity
+            android:name="com.google.android.settings.update.SoftwareUpdateActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="com.google.android.settings.update.SOFTWARE_UPDATE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_system"/>
+        </activity>
+
+        <!-- Simple Mode -->
+        <provider
+            android:name="com.google.android.settings.simplemode.AccessibilityAppearanceProvider"
+            android:exported="true"
+            android:authorities="com.android.settings.matcha.accessibilityappearanceprovider"/>
+
+        <activity
+            android:name="com.google.android.settings.simplemode.SimpleModeSettingsActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask">
+            <intent-filter android:priority="1">
+                <action android:name="com.google.android.settings.matcha.ACCESSIBILITY_APPEARANCE_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.simplemode.SimpleModeSettingsFragment"/>
+        </activity>
+
+        <receiver
+            android:name="com.google.android.settings.simplemode.SimpleModeSetupWizardEventsReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.setupwizard.SETUP_WIZARD_FINISHED"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Adaptive Charging -->
+        <activity
+            android:name="com.google.android.settings.fuelgauge.adaptivecharging.AdaptiveChargingSettingsActivity"
+            android:label="@string/adaptive_charging_title"
+            android:permission="com.google.android.settings.fuelgauge.BATTERY_SETTING"
+            android:exported="true"/>
+
+        <provider
+            android:name="com.google.android.settings.fuelgauge.AdaptiveChargingContentProvider"
+            android:authorities="com.android.settings.fuelgauge.provider.adaptive_charging"
+            android:permission="com.google.android.settings.fuelgauge.BATTERY_SETTING"
+            android:exported="true"
+            android:multiprocess="false"/>
+
+        <!-- Battery widget -->
+        <receiver
+            android:name="com.google.android.settings.fuelgauge.BatteryBroadcastReceiver"
+            android:permission="android.permission.BLUETOOTH_CONNECT"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.ENABLE_POWER_MONITOR_RECEIVER"/>
+                <action android:name="settings.intelligence.battery.action.FETCH_BLUETOOTH_BATTERY_DATA"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.google.android.settings.fuelgauge.powermonitor.PowerMonitorBroadcastReceiver"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.DUMP_POWER_CONSUMPTION_DATA"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Biometrics -->
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollParentalConsentGoogle"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollIntroductionGoogle"
+            android:exported="false"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollEducationGoogle"
+            android:exported="false"
+            android:screenOrientation="nosensor"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollTrampoline"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/SudThemeGlif.Light"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollFoldPage"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:permission="com.google.android.settings.biometrics.face.POSTURE_GUIDANCE"
+            android:screenOrientation="nosensor"
+            android:theme="@style/SudThemeGlif.Light"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollEnrolling"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/SudThemeGlif.Light"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollParticipation"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/SudThemeGlif.Light"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.face.FaceEnrollConfirmation"
+            android:exported="true"
+            android:permission="com.google.android.settings.biometrics.face.POSTURE_GUIDANCE"
+            android:screenOrientation="nosensor"
+            android:theme="@style/GlifV4Theme.DayNight">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.CONFIRM_FACE_ENROLLMENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.fingerprint.FingerprintEnrollParentalConsentGoogle"
+            android:exported="false"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.fingerprint.ui.view.FingerprintEnrollmentActivity"
+            android:enableOnBackInvokedCallback="false"
+            android:exported="false"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.fingerprint.ui.view.FingerprintEnrollmentActivity$InternalActivity"
+            android:enableOnBackInvokedCallback="false"
+            android:exported="false"
+            android:taskAffinity="com.android.settings.root"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.fingerprint.ui.view.FingerprintEnrollmentActivity$SetupActivity"
+            android:enableOnBackInvokedCallback="false"
+            android:exported="false"
+            android:permission="android.permission.MANAGE_FINGERPRINT"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.fingerprint.ui.view.FingerprintEnrollmentActivity$AddAnother"
+            android:enableOnBackInvokedCallback="false"
+            android:exported="false"
+            android:permission="android.permission.MANAGE_FINGERPRINT"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <activity
+            android:name="com.google.android.settings.biometrics.combination.ui.view.FrrCommonNotificationActivity"
+            android:enableOnBackInvokedCallback="false"
+            android:enabled="true"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/GlifV4Theme.DayNight"/>
+
+        <!-- Quick Tap -->
+        <activity
+            android:name="com.google.android.settings.gestures.columbus.ColumbusGestureTrainingIntroActivity"
+            android:theme="@style/SudThemeGlif.Light"
+            android:label="@string/columbus_gesture_training_intro_title"
+            android:icon="@drawable/ic_assist_gesture_suggestion"
+            android:screenOrientation="portrait"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.COLUMBUS_GESTURE_TRAINING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="com.android.settings.suggested.category.COLUMBUS_GESTURE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.title"
+                android:resource="@string/columbus_gesture_training_intro_title"/>
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/columbus_gesture_training_intro_text_suw"/>
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.gestures.columbus.ColumbusGestureTrainingEnrollingActivity"
+            android:theme="@style/SudThemeGlif.Light"
+            android:label="@string/columbus_gesture_training_enrolling_title"
+            android:screenOrientation="portrait"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.android.settings.gestures.columbus.ColumbusGestureTrainingActionActivity"
+            android:theme="@style/SudThemeGlif.Light"
+            android:label="@string/columbus_gesture_training_action_title"
+            android:screenOrientation="portrait"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.android.settings.gestures.columbus.ColumbusGestureTrainingLaunchActivity"
+            android:theme="@style/SudThemeGlif.Light"
+            android:label="@string/columbus_gesture_training_launch_title"
+            android:screenOrientation="portrait"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.android.settings.gestures.columbus.ColumbusGestureTrainingFinishedActivity"
+            android:theme="@style/SudThemeGlif.Light"
+            android:label="@string/columbus_gesture_training_finished_title"
+            android:screenOrientation="portrait"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.android.settings.gestures.columbus.ColumbusSettingsActivity"
+            android:exported="true">
+            <intent-filter android:priority="1">
+                <action android:name="com.google.android.settings.gestures.QUICK_TAP_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.gestures.columbus.ColumbusSettings"/>
+        </activity>
+
+        <!-- Display -->
+        <activity
+            android:name="com.google.android.settings.display.comfortfilters.quicksettings.ComfortFiltersSettingsActivity"
+            android:enabled="@*android:bool/config_cv_available"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter android:priority="2">
+                <action android:name="android.settings.NIGHT_DISPLAY_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.settings.COMFORT_FILTERS_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.display.comfortfilters.ui.ComfortFiltersFragment"/>
+        </activity>
+
+        <receiver
+            android:name="com.google.android.settings.display.ContextualTimeoutPreferenceReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.intelligence.action.CONTEXTUAL_TIMEOUT_UPDATE"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Vibration -->
+        <provider
+            android:name="com.google.android.settings.accessibility.VibrationContentProvider"
+            android:authorities="com.google.android.settings.accessibility.provider.adaptive_vibration;com.google.android.settings.accessibility.VibrationContentProvider"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="com.google.android.settings.accessibility.ADAPTIVE_VIBRATION"/>
+
+        <activity
+            android:name="com.google.android.settings.accessibility.KeyboardVibrationSettingsActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.settings.KEYBOARD_VIBRATION_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.accessibility.VibrationIntensitySettingsFragment"/>
+        </activity>
+
+        <!-- AppFunctions -->
+        <service
+            android:name="com.google.android.settings.appfunctions.GoogleDeviceStateAppFunctionService"
+            android:exported="true"
+            android:permission="android.permission.BIND_APP_FUNCTION_SERVICE">
+            <property
+                android:name="android.app.appfunctions"
+                android:value="appfunctions.xml"/>
+            <intent-filter>
+                <action android:name="android.app.appfunctions.AppFunctionService"/>
+            </intent-filter>
+        </service>
+
+        <!-- Routines -->
+        <receiver
+            android:name="com.google.android.settings.routines.RoutinesActionBroadcastReceiver"
+            android:exported="true"
+            android:permission="com.google.android.settings.routines.ROUTINES_ACTIONS">
+            <intent-filter>
+                <action android:name="com.google.android.settings.routines.RoutinesActionBroadcastReceiver.RINGER_MODE_SILENCE_ACTION"/>
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="com.google.android.settings.routines.RingerModeProvider"
+            android:authorities="com.android.settings.routines.ringermodeprovider"
+            android:exported="true"/>
+
+        <!-- Wi-Fi -->
+        <receiver
+            android:name="com.google.android.wifitrackerlib.WsuPostProvisioningReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.NETWORK_CARRIER_PROVISIONING">
+            <intent-filter>
+                <action android:name="android.net.wifi.wsu.action.WSU_POST_PROVISIONING"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Bluetooth -->
+        <receiver
+            android:name="com.google.android.settings.bluetooth.BluetoothProfileStateChangeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"/>
+                <action android:name="android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.google.android.settings.bluetooth.LeAudioProfileEnablementRequestReceiver"
+            android:exported="true"
+            android:permission="android.permission.BLUETOOTH_PRIVILEGED">
+            <intent-filter>
+                <action android:name="com.google.android.settings.bluetooth.UPDATE_LE_AUDIO_PROFILE"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Light animations -->
+        <activity
+            android:name="com.google.android.settings.system.lights.LightAnimationsSettingsActivity"
+            android:autoRemoveFromRecents="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:host="com.android.settings"
+                    android:path="/settings/light_animations_settings"
+                    android:scheme="android-app"/>
+                <data
+                    android:host="settings.android.com"
+                    android:pathPrefix="/settings/light_animations_settings"
+                    android:scheme="https"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.system.lights.LightAnimationsSettingsProfileSelectFragment"/>
+            <meta-data
+                android:name="com.android.settings.TOP_LEVEL_HEADER_KEY"
+                android:value="system_dashboard_screen"/>
+        </activity>
+
+        <!-- Sound -->
+        <activity
+            android:name="com.google.android.settings.notification.ClearCallingSettingsActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.settings.notification.CLEAR_CALLING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.notification.ClearCallingSettings"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.sound.RingtoneSoundTrampoline"
+            android:exported="true"
+            android:label="@string/phone_ringtone_title">
+            <intent-filter>
+                <action android:name="com.google.android.settings.RINGTONE_SOUND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_sound"/>
+            <meta-data
+                android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                android:value="true"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.sound.NotificationSoundTrampoline"
+            android:exported="true"
+            android:label="@string/phone_notification_title">
+            <intent-filter>
+                <action android:name="com.google.android.settings.NOTIFICATION_SOUND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_sound"/>
+            <meta-data
+                android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                android:value="true"/>
+        </activity>
+
+        <!-- Bug report -->
+        <provider
+            android:name="com.google.android.settings.bugreport.DumpDataContentProvider"
+            android:authorities="com.google.android.settings.bugreport.DumpDataContentProvider"
+            android:exported="false"/>
+
+        <!-- Debugging data -->
+        <activity-alias
+            android:name="com.google.android.settings.DebuggingDataActivity"
+            android:exported="true"
+            android:targetActivity="com.android.settings.spa.SpaBridgeActivity">
+            <intent-filter>
+                <action android:name="android.settings.MANAGE_DEBUGGING_DATA_PERMISSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.spa.DESTINATION"
+                android:value="TogglePermissionAppList/DebuggingData"/>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_apps"/>
+        </activity-alias>
+
+        <activity-alias
+            android:name="com.google.android.settings.AppDebuggingDataActivity"
+            android:exported="true"
+            android:targetActivity="com.android.settings.spa.SpaAppBridgeActivity">
+            <intent-filter>
+                <action android:name="android.settings.MANAGE_APP_DEBUGGING_DATA_PERMISSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.spa.DESTINATION"
+                android:value="TogglePermissionAppInfoPage/DebuggingData"/>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_apps"/>
+        </activity-alias>
+
+        <!-- Touch sensitivity -->
+        <activity
+            android:name="com.google.android.settings.touch.TouchSensitivitySettingsActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="com.google.android.settings.touch.TOUCH_SENSITIVITY_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.google.android.settings.touch.TouchSensitivitySettings"/>
+        </activity>
+
+        <!-- Pixel VPN -->
+        <provider
+            android:name="com.google.android.settings.vpn2.AdvancedVpnContentProvider"
+            android:authorities="com.google.android.settings.AdvancedVpnContentProvider"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="com.google.android.wildlife.permission.ADVANCED_VPN_CONFIG"/>
+
+        <activity
+            android:name="com.google.android.settings.vpn2.AppBypassActivity"
+            android:exported="true"
+            android:label="@string/vpn_app_bypass"
+            android:launchMode="singleTask"
+            android:permission="com.google.android.wildlife.permission.VPN_APP_EXCLUSION_LAUNCH"
+            android:screenOrientation="behind"
+            android:theme="@style/VpnSettingsTheme">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.LAUNCH_VPN_APP_EXCLUSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.vpn2.CarrierAppsBottomSheetActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="behind"
+            android:theme="@style/VpnBottomSheetStyle"/>
+
+        <receiver
+            android:name="com.google.android.settings.vpn2.AppBypassBroadcastReceiver"
+            android:exported="true"
+            android:permission="com.google.android.wildlife.permission.VPN_APP_EXCLUSION_LAUNCH">
+            <intent-filter>
+                <action android:name="com.google.android.settings.action.REMOVE_UNINSTALLED_APP"/>
+                <action android:name="com.google.android.settings.action.UPDATE_PREDEFINED_APP_EXCLUSION_LIST"/>
+                <action android:name="com.google.android.settings.action.UPDATE_CARRIER_APP_LIST"/>
+                <action android:name="com.google.android.settings.action.NOTIFY_PACKAGE_ADDED"/>
+                <action android:name="com.google.android.settings.action.RESTORE_APP_BYPASS_SETTINGS"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.google.android.settings.vpn2.AppBypassNotificationBroadcastReceiver"
+            android:exported="false"/>
+
+        <!-- SIM -->
+        <receiver
+            android:name="com.android.settings.sim.receivers.SuwFinishReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.setupwizard.SETUP_WIZARD_FINISHED"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- SPA search -->
+        <provider
+            android:name="com.android.settingslib.spa.search.SpaSearchProvider"
+            android:authorities="com.android.settings.spa.search.provider"
+            android:enabled="true"
+            android:exported="false"/>
+    </application>
+</manifest>

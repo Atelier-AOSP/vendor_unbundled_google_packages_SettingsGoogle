@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Паўтарыць спробу</string>
+    <string name="face_enroll_partial_dialog_message">"Усё гатова, аднак ваш твар зняты не ва ўсіх ракурсах.
+
+Пазней вы можаце наладзіць функцыю распазнавання твару яшчэ раз, адкрыўшы Налады."</string>
+    <string name="face_enroll_partial_dialog_title">Распазнаванне твару наладжана</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Пры наладжванні распазнавання твару перавышаны час чакання</string>
+    <string name="face_enroll_timeout_dialog_title">Узнікла праблема?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Трымайце твар у цэнтры круга і глядзіце прама на тэлефон, нахіляючы галаву.
+
+Калі ўзніклі праблемы, паспрабуйце хуткае наладжванне. Вам спатрэбіцца менш рухаў галавой, але спачатку распазнаванне твару можа быць менш дакладным."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Паўтарыце спробу ці наладзьце распазнаванне твару пазней у Наладах</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Выканаць хуткае наладжванне</string>
+    <string name="face_enrolling_cancel">Скасаваць</string>
+    <string name="face_enrolling_center_head_circle">Размясціце галаву ў цэнтры круга</string>
+    <string name="face_enrolling_do_it_later">Пазней</string>
+    <string name="face_enrolling_error_dialog_message">Адбылася памылка. Паўтарыце спробу пазней.</string>
+    <string name="face_enrolling_error_dialog_ok">ОК</string>
+    <string name="face_enrolling_error_dialog_title">Рэгістрацыя не завершана</string>
+    <string name="face_enrolling_low_quality_dialog_message">Дэталі твару былі невыразнымі. Пазбягайце слабога асвятлення, ценяў і моцнага фонавага святла.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Адрэгулюйце асвятленне і трымайце прыладу нерухома</string>
+    <string name="face_enrolling_multiple_faces_subtitle">За раз можна наладзіць распазнаванне толькі аднаго твару</string>
+    <string name="face_enrolling_multiple_faces_title">Выяўлены іншы твар</string>
+    <string name="face_enrolling_poor_gaze">Глядзіце прама на экран тэлефона</string>
+    <string name="face_enrolling_posture_changed_message">Каб наладзіць распазнаванне твару, трымайце тэлефон складзеным ці раскладзеным</string>
+    <string name="face_enrolling_sensor_dirty">Ачысціце ад бруду верхнюю частку экрана, у тым ліку чорную панэль.</string>
+    <string name="face_enrolling_stay_still">Замрыце на некалькі секунд</string>
+    <string name="face_enrolling_tilt_head_down">Нахіліце галаву ўніз</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Нахіліце галаву ў бок стрэлкі</string>
+    <string name="face_enrolling_tilt_head_up">Падніміце галаву</string>
+    <string name="face_enrolling_title_accessibility">Трымайце тэлефон перад тварам</string>
+    <string name="face_enrolling_title_accessibility_progress">Працягвайце глядзець прама на тэлефон</string>
+    <string name="face_enrolling_too_close">Перамясціце тэлефон далей</string>
+    <string name="face_enrolling_too_dark">Не відаць твару. Паспрабуйце палепшыць асвятленне.</string>
+    <string name="face_enrolling_too_far">Перамясціце тэлефон бліжэй</string>
+    <string name="face_enrolling_too_high">Перамясціце тэлефон ніжэй</string>
+    <string name="face_enrolling_too_left">Перамясціце тэлефон управа</string>
+    <string name="face_enrolling_too_low">Перамясціце тэлефон вышэй</string>
+    <string name="face_enrolling_too_right">Перамясціце тэлефон улева</string>
+</resources>

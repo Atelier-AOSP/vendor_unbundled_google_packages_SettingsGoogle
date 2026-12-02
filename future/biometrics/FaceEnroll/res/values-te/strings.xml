@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">మళ్లీ ట్రై చేయండి</string>
+    <string name="face_enroll_partial_dialog_message">"మీరు పూర్తిగా సిద్ధంగా ఉన్నారు, కానీ మీ ముఖం యొక్క కొన్ని కోణాలు క్యాప్చర్ చేయబడలేదు.
+
+మీరు తర్వాత, సెట్టింగ్‌లలో ఫేస్ అన్‌లాక్‌ను మళ్లీ సెటప్ చేయడానికి ట్రై చేయవచ్చు."</string>
+    <string name="face_enroll_partial_dialog_title">ఫేస్ అన్‌లాక్ సెటప్ చేయబడింది</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">ఫేస్ అన్‌లాక్ సెటప్ సమయం ముగిసింది</string>
+    <string name="face_enroll_timeout_dialog_title">ఏదైనా సమస్య ఉందా?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"మీ ముఖాన్ని సర్కిల్ మధ్యలో ఉంచి, తలను వంచుతూ నేరుగా మీ ఫోన్‌ను చూడండి.
+
+మీ తలను కదిలించడంలో సమస్య ఉంటే, వేగవంతమైన సెటప్‌ను ట్రై చేయండి. వేగవంతమైన సెటప్‌లో తలను ఎక్కువగా కదిలించాల్సిన అవసరం ఉండదు, కానీ దీని వల్ల మొదట్లో ముఖ గుర్తింపు ఖచ్చితత్వం కొంచెం తక్కువగా ఉండవచ్చు."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ఇప్పుడే మళ్లీ ట్రై చేయండి లేదా తర్వాత సెట్టింగ్‌లలో ఫేస్ అన్‌లాక్‌ను సెటప్ చేయండి</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">వేగవంతమైన సెటప్‌ను ట్రై చేయండి</string>
+    <string name="face_enrolling_cancel">రద్దు చేయండి</string>
+    <string name="face_enrolling_center_head_circle">మీ తలను సర్కిల్ మధ్యలో కనిపించేలా ఉంచండి</string>
+    <string name="face_enrolling_do_it_later">తర్వాత చేస్తాను</string>
+    <string name="face_enrolling_error_dialog_message">ఏదో పొరపాటు జరిగింది. దయచేసి తర్వాత మళ్లీ ట్రై చేయండి.</string>
+    <string name="face_enrolling_error_dialog_ok">సరే</string>
+    <string name="face_enrolling_error_dialog_title">ఎన్‌రోల్‌మెంట్ పూర్తి కాలేదు</string>
+    <string name="face_enrolling_low_quality_dialog_message">ముఖం వివరాలు అస్పష్టంగా ఉన్నాయి. మసక వెలుతురు, నీడలు లేదా బలమైన బ్యాక్‌లైటింగ్‌ను నివారించండి.</string>
+    <string name="face_enrolling_low_quality_dialog_title">లైటింగ్‌ను సర్దుబాటు చేసి, ఫోన్‌ను స్థిరంగా ఉంచండి</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ఒకేసారి ఒక ముఖాన్ని మాత్రమే సెటప్ చేసుకోవచ్చు</string>
+    <string name="face_enrolling_multiple_faces_title">మరొక ముఖం గుర్తించబడింది</string>
+    <string name="face_enrolling_poor_gaze">మీ ఫోన్‌ను మరింత సూటిగా చూడండి</string>
+    <string name="face_enrolling_posture_changed_message">ఫేస్ అన్‌లాక్ సెటప్ కోసం, ఫోన్ తప్పక మడిచి ఉండాలి లేదా మడవకుండా ఉండాలి</string>
+    <string name="face_enrolling_sensor_dirty">నలుపు రంగు బార్‌తో సహా, మీ స్క్రీన్ పైభాగాన్ని శుభ్రం చేయండి.</string>
+    <string name="face_enrolling_stay_still">కొన్ని సెకన్ల పాటు కదలకుండా ఉంచండి</string>
+    <string name="face_enrolling_tilt_head_down">మీ తలను కిందకు వంచండి</string>
+    <string name="face_enrolling_tilt_head_to_arrow">మీ తలను బాణం గుర్తు వైపు వంచండి</string>
+    <string name="face_enrolling_tilt_head_up">మీ తలను పైకి ఎత్తండి</string>
+    <string name="face_enrolling_title_accessibility">మీ ముఖానికి ఎదురుగా ఫోన్‌ను ఉంచండి</string>
+    <string name="face_enrolling_title_accessibility_progress">మీ ఫోన్‌ను నేరుగా చూస్తూ అలానే ఉండండి</string>
+    <string name="face_enrolling_too_close">మీ ఫోన్‌ను ఇంకాస్త దూరంగా జరపండి</string>
+    <string name="face_enrolling_too_dark">మీ ముఖం కనిపించడం లేదు. లైటింగ్ మెరుగుపరచి చూడండి.</string>
+    <string name="face_enrolling_too_far">మీ ఫోన్‌ను దగ్గరగా జరపండి</string>
+    <string name="face_enrolling_too_high">మీ ఫోన్‌ను కిందకు జరపండి</string>
+    <string name="face_enrolling_too_left">మీ ఫోన్‌ను కుడి వైపునకు జరపండి</string>
+    <string name="face_enrolling_too_low">మీ ఫోన్‌ను ఇంకాస్త పైకి జరపండి</string>
+    <string name="face_enrolling_too_right">మీ ఫోన్‌ను ఎడమ వైపునకు జరపండి</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Vous pouvez maintenant utiliser votre empreinte digitale pour déverrouiller votre téléphone ou confirmer qu\'il s\'agit bien de vous. Pour plus de flexibilité, ajoutez une autre empreinte digitale.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Appuyez avec le bout de votre doigt</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Appuyez sur le bord gauche</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Appuyez sur le bord droit</string>
+    <string name="find_usudfps_subtitle_simple">Le capteur d\'empreintes digitales sera affiché à l\'écran suivant</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Configuration avec protecteur d\'écran</string>
+    <string name="fingerprint_acquired_immobile_simple">Ajustez la position chaque fois</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Code QR valide</string>
+    <string name="fingerprint_sp_qr_code_error">Ce code QR n\'est pas conçu pour un protecteur d\'écran certifié</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Vous avez un %s.\nAppliquez-le avant de configurer la fonctionnalité Déverrouillage par empreinte digitale.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Vous disposez d'un %2$s de %1$s.
+Appliquez-le avant de configurer la fonctionnalité Déverrouillage par empreinte digitale."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Positionnez le code sur l\'emballage du protecteur d\'écran dans le cadre</string>
+    <string name="fingerprint_sp_title_got_it">OK!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Balayer le code QR</string>
+    <string name="protector_edu_subtitle">Un protecteur d\'écran peut affecter la reconnaissance des empreintes digitales. Pour une performance optimale de la fonctionnalité Déverrouillage par empreinte digitale avec un protecteur d\'écran, procédez comme suit :</string>
+    <string name="screen_protector_edu_apply_instruction">Si possible, appliquez le protecteur d\'écran avant de configurer la fonctionnalité Déverrouillage par empreinte digitale et aplatissez toute bulle. Si vous devez l\'appliquer après la configuration, balayez le code QR ultérieurement avec votre appareil photo.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Pour en savoir plus, consulter la page g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Utilisez un protecteur d\'écran certifié Fait pour Google.</string>
+    <string name="screen_protector_edu_no_qr_code">Aucun code QR</string>
+    <string name="screen_protector_edu_scan_it_later">Le balayer plus tard</string>
+    <string name="screen_protector_edu_scan_qr_code">Balayer le code QR</string>
+    <string name="screen_protector_edu_title">Balayez le code QR sur l\'emballage du protecteur d\'écran</string>
+    <string name="screen_protector_no_qr_code_msg">Un protecteur d\'écran certifié Fait pour Google comprend un code QR sur l\'emballage. D\'autres protecteurs d\'écran peuvent interférer avec le capteur et l\'empêcher de fonctionner de manière fiable.\n\nPour en savoir plus, accéder à la page g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">OK</string>
+    <string name="screen_protector_no_qr_code_title">Vous n\'avez pas vu de code QR?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Confirmer</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Pas de protecteur d\'écran</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Protecteur d\'écran</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Pour améliorer la reconnaissance des empreintes digitales, retirez votre protecteur d\'écran avant de désactiver l\'optimisation du protecteur d\'écran</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Retirer le protecteur d\'écran</string>
+    <string name="security_settings_udfps_screen_protector_title">Optimiser pour le protecteur d\'écran</string>
+    <string name="sp_apply_dialog_button_got_it">OK</string>
+    <string name="sp_apply_dialog_msg_incompatible">Votre protecteur d\'écran pourrait être incompatible avec votre téléphone. Pour être certain, mettez à jour votre téléphone avec la dernière version d\'Android et réessayez.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Code QR incorrect</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Cette action est réservée au propriétaire de l\'appareil seulement</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Oui</string>
+</resources>

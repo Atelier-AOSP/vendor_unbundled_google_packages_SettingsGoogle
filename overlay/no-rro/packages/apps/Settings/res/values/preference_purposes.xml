@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Stock replaces r1's text with the key name, as in Google's own category purposes.
+         CP2A is newer than r1, so this isn't version skew. -->
+    <string name="category_touch_purpose" translatable="false">category_touch</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Poskusi znova</string>
+    <string name="face_enroll_partial_dialog_message">"Pripravljeni ste, vendar nekateri koti obraza niso bili zajeti.
+
+Odklepanje z obrazom lahko znova poskusite nastaviti pozneje v nastavitvah."</string>
+    <string name="face_enroll_partial_dialog_title">Odklepanje z obrazom je nastavljeno</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Čas za nastavitev odklepanja z obrazom je potekel</string>
+    <string name="face_enroll_timeout_dialog_title">Imate težave?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Svoj obraz postavite v sredino kroga in glejte naravnost v telefon z nagnjeno glavo.
+
+Če imate težave s premikanjem glave, poskusite s hitro nastavitvijo. Hitra nastavitev zahteva manj premikanja glave, vendar lahko sprva povzroči manj natančno prepoznavanje obraza."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Poskusite znova zdaj ali odklepanje z obrazom nastavite pozneje v nastavitvah.</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Poskusite s hitro nastavitvijo</string>
+    <string name="face_enrolling_cancel">Prekliči</string>
+    <string name="face_enrolling_center_head_circle">Glavo poravnajte na sredino kroga</string>
+    <string name="face_enrolling_do_it_later">Pozneje</string>
+    <string name="face_enrolling_error_dialog_message">Prišlo je do napake. Poskusite znova pozneje.</string>
+    <string name="face_enrolling_error_dialog_ok">V redu</string>
+    <string name="face_enrolling_error_dialog_title">Registracija ni bila dokončana</string>
+    <string name="face_enrolling_low_quality_dialog_message">Podrobnosti obraza so bile nerazločne. Izogibajte se šibki svetlobi, sencam ali močni osvetlitvi od zadaj.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Prilagodite osvetlitev in držite pri miru</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Nastavite lahko samo en obraz hkrati.</string>
+    <string name="face_enrolling_multiple_faces_title">Zaznan je drug obraz</string>
+    <string name="face_enrolling_poor_gaze">Glejte bolj naravnost v telefon</string>
+    <string name="face_enrolling_posture_changed_message">Za nastavitev odklepanja z obrazom mora telefon ostati zaprt ali razprt</string>
+    <string name="face_enrolling_sensor_dirty">Očistite vrhnji del zaslona, vključno s črno vrstico.</string>
+    <string name="face_enrolling_stay_still">Bodite pri miru nekaj sekund.</string>
+    <string name="face_enrolling_tilt_head_down">Nagnite glavo navzdol</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Nagnite glavo proti puščici.</string>
+    <string name="face_enrolling_tilt_head_up">Nagnite glavo navzgor</string>
+    <string name="face_enrolling_title_accessibility">Telefon držite pred obrazom</string>
+    <string name="face_enrolling_title_accessibility_progress">Še naprej glejte naravnost v telefon</string>
+    <string name="face_enrolling_too_close">Telefon odmaknite</string>
+    <string name="face_enrolling_too_dark">Obraz ni viden. Poskusite pri boljši osvetlitvi.</string>
+    <string name="face_enrolling_too_far">Telefon približajte</string>
+    <string name="face_enrolling_too_high">Telefon premaknite nižje</string>
+    <string name="face_enrolling_too_left">Telefon premaknite v desno</string>
+    <string name="face_enrolling_too_low">Telefon premaknite višje</string>
+    <string name="face_enrolling_too_right">Telefon premaknite v levo</string>
+</resources>

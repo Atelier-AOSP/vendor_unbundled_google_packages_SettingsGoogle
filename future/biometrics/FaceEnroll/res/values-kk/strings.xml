@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Қайталау</string>
+    <string name="face_enroll_partial_dialog_message">"Реттеліп болды, бірақ бетіңіздің кейбір бөлігі түсірілмеді.
+
+Бет тану функциясын кейін \"Параметрлер\" бөлімінен қайтадан реттеуге болады."</string>
+    <string name="face_enroll_partial_dialog_title">Бет тану параметрлері реттелді</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Бет тану функциясын реттеу уақыты өтіп кетті</string>
+    <string name="face_enroll_timeout_dialog_title">Қиындық туындады ма?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Бетіңіз шеңбер ортасында болуы керек. Басыңызды еңкейткен күйі телефонға тура қараңыз.
+
+Басыңызды қозғалту қиын болса, жылдам реттеу функциясын қолданып көріңіз. Жылдам реттеу кезінде басты көп қозғалтудың қажеті жоқ, бірақ бастапқыда бет дәл анықталмауы мүмкін."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Қазір қайталап көріңіз немесе кейінірек бет тану функциясын \"Параметрлер\" бөлімінен реттеңіз.</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Жылдам реттеп көру</string>
+    <string name="face_enrolling_cancel">Бас тарту</string>
+    <string name="face_enrolling_center_head_circle">Басыңыз шеңбердің ортасында тұруы керек</string>
+    <string name="face_enrolling_do_it_later">Кейін</string>
+    <string name="face_enrolling_error_dialog_message">Бірдеңе дұрыс болмады. Кейінірек қайталап көріңіз.</string>
+    <string name="face_enrolling_error_dialog_ok">Жарайды</string>
+    <string name="face_enrolling_error_dialog_title">Тіркеу аяқталмады</string>
+    <string name="face_enrolling_low_quality_dialog_message">Бет мәліметтері анық емес. Көмескі жарық, көлеңке немесе күшті артқы жарық болмауы керек.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Жарықты реттеп, қозғалтпай ұстаңыз</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Бір уақытта тек бір бетті реттеуге болады.</string>
+    <string name="face_enrolling_multiple_faces_title">Басқа бет анықталды</string>
+    <string name="face_enrolling_poor_gaze">Телефонға тура қараңыз</string>
+    <string name="face_enrolling_posture_changed_message">Бет тану функциясын реттеу үшін телефон жабық не ашық күйінде қалуы керек.</string>
+    <string name="face_enrolling_sensor_dirty">Экранның жоғарғы жағын, ондағы қара жолақты сүртіңіз.</string>
+    <string name="face_enrolling_stay_still">Бірнеше секунд бойы қозғалмаңыз.</string>
+    <string name="face_enrolling_tilt_head_down">Басыңызды түсіріңіз</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Басыңызды көрсеткі бағытына қарай еңкейтіңіз.</string>
+    <string name="face_enrolling_tilt_head_up">Басыңызды көтеріңіз</string>
+    <string name="face_enrolling_title_accessibility">Телефонды бетіңізге қаратып ұстаңыз</string>
+    <string name="face_enrolling_title_accessibility_progress">Телефонға тура қарап тұрыңыз</string>
+    <string name="face_enrolling_too_close">Телефонды алысырақ ұстаңыз</string>
+    <string name="face_enrolling_too_dark">Бетіңіз көрінбейді. Көбірек жарық қажет.</string>
+    <string name="face_enrolling_too_far">Телефонды жақынырақ ұстаңыз</string>
+    <string name="face_enrolling_too_high">Телефонды төменірек ұстаңыз</string>
+    <string name="face_enrolling_too_left">Телефонды оңға қарай жылжытыңыз</string>
+    <string name="face_enrolling_too_low">Телефонды жоғарырақ ұстаңыз</string>
+    <string name="face_enrolling_too_right">Телефонды солға қарай жылжытыңыз</string>
+</resources>

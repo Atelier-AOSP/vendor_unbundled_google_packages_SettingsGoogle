@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/light_animations_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="light_animations_intro"
+        android:title="@string/light_animations_description"
+        android:order="10"
+        settings:searchable="false"/>
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="light_animations_toggle"
+        android:title="@string/light_animations_switch_title"
+        android:order="20"
+        settings:keywords="@string/keywords_light_animations_toggle"
+        settings:controller="com.google.android.settings.system.lights.LightAnimationsSwitchController"/>
+
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="light_animations_illustration"
+        android:order="30"
+        settings:searchable="false"
+        settings:lottie_rawRes="@drawable/clear_calling"
+        settings:controller="com.google.android.settings.system.lights.LightAnimationsIllustrationPreferenceController"/>
+
+    <PreferenceCategory
+        android:key="light_animations_category_when_to_use"
+        android:title="@string/light_animations_category_when_to_use"
+        android:order="40">
+
+        <SwitchPreferenceCompat
+            android:key="light_animations_feedback"
+            android:title="@string/light_animations_feedback_title"
+            android:summary="@string/light_animations_feedback_summary"
+            android:icon="@drawable/ic_phone"
+            android:dependency="light_animations_toggle"
+            settings:keywords="@string/keywords_light_animations_feedback"
+            settings:controller="com.google.android.settings.system.lights.LightAnimationsFeedbackController"/>
+
+        <SwitchPreferenceCompat
+            android:key="light_animations_favorite_calls"
+            android:title="@string/light_animations_favorite_calls_title"
+            android:summary="@string/light_animations_favorite_calls_summary"
+            android:icon="@drawable/ic_phone"
+            android:dependency="light_animations_toggle"
+            settings:keywords="@string/keywords_light_animations_favorite_calls"
+            settings:controller="com.google.android.settings.system.lights.LightAnimationsFavoriteCallsController"/>
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="light_animations_footer"
+        android:title="@string/light_animations_footer_note"
+        android:selectable="false"
+        android:order="50"
+        settings:searchable="false"/>
+</PreferenceScreen>

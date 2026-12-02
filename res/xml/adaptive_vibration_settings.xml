@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/adaptive_vibration_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="adaptive_vibration_top_intro"
+        android:title="@string/adaptive_vibration_settings_summary"/>
+
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="adaptive_vibration_illustration"
+        android:selectable="false"
+        settings:dynamicColor="true"
+        settings:lottie_rawRes="@raw/lottie_adaptive_vibration"
+        settings:searchable="false"/>
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="adaptive_haptics_v2_enable"
+        android:title="@string/adaptive_vibration_toggle_title"
+        settings:controller="com.google.android.settings.accessibility.AdaptiveVibrationTogglePreferenceController"
+        settings:searchable="false"/>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="adaptive_vibration_footer"
+        android:title="@string/adaptive_vibration_footer"
+        settings:controller="com.google.android.settings.accessibility.AdaptiveVibrationFooterPreferenceController"/>
+</PreferenceScreen>

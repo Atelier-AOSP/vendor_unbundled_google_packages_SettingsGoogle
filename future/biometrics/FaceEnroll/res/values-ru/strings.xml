@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">Повторить</string>
+    <string name="face_enroll_partial_dialog_message">"Ваше лицо отсканировано не со всех ракурсов.
+
+Вы можете повторить настройку позже."</string>
+    <string name="face_enroll_partial_dialog_title">Фейсконтроль настроен</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Время настройки фейсконтроля истекло</string>
+    <string name="face_enroll_timeout_dialog_title">Возникли проблемы?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Держите лицо в центре круга и смотрите прямо на телефон, плавно поворачивая голову.
+
+Если вам трудно двигать головой, попробуйте быструю настройку. Она требует меньше движений, но сначала распознавание лица может быть менее точным."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Повторите попытку или настройте фейсконтроль позже.</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Попробовать быструю настройку</string>
+    <string name="face_enrolling_cancel">Отмена</string>
+    <string name="face_enrolling_center_head_circle">Поместите лицо в центр круга</string>
+    <string name="face_enrolling_do_it_later">Позже</string>
+    <string name="face_enrolling_error_dialog_message">Что-то пошло не так. Повторите попытку позже.</string>
+    <string name="face_enrolling_error_dialog_ok">ОК</string>
+    <string name="face_enrolling_error_dialog_title">Не удалось зарегистрировать лицо</string>
+    <string name="face_enrolling_low_quality_dialog_message">Черты лица были неразличимы. Не используйте тусклое освещение, яркую подсветку сзади и не стойте в тени.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Отрегулируйте свет и держите устройство неподвижно</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Одновременно можно отсканировать только одно лицо.</string>
+    <string name="face_enrolling_multiple_faces_title">Обнаружено ещё одно лицо</string>
+    <string name="face_enrolling_poor_gaze">Смотрите прямо на телефон</string>
+    <string name="face_enrolling_posture_changed_message">Чтобы настроить фейсконтроль, телефон должен оставаться сложенным или разложенным.</string>
+    <string name="face_enrolling_sensor_dirty">Протрите верхнюю часть экрана (в том числе черную панель).</string>
+    <string name="face_enrolling_stay_still">Не двигайтесь в течение нескольких секунд</string>
+    <string name="face_enrolling_tilt_head_down">Опустите голову</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Поверните голову в направлении стрелки</string>
+    <string name="face_enrolling_tilt_head_up">Поднимите голову</string>
+    <string name="face_enrolling_title_accessibility">Держите телефон напротив лица</string>
+    <string name="face_enrolling_title_accessibility_progress">Продолжайте смотреть прямо на телефон</string>
+    <string name="face_enrolling_too_close">Отодвиньте телефон дальше от лица</string>
+    <string name="face_enrolling_too_dark">Лица не видно. Перейдите в более освещенное место</string>
+    <string name="face_enrolling_too_far">Поднесите телефон ближе к лицу</string>
+    <string name="face_enrolling_too_high">Переместите телефон ниже</string>
+    <string name="face_enrolling_too_left">Переместите телефон правее</string>
+    <string name="face_enrolling_too_low">Переместите телефон выше</string>
+    <string name="face_enrolling_too_right">Переместите телефон левее</string>
+</resources>

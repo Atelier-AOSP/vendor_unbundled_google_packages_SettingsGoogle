@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Odteď můžete odemykat telefon a ověřovat svoji identitu otiskem prstu. Pro větší flexibilitu přidejte další otisk prstu.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Dotkněte se špičkou prstu</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Dotkněte se levým okrajem</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Dotkněte se pravým okrajem</string>
+    <string name="find_usudfps_subtitle_simple">Snímač otisků prstů bude na další obrazovce</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Nastavit s ochranou displeje</string>
+    <string name="fingerprint_acquired_immobile_simple">Pokaždé prst lehce posuňte</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Platný QR kód</string>
+    <string name="fingerprint_sp_qr_code_error">Toto není QR kód certifikované ochrany displeje</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Máte ochranu displeje %s.\nPřed nastavením Odemknutí otiskem prstu ji nasaďte.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Máte ochranu displeje %1$s %2$s.
+ Před nastavením Odemknutí otiskem prstu ji nasaďte."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Umístěte kód na obalu ochrany displeje do rámečku</string>
+    <string name="fingerprint_sp_title_got_it">Rozumím!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Naskenujte QR kód</string>
+    <string name="protector_edu_subtitle">Na rozpoznávání otisků prstů může mít vliv ochrana displeje. Aby Odemknutí otiskem prstu s ochranou displeje fungovalo optimálně, postupujte takto:</string>
+    <string name="screen_protector_edu_apply_instruction">Pokud je to možné, před nastavením Odemknutí otiskem prstu nasaďte ochranu displeje a vyrovnejte případné bubliny. Pokud ji potřebujete nasadit až po nastavení, naskenujte QR kód fotoaparátem později.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Další informace na stránce g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Používejte ochranu displeje s certifikací Made for Google</string>
+    <string name="screen_protector_edu_no_qr_code">Nemám QR kód</string>
+    <string name="screen_protector_edu_scan_it_later">Naskenovat později</string>
+    <string name="screen_protector_edu_scan_qr_code">Naskenovat QR kód</string>
+    <string name="screen_protector_edu_title">Naskenujte QR kód na obalu ochrany displeje</string>
+    <string name="screen_protector_no_qr_code_msg">Ochrana displeje s certifikací Made for Google má na obalu QR kód. Jiné ochrany displeje mohou senzoru bránit ve spolehlivém fungování.\n\nDalší informace najdete na stránce g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Rozumím</string>
+    <string name="screen_protector_no_qr_code_title">QR kód se vám nezobrazil?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Potvrdit</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Bez ochrany displeje</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Ochrana displeje</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Pokud chcete zlepšit rozpoznávání otisků prstů, před vypnutím optimalizace pro ochranu displeje sejměte ochranu displeje</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Sejměte ochranu displeje</string>
+    <string name="security_settings_udfps_screen_protector_title">Optimalizovat s ohledem na ochranu displeje</string>
+    <string name="sp_apply_dialog_button_got_it">Rozumím</string>
+    <string name="sp_apply_dialog_msg_incompatible">Tato ochrana displeje není pravděpodobně s tímto telefonem kompatibilní. Pokud se chcete ujistit, aktualizujte telefon na nejnovější verzi Androidu a zkuste to znovu.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Neplatný QR kód</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Tuto akci může provést jen vlastník zařízení</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Ano</string>
+</resources>

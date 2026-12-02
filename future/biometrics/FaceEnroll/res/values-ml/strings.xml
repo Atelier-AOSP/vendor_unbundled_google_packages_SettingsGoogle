@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_enroll_dialog_try_again">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="face_enroll_partial_dialog_message">"നിങ്ങൾ സജ്ജമാണ്, പക്ഷേ നിങ്ങളുടെ മുഖത്തിന്റെ ചില ആംഗിളുകൾ പകർത്തിയിട്ടില്ല.
+
+ക്രമീകരണത്തിൽ ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരിക്കാൻ നിങ്ങൾക്ക് പിന്നീട് വീണ്ടും ശ്രമിക്കാവുന്നതാണ്."</string>
+    <string name="face_enroll_partial_dialog_title">ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരിച്ചു</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരണം ടൈംഔട്ടായി</string>
+    <string name="face_enroll_timeout_dialog_title">പ്രശ്‌നം നേരിടുന്നുണ്ടോ?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"നിങ്ങളുടെ മുഖം വൃത്തത്തിന് നടുവിലായി നിലനിർത്തി, തല ചെരിക്കുമ്പോൾ ഫോണിന് നേരെ നോക്കുക.
+
+നിങ്ങൾക്ക് തല നീക്കുന്നതിൽ പ്രശ്നമുണ്ടെങ്കിൽ, വേഗത്തിലുള്ള സജ്ജീകരണം പരീക്ഷിക്കുക. വേഗത്തിലുള്ള സജ്ജീകരണത്തിന് കുറഞ്ഞ തോതിലുള്ള തലയനക്കം ആവശ്യമാണ്, എന്നാൽ ആദ്യത്തെ തവണ മുഖം തിരിച്ചറിയുമ്പോൾ കൃത്യത കുറയാനിടയായേക്കാം."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ഇപ്പോൾ വീണ്ടും ശ്രമിക്കുക അല്ലെങ്കിൽ പിന്നീട് ക്രമീകരണത്തിൽ ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരിക്കുക</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">വേഗമുള്ള സജ്ജീകരണം ശ്രമിക്കൂ</string>
+    <string name="face_enrolling_cancel">റദ്ദാക്കുക</string>
+    <string name="face_enrolling_center_head_circle">നിങ്ങളുടെ തല വൃത്തത്തിന്റെ നടുക്കാക്കുക</string>
+    <string name="face_enrolling_do_it_later">ഇത് പിന്നീട് ചെയ്യുക</string>
+    <string name="face_enrolling_error_dialog_message">എന്തോ പിശകുണ്ടായി. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="face_enrolling_error_dialog_ok">ശരി</string>
+    <string name="face_enrolling_error_dialog_title">എൻറോൾ ചെയ്യൽ പൂർത്തിയാക്കിയിട്ടില്ല</string>
+    <string name="face_enrolling_low_quality_dialog_message">മുഖത്തിന്റെ വിശദാംശങ്ങൾ വ്യക്തമായിരുന്നില്ല. മങ്ങിയ വെളിച്ചം, നിഴലുകൾ, ശക്തമായ ബാക്ക്‌ലൈറ്റിംഗ് എന്നിവ ഒഴിവാക്കുക.</string>
+    <string name="face_enrolling_low_quality_dialog_title">ലൈറ്റിംഗ് ക്രമീകരിച്ച് അനക്കാതെ പിടിക്കുക</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ഒരു സമയത്ത് ഒരു മുഖം മാത്രമേ സജ്ജീകരിക്കാൻ കഴിയൂ</string>
+    <string name="face_enrolling_multiple_faces_title">മറ്റൊരു മുഖം കണ്ടെത്തി</string>
+    <string name="face_enrolling_poor_gaze">കൂടുതൽ കൃത്യമായി ഫോണിന് നേരെ നോക്കുക</string>
+    <string name="face_enrolling_posture_changed_message">ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരിക്കാൻ ഫോൺ, ഫോൾഡ് ചെയ്ത നിലയിലോ അൺഫോൾഡ് ചെയ്ത നിലയിലോ നിലനിർത്തണം</string>
+    <string name="face_enrolling_sensor_dirty">കറുപ്പ് ബാർ ഉൾപ്പെടെയുള്ള നിങ്ങളുടെ സ്ക്രീനിന്റെ മുകൾഭാഗം വൃത്തിയാക്കുക.</string>
+    <string name="face_enrolling_stay_still">അൽപ്പ നേരം അനങ്ങാതെ നിൽക്കുക</string>
+    <string name="face_enrolling_tilt_head_down">നിങ്ങളുടെ തല അൽപ്പം താഴ്ത്തുക</string>
+    <string name="face_enrolling_tilt_head_to_arrow">നിങ്ങളുടെ തല അമ്പടയാളത്തിന്റെ ദിശയിലേക്ക് ചരിക്കുക</string>
+    <string name="face_enrolling_tilt_head_up">നിങ്ങളുടെ തല അൽപ്പം ഉയർത്തുക</string>
+    <string name="face_enrolling_title_accessibility">നിങ്ങളുടെ മുഖത്തിന് അഭിമുഖമായി ഫോൺ പിടിക്കുക</string>
+    <string name="face_enrolling_title_accessibility_progress">നിങ്ങളുടെ ഫോണിന് നേരെ നോക്കുന്നത് തുടരുക</string>
+    <string name="face_enrolling_too_close">നിങ്ങളുടെ ഫോൺ കൂടുതൽ ദൂരേക്ക് നീക്കുക</string>
+    <string name="face_enrolling_too_dark">മുഖം കാണാനാകുന്നില്ല. നല്ല ലൈറ്റിംഗ് പരീക്ഷിക്കൂ.</string>
+    <string name="face_enrolling_too_far">നിങ്ങളുടെ ഫോൺ അടുത്തേക്ക് നീക്കുക</string>
+    <string name="face_enrolling_too_high">നിങ്ങളുടെ ഫോൺ താഴേക്ക് നീക്കുക</string>
+    <string name="face_enrolling_too_left">നിങ്ങളുടെ ഫോൺ വലത്തേക്ക് നീക്കുക</string>
+    <string name="face_enrolling_too_low">നിങ്ങളുടെ ഫോൺ മുകളിലേക്ക് നീക്കുക</string>
+    <string name="face_enrolling_too_right">നിങ്ങളുടെ ഫോൺ ഇടത്തേക്ക് നീക്കുക</string>
+</resources>

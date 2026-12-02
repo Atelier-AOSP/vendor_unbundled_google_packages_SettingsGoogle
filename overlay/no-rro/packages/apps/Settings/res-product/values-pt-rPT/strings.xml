@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">No próximo ecrã, mantenha o telemóvel ao nível dos olhos</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">No ecrã seguinte, mantenha o tablet ao nível dos olhos</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Ao usar o Desbloqueio facial, pode ser necessário manter a cabeça mais diretamente em frente ao telemóvel.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Ao usar o Desbloqueio facial, a sua cabeça pode ter de estar mais diretamente em frente ao tablet.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Use o seu rosto para desbloquear o telemóvel ou validar a sua identidade, como quando inicia sessão em apps ou aprova uma compra.</string>
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Use o seu rosto para desbloquear o tablet ou validar a sua identidade, como quando inicia sessão em apps ou aprova uma compra.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Olhar para o telemóvel pode desbloqueá-lo mesmo sem querer. O seu telemóvel também pode ser desbloqueado por alguém muito parecido consigo, como um irmão com traços semelhantes, ou se outra pessoa o segurar junto ao seu rosto.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Pode desbloquear o tablet ao olhar para o mesmo, até inadvertidamente. O seu tablet também pode ser desbloqueado por alguém muito parecido consigo, como um irmão com traços semelhantes, ou se for segurado junto ao seu rosto.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">A criança pode desbloquear o telemóvel ao olhar para ele, até inadvertidamente. O telemóvel também pode ser desbloqueado por alguém muito parecido com a criança, como um irmão com traços semelhantes, ou se for segurado junto ao rosto da criança.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">A criança pode desbloquear o tablet ao olhar para o mesmo, até inadvertidamente. O tablet também pode ser desbloqueado por alguém muito parecido com a criança, como um irmão com traços semelhantes, ou se for segurado junto ao rosto da criança.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Usar o rosto da criança para desbloquear o respetivo telemóvel pode ser menos seguro do que um padrão, um PIN ou uma palavra-passe fortes</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Usar o rosto da criança para desbloquear o respetivo tablet pode ser menos seguro do que um padrão, um PIN ou uma palavra-passe forte</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">A utilização do seu rosto para desbloquear o telemóvel pode ser menos segura do que um padrão, um PIN ou uma palavra-passe forte</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">A utilização do seu rosto para desbloquear o tablet pode ser menos segura do que um padrão, um PIN ou uma palavra-passe forte</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">O Desbloqueio facial pode requerer que os seus olhos estejam abertos para desbloquear o telemóvel ou validar a respetiva identidade. Pode ativar esta opção em qualquer altura nas Definições.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">O Desbloqueio facial pode requerer que os seus olhos estejam abertos para desbloquear o tablet ou validar a respetiva identidade. Pode ativar esta opção em qualquer altura nas Definições.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">O Desbloqueio facial pode requerer que os olhos da criança estejam abertos para desbloquear o telemóvel ou validar a respetiva identidade. Você e a criança podem ativar esta opção em qualquer altura nas Definições.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">O Desbloqueio facial pode requerer que os olhos da criança estejam abertos para desbloquear o tablet ou validar a respetiva identidade. Você e a criança podem ativar esta opção em qualquer altura nas Definições.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">O Desbloqueio facial cria um modelo único do seu rosto para validar a sua identidade. Para criar este modelo de rosto durante a configuração, é preciso tirar fotos de vários ângulos do seu rosto.\n\nQuando usa o Desbloqueio facial, são usadas imagens para atualizar o seu modelo de rosto. As imagens usadas para criar o seu modelo de rosto nunca são armazenadas, mas o modelo de rosto é guardado em segurança no seu telemóvel e nunca sai do mesmo. Todo o processamento ocorre de forma segura no telemóvel.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">O Desbloqueio facial cria um modelo único do seu rosto para validar a sua identidade. Para criar este modelo de rosto durante a configuração, é preciso tirar fotos de vários ângulos do seu rosto.\n\nQuando usa o Desbloqueio facial, são usadas imagens para atualizar o seu modelo de rosto. As imagens usadas para criar o seu modelo de rosto nunca são armazenadas, mas o modelo de rosto é guardado em segurança no seu tablet e nunca sai do mesmo. Todo o processamento ocorre de forma segura no tablet.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">O Desbloqueio facial cria um modelo único do rosto da criança para validar a respetiva identidade. Para criar este modelo de rosto durante a configuração, é necessário tirar fotos de vários ângulos do rosto da criança.\n\nQuando a criança usa o Desbloqueio facial, são usadas imagens para atualizar o respetivo modelo de rosto. As imagens usadas para criar o modelo de rosto da criança não são armazenadas, mas o modelo de rosto é guardado em segurança no telemóvel e nunca sai do mesmo. Todo o processamento ocorre de forma segura no telemóvel.</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">O Desbloqueio facial cria um modelo único do rosto da criança para validar a respetiva identidade. Para criar este modelo de rosto durante a configuração, é necessário tirar fotos de vários ângulos do rosto da criança.\n\nQuando a criança usa o Desbloqueio facial, são usadas imagens para atualizar o respetivo modelo de rosto. As imagens usadas para criar o modelo de rosto da criança não são armazenadas, mas o modelo de rosto é guardado em segurança no tablet e nunca sai do mesmo. Todo o processamento ocorre de forma segura no tablet.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">Pode eliminar o seu modelo de rosto ou desativar o Desbloqueio facial em qualquer altura nas Definições. Os modelos de rosto são armazenados no telemóvel até os eliminar.&lt;br&gt;&lt;br&gt;Saiba mais em &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">Pode eliminar o seu modelo de rosto ou desativar o Desbloqueio facial em qualquer altura nas Definições. Os modelos de rosto são armazenados no tablet até serem eliminados.&lt;br&gt;&lt;br&gt;Saiba mais em &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">O utilizador e a criança podem eliminar o modelo de rosto ou desativar o Desbloqueio facial em qualquer altura nas Definições. Os modelos de rosto são armazenados no telemóvel até serem eliminados.&lt;br&gt;&lt;br&gt;Saiba mais em &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">O utilizador e a criança podem eliminar o modelo de rosto ou desativar o Desbloqueio facial em qualquer altura nas Definições. Os modelos de rosto são armazenados no tablet até serem eliminados.&lt;br&gt;&lt;br&gt;Saiba mais em &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Use a sua cara para desbloquear o telemóvel ou validar a sua identidade, como quando inicia sessão em apps ou aprova uma compra.\n\nAtenção:\nSó pode ter uma cara configurada de cada vez. Para adicionar outra cara, elimine a atual.\n\nPode desbloquear o telemóvel involuntariamente olhando para ele.\n\nAlguém muito parecido consigo, como um irmão com traços semelhantes, pode desbloquear o telemóvel.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Quando usa o Pixel Imprint, são usadas imagens para atualizar o seu modelo de impressão digital. As imagens usadas para criar o seu modelo de impressão digital nunca são armazenadas, mas o modelo de impressão digital é guardado em segurança no seu telemóvel e nunca sai do mesmo. Todo o processamento ocorre de forma segura no telemóvel.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="default">Quando a criança usa o Pixel Imprint, são usadas imagens para atualizar o respetivo modelo de impressão digital. As imagens usadas para criar o modelo de impressão digital da criança nunca são armazenadas, mas o modelo de impressão digital é guardado em segurança no telemóvel e nunca sai do mesmo. Todo o processamento ocorre de forma segura no telemóvel.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">Pode eliminar o seu modelo de impressão digital ou desativar o Pixel Imprint em qualquer altura nas Definições. Os modelos de impressões digitais são armazenados no telemóvel até serem eliminados.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">Pode eliminar o seu modelo de impressão digital ou desativar o Pixel Imprint em qualquer altura nas Definições. Os modelos de impressões digitais são armazenados no tablet até serem eliminados.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">Você e a criança podem eliminar o modelo de impressão digital ou desativar o Pixel Imprint em qualquer altura nas Definições. Os modelos de impressões digitais são armazenados no telemóvel até serem eliminados.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">Você e a criança podem eliminar o modelo de impressão digital ou desativar o Pixel Imprint em qualquer altura nas Definições. Os modelos de impressões digitais são armazenados no tablet até serem eliminados.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">Com o Nexus Imprint, pode usar a sua impressão digital para autorizar compras ou iniciar sessão em apps.\n\nQuaisquer impressões digitais adicionadas podem executar estas ações, pelo que deve ter cuidado com quem adiciona.\n\nNota: não é possível usar a sua impressão digital para desbloquear este dispositivo. Para mais informações, contacte o gestor da sua organização.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">A bateria adaptável aprende com a utilização do seu telemóvel para otimizar continuamente a forma como as apps usam a bateria. Pode reduzir o desempenho e atrasar as notificações para prolongar a autonomia da bateria.</string>
+
+    <string name="smart_battery_summary" product="tablet">A bateria adaptável aprende com a utilização do seu tablet para otimizar continuamente a forma como as apps usam a bateria. Pode reduzir o desempenho e atrasar as notificações para prolongar a autonomia da bateria.</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Ecrã e toque</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Configure o Desbloqueio facial</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">Saiba mais sobre o Desbloqueio facial</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">Para maior comodidade, configure o Desbloqueio facial como alternativa para quando os seus dedos estiverem molhados ou frios.\n\nAs suas impressões digitais só são armazenadas no dispositivo e nunca são enviadas para a Google.</string>
+</resources>
