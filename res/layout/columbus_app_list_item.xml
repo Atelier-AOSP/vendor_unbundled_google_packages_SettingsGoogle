@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<com.google.android.settings.gestures.columbus.ColumbusRadioButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textAppearance="?android:attr/textAppearanceListItem"
+    android:ellipsize="marquee"
+    android:fadingEdge="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:drawablePadding="@dimen/columbus_app_icon_padding"
+    android:textAlignment="viewStart"
+    android:paddingStart="@dimen/columbus_app_icon_padding"
+    android:layout_marginVertical="@dimen/columbus_app_list_item_spacing_vertical"/>

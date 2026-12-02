@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">Dette sletter alle dine aktuelle fingeraftryk, og du kan først bruge fingeraftryk til at låse telefonen op eller verificere din identitet, når fingeroplåsning er konfigureret igen.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">Dette sletter alle dine aktuelle fingeraftryk, og du kan først bruge fingeraftryk til at låse tabletten op eller verificere din identitet, når Fingeroplåsning er konfigureret igen.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Nu kan du bruge dit fingeraftryk til at låse din telefon op eller verificere din identitet. Du kan tilføje et fingeraftryk mere for at gøre det endnu nemmere.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Nu kan du bruge dit fingeraftryk til at låse tabletten op eller verificere din identitet. Du kan tilføje et fingeraftryk mere for at gøre det endnu nemmere.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">Du kan til enhver tid slette din ansigtsmodel eller deaktivere ansigtsoplåsning under Indstillinger. Ansigtsmodeller gemmes på telefonen, indtil du sletter dem.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">Du kan til enhver tid slette din ansigtsmodel eller deaktivere ansigtsoplåsning under Indstillinger. Ansigtsmodeller gemmes på tabletten, indtil du sletter dem.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Brug dit ansigt til at låse din telefon op eller verificere din identitet i apps</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Brug ansigtsgenkendelse til at låse din tablet op eller verificere din identitet i apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Brug dine fingeraftryk til at låse din telefon op eller verificere din identitet i apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Brug dine fingeraftryk til at låse tabletten op eller verificere din identitet i apps</string>
+</resources>

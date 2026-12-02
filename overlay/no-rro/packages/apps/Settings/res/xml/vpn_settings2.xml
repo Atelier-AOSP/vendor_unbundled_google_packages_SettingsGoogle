@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2011 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/vpn_title">
+
+    <com.android.settingslib.widget.ButtonPreference
+        android:key="discover_tips"
+        android:title="@string/discover_tips_button"
+        android:icon="@drawable/ic_lightbulb_tips"
+        settings:controller="com.google.android.settings.network.VpnSettings2TipsButtonPreferenceController"/>
+
+    <PreferenceCategory android:key="advanced_vpn_group"/>
+
+    <PreferenceCategory android:key="vpn_group"/>
+</PreferenceScreen>

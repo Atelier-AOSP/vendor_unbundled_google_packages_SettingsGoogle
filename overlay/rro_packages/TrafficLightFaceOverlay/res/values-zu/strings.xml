@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message">Esikrinini esilandelayo, bamba ifoni yakho iqondane namehlo</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_glasses">Uma uvame ukugqoka izibuko, ungazigqoka phakathi nokusetha</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_message">Sebenzisa ubuso bakho ukuze uvule ifoni yakho</string>
+
+    <!-- Settings suggestion alert body text for re-enrolling a face. [CHAR LIMIT=300] -->
+    <string name="security_settings_face_enroll_improve_face_alert_body">Sula imodeli yakho yobuso yamanje ukuze usethe Ukuvula ngobuso.\n\nImodeli yakho yobuso izosulwa ngunaphakade futhi ngokuvikelekile.\n\nNgemva kokusulwa uzodinga Iphinikhodi yakho, iphethini, noma iphasiwedi ukuze uvule ifoni yakho.</string>
+
+    <!-- Settings suggestion alert body text for re-enrolling a face. [CHAR LIMIT=300] -->
+    <string name="security_settings_face_enroll_improve_face_alert_body_fingerprint">Sula imodeli yakho yobuso yamanje ukusetha futhi Ukuvula ngobuso.\n\nImodeli yakho yobuso izosulwa ngunaphakade futhi ngokuvikelekile.\n\nNgemva kokusulwa, uzodinga izigxivizo zakho zeminwe, iphinikhodi, iphethini, noma iphasiwedi ukuvula ifoni yakho noma iphasiwedi yakho ukuze uvule ifoni yakho.</string>
+
+    <!-- Text shown on the details of a toggle which disables/enables face unlock, depending if the user's eyes are open. [CHAR LIMIT=70] -->
+    <string name="security_settings_face_settings_require_attention_details">Ukuze uvule ifoni, amehlo akho kumele avuleke. Ngemiphumela emihle, susa izibuko uma uvula ifoni.</string>
+
+    <!-- Text shown in face settings explaining what your face can be used for. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_settings_footer">Sebenzisa ubuso bakho ukuze uvule ifoni yakho.\n\nKhumbula:\nUngasetha ubuso obubodwa ngesikhathi. Ukwengeza obunye ubuso, sula obamanje.\n\nUkubheka ifoni kungayivula lapho ungahlosile.\n\nIfoni yakho ingavulwa ngothile uma ibhekiswe ebusweni bakho.\n\nIfoni yakho ingavulwa ngothile ofana kakhulu nawe, njengolamana naye ofana nawe.</string>
+
+    <!-- Text shown in face settings explaining what your face can be used for. Used when attention checking is not supported. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_settings_footer_attention_not_supported">Sebenzisa ubuso bakho ukuze uvule ifoni yakho.\n\nKhumbula:\nUngasetha ubuso obubodwa ngesikhathi. Ukwengeza obunye ubuso, sula obamanje.\n\nUkubheka ifoni kungayivula lapho ungahlosile.\n\nIfoni yakho ingavulwa ngothile uma ibhekiswe ebusweni bakho, ngisho noma amehlo wakho evaliwe.\n\nIfoni yakho ingavulwa ngothile ofana kakhulu nawe, njengolamana naye ofana nawe.</string>
+
+    <!-- Introduction title shown in face enrollment education screen for accessibility [CHAR LIMIT=50] -->
+    <string name="security_settings_face_enroll_education_title_accessibility">Indlela yokusetha Ukuvula ngobuso</string>
+</resources>

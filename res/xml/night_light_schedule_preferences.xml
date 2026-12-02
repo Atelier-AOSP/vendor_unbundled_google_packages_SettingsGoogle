@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.android.settingslib.widget.SelectorWithWidgetPreference
+        android:title="@string/night_light_shedule_dialog_none"
+        android:key="night_light_none_key"
+        android:summary="@string/night_light_shedule_dialog_none_details"/>
+    <PreferenceCategory>
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:title="@string/night_light_shedule_dialog_sunset_to_sunrise"
+            android:key="night_light_sunset_to_sunrise_key"
+            android:summary="@string/night_light_shedule_dialog_sunset_to_sunrise_details"/>
+    </PreferenceCategory>
+    <PreferenceCategory>
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:title="@string/night_light_shedule_dialog_custom"
+            android:key="night_light_custom_key"
+            android:summary="@string/night_light_shedule_dialog_custom_details"/>
+        <Preference
+            android:persistent="false"
+            android:title="@string/night_light_shedule_dialog_start_time_title"
+            android:key="night_light_start_time_key"/>
+        <Preference
+            android:persistent="false"
+            android:title="@string/night_light_shedule_dialog_end_time_title"
+            android:key="night_light_end_time_key"/>
+    </PreferenceCategory>
+</PreferenceScreen>

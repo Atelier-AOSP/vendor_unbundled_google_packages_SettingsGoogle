@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">Essa ação vai excluir todas as suas impressões digitais atuais. Você não poderá usar a impressão digital para desbloquear o smartphone ou confirmar sua identidade até que o desbloqueio por impressão digital seja configurado de novo.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">Essa ação vai excluir todas as suas impressões digitais atuais. Você não poderá usar impressão digital para desbloquear o tablet ou confirmar sua identidade até que o desbloqueio por impressão digital seja configurado de novo.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Agora você pode usar sua impressão digital para desbloquear o celular ou confirmar sua identidade. Adicione outra impressão digital para facilitar ainda mais o desbloqueio</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Agora você pode usar sua impressão digital para desbloquear o tablet ou confirmar sua identidade. Adicione outra impressão digital para facilitar ainda mais o desbloqueio</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">Você pode excluir seu modelo de rosto ou desativar o desbloqueio facial quando quiser nas Configurações. Os modelos de rosto ficam armazenados no telefone até serem excluídos.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">Você pode excluir seu modelo de rosto ou desativar o desbloqueio facial nas Configurações quando quiser. Os modelos ficam armazenados no tablet até serem excluídos manualmente.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Use seu rosto para desbloquear o smartphone ou confirmar sua identidade nos apps.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Use o rosto para desbloquear o tablet ou confirmar sua identidade nos apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Use suas digitais para desbloquear o telefone ou confirmar sua identidade em apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Use suas impressões digitais para desbloquear o tablet ou confirmar sua identidade em apps</string>
+</resources>

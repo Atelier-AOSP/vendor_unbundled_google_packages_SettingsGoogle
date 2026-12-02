@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/touch_sensitivity_settings_title"
+    android:key="touch_sensitivity_settings_page"
+    settings:keywords="@string/keywords_touch_sensitivity_settings">
+    <com.android.settingslib.widget.TopIntroPreference
+        android:title="@string/touch_sensitivity_settings_summary"
+        android:key="touch_sensitivity_settings_top_intro"
+        settings:searchable="false"/>
+    <com.android.settingslib.widget.IllustrationPreference
+        android:selectable="false"
+        android:key="touch_sensitivity_illustration"
+        settings:lottie_rawRes="@drawable/touch_sensitivity"
+        settings:searchable="false"/>
+    <SwitchPreferenceCompat
+        android:title="@string/adaptive_touch_sensitivity_title"
+        android:key="adaptive_touch_sensitivity_enabled"
+        android:summary="@string/adaptive_touch_sensitivity_summary"
+        settings:controller="com.google.android.settings.touch.AdaptiveTouchSensitivityPreferenceController"
+        settings:keywords="@string/keywords_touch_sensitivity_settings"/>
+    <SwitchPreferenceCompat
+        android:title="@string/touch_sensitivity_title"
+        android:key="touch_sensitivity_enabled"
+        android:summary="@string/touch_sensitivity_summary"
+        settings:controller="com.google.android.settings.touch.TouchSensitivityPreferenceController"
+        settings:keywords="@string/keywords_touch_sensitivity"/>
+</PreferenceScreen>

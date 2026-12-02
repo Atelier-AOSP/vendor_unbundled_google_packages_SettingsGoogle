@@ -1,0 +1,43 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+// Reconstructed from the generated lite classes in stock SettingsGoogle. The
+// file name is not recoverable; package, message, field and service names are.
+syntax = "proto3";
+
+package java.com.google.android.apps.pixel.support.featureavailabilityservice.proto;
+
+option java_package = "com.google.android.apps.pixel.support.featureavailabilityservice.proto";
+option java_multiple_files = true;
+
+enum FeatureType {
+  FEATURE_TYPE_UNSPECIFIED = 0;
+  FEATURE_TYPE_PIXEL_CARE = 1;
+  FEATURE_TYPE_HUB = 2;
+  FEATURE_TYPE_CONTACT_SUPPORT = 3;
+  FEATURE_TYPE_BLUETOOTH_CANNOT_FIND = 4;
+  FEATURE_TYPE_BLUETOOTH_CANNOT_PAIR = 5;
+  FEATURE_TYPE_BLUETOOTH_CANNOT_CONNECT = 6;
+}
+
+message FeatureAvailabilityRequest {
+  repeated FeatureType feature_type = 1;
+}
+
+message FeatureAvailabilityResponse {
+  message FeatureAvailability {
+    FeatureType feature_type = 1;
+    bool is_available = 2;
+    string identity_key = 3;
+    string intent_action = 4;
+  }
+
+  repeated FeatureAvailability feature_availability = 1;
+}
+
+// Served by Pixel Troubleshooting (com.google.android.apps.pixel.support).
+service FeatureAvailabilityService {
+  rpc CheckFeatureAvailability(FeatureAvailabilityRequest)
+      returns (FeatureAvailabilityResponse);
+}

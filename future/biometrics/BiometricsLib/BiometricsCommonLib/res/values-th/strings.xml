@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">ไว้ทีหลัง</string>
+    <string name="delete_all_fps_dialog_delete_button">ตั้งค่าเลย</string>
+    <string name="delete_all_fps_dialog_title">ตั้งค่าการปลดล็อกด้วยลายนิ้วมือใช่ไหม</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">เพิ่มลายนิ้วมืออื่น</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">ยิ่งใช้การปลดล็อกด้วยลายนิ้วมือมากเท่าไร ฟีเจอร์ก็จะทำงานได้ดีขึ้นเท่านั้น และคุณยังสามารถเพิ่มลายนิ้วมือได้มากขึ้น</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">ยิ่งใช้การปลดล็อกด้วยลายนิ้วมือมากเท่าไร ฟีเจอร์ก็จะทำงานได้ดีขึ้นเท่านั้น และคุณยังเพิ่มลายนิ้วมือได้มากขึ้น เพื่อความสะดวกยิ่งขึ้น</string>
+    <string name="fingerprint_enroll_finish_title">เรียบร้อยแล้ว</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">เพิ่มลายนิ้วมือแล้ว 1 นิ้ว</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">เซ็นเซอร์ลายนิ้วมือจะอยู่ในหน้าจอถัดไป ตั้งค่าอย่างน้อย 1 นิ้วจากมือแต่ละข้างเพื่อการใช้งานที่ยืดหยุ่นที่สุด</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">เช็ดหน้าจอเพื่อลบริ้วรอย คราบเปื้อน หรือคราบสกปรก การทำเช่นนี้จะช่วยจับภาพลายนิ้วมือได้ชัดเจนยิ่งขึ้น</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">ทำความสะอาดหน้าจอก่อนดำเนินการต่อ</string>
+    <string name="frr_notification_button_got_it">รับทราบ</string>
+    <string name="frr_notification_description">ทําตามเคล็ดลับต่อไปนี้เพื่อประสิทธิภาพที่ดีที่สุด</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;ดูข้อมูลเพิ่มเติม&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">ใช้แผ่นปกป้องหน้าจอที่มีป้ายรับรอง Made For Google แผ่นปกป้องหน้าจออื่นๆ อาจรบกวนเซ็นเซอร์และทำให้เซ็นเซอร์ทำงานได้อย่างไม่เสถียร</string>
+    <string name="frr_notification_non_mfg_sp_title">ใช้แผ่นปกป้องหน้าจอที่มีป้ายรับรอง</string>
+    <string name="frr_notification_reset_fingerprint_button">ลบและตั้งค่าการปลดล็อกด้วยลายนิ้วมือ</string>
+    <string name="frr_notification_reset_fingerprint_description">บางครั้งการดำเนินการนี้อาจช่วยแก้ปัญหาได้ โดยเฉพาะในกรณีที่เพิ่งติดหรือนำแผ่นปกป้องหน้าจอออก</string>
+    <string name="frr_notification_reset_fingerprint_title">ตั้งค่าการปลดล็อกด้วยลายนิ้วมืออีกครั้ง</string>
+    <string name="frr_notification_screen_protector_description">อาจส่งผลต่อการจดจำลายนิ้วมือ ใช้แผ่นปกป้องหน้าจอที่มีป้ายรับรอง Made For Google แผ่นปกป้องหน้าจออื่นๆ อาจรบกวนเซ็นเซอร์และทำให้เซ็นเซอร์ทำงานได้อย่างไม่เสถียร</string>
+    <string name="frr_notification_screen_protector_title">หากใช้แผ่นปกป้องหน้าจอ...</string>
+    <string name="frr_notification_set_face_unlock_description">ใช้การปลดล็อกด้วยใบหน้าเมื่อระบบจำลายนิ้วมือของคุณไม่ได้ เช่น เมื่อนิ้วมือเปียก</string>
+    <string name="frr_notification_set_face_unlock_title">ตั้งค่าการปลดล็อกด้วยใบหน้า</string>
+    <string name="frr_notification_title">หากพบปัญหาในการปลดล็อกด้วยลายนิ้วมือ</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">ดูข้อมูลเพิ่มเติมที่ &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">ระบบจะเก็บใบหน้าของคุณไว้ในอุปกรณ์เท่านั้นและจะไม่ส่งไปยัง Google</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">ตั้งค่าการปลดล็อกด้วยใบหน้าควบคู่กับการปลดล็อกด้วยลายนิ้วมือเพื่อประสบการณ์การใช้งานที่ดีที่สุด</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">ปลอดภัยและเป็นประโยชน์</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">หากมีแผ่นปกป้องหน้าจอ ให้ติดก่อนทำการตั้งค่าลายนิ้วมือเพื่อประสิทธิภาพที่ดีที่สุด\n\nโปรดใช้แผ่นปกป้องหน้าจอที่มีป้ายรับรอง Made For Google เพื่อให้ได้ผลลัพธ์ที่ดีที่สุด หากใช้แผ่นปกป้องหน้าจอแบบอื่น การใช้ลายนิ้วมืออาจไม่ทำงาน</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">ระบบจะเก็บลายนิ้วมือของคุณไว้ในอุปกรณ์เท่านั้นและจะไม่ส่งไปยัง Google</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">โปรดเพิ่มลายนิ้วมืออย่างน้อย 2 นิ้วและตั้งค่าการปลดล็อกด้วยใบหน้าเพื่อประสบการณ์การใช้งานที่ดีที่สุด</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">ดูข้อมูลเพิ่มเติมที่ &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s แถบความคืบหน้า แตะสองครั้งเพื่อ%2$s</string>
+    <string name="security_settings_udfps_enroll_start_message_new">วางนิ้วราบลงบนเซ็นเซอร์จนกว่าจะรู้สึกถึงการสั่น ตั้งค่าได้ครั้งละ 1 นิ้วเท่านั้น</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">วางนิ้วราบลงบนเซ็นเซอร์จนกว่าแถบความคืบหน้าจะเต็ม ตั้งค่าได้ครั้งละ 1 นิ้วเท่านั้น</string>
+</resources>

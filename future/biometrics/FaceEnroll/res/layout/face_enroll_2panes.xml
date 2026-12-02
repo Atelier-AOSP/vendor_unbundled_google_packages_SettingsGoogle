@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<com.google.android.setupdesign.GlifLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/setup_wizard_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/FaceLayoutTheme">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/horizontal_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        style="@style/SudContentFrame">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/left_pane"
+            android:visibility="gone"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+        <LinearLayout
+            android:gravity="center|bottom"
+            android:orientation="vertical"
+            android:id="@+id/right_pane"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+            <com.google.android.settings.biometrics.face.SquareFrameLayout
+                android:id="@+id/square_frame_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <FrameLayout
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <com.google.android.settings.future.biometrics.faceenroll.PreviewSurfaceView
+                        android:layout_gravity="center"
+                        android:id="@+id/surface_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@null"/>
+                    <ImageView
+                        android:id="@+id/animation_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@null"/>
+                </FrameLayout>
+            </com.google.android.settings.biometrics.face.SquareFrameLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/face_preview_frame_bottom_spacing"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.setupdesign.GlifLayout>

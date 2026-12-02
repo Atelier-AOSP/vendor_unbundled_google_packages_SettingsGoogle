@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2017 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="gesture_settings_screen"
+    android:title="@string/gesture_preference_title">
+
+    <Preference
+        android:key="columbus_input_summary"
+        android:title="@string/columbus_title"
+        android:fragment="com.google.android.settings.gestures.columbus.ColumbusSettings"
+        settings:controller="com.google.android.settings.gestures.columbus.ColumbusPreferenceController"/>
+
+    <Preference
+        android:key="gesture_swipe_down_fingerprint_input_summary"
+        android:title="@string/fingerprint_swipe_for_notifications_title"
+        android:fragment="com.android.settings.gestures.SwipeToNotificationSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.SwipeToNotificationPreferenceController"/>
+
+    <Preference
+        android:key="gesture_double_tap_power_input_summary"
+        android:title="@string/double_tap_power_title"
+        android:fragment="com.android.settings.gestures.DoubleTapPowerSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.DoubleTapPowerPreferenceController"/>
+
+    <Preference
+        android:key="gesture_double_twist_input_summary"
+        android:title="@string/double_twist_for_camera_mode_title"
+        android:fragment="com.android.settings.gestures.DoubleTwistGestureSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.DoubleTwistPreferenceController"/>
+
+    <Preference
+        android:key="gesture_tap_screen_input_summary"
+        android:title="@string/ambient_display_tap_screen_title"
+        android:fragment="com.android.settings.gestures.TapScreenGestureSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.TapScreenGesturePreferenceController"/>
+
+    <Preference
+        android:key="gesture_double_tap_screen_to_sleep_summary"
+        android:title="@string/double_tap_screen_to_sleep_title"
+        android:fragment="com.google.android.settings.gestures.DoubleTapScreenToSleepSettings"
+        settings:searchable="false"
+        settings:controller="com.google.android.settings.gestures.DoubleTapScreenToSleepPreferenceController"/>
+
+    <Preference
+        android:key="gesture_double_tap_screen_input_summary"
+        android:title="@string/ambient_display_title"
+        android:fragment="com.android.settings.gestures.DoubleTapScreenSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.DoubleTapScreenPreferenceController"/>
+
+    <Preference
+        android:key="gesture_pick_up_input_summary"
+        android:title="@string/ambient_display_pickup_title"
+        android:fragment="com.android.settings.gestures.PickupGestureSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.PickupGesturePreferenceController"/>
+
+    <Preference
+        android:key="gesture_one_handed_mode"
+        android:title="@string/one_handed_title"
+        android:fragment="com.android.settings.gestures.OneHandedSettings"
+        settings:controller="com.android.settings.gestures.OneHandedEnablePreferenceController"/>
+
+    <Preference
+        android:key="gesture_power_menu_summary"
+        android:title="@string/power_menu_setting_name"
+        android:fragment="com.android.settings.gestures.PowerMenuSettings"
+        settings:controller="com.android.settings.gestures.PowerMenuPreferenceController"/>
+
+    <com.android.settingslib.PrimarySwitchPreference
+        android:key="gesture_prevent_ringing_summary"
+        android:title="@string/gesture_prevent_ringing_screen_title"
+        android:fragment="com.android.settings.gestures.PreventRingingGestureSettings"
+        settings:controller="com.android.settings.gestures.PreventRingingParentPreferenceController"/>
+</PreferenceScreen>
