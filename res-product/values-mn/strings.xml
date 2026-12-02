@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Таны утас хөдөлгөөнгүй, дэлгэц нь дээшээ харсан үед чичиргээний хэмжээг бууруулдаг</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Таны таблет хөдөлгөөнгүй, дэлгэц нь дээшээ харсан үед чичиргээний хэмжээг бууруулдаг</string>
+    <string name="adaptive_charging_footer" product="default">Батарейн эдэлгээг уртасгахад туслахын тулд таны цэнэглэх хэвшлийг утас тань сурдаг бөгөөд таныг үүнийг бүрэн цэнэглэх шаардлагатай болох хүртэл хүлээнэ.</string>
+    <string name="adaptive_charging_footer" product="tablet">Батарейн эдэлгээг уртасгахад туслахын тулд таны цэнэглэх хэвшлийг таблет тань сурдаг бөгөөд таныг үүнийг бүрэн цэнэглэх шаардлагатай болох хүртэл хүлээнэ.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Батарейн эдэлгээг уртасгахад туслахын тулд таны утсыг сууринд бэхэлсэн байхад цэнэглэх явцыг 90% дээр барьдаг</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Батарейн эдэлгээг уртасгахад туслахын тулд таны таблетыг сууринд бэхэлсэн байхад цэнэглэх явцыг 90% дээр барьдаг</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Батарейн эдэлгээг уртасгахад туслахын тулд таны утсыг сууринд бэхэлсэн байхад цэнэглэх явцыг 90% дээр барина</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Батарейн эдэлгээг уртасгахад туслахын тулд таны таблетыг сууринд бэхэлсэн байхад цэнэглэх явцыг 90% дээр барина</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Таны утсыг дараагийн удаа сууринд бэхэлсэн үед батарейг хамгаалахын тулд цэнэглэх явцыг 90% дээр барина</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Таны таблетыг дараагийн удаа сууринд бэхэлсэн үед батарейг хамгаалахын тулд цэнэглэх явцыг 90% дээр барина</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Батарейг хамгаалахын тулд таны утсыг сууринд бэхэлсэн үед цэнэглэх явцыг %1$s дээр түр зогсооно</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Батарейг хамгаалахын тулд таны таблетыг сууринд бэхэлсэн үед цэнэглэх явцыг %1$s дээр түр зогсооно</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Одоо та утсаа авах эсвэл дэлгэцийг нь товших үедээ царайгаараа түгжээг тайлах боломжтой.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Одоо та таблетаа авах эсвэл дэлгэцийг нь товших үедээ царайгаараа түгжээг тайлах боломжтой.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Таныг утсаа цэнэглэгчид залгасан үед богино хугацааны турш автоматаар асна</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Таныг таблетаа цэнэглэгчид залгасан үед богино хугацааны турш автоматаар асна</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Одоо та утасныхаа түгжээг тайлахад эсвэл аппуудад нэвтрэх, худалдан авалтыг зөвшөөрөх үед өөрийгөө мөн болохыг баталгаажуулахад царайгаа ашиглах боломжтой</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Одоо та царайгаа таблетынхаа түгжээг тайлах эсвэл аппуудад нэвтрэх, худалдан авалт зөвшөөрөх зэргээр өөрийгөө мөн болохыг баталгаажуулахын тулд ашиглах боломжтой</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Одоо та царайгаа утасныхаа түгжээг тайлах эсвэл аппуудад нэвтрэх, худалдан авалт зөвшөөрөх зэргээр өөрийгөө мөн болохыг баталгаажуулахын тулд ашиглах боломжтой.
+
+Царайгаар түгжээ тайлах нь хангалттай гэрэлтэй, таныг амны хаалт, бараан нүдний шил зүүгээгүй үед хамгийн сайн ажиллана."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Одоо та царайгаа таблетынхаа түгжээг тайлах эсвэл аппуудад нэвтрэх, худалдан авалт зөвшөөрөх зэргээр өөрийгөө мөн болохыг баталгаажуулахын тулд ашиглах боломжтой.
+
+Царайгаар түгжээ тайлах нь хангалттай гэрэлтэй, таныг амны хаалт, бараан нүдний шил зүүгээгүй үед хамгийн сайн ажиллана."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Одоо та утсаа авах эсвэл дэлгэц дээр товших үедээ царайгаараа түгжээ тайлах боломжтой.\n\nЦарайгаар түгжээ тайлах нь хангалттай гэрэлтэй бөгөөд таныг амны хаалт, бараан нүдний шил зүүгээгүй үед хамгийн сайн ажиллана.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Одоо та таблетаа авах эсвэл дэлгэц дээр товших үедээ царайгаараа түгжээ тайлах боломжтой.\n\nЦарайгаар түгжээ тайлах нь хангалттай гэрэлтэй бөгөөд таныг амны хаалт, бараан нүдний шил зүүгээгүй үед хамгийн сайн ажиллана.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Одоо та утсаа авах эсвэл дэлгэцийг нь товших үедээ царайгаараа түгжээг тайлах боломжтой. Царайгаар түгжээ тайлахыг ашиглахын тулд таны утас эвхэгдсэн байх ёстой.\n\nЦарайгаар түгжээ тайлах нь хангалттай гэрэлтэй, таныг амны хаалт, бараан нүдний шил зүүгээгүй үед хамгийн сайн ажиллана.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Одоо та таблетаа авах эсвэл дэлгэцийг нь товших үедээ царайгаараа түгжээг тайлах боломжтой. Царайгаар түгжээ тайлахыг ашиглахын тулд таны таблет эвхэгдсэн байх ёстой.\n\nЦарайгаар түгжээ тайлах нь хангалттай гэрэлтэй, таныг амны хаалт, бараан нүдний шил зүүгээгүй үед хамгийн сайн ажиллана.</string>
+    <string name="suw_warranty_description" product="default">Хязгаарлагдмал баталгаагаа харахын тулд энэ төхөөрөмжийг худалдаж авсан улсаа сонгоно уу.&lt;br />&lt;br />Баталгааг мөн &lt;b>Тохиргоо > Утасны тухай > Хязгаарлагдмал баталгаа&lt;/b> болон g.co/devicewarranty дээрээс харах боломжтой.</string>
+    <string name="suw_warranty_description" product="tablet">Хязгаарлагдмал баталгаагаа харахын тулд энэ төхөөрөмжийг худалдаж авсан улсаа сонгоно уу.&lt;br />&lt;br />Баталгааг мөн &lt;b>Тохиргоо > Таблетын тухай> Хязгаарлагдмал баталгаа&lt;/b> болон g.co/devicewarranty дээрээс харах боломжтой.</string>
+    <string name="suw_warranty_description_content" product="default">Хязгаарлагдмал баталгаагаа харахын тулд энэ төхөөрөмжийг худалдаж авсан улсаа сонгоно уу. Баталгааг мөн Тохиргоо, дараа нь утасны тухай, дараа нь Хязгаарлагдмал баталгаа тэгээд g.co/devicewarranty дээрээс харах боломжтой.</string>
+    <string name="suw_warranty_description_content" product="tablet">Хязгаарлагдмал баталгаагаа харахын тулд энэ төхөөрөмжийг худалдаж авсан улсаа сонгоно уу. Баталгааг мөн Тохиргоо, дараа нь таблетын тухай, дараа нь Хязгаарлагдмал баталгаа тэгээд g.co/devicewarranty дээрээс харах боломжтой.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Цэнэглэлт хооронд утасныхаа батарейг илүү удаан барихад туслахын тулд цэнэгээ хэмнээрэй</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Цэнэглэлт хооронд таблетынхаа батарейг илүү удаан барихад туслахын тулд цэнэгээ хэмнээрэй</string>
+</resources>

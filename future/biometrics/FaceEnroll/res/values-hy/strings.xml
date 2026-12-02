@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Նորից փորձել</string>
+    <string name="face_enroll_partial_dialog_message">"Ամեն ինչ պատրաստ է, բայց ձեր դեմքը որոշ անկյուններից չի լուսանկարվել։
+
+Հետագայում դուք կարող եք նորից կարգավորել դեմքով ապակողպումը Կարգավորումներում։"</string>
+    <string name="face_enroll_partial_dialog_title">Դեմքով ապակողպումը կարգավորված է</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Դեմքով ապակողպման կարգավորման ժամանակը սպառվեց</string>
+    <string name="face_enroll_timeout_dialog_title">Խնդի՞ր է առաջացել</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Դեմքը պետք է լինի շրջանի կենտրոնում։ Նայեք ուղիղ հեռախոսին՝ թեքելով գլուխը։
+
+Եթե դժվարանում եք թեքել գլուխը, փորձեք «Արագ կարգավորումը»։ «Արագ կարգավորման» համար ավելի քիչ է պահանջվում գլուխը թեքել, բայց սկզբում դեմքի ճանաչման ճշգրտությունը կարող է թույլ լինել։"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Փորձեք հիմա կամ ավելի ուշ կարգավորեք դեմքով ապակողպումը՝ անցնելով Կարգավորումներ</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Փորձել Արագ կարգավորումը</string>
+    <string name="face_enrolling_cancel">Չեղարկել</string>
+    <string name="face_enrolling_center_head_circle">Գլուխը պահեք շրջանակի մեջ</string>
+    <string name="face_enrolling_do_it_later">Ավելի ուշ</string>
+    <string name="face_enrolling_error_dialog_message">Սխալ առաջացավ։ Փորձեք ավելի ուշ։</string>
+    <string name="face_enrolling_error_dialog_ok">Եղավ</string>
+    <string name="face_enrolling_error_dialog_title">Գրանցումն ավարտված չէ</string>
+    <string name="face_enrolling_low_quality_dialog_message">Դիմագծերը պարզ չէին։ Խուսափեք մթնշաղից, ստվերներից կամ ուժեղ հետին լուսավորությունից։</string>
+    <string name="face_enrolling_low_quality_dialog_title">Կարգավորեք լուսավորությունը և անշարժ պահեք սարքը</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Միաժամանակ կարող է կարգավորվել միայն մեկ դեմքի նմուշ</string>
+    <string name="face_enrolling_multiple_faces_title">Հայտնաբերվել է մեկ այլ դեմք</string>
+    <string name="face_enrolling_poor_gaze">Նայեք ուղիղ էկրանին</string>
+    <string name="face_enrolling_posture_changed_message">Դեմքով ապակողպումը կարգավորելու համար հեռախոսը պետք է ծալված կամ բացված մնա</string>
+    <string name="face_enrolling_sensor_dirty">Մաքրեք էկրանի վերևի մասը, այդ թվում՝ սև գոտին։</string>
+    <string name="face_enrolling_stay_still">Այդպես պահեք մի քանի վայրկյան</string>
+    <string name="face_enrolling_tilt_head_down">Գլուխը իջեցրեք</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Գլուխը թեքեք սլաքների ուղղությամբ</string>
+    <string name="face_enrolling_tilt_head_up">Գլուխը բարձրացրեք</string>
+    <string name="face_enrolling_title_accessibility">Հեռախոսը պահեք ձեր դեմքի առջև</string>
+    <string name="face_enrolling_title_accessibility_progress">Նայեք ուղիղ էկրանին</string>
+    <string name="face_enrolling_too_close">Հեռախոսը փոքր-ինչ հեռու պահեք</string>
+    <string name="face_enrolling_too_dark">Ձեր դեմքը չի երևում։ Ավելի լուսավոր վայր ընտրեք։</string>
+    <string name="face_enrolling_too_far">Հեռախոսը մի փոքր մոտեցրեք</string>
+    <string name="face_enrolling_too_high">Հեռախոսը մի փոքր իջեցրեք</string>
+    <string name="face_enrolling_too_left">Հեռախոսը տեղաշարժեք աջ</string>
+    <string name="face_enrolling_too_low">Հեռախոսն ավելի բարձր պահեք</string>
+    <string name="face_enrolling_too_right">Հեռախոսը տեղաշարժեք ձախ</string>
+</resources>

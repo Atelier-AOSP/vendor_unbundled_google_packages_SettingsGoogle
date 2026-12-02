@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Reduce a intensidade da vibración cando o teléfono está estable e coa pantalla cara arriba</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Reduce a intensidade da vibración cando a tableta está estable e coa pantalla cara arriba</string>
+    <string name="adaptive_charging_footer" product="default">Para axudar a aumentar a vida útil da batería, o teu teléfono aprende da túa rutina de carga e espera a que precises cargala por completo.</string>
+    <string name="adaptive_charging_footer" product="tablet">Para axudar a aumentar a vida útil da batería, a túa tableta aprende da túa rutina de carga e espera a que precises cargala por completo.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Para axudar a aumentar a vida útil da batería, a carga ponse en pausa no 90 % mentres o teléfono estea na base</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Para axudar a aumentar a vida útil da batería, a carga ponse en pausa no 90 % mentres a tableta estea na base</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Para axudar a aumentar a vida útil da batería, a carga porase en pausa no 90 % mentres o teléfono estea na base</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Para axudar a aumentar a vida útil da batería, a carga porase en pausa no 90 % mentres a tableta estea na base</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">A próxima vez que o teléfono estea na base, a carga porase en pausa no 90 % para protexer a batería</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">A próxima vez que a tableta estea na base, a carga porase en pausa no 90 % para protexer a batería</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Para protexer a batería, a carga ponse en pausa ao chegar ao %1$s mentres o teléfono estea na base</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Para protexer a batería, a carga ponse en pausa ao chegar ao %1$s mentres a tableta estea na base</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Agora, cando collas o teléfono ou toques a pantalla, podes usar o desbloqueo facial.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Agora, cando collas a tableta ou toques a pantalla, podes usar o desbloqueo facial.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Activarase automaticamente durante un período de tempo curto cando o teléfono se conecte a un cargador</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Activarase automaticamente durante un período de tempo curto cando a tableta se conecte a un cargador</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Agora podes desbloquear o teléfono ou verificar a túa identidade co recoñecemento facial (por exemplo, cando queiras iniciar sesión nunha aplicación ou aprobar unha compra)</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Agora podes desbloquear a tableta ou verificar a túa identidade coa cara (por exemplo, cando queiras iniciar sesión nunha aplicación ou aprobar unha compra)</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Agora podes utilizar a cara para desbloquear o teléfono ou verificar a túa identidade (por exemplo, cando queiras iniciar sesión nunha aplicación ou aprobar unha compra).
+
+O desbloqueo facial funciona mellor cando hai luz suficiente e non levas máscara nin lentes escuras."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Agora podes utilizar a cara para desbloquear a tableta ou verificar a túa identidade (por exemplo, cando queiras iniciar sesión nunha aplicación ou aprobar unha compra).
+
+O desbloqueo facial funciona mellor cando hai luz suficiente e non levas máscara nin lentes escuras."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Agora, cando collas o teléfono ou toques a pantalla, podes usar o desbloqueo facial.\n\nO desbloqueo facial funciona mellor cando hai luz suficiente e non levas máscara nin lentes escuras.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Agora, cando collas a tableta ou toques a pantalla, podes desbloqueala coa cara.\n\nO desbloqueo facial funciona mellor cando hai luz suficiente e non levas máscara nin lentes escuras.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Agora, cando collas o teléfono ou toques a pantalla, poderás usar o desbloqueo facial. Para usar esta función, o teléfono ten que esta pregado.\n\nO desbloqueo facial funciona mellor cando hai luz suficiente e non levas máscara nin lentes escuras.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Agora, cando collas a tableta ou toques a pantalla, poderás usar o desbloqueo facial. Para usar esta función, a tableta ten que esta pregada.\n\nO desbloqueo facial funciona mellor cando hai luz suficiente e non levas máscara nin lentes escuras.</string>
+    <string name="suw_warranty_description" product="default">Para consultar a garantía limitada, selecciona o país no que compraches este dispositivo.&lt;br />&lt;br />A garantía tamén está dispoñible en &lt;b>Configuración > Acerca do teléfono > Garantía limitada&lt;/b>, así como en g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Para consultar a garantía limitada, selecciona o país no que compraches este dispositivo.&lt;br />&lt;br />A garantía tamén está dispoñible en &lt;b>Configuración > Acerca da tableta > Garantía limitada&lt;/b>, así como en g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Para consultar a garantía limitada, selecciona o país no que compraches este dispositivo. A garantía tamén está dispoñible en Configuración > Acerca do teléfono > Garantía limitada, así como en g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Para consultar a garantía limitada, selecciona o país no que compraches este dispositivo. A garantía tamén está dispoñible en Configuración > Acerca da tableta > Garantía limitada, así como en g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Aforra enerxía para que a batería do teléfono dure máis tempo entre cargas</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Aforra enerxía para que a batería da tableta dure máis tempo entre cargas</string>
+</resources>

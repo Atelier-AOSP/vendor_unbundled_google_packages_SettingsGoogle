@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Dodajte račun</string>
+    <string name="onboarding_add_location">Dodajte lokaciju</string>
+    <string name="onboarding_address_confirm_introduction">Potvrdite jesu li adrese aktuelne i tačne, uključujući prethodno sačuvane adrese. Ovo je potrebno da vam dajemo novosti o javnom prevozu.</string>
+    <string name="onboarding_address_error_dialog_message">Ovo će vam omogućiti da dobijate pravovremene novosti o javnom prevozu za putovanje na posao dok ste još kod kuće ili na poslu</string>
+    <string name="onboarding_address_error_dialog_title">Da nastavite, postavite lokaciju doma i rada</string>
+    <string name="onboarding_address_introduction">Ovo će vam omogućiti da dobijate pravovremene novosti o javnom prevozu za putovanje na posao dok ste još kod kuće ili na poslu.</string>
+    <string name="onboarding_address_introduction_link">Saznajte više o kućnoj i poslovnoj adresi</string>
+    <string name="onboarding_allset_introduction">Obavještenja na zaključanom ekranu će postajati korisnija kako budu učila o vašem putovanju na posao.</string>
+    <string name="onboarding_allset_title">Spremni ste!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Saznajte više o odobrenjima za lokaciju</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Da dobijate novosti o putovanju na posao javnim prevozom na uređaju, ažurirajte postavke lokacije u pozadini za Google Mape na \"Dozvoli sve vrijeme\" i \"Koristi preciznu lokaciju\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Ne, hvala</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Postavke</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Potreban je pristup lokaciji</string>
+    <string name="onboarding_background_location_button">Postavke</string>
+    <string name="onboarding_background_location_dialog_message">"Na sljedećem ekranu poništite odabir za \"Dozvoli sve vrijeme\" da promijenite način na koji Mape mogu pristupati vašoj lokaciji.
+
+Promjena ove postavke će možda uticati na druge funkcije Mapa."</string>
+    <string name="onboarding_background_location_dialog_positive">Idi u Postavke</string>
+    <string name="onboarding_background_location_dialog_title">Otvoriti postavke lokacije na Google Mapama?</string>
+    <string name="onboarding_background_location_negative_content">Ostavite ovu opciju uključenu da Google može slati pravovremene informacije o javnom prevozu kada ste kod kuće ili na poslu.</string>
+    <string name="onboarding_background_location_negative_title">Lokacija u pozadini je uključena</string>
+    <string name="onboarding_background_location_positive_content">Uključite ovu opciju u Postavkama da Google može slati pravovremene informacije o javnom prevozu kada ste kod kuće ili na poslu.</string>
+    <string name="onboarding_background_location_positive_title">Lokacija u pozadini je isključena</string>
+    <string name="onboarding_button_close">Zatvori</string>
+    <string name="onboarding_button_done">Gotovo</string>
+    <string name="onboarding_button_next">Naprijed</string>
+    <string name="onboarding_button_settings">Postavke putovanja na posao</string>
+    <string name="onboarding_button_skip">Preskoči</string>
+    <string name="onboarding_button_to_google_wallet">Idite u Google Novčanik</string>
+    <string name="onboarding_choose_account">Odaberite račun</string>
+    <string name="onboarding_confirm_location">Potvrdite lokacije doma i rada</string>
+    <string name="onboarding_confirm_permissions">Potvrdite postavke lokacije</string>
+    <string name="onboarding_enable_location_dialog_message">Lokacija uređaja je isključena. Uključite je da Google može pristupati detaljima o putovanju na posao.</string>
+    <string name="onboarding_enable_location_dialog_positive">Nastavi</string>
+    <string name="onboarding_enable_location_dialog_title">Uključiti lokaciju uređaja?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Uvijek možete ponovo pokrenuti tok otvaranjem aplikacije Moj Pixel i odlaskom u \"Svakodnevni alati\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Izađi</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Izaći sada?</string>
+    <string name="onboarding_finish_introduction">Spremni ste, a novosti o javnom prevozu će se prilagoditi putovanju na posao kada Google za nekoliko sedmica nauči vaš raspored.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">U Google Novčanik možete dodati karte za javni prevoz i upravljati njima.</string>
+    <string name="onboarding_finish_title">Kreiranje profila</string>
+    <string name="onboarding_get_started">Započnite</string>
+    <string name="onboarding_home_address">Kućna adresa</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Postavite lokaciju doma i rada da pravovremeno dobijate novosti o javnom prevozu i putovanju na posao</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimizirajte iskustvo s javnim prevozom putem obavještenja u stvarnom vremenu na početnom i zaključanom ekranu</string>
+    <string name="onboarding_introduction_first_sentence_title">Brzo i besprijekorno</string>
+    <string name="onboarding_introduction_second_sentence_content">Potvrdite postavke lokacije tokom postavljanja da Google može slati proaktivna obavještenja o vremenu polaska, kašnjenjima i alternativnim rutama</string>
+    <string name="onboarding_introduction_second_sentence_title">Savršeno je prilagođeno</string>
+    <string name="onboarding_introduction_third_sentence_content">Postavite način rada za javni prevoz da automatski podesite postavke telefona kada putujete na posao</string>
+    <string name="onboarding_introduction_third_sentence_title">Sinhronizirano je s putovanjem</string>
+    <string name="onboarding_introduction_title">Pojednostavite putovanje na posao</string>
+    <string name="onboarding_maps_timeline_button">Postavke vremenskog slijeda</string>
+    <string name="onboarding_maps_timeline_dialog_message">Da isključite vremenski slijed, promijenite postavke na sljedećem ekranu.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Otvoriti kontrole aktivnosti Google računa?</string>
+    <string name="onboarding_maps_timeline_negative_content">Ostavite ovu opciju uključenu da Google može slati ažuriranja u pravo vrijeme, na osnovu vaše historije putovanja na posao.</string>
+    <string name="onboarding_maps_timeline_negative_title">Vremenski slijed je uključen</string>
+    <string name="onboarding_maps_timeline_positive_content">Uključite ovu opciju u postavkama Google računa da šaljemo ažuriranja u pravo vrijeme, na osnovu vaše historije putovanja na posao.</string>
+    <string name="onboarding_maps_timeline_positive_title">Vremenski slijed je isključen</string>
+    <string name="onboarding_no_data_network_dialog_message">"Nemate mrežnu vezu.
+Ovo bi mogao biti privremeni problem. Pokušajte ponovo ili se povežite s drugom WiFi mrežom."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Zatvori</string>
+    <string name="onboarding_no_data_network_dialog_title">Nešto nije uredu</string>
+    <string name="onboarding_permission_dialog_negative">Otkaži</string>
+    <string name="onboarding_permission_dialog_positive">Postavke vremenskog slijeda</string>
+    <string name="onboarding_permissions_error_dialog_message">Da nastavite, morate uključiti obje postavke. Ovo omogućava Google Mapama da pristupaju detaljima o putovanju na posao da možete optimizirati javni prevoz.</string>
+    <string name="onboarding_permissions_error_dialog_title">Potvrdite obje postavke lokacije</string>
+    <string name="onboarding_permissions_introduction">Dozvolite Google Mapama da pristupaju detaljima o putovanju na posao da možete optimizirati javni prevoz. Da nastavite, morate uključiti obje postavke.</string>
+    <string name="onboarding_set_location">Postavite lokacije doma i rada</string>
+    <string name="onboarding_setup_transit_mode">Postavite način rada za javni prevoz</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Uvijek uključite da možete koristiti slušalice</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Koristite Bluetooth prilikom putovanja na posao</string>
+    <string name="onboarding_transit_mode_introduction">Dodirnite karticu \"Načini rada\" u Brzim postavkama da uključite način rada za javni prevoz i pristupite postavkama.</string>
+    <string name="onboarding_transit_mode_introduction_link">Saznajte više o načinima rada</string>
+    <string name="onboarding_transit_mode_main_footer_title">Koristite način rada za javni prevoz</string>
+    <string name="onboarding_transit_mode_setting_category">Jačina zvuka i povezivost uređaja</string>
+    <string name="onboarding_transit_mode_settings_introduction">Podesite jačinu zvuka i uključite Bluetooth dok putujete na posao</string>
+    <string name="onboarding_transit_mode_silent">Utišano</string>
+    <string name="onboarding_transit_mode_sound_on">Zvuk je uključen</string>
+    <string name="onboarding_transit_mode_vibrate_only">Samo vibracija</string>
+    <string name="onboarding_transit_mode_volume_introduction">Podesite postavke jačine zvuka dok ste u javnom prevozu</string>
+    <string name="onboarding_work_address">Poslovna adresa</string>
+    <string name="transit_mode_connectivity_settings_category">Povezivost tokom javnog prevoza</string>
+    <string name="transit_mode_footer_introduction">Budite u toku s putovanjem na posao putem novosti o vremenu polaska, kašnjenjima i alternativnim rutama u stvarnom vremenu.</string>
+    <string name="transit_mode_footer_learn_more_text">Postavite obavještenja o putovanju na posao</string>
+    <string name="transit_mode_settings_introduction">Napravite raspored za automatsko uključivanje načina rada za javni prevoz i prilagodite postavke za jačinu zvuka uređaja i Bluetooth.</string>
+    <string name="transit_mode_settings_title">Postavke načina rada</string>
+    <string name="transit_mode_subtext">Postavite jačinu zvuka, Bluetooth i drugo</string>
+    <string name="transit_mode_title">Javni prevoz</string>
+    <string name="transit_mode_volume_settings_category">Postavke jačine zvuka tokom korištenja javnog prevoza</string>
+</resources>

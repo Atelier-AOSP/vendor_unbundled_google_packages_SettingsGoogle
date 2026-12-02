@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Ја намалува јачината на вибрациите кога телефонот е во мирување, а екранот е свртен нагоре</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Ја намалува јачината на вибрациите кога таблетот е во мирување, а екранот е свртен нагоре</string>
+    <string name="adaptive_charging_footer" product="default">За да го продолжи работниот век на батеријата, телефонот учи кога обично ја полните батеријата и чека сѐ додека не ви треба целосно полнење.</string>
+    <string name="adaptive_charging_footer" product="tablet">За да ви помогне да го продолжите работниот век на батеријата, таблетот ја учи вашата рутина на полнење и чека додека не ви треба да биде целосно полн.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">За да помогне да се продолжи работниот век на батеријата, полнењето се паузира на 90 % додека телефонот е приклучен на док</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">За да помогне да се продолжи работниот век на батеријата, полнењето се паузира на 90 % додека таблетот е приклучен на док</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">За да помогне да се продолжи работниот век на батеријата, полнењето ќе се паузира на 90 % додека телефонот е приклучен на док</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">За да помогне да се продолжи работниот век на батеријата, полнењето ќе се паузира на 90 % додека таблетот е приклучен на док</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Следниот пат кога телефонот ќе се приклучи на док, полнењето ќе се паузира на 90 % за да се заштити батеријата</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Следниот пат кога таблетот ќе се приклучи на док, полнењето ќе се паузира на 90 % за да се заштити батеријата</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">За да се заштити вашата батерија, полнењето е паузирано на %1$s додека телефонот е приклучен на док</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">За да се заштити вашата батерија, полнењето е паузирано на %1$s додека таблетот е приклучен на док</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Отсега ќе може да го отклучувате телефонот со вашиот лик кога ќе го земете телефонот или ќе го допрете екранот.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Сега кога ќе го земете таблетот или допрете на екранот, можете да го користите вашиот лик за да го отклучите</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Ќе се вклучи автоматски накратко кога телефонот ќе се приклучи на полнач</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Ќе се вклучи автоматски накратко кога таблетот ќе се приклучи на полнач</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Сега може да го користите вашиот лик за да го отклучувате телефонот или да потврдувате дека сте вие, како кога се најавувате на апликации или одобрувате купување</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Сега може да го користите вашиот лик за да го отклучите таблетот или да потврдите дека сте вие, како кога се најавувате на апликации или одобрувате купување</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Сега може да го користите ликот за да го отклучите телефонот или да потврдите дека сте вие, како кога се најавувате на апликации или одобрувате купување.
+
+„Отклучување со лик“ функционира најдобро кога има доволно светлина и не носите маска или темни очила."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Сега може да го користите ликот за да го отклучите таблетот или да потврдите дека сте вие, како кога се најавувате на апликации или одобрувате купување.
+
+„Отклучување со лик“ функционира најдобро кога има доволно светлина и не носите маска или темни очила."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Отсега ќе може да го отклучувате телефонот со вашиот лик кога ќе го земете телефонот или ќе го допрете екранот.\n\n„Отклучување со лик“ функционира најдобро кога има доволно светлина и не носите маска или темни очила.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Сега кога ќе го земете таблетот или допрете на екранот, можете да го користите вашиот лик за да го отклучите.\n\n„Отклучување со лик“ функционира најдобро кога има доволно светлина и не носите маска или темни очила.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Отсега ќе може да го отклучувате телефонот со вашиот лик кога ќе го земете телефонот или ќе го допрете екранот. Вашиот телефон мора да биде затворен за да се користи „Отклучување со лик“.\n\n„Отклучување со лик“ функционира најдобро кога има доволно светлина и не носите маска или темни очила.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Сега кога ќе го земете таблетот или допрете на екранот, може да го користите ликот за да го отклучите. Вашиот таблет мора да биде преклопен за да се користи „Отклучување со лик“.\n\n„Отклучување со лик“ функционира најдобро кога има доволно светлина и не носите маска или темни очила.</string>
+    <string name="suw_warranty_description" product="default">За да ја прегледате ограничената гаранција, изберете ја земјата во која го купивте уредот.&lt;br />&lt;br />Гаранцијата е исто така достапна во &lt;b>Поставки > За телефонот > Ограничена гаранција&lt;/b> и g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">За да ја прегледате ограничената гаранција, изберете ја земјата во која го купивте уредот.&lt;br />&lt;br />Гаранцијата е исто така достапна во &lt;b>Поставки > За таблетот > Ограничена гаранција&lt;/b> и g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">За да ја прегледате ограничената гаранција, изберете ја земјата во која го купивте уредот. Гаранцијата е исто така достапна во „Поставки“, потоа „За телефонот“, потоа „Ограничена гаранција“ и g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">За да ја прегледате ограничената гаранција, изберете ја земјата во која го купивте уредот. Гаранцијата е исто така достапна во „Поставки“, потоа „За таблетот“, потоа „Ограничена гаранција“ и g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Штедете енергија за да може батеријата на телефонот да трае подолго меѓу полнењата</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Штедете енергија за да може батеријата на таблетот да трае подолго меѓу полнења</string>
+</resources>

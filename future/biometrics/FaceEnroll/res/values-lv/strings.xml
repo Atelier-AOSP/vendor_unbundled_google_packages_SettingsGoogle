@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Mēģināt vēlreiz</string>
+    <string name="face_enroll_partial_dialog_message">"Iestatīšana ir pabeigta, taču jūsu seja netika tverta no dažiem leņķiem.
+
+Vēlāk iestatījumos varat mēģināt vēlreiz iestatīt autorizāciju pēc sejas."</string>
+    <string name="face_enroll_partial_dialog_title">Autorizācija pēc sejas ir iestatīta</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Iestatot autorizāciju pēc sejas, radās noildze</string>
+    <string name="face_enroll_timeout_dialog_title">Vai radušās problēmas?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Novietojiet seju apļa centrā un skatieties tieši uz tālruni, vienlaikus noliecot galvu.
+
+Ja jums ir grūtības ar galvas kustināšanu, izmēģiniet ātro iestatīšanu. Veicot ātro iestatīšanu, galva būs jākustina mazāk, taču sejas atpazīšana sākumā var būt ne tik precīza."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Mēģiniet vēlreiz tūlīt vai iestatiet autorizāciju pēc sejas vēlāk iestatījumos.</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Izmēģināt ātro iestatīšanu</string>
+    <string name="face_enrolling_cancel">Atcelt</string>
+    <string name="face_enrolling_center_head_circle">Centrējiet galvu aplī</string>
+    <string name="face_enrolling_do_it_later">Vēlāk</string>
+    <string name="face_enrolling_error_dialog_message">Radās problēma. Lūdzu, vēlāk mēģiniet vēlreiz.</string>
+    <string name="face_enrolling_error_dialog_ok">Labi</string>
+    <string name="face_enrolling_error_dialog_title">Reģistrēšana netika pabeigta</string>
+    <string name="face_enrolling_low_quality_dialog_message">Sejas detaļas bija neskaidras. Izvairieties no vāja apgaismojuma, ēnām vai no spilgta izgaismojuma.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Pielāgojiet apgaismojumu un turiet ierīci nekustīgi</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Vienlaikus var iestatīt tikai vienu seju.</string>
+    <string name="face_enrolling_multiple_faces_title">Tika uztverta vēl viena seja</string>
+    <string name="face_enrolling_poor_gaze">Skatieties tieši uz tālruni</string>
+    <string name="face_enrolling_posture_changed_message">Lai iestatītu autorizāciju pēc sejas, tālrunim jāpaliek aizvērtam vai atvērtam.</string>
+    <string name="face_enrolling_sensor_dirty">Notīriet ekrāna augšdaļu, arī melno joslu.</string>
+    <string name="face_enrolling_stay_still">Dažas sekundes nekustieties.</string>
+    <string name="face_enrolling_tilt_head_down">Nolieciet galvu uz leju</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Nolieciet galvu bultiņas virzienā.</string>
+    <string name="face_enrolling_tilt_head_up">Paceliet galvu uz augšu</string>
+    <string name="face_enrolling_title_accessibility">Turiet tālruni sejas priekšā</string>
+    <string name="face_enrolling_title_accessibility_progress">Turpiniet skatīties tieši uz tālruni</string>
+    <string name="face_enrolling_too_close">Pavirziet tālruni tālāk</string>
+    <string name="face_enrolling_too_dark">Seja nav redzama. Izmēģiniet labāku apgaismojumu.</string>
+    <string name="face_enrolling_too_far">Pavirziet tālruni tuvāk</string>
+    <string name="face_enrolling_too_high">Pavirziet tālruni zemāk</string>
+    <string name="face_enrolling_too_left">Pavirziet tālruni pa labi</string>
+    <string name="face_enrolling_too_low">Pavirziet tālruni augstāk</string>
+    <string name="face_enrolling_too_right">Pavirziet tālruni pa kreisi</string>
+</resources>

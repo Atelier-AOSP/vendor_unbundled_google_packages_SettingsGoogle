@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Додати обліковий запис</string>
+    <string name="onboarding_add_location">Додати місцезнаходження</string>
+    <string name="onboarding_address_confirm_introduction">Переконайтеся, що вказані адреси (зокрема збережені раніше) актуальні й точні. Це потрібно, щоб надсилати вам дані про рух громадського транспорту.</string>
+    <string name="onboarding_address_error_dialog_message">Так ви зможете отримувати актуальні сповіщення про рух громадського транспорту, перебуваючи вдома чи на роботі</string>
+    <string name="onboarding_address_error_dialog_title">Щоб продовжити, укажіть домашню й робочу адреси</string>
+    <string name="onboarding_address_introduction">Так ви зможете отримувати актуальні сповіщення про рух громадського транспорту, перебуваючи вдома чи на роботі.</string>
+    <string name="onboarding_address_introduction_link">Докладніше про домашню й робочу адреси</string>
+    <string name="onboarding_allset_introduction">Система вивчатиме ваші щоденні поїздки й із часом показуватиме вам корисніші сповіщення на заблокованому екрані.</string>
+    <string name="onboarding_allset_title">Готово!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Докладніше про дозволи на доступ до геоданих</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Щоб отримувати сповіщення про громадський транспорт на своєму пристрої, змініть налаштування доступу до геоданих у фоновому режимі для Карт Google на \"Завжди дозволяти\" й виберіть \"Використовувати точне місцезнаходження\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Ні, дякую</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Налаштування</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Потрібен доступ до геоданих</string>
+    <string name="onboarding_background_location_button">Налаштування</string>
+    <string name="onboarding_background_location_dialog_message">"На наступному екрані зніміть прапорець \"Завжди дозволяти\", щоб обмежити доступ Карт до ваших геоданих.
+
+Ця зміна може вплинути на роботу інших функцій Карт."</string>
+    <string name="onboarding_background_location_dialog_positive">Відкрити налаштування</string>
+    <string name="onboarding_background_location_dialog_title">Перейти в налаштування доступу до геоданих для Карт Google?</string>
+    <string name="onboarding_background_location_negative_content">Цей параметр має бути ввімкнено, щоб ви могли отримувати від Google актуальну інформацію про громадський транспорт, коли ви вдома чи на роботі.</string>
+    <string name="onboarding_background_location_negative_title">Доступ до геоданих у фоновому режимі ввімкнено</string>
+    <string name="onboarding_background_location_positive_content">Увімкніть цей параметр у налаштуваннях, щоб отримувати від Google актуальну інформацію про громадський транспорт, коли ви вдома чи на роботі.</string>
+    <string name="onboarding_background_location_positive_title">Доступ до геоданих у фоновому режимі вимкнено</string>
+    <string name="onboarding_button_close">Закрити</string>
+    <string name="onboarding_button_done">Готово</string>
+    <string name="onboarding_button_next">Далі</string>
+    <string name="onboarding_button_settings">Налаштування щоденних поїздок</string>
+    <string name="onboarding_button_skip">Пропустити</string>
+    <string name="onboarding_button_to_google_wallet">Перейти в Google Гаманець</string>
+    <string name="onboarding_choose_account">Виберіть обліковий запис</string>
+    <string name="onboarding_confirm_location">Підтвердьте домашню й робочу адреси</string>
+    <string name="onboarding_confirm_permissions">Підтвердьте доступ до геоданих</string>
+    <string name="onboarding_enable_location_dialog_message">Доступ до геоданих пристрою вимкнено. Увімкніть його, щоб дозволити Google отримувати відомості про ваші щоденні поїздки.</string>
+    <string name="onboarding_enable_location_dialog_positive">Продовжити</string>
+    <string name="onboarding_enable_location_dialog_title">Увімкнути доступ до геоданих пристрою?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Ви завжди можете розпочати процес знову. Для цього відкрийте додаток Мій Pixel і виберіть \"Щоденні інструменти\".</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Вийти</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Вийти?</string>
+    <string name="onboarding_finish_introduction">Усе готово. Сповіщення про рух громадського транспорту адаптуватимуться до ваших щоденних поїздок протягом кількох тижнів, поки Google вивчатиме ваш графік.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Ви також можете додавати в Google Гаманець проїзні документи й керувати ними.</string>
+    <string name="onboarding_finish_title">Створення профілю</string>
+    <string name="onboarding_get_started">Почати</string>
+    <string name="onboarding_home_address">Домашня адреса</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Укажіть домашню й робочу адреси, щоб отримувати актуальні сповіщення про рух громадського транспорту</string>
+    <string name="onboarding_introduction_first_sentence_content">Оптимізуйте поїздки громадським транспортом завдяки актуальним сповіщенням на головному й заблокованому екранах</string>
+    <string name="onboarding_introduction_first_sentence_title">Швидко й легко</string>
+    <string name="onboarding_introduction_second_sentence_content">Під час налаштування підтвердьте доступ до геоданих, щоб завчасно отримувати від Google сповіщення про час відправлення, затримки й альтернативні маршрути</string>
+    <string name="onboarding_introduction_second_sentence_title">Ідеальна персоналізація</string>
+    <string name="onboarding_introduction_third_sentence_content">Налаштуйте режим громадського транспорту, щоб налаштування телефона автоматично змінювалися під час ваших щоденних поїздок</string>
+    <string name="onboarding_introduction_third_sentence_title">Синхронізація з вашими поїздками</string>
+    <string name="onboarding_introduction_title">Зробіть щоденні поїздки зручнішими</string>
+    <string name="onboarding_maps_timeline_button">Налаштування Хронології</string>
+    <string name="onboarding_maps_timeline_dialog_message">Щоб вимкнути Хронологію, змініть налаштування на наступному екрані.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Відкрити розділ \"Відстеження дій\" в обліковому записі Google?</string>
+    <string name="onboarding_maps_timeline_negative_content">Цей параметр має бути ввімкнено, щоб ви могли отримувати від Google актуальну інформацію в потрібний час на основі історії своїх щоденних поїздок.</string>
+    <string name="onboarding_maps_timeline_negative_title">Хронологію ввімкнено</string>
+    <string name="onboarding_maps_timeline_positive_content">Увімкніть цей параметр у налаштуваннях облікового запису Google, щоб отримувати актуальну інформацію в потрібний час на основі історії своїх щоденних поїздок.</string>
+    <string name="onboarding_maps_timeline_positive_title">Хронологію вимкнено</string>
+    <string name="onboarding_no_data_network_dialog_message">"Немає з’єднання з мережею.
+Проблема може бути тимчасовою. Повторіть спробу або під’єднайте пристрій до іншої мережі Wi-Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Закрити</string>
+    <string name="onboarding_no_data_network_dialog_title">Сталася помилка</string>
+    <string name="onboarding_permission_dialog_negative">Скасувати</string>
+    <string name="onboarding_permission_dialog_positive">Налаштування Хронології</string>
+    <string name="onboarding_permissions_error_dialog_message">Щоб продовжити, увімкніть обидва налаштування. Тоді в Карт Google буде доступ до відомостей про ваші щоденні поїздки, щоб ви могли оптимізувати маршрут.</string>
+    <string name="onboarding_permissions_error_dialog_title">Підтвердьте обидва налаштування геоданих</string>
+    <string name="onboarding_permissions_introduction">Дозвольте Картам Google отримувати доступ до відомостей про ваші щоденні поїздки, щоб ви могли оптимізувати маршрут. Щоб продовжити, увімкніть обидва налаштування.</string>
+    <string name="onboarding_set_location">Укажіть домашню й робочу адреси</string>
+    <string name="onboarding_setup_transit_mode">Налаштуйте режим громадського транспорту</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Завжди ввімкнено, щоб ви могли використовувати навушники</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Bluetooth під час щоденних поїздок</string>
+    <string name="onboarding_transit_mode_introduction">Натисніть плитку \"Режими\" у Швидких налаштуваннях, щоб увімкнути режим громадського транспорту й відкрити його налаштування.</string>
+    <string name="onboarding_transit_mode_introduction_link">Докладніше про режими</string>
+    <string name="onboarding_transit_mode_main_footer_title">Використання режиму громадського транспорту</string>
+    <string name="onboarding_transit_mode_setting_category">Гучність пристрою і можливість зв’язку</string>
+    <string name="onboarding_transit_mode_settings_introduction">Налаштуйте гучність і вмикайте Bluetooth на час щоденних поїздок</string>
+    <string name="onboarding_transit_mode_silent">Без звуку</string>
+    <string name="onboarding_transit_mode_sound_on">Звук увімкнено</string>
+    <string name="onboarding_transit_mode_vibrate_only">Лише вібрація</string>
+    <string name="onboarding_transit_mode_volume_introduction">Налаштуйте гучність на час поїздок громадським транспортом</string>
+    <string name="onboarding_work_address">Робоча адреса</string>
+    <string name="transit_mode_connectivity_settings_category">Можливість зв’язку під час поїздок</string>
+    <string name="transit_mode_footer_introduction">Отримуйте актуальні сповіщення про свої щоденні поїздки, зокрема про час відправлення, затримки й альтернативні маршрути.</string>
+    <string name="transit_mode_footer_learn_more_text">Налаштувати сповіщення про щоденні поїздки</string>
+    <string name="transit_mode_settings_introduction">Заплануйте час автоматичного ввімкнення режиму громадського транспорту й налаштуйте параметри Bluetooth і гучності пристрою.</string>
+    <string name="transit_mode_settings_title">Налаштування режиму</string>
+    <string name="transit_mode_subtext">Налаштуйте гучність, Bluetooth тощо</string>
+    <string name="transit_mode_title">Громадський транспорт</string>
+    <string name="transit_mode_volume_settings_category">Налаштування гучності на час поїздок</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Noch einmal versuchen</string>
+    <string name="face_enroll_partial_dialog_message">"Fertig. Allerdings wurde dein Gesicht nicht aus allen Blickwinkeln aufgenommen.
+
+Du kannst die Entsperrung per Gesichtserkennung in den Einstellungen später noch einmal einrichten."</string>
+    <string name="face_enroll_partial_dialog_title">Entsperrung per Gesichtserkennung ist eingerichtet</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Zeitüberschreitung beim Einrichten der Gesichtsentsperrung</string>
+    <string name="face_enroll_timeout_dialog_title">Gibt es ein Problem?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Achte darauf, dass sich dein Gesicht in der Mitte des Kreises befindet und du direkt auf dein Smartphone blickst, während du den Kopf neigst.
+
+Falls du Schwierigkeiten hast, den Kopf zu bewegen, kannst du die Schnelleinrichtung der Gesichtsentsperrung ausprobieren. Mit ihr musst du den Kopf weniger bewegen. Es kann jedoch sein, dass die Gesichtswiedererkennung zu Beginn nicht so genau ist."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Du kannst es entweder jetzt noch einmal versuchen oder die Entsperrung per Gesichtserkennung später in den Einstellungen einrichten</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Schnelleinrichtung ausprobieren</string>
+    <string name="face_enrolling_cancel">Abbrechen</string>
+    <string name="face_enrolling_center_head_circle">Richte deinen Kopf in der Mitte des Kreises aus</string>
+    <string name="face_enrolling_do_it_later">Später erledigen</string>
+    <string name="face_enrolling_error_dialog_message">Ein Fehler ist aufgetreten. Bitte versuch es später noch einmal.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Scan wurde nicht abgeschlossen</string>
+    <string name="face_enrolling_low_quality_dialog_message">Die Gesichtsmerkmale waren nicht klar erkennbar. Vermeide schwaches Licht, Schatten oder starke Hintergrundbeleuchtung.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Beleuchtung anpassen und Gerät ruhig halten</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Du kannst jeweils nur ein Gesicht aufnehmen</string>
+    <string name="face_enrolling_multiple_faces_title">Anderes Gesicht erkannt</string>
+    <string name="face_enrolling_poor_gaze">Bitte sieh direkt auf dein Smartphone</string>
+    <string name="face_enrolling_posture_changed_message">Das Smartphone muss während der Einrichtung der Gesichtsentsperrung auf- bzw. zugeklappt bleiben</string>
+    <string name="face_enrolling_sensor_dirty">Reinige den oberen Teil deines Bildschirms, einschließlich der schwarzen Leiste.</string>
+    <string name="face_enrolling_stay_still">Halte dein Gerät einige Sekunden lang ruhig</string>
+    <string name="face_enrolling_tilt_head_down">Neige deinen Kopf nach unten</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Neige deinen Kopf in Richtung des Pfeils</string>
+    <string name="face_enrolling_tilt_head_up">Hebe deinen Kopf an</string>
+    <string name="face_enrolling_title_accessibility">Halte das Smartphone vor dein Gesicht</string>
+    <string name="face_enrolling_title_accessibility_progress">Sieh weiterhin direkt auf dein Smartphone</string>
+    <string name="face_enrolling_too_close">Bewege dein Smartphone weiter weg</string>
+    <string name="face_enrolling_too_dark">Gesicht nicht erkannt. Sorge für bessere Beleuchtung.</string>
+    <string name="face_enrolling_too_far">Bewege dein Smartphone näher heran</string>
+    <string name="face_enrolling_too_high">Bewege dein Smartphone nach unten</string>
+    <string name="face_enrolling_too_left">Bewege dein Smartphone nach rechts</string>
+    <string name="face_enrolling_too_low">Bewege dein Smartphone nach oben</string>
+    <string name="face_enrolling_too_right">Bewege dein Smartphone nach links</string>
+</resources>

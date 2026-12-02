@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">এটি আপনার বর্তমান সব ফিঙ্গারপ্রিন্ট মুছে দেবে এবং আবার ফিঙ্গারপ্রিন্ট আনলক সেট-আপ না হওয়া পর্যন্ত, নিজের ফোন আনলক করতে বা পরিচয় যাচাই করতে ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">এটি আপনার বর্তমান সব ফিঙ্গারপ্রিন্ট মুছে দেবে এবং আবার ফিঙ্গারপ্রিন্ট আনলক সেট-আপ না হওয়া পর্যন্ত, নিজের ট্যাবলেট আনলক করতে বা পরিচয় যাচাই করতে ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">আপনি এখন নিজের ফোন আনলক বা পরিচয় যাচাই করার জন্য ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন। অতিরিক্ত সুবিধার জন্য আপনি অন্য ফিঙ্গারপ্রিন্ট যোগ করতে পারবেন।</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">আপনি এখন নিজের ট্যাবলেট আনলক বা পরিচয় যাচাই করার জন্য ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন। অতিরিক্ত সুবিধার জন্য আপনি আরেকটি ফিঙ্গারপ্রিন্ট যোগ করতে পারবেন।</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">আপনি যেকোনও সময় সেটিংস থেকে ফেস মডেল মুছে ফেলতে বা \'ফেস আনলক\' ফিচার বন্ধ করে দিতে পারবেন। আপনি মুছে না ফেলা পর্যন্ত ফেস মডেল ফোনে সেভ করা থাকে।</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">"আপনি যেকোনও সময় সেটিংস থেকে ফেস মডেল মুছে ফেলতে বা 'ফেস আনলক' ফিচার বন্ধ করে দিতে পারবেন। আপনি মুছে না ফেলা পর্যন্ত ফেস মডেল ট্যাবলেটে সেভ করা থাকে।"</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">আপনার ফোন আনলক করতে বা অ্যাপে আপনিই আছেন তা যাচাই করতে নিজের মুখ ব্যবহার করুন</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">আপনার ফোন আনলক করতে বা অ্যাপে আপনিই আছেন তা যাচাই করতে ফেস ব্যবহার করুন</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">আপনার ফোন আনলক করতে অথবা অ্যাপে নিজের পরিচয় যাচাই করাতে ফিঙ্গারপ্রিন্ট ব্যবহার করুন</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">আপনার ট্যাবলেট আনলক করতে অথবা অ্যাপে নিজের পরিচয় যাচাই করতে ফিঙ্গারপ্রিন্ট ব্যবহার করুন</string>
+</resources>

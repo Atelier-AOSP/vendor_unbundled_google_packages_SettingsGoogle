@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Jaribu tena</string>
+    <string name="face_enroll_partial_dialog_message">"Uko tayari sasa, ila baadhi ya sehemu za uso wako hazijanaswa.
+
+Unaweza kujaribu kuweka tena mipangilio ya kufungua kwa uso baadaye katika Mipangilio."</string>
+    <string name="face_enroll_partial_dialog_title">Umeweka mipangilio ya kufungua kwa uso</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Muda wa kuweka mipangilio ya kufungua kwa uso umeisha</string>
+    <string name="face_enroll_timeout_dialog_title">Unatatizika?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Weka uso wako katikati ya mduara na uangalie simu yako moja kwa moja huku ukiinamisha kichwa chako.
+
+Ikiwa una tatizo kusogeza kichwa chako, jaribu Kuweka Mipangilio Haraka. Kuweka Mipangilio Haraka kunahitaji usisogeze kichwa sana lakini hali hii inaweza kusababisha utambuzi wa uso usiwe sahihi zaidi mwanzoni."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Jaribu tena sasa au uweke mipangilio ya kufungua kwa uso baadaye katika Mipangilio</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Jaribu Kuweka Mipangilio Haraka</string>
+    <string name="face_enrolling_cancel">Ghairi</string>
+    <string name="face_enrolling_center_head_circle">Lenga kichwa chako katikati ya mduara</string>
+    <string name="face_enrolling_do_it_later">Ifanye baadaye</string>
+    <string name="face_enrolling_error_dialog_message">Hitilafu fulani imetokea. Tafadhali jaribu tena baadaye.</string>
+    <string name="face_enrolling_error_dialog_ok">Sawa</string>
+    <string name="face_enrolling_error_dialog_title">Usajili wako haujakamilika</string>
+    <string name="face_enrolling_low_quality_dialog_message">Maelezo ya uso hayaeleweki. Epuka mwangaza hafifu, vivuli au mwangaza mkali wa nyuma.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Rekebisha mwangaza na ushikilie bila kusogeza</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Unaweza kuweka mipangilio ya uso mmoja tu kwa wakati mmoja</string>
+    <string name="face_enrolling_multiple_faces_title">Imetambua uso mwingine</string>
+    <string name="face_enrolling_poor_gaze">Angalia simu yako moja kwa moja</string>
+    <string name="face_enrolling_posture_changed_message">Lazima simu ibaki katika hali ya kukunjwa au kufunguliwa ili uweke mipangilio ya kufungua kwa uso</string>
+    <string name="face_enrolling_sensor_dirty">Safisha sehemu ya juu ya skrini yako, ikiwa ni pamoja na upau mweusi.</string>
+    <string name="face_enrolling_stay_still">Usitikisike kwa sekunde chache</string>
+    <string name="face_enrolling_tilt_head_down">Inamisha kichwa chako chini</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Elekeza kichwa chako kwenye kishale</string>
+    <string name="face_enrolling_tilt_head_up">Inua kichwa chako juu</string>
+    <string name="face_enrolling_title_accessibility">Shikilia simu yako mbele ya uso wako</string>
+    <string name="face_enrolling_title_accessibility_progress">Endelea kuangalia simu yako moja kwa moja</string>
+    <string name="face_enrolling_too_close">Sogeza simu yako mbali zaidi</string>
+    <string name="face_enrolling_too_dark">Uso wako hauonekani. Jaribu kwenye mwanga bora.</string>
+    <string name="face_enrolling_too_far">Sogeza simu yako karibu kidogo</string>
+    <string name="face_enrolling_too_high">Sogeza simu yako chini zaidi</string>
+    <string name="face_enrolling_too_left">Sogeza simu yako kulia</string>
+    <string name="face_enrolling_too_low">Sogeza simu yako juu zaidi</string>
+    <string name="face_enrolling_too_right">Sogeza simu yako kushoto</string>
+</resources>

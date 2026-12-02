@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Verringert die Vibrationsstärke, wenn das Smartphone still liegt und das Display nach oben zeigt</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Verringert die Vibrationsstärke, wenn das Tablet still liegt und das Display nach oben zeigt</string>
+    <string name="adaptive_charging_footer" product="default">Um die Akkulaufzeit zu verlängern, passt sich dein Smartphone deinen Ladegewohnheiten an und wartet mit dem vollständigen Aufladen, bis es benötigt wird.</string>
+    <string name="adaptive_charging_footer" product="tablet">Um die Akkulaufzeit zu verlängern, passt sich dein Tablet deinen Ladegewohnheiten an und wartet mit dem vollständigen Aufladen, bis es benötigt wird.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Um die Lebensdauer des Akkus zu verlängern, stoppt der Ladevorgang bei 90 %, wenn das Smartphone angedockt ist</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Um die Lebensdauer des Akkus zu verlängern, stoppt der Ladevorgang bei 90 %, wenn das Tablet angedockt ist</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Um die Lebensdauer des Akkus zu verlängern, wird der Ladevorgang bei 90 % angehalten, wenn das Smartphone angedockt ist</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Um die Lebensdauer des Akkus zu verlängern, wird der Ladevorgang bei 90 % angehalten, wenn das Tablet angedockt ist</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Das nächste Mal, wenn das Smartphone angedockt ist, wird der Ladevorgang bei 90 % angehalten, um den Akku zu schonen</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Das nächste Mal, wenn das Tablet angedockt ist, wird der Ladevorgang bei 90 % angehalten, um den Akku zu schonen</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Wenn dein Smartphone angedockt ist, wird das Laden zur Schonung deines Akkus bei %1$s pausiert</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Wenn dein Tablet angedockt ist, wird das Laden zur Schonung deines Akkus bei %1$s pausiert</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Wenn du jetzt dein Smartphone zur Hand nimmst oder auf das Display tippst, kannst du es mit der Gesichtserkennung entsperren.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Wenn du jetzt dein Tablet zur Hand nimmst oder auf das Display tippst, kannst du es mit der Gesichtserkennung entsperren.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Schaltet sich automatisch für kurze Zeit ein, wenn dein Smartphone an ein Ladegerät angeschlossen wird</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Schaltet sich automatisch für kurze Zeit ein, wenn dein Tablet an ein Ladegerät angeschlossen ist</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Du kannst jetzt mithilfe der Gesichtserkennung dein Smartphone entsperren oder deine Identität bestätigen, beispielsweise um dich in Apps anzumelden oder einen Kauf zu autorisieren</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Du kannst jetzt mithilfe der Gesichtserkennung dein Tablet entsperren oder deine Identität bestätigen, beispielsweise um dich in Apps anzumelden oder einen Kauf zu autorisieren</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Du kannst jetzt die Gesichtserkennung verwenden, um dein Smartphone zu entsperren oder deine Identität zu bestätigen, z. B. um dich in Apps anzumelden oder Käufe zu autorisieren.
+
+Die Entsperrung per Gesichtserkennung funktioniert am besten, wenn es hell genug ist und du keine Maske oder dunkle Brille trägst."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Du kannst jetzt die Gesichtserkennung verwenden, um dein Tablet zu entsperren oder deine Identität zu bestätigen, z. B. um dich in Apps anzumelden oder Käufe zu autorisieren.
+
+Die Entsperrung per Gesichtserkennung funktioniert am besten, wenn es hell genug ist und du keine Maske oder dunkle Brille trägst."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Wenn du jetzt dein Smartphone zur Hand nimmst oder auf das Display tippst, kannst du es mithilfe der Gesichtserkennung entsperren.\n\nDie Entsperrung per Gesichtserkennung funktioniert am besten, wenn die Umgebung hell genug ist und du keine Maske oder Brille mit dunklen Gläsern trägst.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Wenn du jetzt dein Tablet zur Hand nimmst oder auf das Display tippst, kannst du es mithilfe der Gesichtserkennung entsperren.\n\nDie Entsperrung per Gesichtserkennung funktioniert am besten, wenn die Umgebung hell genug ist und du keine Maske oder Brille mit dunklen Gläsern trägst.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Wenn du jetzt dein Smartphone zur Hand nimmst oder auf das Display tippst, kannst du es mithilfe der Gesichtserkennung entsperren. Das Smartphone muss zugeklappt sein, damit du die Entsperrung per Gesichtserkennung verwenden kannst.\n\nDie Entsperrung per Gesichtserkennung funktioniert am besten, wenn es hell genug ist und du keine Maske oder dunkle Brille trägst.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Wenn du jetzt dein Tablet zur Hand nimmst oder auf das Display tippst, kannst du es mithilfe der Gesichtserkennung entsperren. Das Tablet muss zugeklappt sein, damit du die Entsperrung per Gesichtserkennung verwenden kannst.\n\nDie Entsperrung per Gesichtserkennung funktioniert am besten, wenn es hell genug ist und du keine Maske oder dunkle Brille trägst.</string>
+    <string name="suw_warranty_description" product="default">Wenn du die beschränkte Garantie aufrufen möchtest, wähle das Land aus, in dem du dieses Gerät gekauft hast.&lt;br />&lt;br />Du findest die Garantie auch unter &lt;b>Einstellungen > Über das Telefon > Beschränkte Garantie&lt;/b> und unter g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Wenn du die beschränkte Garantie aufrufen möchtest, wähle das Land aus, in dem du dieses Gerät gekauft hast.&lt;br />&lt;br />Du findest die Garantie auch unter &lt;b>Einstellungen > Über das Tablet > Beschränkte Garantie&lt;/b> und unter g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Wenn du die beschränkte Garantie aufrufen möchtest, wähle das Land aus, in dem du dieses Gerät gekauft hast. Du findest die Garantie auch unter „Einstellungen“ > „Über das Telefon“ > „Beschränkte Garantie“ und unter g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Wenn du die beschränkte Garantie aufrufen möchtest, wähle das Land aus, in dem du dieses Gerät gekauft hast. Du findest die Garantie auch unter „Einstellungen“ > „Über das Tablet“ > „Beschränkte Garantie“ und unter g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Energie sparen, damit der Akku deines Smartphones bis zum nächsten Laden länger hält</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Energie sparen, damit der Akku deines Tablets bis zum nächsten Laden länger hält</string>
+</resources>

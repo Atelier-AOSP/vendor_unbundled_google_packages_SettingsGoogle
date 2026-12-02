@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">खाता हाल्नुहोस्</string>
+    <string name="onboarding_add_location">कुनै लोकेसन हाल्नुहोस्</string>
+    <string name="onboarding_address_confirm_introduction">तपाईंले हालको सटीक ठेगाना प्रदान गर्नुभएको छ र पहिले सेभ गरिएका ठेगाना पनि सही छन् भन्ने कुरा सुनिश्चित गर्नुहोस्। तपाईंलाई सार्वजनिक यातायातसम्बन्धी अद्यावधिक जानकारी प्रदान गर्नका निम्ति यो जानकारी चाहिन्छ।</string>
+    <string name="onboarding_address_error_dialog_message">तपाईंले यसो गर्नुभयो भने तपाईं आफ्नो घर वा कार्यस्थलबाट निस्कनुअघि नै आफूले यात्रा गर्ने सार्वजनिक यातायातसम्बन्धी अद्यावधिक जानकारी समयमा नै प्राप्त गर्न सक्नु हुने छ</string>
+    <string name="onboarding_address_error_dialog_title">जारी राख्न घर र कार्यस्थलहरू सेट गर्नुहोस्</string>
+    <string name="onboarding_address_introduction">तपाईंले यसो गर्नुभयो भने तपाईं आफ्नो घर वा कार्यस्थलबाट निस्कनुअघि नै आफूले यात्रा गर्ने सार्वजनिक यातायातसम्बन्धी अद्यावधिक जानकारी समयमा नै प्राप्त गर्न सक्नु हुने छ।</string>
+    <string name="onboarding_address_introduction_link">तपाईंको घर र कार्यस्थलका ठेगानाहरूका बारेमा थप जान्नुहोस्</string>
+    <string name="onboarding_allset_introduction">लकस्क्रिन नोटिफिकेसनहरूले तपाईंको यात्राका बारेमा बुझ्दै जाँदा ती नोटिफिकेसनहरू अझ उपयोगी हुँदै जाने छन्।</string>
+    <string name="onboarding_allset_title">तपाईं अब पूर्ण रूपमा तयार हुनुहुन्छ!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">लोकेसन प्रयोग गर्ने अनुमतिका बारेमा थप जान्नुहोस्</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">आफ्नो डिभाइसमा सार्वजनिक यातायातको यात्रासम्बन्धी अद्यावधिक जानकारी प्राप्त गर्न Google नक्साको ब्याकग्राउन्डमा लोकेसन प्रयोग गर्ने सेटिङ परिवर्तन गरेर \"सधैँ लोकेसन प्रयोग गर्ने अनुमति दिनुहोस्\" र \"सटीक लोकेसन प्रयोग गर्नुहोस्\" बनाउनुहोस्।</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">पर्दैन, धन्यवाद</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">सेटिङ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">लोकेसन प्रयोग गर्ने अनुमति दिनु पर्ने हुन्छ</string>
+    <string name="onboarding_background_location_button">सेटिङ</string>
+    <string name="onboarding_background_location_dialog_message">"नक्साले तपाईंको लोकेसन कसरी एक्सेस गर्न सक्छ भन्ने कुरा परिवर्तन गर्न अर्को स्क्रिनमा गई \"सधैँ अनुमति दिनुहोस्\" को चयन रद्द गर्नुहोस्।
+
+तपाईंले यो सेटिङ परिवर्तन गर्नुभयो भने नक्साका अन्य सुविधाहरूमा प्रभाव पर्न सक्छ।"</string>
+    <string name="onboarding_background_location_dialog_positive">सेटिङमा जानुहोस्</string>
+    <string name="onboarding_background_location_dialog_title">Google नक्साको लोकेसन सेटिङमा जाने हो?</string>
+    <string name="onboarding_background_location_negative_content">Google ले तपाईं आफ्नो घर वा कार्यस्थलबाट निस्कनुअघि नै सार्वजनिक यातायातसम्बन्धी जानकारी समयमा नै पठाउन सकोस् भन्नाका लागि यसलाई अन राखिराख्नुहोस्।</string>
+    <string name="onboarding_background_location_negative_title">ब्याकग्राउन्डमा लोकेसन प्रयोग गर्ने अनुमति अन छ</string>
+    <string name="onboarding_background_location_positive_content">Google लाई तपाईं आफ्नो घर वा कार्यस्थलबाट निस्कनुअघि नै सार्वजनिक यातायातसम्बन्धी जानकारी समयमा नै पठाउने अनुमति दिन सेटिङमा गई यसलाई अन गर्नुहोस्।</string>
+    <string name="onboarding_background_location_positive_title">ब्याकग्राउन्डमा लोकेसन प्रयोग गर्ने अनुमति अफ छ</string>
+    <string name="onboarding_button_close">बन्द गर्नुहोस्</string>
+    <string name="onboarding_button_done">भयो</string>
+    <string name="onboarding_button_next">अर्को</string>
+    <string name="onboarding_button_settings">यात्रासम्बन्धी सेटिङ</string>
+    <string name="onboarding_button_skip">स्किप गर्नुहोस्</string>
+    <string name="onboarding_button_to_google_wallet">Google Wallet मा जानुहोस्</string>
+    <string name="onboarding_choose_account">कुनै खाता छनौट गर्नुहोस्</string>
+    <string name="onboarding_confirm_location">घर तथा कार्यस्थलहरू पुष्टि गर्नुहोस्</string>
+    <string name="onboarding_confirm_permissions">लोकेसन सेटिङ पुष्टि गर्नुहोस्</string>
+    <string name="onboarding_enable_location_dialog_message">तपाईंको डिभाइसको लोकेसन अफ गरिएको छ। Google ले तपाईंका यात्रासम्बन्धी विवरणहरू एक्सेस गर्न सकोस् भन्नाका लागि यसलाई अन गर्नुहोस्।</string>
+    <string name="onboarding_enable_location_dialog_positive">जारी राख्नुहोस्</string>
+    <string name="onboarding_enable_location_dialog_title">डिभाइसको लोकेसन अन गर्ने हो?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">तपाईं जुनसुकै बेला मेरो Pixel एप खोलेर र \"दैनिक जीवनमा उपयोगी टुलहरू\" मा गएर यो प्रक्रिया फेरि सुरु गर्न सक्नुहुन्छ</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">बाहिरिनुहोस्</string>
+    <string name="onboarding_exit_confirmation_dialog_title">अहिले नै बाहिरिने हो?</string>
+    <string name="onboarding_finish_introduction">तपाईं पूर्ण रूपमा तयार हुनुहुन्छ र Google लाई तपाईंको समयतालिकाका बारेमा जान्न केही हप्ता लाग्ने भएकाले तपाईंले प्राप्त गर्ने सार्वजनिक यातायातसम्बन्धी जानकारी तपाईंको यात्राअनुसार समायोजन हुँदै जाने छन्।</string>
+    <string name="onboarding_finish_set_transit_card_introduction">तपाईं Google Wallet मा यातायात पास हाल्न वा व्यवस्थापन गर्न पनि सक्नुहुन्छ।</string>
+    <string name="onboarding_finish_title">प्रोफाइल बनाइँदै छ</string>
+    <string name="onboarding_get_started">सुरु गर्नुहोस्</string>
+    <string name="onboarding_home_address">घरको ठेगाना</string>
+    <string name="onboarding_introduction_alternative_sentence_content">आफूले यात्रा गर्ने सार्वजनिक यातायातसम्बन्धी अद्यावधिक जानकारी समयमा नै प्राप्त गर्न आफ्नो घर तथा कार्यस्थलहरू सेट गर्नुहोस्</string>
+    <string name="onboarding_introduction_first_sentence_content">तपाईंको होम र लक स्क्रिनमा देखाइने सार्वजनिक यातायातसम्बन्धी अद्यावधिक जानकारी हेरेर आफ्नो यात्रा सहज बनाउनुहोस्</string>
+    <string name="onboarding_introduction_first_sentence_title">छिटो तथा सजिलो</string>
+    <string name="onboarding_introduction_second_sentence_content">Google ले प्रस्थान हुने समय, ढिलाइ र वैकल्पिक मार्गहरूका बारेमा अग्रिम रूपमा अद्यावधिक जानकारी पठाउन सकोस् भन्नाका लागि सेटअप गर्ने क्रममा लोकेसन सेटिङ पुष्टि गर्नुहोस्</string>
+    <string name="onboarding_introduction_second_sentence_title">राम्रोसँग कस्टमाइज गरिएको</string>
+    <string name="onboarding_introduction_third_sentence_content">तपाईंले यात्रा गरिरहेका बेला आफ्नो फोनका सेटिङ स्वतः मिलाउन सार्वजनिक यातायात मोड सेटअप गर्नुहोस्</string>
+    <string name="onboarding_introduction_third_sentence_title">तपाईंको यात्राअनुसार सिंक गरिएको</string>
+    <string name="onboarding_introduction_title">अझ सजिलैसँग आवतजावत गर्नुहोस्</string>
+    <string name="onboarding_maps_timeline_button">टाइमलाइन सेटिङ</string>
+    <string name="onboarding_maps_timeline_dialog_message">टाइमलाइन अफ गर्न अर्को स्क्रिनमा गई आफूले तय गरेका सेटिङ परिवर्तन गर्नुहोस्।</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google खाताबाट गरिने गतिविधिसम्बन्धी सेटिङमा जाने हो?</string>
+    <string name="onboarding_maps_timeline_negative_content">Google ले तपाईंको यात्रासम्बन्धी हिस्ट्रीका आधारमा अद्यावधिक जानकारी सही समयमा पठाउन सकोस् भन्नाका लागि यसलाई अन राखिराख्नुहोस्।</string>
+    <string name="onboarding_maps_timeline_negative_title">टाइमलाइन अन छ</string>
+    <string name="onboarding_maps_timeline_positive_content">तपाईंको यात्रासम्बन्धी हिस्ट्रीका आधारमा अद्यावधिक जानकारी सही समयमा पठाउन सकियोस् भन्नाका लागि आफ्नो Google खाताका सेटिङमा गई यसलाई अन गर्नुहोस्।</string>
+    <string name="onboarding_maps_timeline_positive_title">टाइमलाइन अफ छ</string>
+    <string name="onboarding_no_data_network_dialog_message">"इन्टरनेट छैन।
+यो एक अस्थायी समस्या हुन सक्छ। फेरि प्रयास गर्नुहोस् वा अर्को Wi-Fi नेटवर्कमा कनेक्ट गर्नुहोस्।"</string>
+    <string name="onboarding_no_data_network_dialog_positive">बन्द गर्नुहोस्</string>
+    <string name="onboarding_no_data_network_dialog_title">कुनै समस्या आयो</string>
+    <string name="onboarding_permission_dialog_negative">रद्द गर्नुहोस्</string>
+    <string name="onboarding_permission_dialog_positive">टाइमलाइनसम्बन्धी सेटिङ</string>
+    <string name="onboarding_permissions_error_dialog_message">जारी राख्न अनिवार्य रूपमा दुवै सेटिङ अन गर्नु पर्छ। तपाईंले यसो गर्नुभयो भने तपाईं आफ्नो यात्रा सहज बनाउन सक्नुहोस् भन्नाका लागि Google नक्साले तपाईंका यात्रासम्बन्धी विवरणहरू एक्सेस गर्न पाउने छ।</string>
+    <string name="onboarding_permissions_error_dialog_title">दुवै लोकेसन सेटिङ पुष्टि गर्नुहोस्</string>
+    <string name="onboarding_permissions_introduction">तपाईं आफ्नो यात्रा सहज बनाउन सक्नुहोस् भन्नाका लागि Google नक्सालाई तपाईंका यात्रासम्बन्धी विवरणहरू एक्सेस गर्न दिनुहोस्। जारी राख्न अनिवार्य रूपमा दुवै सेटिङ अन गर्नु पर्छ।</string>
+    <string name="onboarding_set_location">घर र कार्यस्थलहरू सेट गर्नुहोस्</string>
+    <string name="onboarding_setup_transit_mode">सार्वजनिक यातायात मोड सेटअप गर्नुहोस्</string>
+    <string name="onboarding_transit_mode_bluetooth_text">हेडफोन प्रयोग गर्न सकियोस् भन्नाका लागि यसलाई सधैँ अन गर्नुहोस्</string>
+    <string name="onboarding_transit_mode_bluetooth_title">यात्रा गर्दा ब्लुटुथ प्रयोग गर्नुहोस्</string>
+    <string name="onboarding_transit_mode_introduction">सार्वजनिक यातायात मोड अन गर्न र यसका सेटिङ एक्सेस गर्न द्रुत सेटिङमा गई \"मोडहरू\" टाइलमा ट्याप गर्नुहोस्।</string>
+    <string name="onboarding_transit_mode_introduction_link">मोडहरूका बारेमा थप जान्नुहोस्</string>
+    <string name="onboarding_transit_mode_main_footer_title">सार्वजनिक यातायात मोड प्रयोग गरिँदै छ</string>
+    <string name="onboarding_transit_mode_setting_category">डिभाइसको भोल्युम तथा कनेक्टिभिटी</string>
+    <string name="onboarding_transit_mode_settings_introduction">तपाईंले यात्रा गर्ने क्रममा भोल्युम घटबढ गर्नुहोस् र ब्लुटुथ अन गर्नुहोस्</string>
+    <string name="onboarding_transit_mode_silent">साइलेन्ट</string>
+    <string name="onboarding_transit_mode_sound_on">साउन्ड अन गर्नुहोस्</string>
+    <string name="onboarding_transit_mode_vibrate_only">भाइब्रेसन मात्र</string>
+    <string name="onboarding_transit_mode_volume_introduction">तपाईंले सार्वजनिक यातायातमार्फत यात्रा गर्दा भोल्युमका सेटिङ मिलाउनुहोस्</string>
+    <string name="onboarding_work_address">कार्यस्थलको ठेगाना</string>
+    <string name="transit_mode_connectivity_settings_category">सार्वजनिक यातायातमा यात्रा गरिरहेका बेला कनेक्टिभिटी</string>
+    <string name="transit_mode_footer_introduction">प्रस्थान गर्ने समय, ढिलाइ र वैकल्पिक मार्गहरूका बारेमा अद्यावधिक जानकारी प्राप्त गरी आफ्नो यात्राका बारेमा जानकार रहनुहोस्।</string>
+    <string name="transit_mode_footer_learn_more_text">यात्रासम्बन्धी नोटिफिकेसनहरू सेटअप गर्नुहोस्</string>
+    <string name="transit_mode_settings_introduction">सार्वजनिक यातायात मोड स्वतः अन गर्ने समयतालिका तय गर्नुहोस् र आफ्नो डिभाइसको भोल्युम तथा ब्लुटुथसम्बन्धी प्राथमिकताहरू सेट गर्नुहोस्।</string>
+    <string name="transit_mode_settings_title">मोडसम्बन्धी सेटिङ</string>
+    <string name="transit_mode_subtext">भोल्युम, ब्लुटुथ र अन्य कुरा सेट गर्नुहोस्</string>
+    <string name="transit_mode_title">सार्वजनिक यातायात</string>
+    <string name="transit_mode_volume_settings_category">सार्वजनिक यातायातमा यात्रा गरिरहेका बेला भोल्युमसम्बन्धी सेटिङ</string>
+</resources>

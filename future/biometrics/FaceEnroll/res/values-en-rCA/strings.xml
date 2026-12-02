@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Try again</string>
+    <string name="face_enroll_partial_dialog_message">"You’re all set, but some angles of your face weren’t captured.
+
+You can try setting up Face Unlock again later in Settings."</string>
+    <string name="face_enroll_partial_dialog_title">Face Unlock is set up</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Face Unlock setup timed out</string>
+    <string name="face_enroll_timeout_dialog_title">Having trouble?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Keep your face in the center of the circle and look directly at your phone while tilting your head.
+
+If you’re having trouble moving your head, try Fast Setup. Fast Setup requires less head motion but could result in less accurate face recognition at first."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Try again now or set up Face Unlock later in Settings</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Try Fast Setup</string>
+    <string name="face_enrolling_cancel">Cancel</string>
+    <string name="face_enrolling_center_head_circle">Center your head in the circle</string>
+    <string name="face_enrolling_do_it_later">Do it later</string>
+    <string name="face_enrolling_error_dialog_message">Something went wrong. Please try again later.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Enrollment was not completed</string>
+    <string name="face_enrolling_low_quality_dialog_message">Face details were unclear. Avoid dim light, shadows, or strong backlighting.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Adjust lighting and hold steady</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Only one face can be set up at a time</string>
+    <string name="face_enrolling_multiple_faces_title">Another face is detected</string>
+    <string name="face_enrolling_poor_gaze">Look more directly at your phone</string>
+    <string name="face_enrolling_posture_changed_message">The phone must remain folded or unfolded to set up Face Unlock</string>
+    <string name="face_enrolling_sensor_dirty">Clean the top of your screen, including the black bar.</string>
+    <string name="face_enrolling_stay_still">Stay still for a few seconds</string>
+    <string name="face_enrolling_tilt_head_down">Tilt your head down</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Tilt your head towards the arrow</string>
+    <string name="face_enrolling_tilt_head_up">Tilt your head up</string>
+    <string name="face_enrolling_title_accessibility">Hold your phone in front of your face</string>
+    <string name="face_enrolling_title_accessibility_progress">Keep looking directly at your phone</string>
+    <string name="face_enrolling_too_close">Move your phone farther away</string>
+    <string name="face_enrolling_too_dark">Can’t see your face. Try better lighting.</string>
+    <string name="face_enrolling_too_far">Move your phone closer</string>
+    <string name="face_enrolling_too_high">Move your phone lower</string>
+    <string name="face_enrolling_too_left">Move your phone to the right</string>
+    <string name="face_enrolling_too_low">Move your phone higher</string>
+    <string name="face_enrolling_too_right">Move your phone to the left</string>
+</resources>

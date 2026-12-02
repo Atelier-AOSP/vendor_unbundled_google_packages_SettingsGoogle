@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Add account</string>
+    <string name="onboarding_add_location">Add a location</string>
+    <string name="onboarding_address_confirm_introduction">Confirm that your addresses are current and exact, including previously saved ones. This is needed to give you public transport updates.</string>
+    <string name="onboarding_address_error_dialog_message">"This will allow you to get timely public transport updates about your commute when you're still at home or work"</string>
+    <string name="onboarding_address_error_dialog_title">Set home and work locations to continue</string>
+    <string name="onboarding_address_introduction">This will allow you to get timely public transport updates about your commute when you’re still at home or work.</string>
+    <string name="onboarding_address_introduction_link">Learn more about your home and work addresses</string>
+    <string name="onboarding_allset_introduction">Lock screen notifications will get more helpful as they learn your commute.</string>
+    <string name="onboarding_allset_title">"You're ready to go!"</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Learn more about location permissions</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">"To get public transport commute updates on your device, update your Google Maps background location settings to 'Allow all the time' and 'Use precise location'."</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">No thanks</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Settings</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Location access needed</string>
+    <string name="onboarding_background_location_button">Settings</string>
+    <string name="onboarding_background_location_dialog_message">"On the next screen, deselect 'Allow all the time' to change how Maps can access your location.
+
+Changing this setting may affect other Maps features."</string>
+    <string name="onboarding_background_location_dialog_positive">Go to Settings</string>
+    <string name="onboarding_background_location_dialog_title">Go to Google Maps location settings?</string>
+    <string name="onboarding_background_location_negative_content">"Keep this on so that Google can send timely public transport info when you're at home or work."</string>
+    <string name="onboarding_background_location_negative_title">Background location is on</string>
+    <string name="onboarding_background_location_positive_content">"Turn on in settings to allow Google to send timely public transport info when you're at home or work."</string>
+    <string name="onboarding_background_location_positive_title">Background location is off</string>
+    <string name="onboarding_button_close">Close</string>
+    <string name="onboarding_button_done">Done</string>
+    <string name="onboarding_button_next">Next</string>
+    <string name="onboarding_button_settings">Commute settings</string>
+    <string name="onboarding_button_skip">Skip</string>
+    <string name="onboarding_button_to_google_wallet">Go to Google Wallet</string>
+    <string name="onboarding_choose_account">Choose an account</string>
+    <string name="onboarding_confirm_location">Confirm home and work locations</string>
+    <string name="onboarding_confirm_permissions">Confirm location settings</string>
+    <string name="onboarding_enable_location_dialog_message">"Your device's location is turned off. Turn it on so that Google can access your commute details."</string>
+    <string name="onboarding_enable_location_dialog_positive">Continue</string>
+    <string name="onboarding_enable_location_dialog_title">Turn on device location?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">"You can always restart the flow by opening your My Pixel app and navigating to 'Everyday tools'"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Exit</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Exit now?</string>
+    <string name="onboarding_finish_introduction">"You're all set, and your public transport updates will adapt to your commute as Google takes a few weeks to learn your schedule."</string>
+    <string name="onboarding_finish_set_transit_card_introduction">You can also add or manage transport passes in Google Wallet.</string>
+    <string name="onboarding_finish_title">Creating profile</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_home_address">Home address</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Set home and work locations to get timely public transport updates about your commute</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimise your travel experience with real-time updates on your home and lock screen</string>
+    <string name="onboarding_introduction_first_sentence_title">Fast &amp; seamless</string>
+    <string name="onboarding_introduction_second_sentence_content">Confirm location settings during setup so that Google can send proactive updates about departure times, delays and alternative routes</string>
+    <string name="onboarding_introduction_second_sentence_title">Perfectly customised</string>
+    <string name="onboarding_introduction_third_sentence_content">"Set up Transport Mode to automatically adjust your phone settings when you're commuting"</string>
+    <string name="onboarding_introduction_third_sentence_title">Synced to your travel</string>
+    <string name="onboarding_introduction_title">Simplify your commute</string>
+    <string name="onboarding_maps_timeline_button">Timeline settings</string>
+    <string name="onboarding_maps_timeline_dialog_message">To turn off Timeline, change your settings on the next screen.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Go to Google Account Activity controls?</string>
+    <string name="onboarding_maps_timeline_negative_content">Keep this on so that Google can send updates at the right time, based on your commute history.</string>
+    <string name="onboarding_maps_timeline_negative_title">Timeline is on</string>
+    <string name="onboarding_maps_timeline_positive_content">Turn on in your Google Account settings to send updates at the right time, based on your commute history.</string>
+    <string name="onboarding_maps_timeline_positive_title">Timeline is off</string>
+    <string name="onboarding_no_data_network_dialog_message">"You don't have a network connection.
+This could be a temporary problem. Try again or connect to another Wi-Fi network."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Close</string>
+    <string name="onboarding_no_data_network_dialog_title">Something went wrong</string>
+    <string name="onboarding_permission_dialog_negative">Cancel</string>
+    <string name="onboarding_permission_dialog_positive">Timeline settings</string>
+    <string name="onboarding_permissions_error_dialog_message">Both settings must be turned on to continue. This allows Google Maps to access your commute details so that you can optimise your public transport.</string>
+    <string name="onboarding_permissions_error_dialog_title">Confirm both location settings</string>
+    <string name="onboarding_permissions_introduction">Allow Google Maps to access your commute details so that you can optimise your travel. Both settings must be turned on to continue.</string>
+    <string name="onboarding_set_location">Set home and work locations</string>
+    <string name="onboarding_setup_transit_mode">Set up Transport Mode</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Always turn on so that you can use headphones</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Use Bluetooth while commuting</string>
+    <string name="onboarding_transit_mode_introduction">"Tap the 'Modes' tile in Quick Settings to turn on Transport Mode and access its settings."</string>
+    <string name="onboarding_transit_mode_introduction_link">Learn more about modes</string>
+    <string name="onboarding_transit_mode_main_footer_title">Using Transport Mode</string>
+    <string name="onboarding_transit_mode_setting_category">Device volume and connectivity</string>
+    <string name="onboarding_transit_mode_settings_introduction">"Adjust your volume and turn on Bluetooth while you're commuting"</string>
+    <string name="onboarding_transit_mode_silent">Silent</string>
+    <string name="onboarding_transit_mode_sound_on">Sound on</string>
+    <string name="onboarding_transit_mode_vibrate_only">Vibrate only</string>
+    <string name="onboarding_transit_mode_volume_introduction">"Adjust volume settings while you're on public transport"</string>
+    <string name="onboarding_work_address">Work address</string>
+    <string name="transit_mode_connectivity_settings_category">Connectivity during travel</string>
+    <string name="transit_mode_footer_introduction">Stay ahead of your commute with real-time updates on departure times, delays and alternative routes.</string>
+    <string name="transit_mode_footer_learn_more_text">Set up commute notifications</string>
+    <string name="transit_mode_settings_introduction">Schedule times for Transport Mode to return on automatically, and set preferences for your device volume and Bluetooth.</string>
+    <string name="transit_mode_settings_title">Mode settings</string>
+    <string name="transit_mode_subtext">Set volume, Bluetooth and more</string>
+    <string name="transit_mode_title">Public transport</string>
+    <string name="transit_mode_volume_settings_category">Volume settings during travel</string>
+</resources>

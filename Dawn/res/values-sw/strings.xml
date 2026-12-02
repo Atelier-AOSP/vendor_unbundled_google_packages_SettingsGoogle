@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Weka akaunti</string>
+    <string name="onboarding_add_location">Weka anwani ya mahali</string>
+    <string name="onboarding_address_confirm_introduction">Thibitisha kuwa anwani zako ni sahihi na zinatumika kwa sasa, ikiwa ni pamoja na ulizohifadhi awali. Hatua hii inahitajika ili kukupa taarifa za usafiri wa umma.</string>
+    <string name="onboarding_address_error_dialog_message">Hatua hii itakuwezesha kupata taarifa za usafiri wa umma za wakati unaofaa kuhusu safari yako ukiwa bado nyumbani au kazini</string>
+    <string name="onboarding_address_error_dialog_title">Weka anwani ya nyumbani na ya kazini ili uendelee</string>
+    <string name="onboarding_address_introduction">Hatua hii itakuwezesha kupata taarifa za usafiri wa umma za wakati unaofaa kuhusu safari yako ukiwa bado nyumbani au kazini.</string>
+    <string name="onboarding_address_introduction_link">Pata maelezo zaidi kuhusu anwani zako za nyumbani na za kazini</string>
+    <string name="onboarding_allset_introduction">Arifa kwenye skrini iliyofungwa zitakuwa muhimu zaidi kadiri zinavyojifunza kuhusu safari zako.</string>
+    <string name="onboarding_allset_title">Umekamilisha!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Pata maelezo zaidi kuhusu ruhusa za mahali</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Ili upate taarifa za usafiri wa umma kwenye kifaa chako, sasisha mipangilio yako ya ruhusa za kubainisha mahali chinichini kwenye Ramani za Google iwe \"Ruhusu kila wakati\" na \"Tumia eneo mahususi.\"</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Hapana</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Mipangilio</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Unahitaji kuruhusu ufikiaji wa data ya mahali ulipo</string>
+    <string name="onboarding_background_location_button">Mipangilio</string>
+    <string name="onboarding_background_location_dialog_message">"Katika skrini inayofuata, acha kuchagua mipangilio ya \"Ruhusu kila wakati\" ili ubadilishe jinsi huduma ya Ramani inavyoweza kufikia data ya mahali ulipo.
+
+Kubadilisha mipangilio hii kunaweza kuathiri vipengele vingine vya Ramani."</string>
+    <string name="onboarding_background_location_dialog_positive">Nenda kwenye Mipangilio</string>
+    <string name="onboarding_background_location_dialog_title">Ungependa kwenda kwenye mipangilio ya mahali ya Ramani za Google?</string>
+    <string name="onboarding_background_location_negative_content">Usizime mipangilio hii ili Google iweze kukutumia taarifa za usafiri wa umma za wakati unaofaa, ukiwa nyumbani au kazini.</string>
+    <string name="onboarding_background_location_negative_title">Umewasha mipangilio ya ruhusa ya kubainisha mahali chinichini</string>
+    <string name="onboarding_background_location_positive_content">Washa katika Mipangilio ili kuruhusu Google ikutumie taarifa za usafiri wa umma za wakati unaofaa ukiwa kazini au nyumbani.</string>
+    <string name="onboarding_background_location_positive_title">Umezima mipangilio ya ruhusa ya kubainisha mahali chinichini</string>
+    <string name="onboarding_button_close">Funga</string>
+    <string name="onboarding_button_done">Nimemaliza</string>
+    <string name="onboarding_button_next">Endelea</string>
+    <string name="onboarding_button_settings">Mipangilio ya safari</string>
+    <string name="onboarding_button_skip">Ruka</string>
+    <string name="onboarding_button_to_google_wallet">Nenda kwenye Pochi ya Google</string>
+    <string name="onboarding_choose_account">Chagua akaunti</string>
+    <string name="onboarding_confirm_location">Thibitisha anwani ya nyumbani na ya kazini</string>
+    <string name="onboarding_confirm_permissions">Thibitisha mipangilio ya mahali</string>
+    <string name="onboarding_enable_location_dialog_message">Umezima kipengele cha kutambua mahali kilipo kifaa chako. Kiwashe ili Google ifikie maelezo ya safari zako.</string>
+    <string name="onboarding_enable_location_dialog_positive">Endelea</string>
+    <string name="onboarding_enable_location_dialog_title">Ungependa kuwasha kipengele cha kutambua mahali kilipo kifaa?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Unaweza kuanzisha upya utaratibu huu wakati wowote kwa kufungua programu yako ya Pixel Yangu na kwenda kwenye \"Zana za Kutumia Kila Siku\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Funga</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Ungependa kufunga sasa?</string>
+    <string name="onboarding_finish_introduction">Kila kitu ni shwari na taarifa zako za usafiri wa umma zitaambatana na safari zako baada ya Google kuchukua wiki kadhaa kufahamu ratiba yako.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Unaweza pia kuweka au kudhibiti pasi za usafiri wa umma katika Pochi ya Google.</string>
+    <string name="onboarding_finish_title">Inaanzisha wasifu</string>
+    <string name="onboarding_get_started">Anza</string>
+    <string name="onboarding_home_address">Anwani ya nyumbani</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Weka anwani ya nyumbani na ya kazini ili upate taarifa za wakati unaofaa kuhusu usafiri wako</string>
+    <string name="onboarding_introduction_first_sentence_content">Boresha hali yako ya kutumia usafiri wa umma ukitumia taarifa za muda halisi kwenye skrini yako ya kwanza na iliyofungwa</string>
+    <string name="onboarding_introduction_first_sentence_title">Haraka na rahisi</string>
+    <string name="onboarding_introduction_second_sentence_content">Thibitisha ruhusa za mahali wakati wa kuweka mipangilio ili Google iweze kukutumia taarifa za mapema kuhusu saa za kuondoka, matukio ya kuchelewa na njia mbadala</string>
+    <string name="onboarding_introduction_second_sentence_title">Imewekewa mapendeleo kikamilifu</string>
+    <string name="onboarding_introduction_third_sentence_content">Weka mipangilio ya Hali ya usafiri wa umma ili urekebishe kiotomatiki mipangilio ya simu yako unaposafiri</string>
+    <string name="onboarding_introduction_third_sentence_title">Imesawazishwa ilingane na safari zako</string>
+    <string name="onboarding_introduction_title">Rahisisha safari zako</string>
+    <string name="onboarding_maps_timeline_button">Mipangilio ya Rekodi ya Maeneo Uliyotembelea</string>
+    <string name="onboarding_maps_timeline_dialog_message">Ili uzime kipengele cha Rekodi ya Maeneo Uliyotembelea, badilisha mipangilio katika skrini inayofuata.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Ungependa kwenda kwenye vidhibiti vya shughuli za Akaunti ya Google?</string>
+    <string name="onboarding_maps_timeline_negative_content">Usizime mipangilio hii ili Google iweze kukutumia masasisho ya wakati unaofaa, kulingana na historia yako ya safari.</string>
+    <string name="onboarding_maps_timeline_negative_title">Umewasha Rekodi ya Maeneo Uliyotembelea</string>
+    <string name="onboarding_maps_timeline_positive_content">Washa katika mipangilio ya Akaunti yako ya Google ili upate taarifa kwa wakati unaofaa, kulingana na historia yako ya safari.</string>
+    <string name="onboarding_maps_timeline_positive_title">Umezima Rekodi ya Maeneo Uliyotembelea</string>
+    <string name="onboarding_no_data_network_dialog_message">"Huna muunganisho wa mtandao. 
+Hili linaweza kuwa tatizo la muda. Jaribu tena au uunganishe na mtandao mwingine wa Wi-Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Funga</string>
+    <string name="onboarding_no_data_network_dialog_title">Hitilafu fulani imetokea</string>
+    <string name="onboarding_permission_dialog_negative">Acha</string>
+    <string name="onboarding_permission_dialog_positive">Mipangilio ya Rekodi ya Maeneo Uliyotembelea</string>
+    <string name="onboarding_permissions_error_dialog_message">Ni lazima uwashe mipangilio yote miwili ili uendelee. Kuwasha kunaruhusu huduma ya Ramani za Google ifikie maelezo ya safari zako ili uboreshe usafiri wako wa umma.</string>
+    <string name="onboarding_permissions_error_dialog_title">Thibitisha mipangilio yote miwili ya mahali</string>
+    <string name="onboarding_permissions_introduction">Ruhusu huduma ya Ramani za Google ifikie maelezo ya safari zako ili uboreshe usafiri wako wa umma. Ni lazima uwashe mipangilio yote miwili ili uendelee.</string>
+    <string name="onboarding_set_location">Weka anwani ya nyumbani na ya kazini</string>
+    <string name="onboarding_setup_transit_mode">Kuweka Hali ya usafiri wa umma</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Washa kila wakati ili uweze kutumia vipokea sauti vya kichwani</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Kutumia Bluetooth unaposafiri</string>
+    <string name="onboarding_transit_mode_introduction">Gusa kigae cha \"Hali\" katika Mipangilio ya Haraka ili uwashe hali ya Usafiri wa Umma na ufikie mipangilio yake.</string>
+    <string name="onboarding_transit_mode_introduction_link">Pata maelezo zaidi kuhusu hali</string>
+    <string name="onboarding_transit_mode_main_footer_title">Kutumia Usafiri wa Umma</string>
+    <string name="onboarding_transit_mode_setting_category">Muunganisho na kiwango cha sauti ya kifaa</string>
+    <string name="onboarding_transit_mode_settings_introduction">Rekebisha kiwango cha sauti cha kifaa chako na uwashe Bluetooth wakati unasafiri</string>
+    <string name="onboarding_transit_mode_silent">Kimya</string>
+    <string name="onboarding_transit_mode_sound_on">Umewasha sauti</string>
+    <string name="onboarding_transit_mode_vibrate_only">Mtetemo tu</string>
+    <string name="onboarding_transit_mode_volume_introduction">Rekebisha mipangilio ya kiwango cha sauti wakati unatumia usafiri wa umma</string>
+    <string name="onboarding_work_address">Anwani ya kazini</string>
+    <string name="transit_mode_connectivity_settings_category">Muunganisho unapotumia usafiri wa umma</string>
+    <string name="transit_mode_footer_introduction">Jitayarishe kwa safari yako kwa kupokea taarifa katika muda halisi kuhusu saa za kuondoka, matukio ya kuchelewa na njia mbadala.</string>
+    <string name="transit_mode_footer_learn_more_text">Weka mipangilio ya arifa kuhusu safari</string>
+    <string name="transit_mode_settings_introduction">Ratibu saa za hali ya Usafiri wa umma zijirudie kiotomatiki na uweke mapendeleo ya sauti na Bluetooth ya kifaa chako.</string>
+    <string name="transit_mode_settings_title">Mipangilio ya hali</string>
+    <string name="transit_mode_subtext">Weka mipangilio ya kiwango cha sauti, ya Bluetooth na zaidi</string>
+    <string name="transit_mode_title">Usafiri wa umma</string>
+    <string name="transit_mode_volume_settings_category">Mipangilio ya kiwango cha sauti unapotumia usafiri wa umma</string>
+</resources>

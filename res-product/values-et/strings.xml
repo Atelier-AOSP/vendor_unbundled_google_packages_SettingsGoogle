@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Vähendab vibreerimise tugevust, kui teie telefon seisab paigal ja ekraan on ülespoole</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Vähendab vibreerimise tugevust, kui teie tahvelarvuti seisab paigal ja ekraan on ülespoole</string>
+    <string name="adaptive_charging_footer" product="default">Aku tööea pikendamiseks õpib telefon teie laadimisrutiini selgeks ja ootab, kuni vajate täislaetud akut.</string>
+    <string name="adaptive_charging_footer" product="tablet">Aku tööea pikendamiseks õpib tahvelarvuti teie laadimisrutiini selgeks ja ootab, kuni vajate täislaetud akut.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Aku eluea pikendamiseks on laadimine 90% juures ootel, kui telefon on dokitud.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Aku eluea pikendamiseks on laadimine 90% juures ootel, kui tahvelarvuti on dokitud.</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Aku eluea pikendamiseks pannakse laadimine 90% juures ootele, kui telefon on dokitud.</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Aku eluea pikendamiseks pannakse laadimine 90% juures ootele, kui tahvelarvuti on dokitud.</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Järgmine kord, kui telefon on dokitud, pannakse laadimine aku kaitsmiseks 90% juures ootele.</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Järgmine kord, kui tahvelarvuti on dokitud, pannakse laadimine aku kaitsmiseks 90% juures ootele.</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Aku seisukorra kaitsmiseks peatatakse laadimine %1$s juures, kui telefon on dokitud.</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Aku seisukorra kaitsmiseks peatatakse laadimine %1$s juures, kui tahvelarvuti on dokitud.</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Nüüd saate telefoni kättevõtmisel või ekraani puudutamisel avamiseks oma nägu kasutada.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Nüüd saate tahvelarvuti kättevõtmisel või ekraani puudutamisel avamiseks oma nägu kasutada.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Lülitub lühikeseks ajaks automaatselt sisse, kui teie telefon on laadijaga ühendatud</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Lülitub lühikeseks ajaks automaatselt sisse, kui teie tahvelarvuti on laadijaga ühendatud</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Nüüd saate telefoni avamiseks või oma isiku kinnitamiseks (nt rakendustesse sisselogimisel või ostu kinnitamisel) oma nägu kasutada.</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Nüüd saate tahvelarvuti avamiseks või oma isiku kinnitamiseks (nt rakendustesse sisselogimisel või ostu kinnitamisel) oma nägu kasutada.</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Nüüd saate telefoni avamiseks või oma isiku kinnitamiseks (nt rakendustesse sisselogimisel või ostu kinnitamisel) oma nägu kasutada.
+
+Näoga avamine toimib kõige paremini, kui valgust on piisavalt ja te ei kanna maski ega tumedaid prille."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Nüüd saate tahvelarvuti avamiseks või oma isiku kinnitamiseks (nt rakendustesse sisselogimisel või ostu kinnitamisel) oma nägu kasutada.
+
+Näoga avamine toimib kõige paremini, kui valgust on piisavalt ja te ei kanna maski ega tumedaid prille."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Nüüd saate telefoni kättevõtmisel või ekraani puudutamisel avamiseks oma nägu kasutada.\n\nNäoga avamine toimib kõige paremini, kui valgust on piisavalt ja te ei kanna maski ega tumedaid prille.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Nüüd saate tahvelarvuti kättevõtmisel või ekraani puudutamisel avamiseks oma nägu kasutada.\n\nNäoga avamine toimib kõige paremini, kui valgust on piisavalt ja te ei kanna maski ega tumedaid prille.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Nüüd saate telefoni kättevõtmisel või ekraani puudutamisel avamiseks oma nägu kasutada. Näoga avamise kasutamiseks peab telefon olema volditud.\n\nNäoga avamine toimib kõige paremini, kui valgust on piisavalt ja te ei kanna maski ega tumedaid prille.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Nüüd saate tahvelarvuti kättevõtmisel või ekraani puudutamisel avamiseks oma nägu kasutada. Näoga avamise kasutamiseks peab tahvelarvuti olema volditud.\n\nNäoga avamine toimib kõige paremini, kui valgust on piisavalt ja te ei kanna maski ega tumedaid prille.</string>
+    <string name="suw_warranty_description" product="default">Oma piiratud garantii vaatamiseks valige riik, kust selle seadme ostsite.&lt;br />&lt;br />Garantii on saadaval ka menüüs &lt;b>Seaded > Teave telefoni kohta > Piiratud garantii&lt;/b> ja saidil g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Oma piiratud garantii vaatamiseks valige riik, kust selle seadme ostsite.&lt;br />&lt;br />Garantii on saadaval ka menüüs &lt;b>Seaded > Teave tahvelarvuti kohta > Piiratud garantii&lt;/b> ja saidil g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Oma piiratud garantii vaatamiseks valige riik, kust selle seadme ostsite. Garantii on saadaval ka menüüs Seaded > Teave telefoni kohta > Piiratud garantii ja saidil g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Oma piiratud garantii vaatamiseks valige riik, kust selle seadme ostsite. Garantii on saadaval ka menüüs Seaded > Teave tahvelarvuti kohta > Piiratud garantii ja saidil g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Säästke toidet, et telefoni aku kestaks laadimiste vahel kauem.</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Säästke toidet, et tahvelarvuti aku kestaks laadimiste vahel kauem</string>
+</resources>

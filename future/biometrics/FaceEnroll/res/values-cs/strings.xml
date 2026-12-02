@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Zkusit znovu</string>
+    <string name="face_enroll_partial_dialog_message">"Vše je připraveno, ale některé úhly vašeho obličeje nebyly zachyceny.
+
+Odemknutí obličejem můžete později zkusit nastavit znovu v Nastavení."</string>
+    <string name="face_enroll_partial_dialog_title">Odemknutí obličejem je nastaveno</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Časový limit odemknutí obličejem vypršel</string>
+    <string name="face_enroll_timeout_dialog_title">Nedaří se to?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Udržujte obličej ve středu kruhu, dívejte se přímo na telefon a přitom naklánějte hlavu.
+
+Pokud hlavou moc hýbat nemůžete, vyzkoušejte funkci rychlého nastavení. Tato funkce tak výrazné pohyby nevyžaduje. Rozpoznávání obličeje však může být zpočátku méně přesné."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Zkuste to znovu nebo odemknutí obličejem nakonfigurujte později v Nastavení</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Zkusit rychlé nastavení</string>
+    <string name="face_enrolling_cancel">Zrušit</string>
+    <string name="face_enrolling_center_head_circle">Vycentrujte hlavu v kruhu</string>
+    <string name="face_enrolling_do_it_later">Nechat na později</string>
+    <string name="face_enrolling_error_dialog_message">Něco se pokazilo. Zkuste to znovu později.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Konfigurace nebyla dokončena</string>
+    <string name="face_enrolling_low_quality_dialog_message">Podrobnosti obličeje byly nejasné. Vyhněte se tlumenému světlu, stínům a silnému protisvětlu.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Upravte osvětlení a nehýbejte se</string>
+    <string name="face_enrolling_multiple_faces_subtitle">V jednu chvíli může být nastaven jen jeden obličej</string>
+    <string name="face_enrolling_multiple_faces_title">Byl zjištěn jiný obličej</string>
+    <string name="face_enrolling_poor_gaze">Dívejte se přímo na telefon</string>
+    <string name="face_enrolling_posture_changed_message">K nastavení odemknutí obličejem ponechte telefon složený či rozložený</string>
+    <string name="face_enrolling_sensor_dirty">Očistěte horní část obrazovky včetně černé části.</string>
+    <string name="face_enrolling_stay_still">Několik sekund se nehýbejte</string>
+    <string name="face_enrolling_tilt_head_down">Nakloňte hlavu dolů</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Nakloňte hlavu směrem k šipce</string>
+    <string name="face_enrolling_tilt_head_up">Nakloňte hlavu nahoru</string>
+    <string name="face_enrolling_title_accessibility">Podržte si telefon před obličejem</string>
+    <string name="face_enrolling_title_accessibility_progress">Stále se dívejte přímo na telefon</string>
+    <string name="face_enrolling_too_close">Oddalte telefon</string>
+    <string name="face_enrolling_too_dark">Obličej není vidět. Je potřeba lepší osvětlení.</string>
+    <string name="face_enrolling_too_far">Přibližte telefon</string>
+    <string name="face_enrolling_too_high">Posuňte telefon níž</string>
+    <string name="face_enrolling_too_left">Posuňte telefon doprava</string>
+    <string name="face_enrolling_too_low">Posuňte telefon výš</string>
+    <string name="face_enrolling_too_right">Posuňte telefon doleva</string>
+</resources>

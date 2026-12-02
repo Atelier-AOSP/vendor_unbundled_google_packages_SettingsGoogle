@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Отсега може да го користите отпечатокот за да го отклучувате телефонот или да потврдувате дека сте вие. За најголема флексибилност, додајте друг отпечаток.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Допрете со врвот на прстот</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Допрете го левиот раб</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Допрете го десниот раб</string>
+    <string name="find_usudfps_subtitle_simple">Сензорот за отпечатоци ќе биде на следниот екран</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Поставете со заштитник на екранот</string>
+    <string name="fingerprint_acquired_immobile_simple">Приспособувајте малку секој пат</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Важечки QR-код</string>
+    <string name="fingerprint_sp_qr_code_error">QR-кодов не е за овластен заштитник на екранот</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Имате %s.\nПоставете го пред да поставите „Отклучување со отпечаток“.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Имате %1$s %2$s.
+ Поставете го пред да поставите „Отклучување со отпечаток“."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Поставете го кодот на пакувањето на заштитникот на екранот во кадарот</string>
+    <string name="fingerprint_sp_title_got_it">Сфатив!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Скенирајте го QR‑кодот</string>
+    <string name="protector_edu_subtitle">Заштитникот на екранот може да влијае на препознавањето на отпечатокот. За најдобра изведба на „Отклучување со отпечаток“ со заштитник на екран:</string>
+    <string name="screen_protector_edu_apply_instruction">Кога е можно, поставете го заштитникот на екранот пред да поставите „Отклучување со отпечаток“ и израмнете ги сите меурчиња. Ако треба да го поставите по поставувањето, скенирајте го QR-кодот подоцна со камерата.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Дознајте повеќе на g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Користете заштитник на екранот со сертификат „Создадено за Google“</string>
+    <string name="screen_protector_edu_no_qr_code">Нема QR-код</string>
+    <string name="screen_protector_edu_scan_it_later">Скенирај подоцна</string>
+    <string name="screen_protector_edu_scan_qr_code">Скенирај QR-код</string>
+    <string name="screen_protector_edu_title">Скенирајте го QR‑кодот на пакувањето на заштитникот на екранот</string>
+    <string name="screen_protector_no_qr_code_msg">Заштитник на екранот што има сертификат „Создадено за Google“ има QR-код на пакувањето. Другите заштитници на екранот може да го попречуваат сензорот и да го спречат да функционира сигурно.\n\nДознајте повеќе на g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Сфатив</string>
+    <string name="screen_protector_no_qr_code_title">Не видовте QR-код?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Потврди</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Нема заштитник на екранот</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s⁠</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Заштитник на екранот</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">За да го подобрите препознавањето отпечатоци, отстранете го заштитникот на екранот пред да ја исклучите оптимизацијата на заштитникот на екранот</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Отстранете го заштитникот на екранот</string>
+    <string name="security_settings_udfps_screen_protector_title">Оптимизација за заштитник на екран</string>
+    <string name="sp_apply_dialog_button_got_it">Сфатив</string>
+    <string name="sp_apply_dialog_msg_incompatible">Заштитникот на екранот можеби е некомпатибилен со телефонот. За да проверите, ажурирајте го телефонот на најновата верзија на Android и обидете се повторно.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Погрешен QR-код</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Ова дејство е ограничено само на сопственикот на уредот</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Да</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Bandyti dar kartą</string>
+    <string name="face_enroll_partial_dialog_message">"Viskas nustatyta, tačiau nepavyko užfiksuoti jūsų veido tam tikrais kampais.
+
+Vėliau nustatymuose galite dar kartą bandyti nustatyti atrakinimą pagal veidą."</string>
+    <string name="face_enroll_partial_dialog_title">Atrakinimas pagal veidą nustatytas</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Baigėsi atrakinimo pagal veidą nustatymo skirtasis laikas</string>
+    <string name="face_enroll_timeout_dialog_title">Iškilo problemų?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Pakreipdami galvą laikykite veidą apskritimo centre ir žiūrėkite tiesiai į telefoną.
+
+Jei galvos pajudinti nepavyksta, išbandykite sparčiąją sąranką. Sparčiajai sąrankai reikia mažiau galvos judesių, bet veidas iš pradžių gali būti atpažįstamas ne taip tiksliai."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Dabar bandykite dar kartą arba vėliau nustatymuose įjunkite atrakinimą pagal veidą</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Išbandyti spartųjį nustatymą</string>
+    <string name="face_enrolling_cancel">Atšaukti</string>
+    <string name="face_enrolling_center_head_circle">Galva turi būti apskritimo centre</string>
+    <string name="face_enrolling_do_it_later">Atlikti vėliau</string>
+    <string name="face_enrolling_error_dialog_message">Kažkas nepavyko. Vėliau bandykite dar kartą.</string>
+    <string name="face_enrolling_error_dialog_ok">Gerai</string>
+    <string name="face_enrolling_error_dialog_title">Registracija neužbaigta</string>
+    <string name="face_enrolling_low_quality_dialog_message">Veido detalės buvo neaiškios. Venkite prasto apšvietimo, šešėlių ar stipraus apšvietimo iš galo.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Koreguokite apšvietimą ir tvirtai laikykite</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Vienu metu galima nustatyti tik vieną veidą</string>
+    <string name="face_enrolling_multiple_faces_title">Aptiktas kitas veidas</string>
+    <string name="face_enrolling_poor_gaze">Žiūrėkite tiesiai į telefoną</string>
+    <string name="face_enrolling_posture_changed_message">Norint nustatyti atrakinimą pagal veidą, telefonas turi likti užlenktas arba atlenktas</string>
+    <string name="face_enrolling_sensor_dirty">Išvalykite ekrano viršų, įskaitant juodą juostą.</string>
+    <string name="face_enrolling_stay_still">Nejudėkite kelias sekundes</string>
+    <string name="face_enrolling_tilt_head_down">Pakreipkite galvą žemyn</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Pakreipkite galvą rodyklės kryptimi</string>
+    <string name="face_enrolling_tilt_head_up">Pakreipkite galvą aukštyn</string>
+    <string name="face_enrolling_title_accessibility">Laikykite telefoną prieš save</string>
+    <string name="face_enrolling_title_accessibility_progress">Toliau žiūrėkite tiesiai į telefoną</string>
+    <string name="face_enrolling_too_close">Patraukite telefoną toliau</string>
+    <string name="face_enrolling_too_dark">Nematau jūsų veido. Išband. geresnį apšvietimą.</string>
+    <string name="face_enrolling_too_far">Pritraukite telefoną arčiau</string>
+    <string name="face_enrolling_too_high">Laikykite telefoną žemiau</string>
+    <string name="face_enrolling_too_left">Patraukite telefoną dešinėn</string>
+    <string name="face_enrolling_too_low">Pakelkite telefoną aukščiau</string>
+    <string name="face_enrolling_too_right">Patraukite telefoną kairėn</string>
+</resources>

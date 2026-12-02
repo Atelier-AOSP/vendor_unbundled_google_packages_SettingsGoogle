@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Hesap ekle</string>
+    <string name="onboarding_add_location">Yer ekle</string>
+    <string name="onboarding_address_confirm_introduction">Daha önce kaydettiğiniz adresler de dahil olmak üzere adreslerinizin güncel ve doğru olduğunu onaylayın. Toplu taşıma güncellemeleri için bu gereklidir.</string>
+    <string name="onboarding_address_error_dialog_message">Bu sayede, işe gidip gelirken kullandığınız toplu taşıma araçlarıyla ilgili son bilgileri evde ya da işteyken zamanında alabilirsiniz.</string>
+    <string name="onboarding_address_error_dialog_title">Devam etmek için ev ve iş yeri konumunuzu ayarlayın</string>
+    <string name="onboarding_address_introduction">Bu sayede, işe gidip gelirken kullandığınız toplu taşıma araçlarıyla ilgili son bilgileri evde ya da işteyken zamanında alabilirsiniz.</string>
+    <string name="onboarding_address_introduction_link">Ev ve iş adresleriniz hakkında daha fazla bilgi</string>
+    <string name="onboarding_allset_introduction">Kilit ekranı bildirimleri, işe gidiş-gelişinizi öğrendikçe daha faydalı olur.</string>
+    <string name="onboarding_allset_title">Hazırsınız.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Konum izinleri hakkında daha fazla bilgi edinin</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">"Cihazınızda toplu taşımayla işe gidip gelme konusunda güncellemeler almak için Google Haritalar'ın arka planda konum izinlerini \"Her zaman izin ver\" ve \"Tam konumu kullan\" olarak güncelleyin."</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Hayır, teşekkürler</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Ayarlar</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Konum erişimi gerekli</string>
+    <string name="onboarding_background_location_button">Ayarlar</string>
+    <string name="onboarding_background_location_dialog_message">"Sonraki ekranda Haritalar'ın konumunuza erişme şeklini değiştirmek için \"Her zaman izin ver\"in seçimini kaldırın.
+
+Bu ayarın değiştirilmesi, Haritalar'daki diğer özellikleri etkileyebilir."</string>
+    <string name="onboarding_background_location_dialog_positive">"Ayarlar'a git"</string>
+    <string name="onboarding_background_location_dialog_title">Haritalar konum ayarlarına gidilsin mi?</string>
+    <string name="onboarding_background_location_negative_content">"Google'ın evde ya da işteyken size toplu taşıma bilgilerini zamanında gönderebilmesi için bu ayarı açık tutun."</string>
+    <string name="onboarding_background_location_negative_title">Arka planda konum ayarı açık</string>
+    <string name="onboarding_background_location_positive_content">"Google'ın evde ya da işteyken size toplu taşıma bilgilerini zamanında göndermesi için Ayarlar bölümünde bu ayarı açın."</string>
+    <string name="onboarding_background_location_positive_title">Arka planda konum kapalı</string>
+    <string name="onboarding_button_close">Kapat</string>
+    <string name="onboarding_button_done">Bitti</string>
+    <string name="onboarding_button_next">Sonraki</string>
+    <string name="onboarding_button_settings">İşe gidip gelme ayarları</string>
+    <string name="onboarding_button_skip">Atla</string>
+    <string name="onboarding_button_to_google_wallet">"Google Cüzdan'a gidin"</string>
+    <string name="onboarding_choose_account">Hesap seçin</string>
+    <string name="onboarding_confirm_location">Ev ve iş konumlarını onaylama</string>
+    <string name="onboarding_confirm_permissions">Konum ayarlarını onaylayın</string>
+    <string name="onboarding_enable_location_dialog_message">"Cihazınızın konumu kapalı. Google'ın işe gidip gelme bilgilerinize erişebilmesi için konumu açın."</string>
+    <string name="onboarding_enable_location_dialog_positive">Devam</string>
+    <string name="onboarding_enable_location_dialog_title">Cihaz konumu açılsın mı?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Pixel Cihazım uygulamanızı açıp \"Günlük Araçlar\" bölümüne giderek akışı istediğiniz zaman yeniden başlatabilirsiniz</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Çık</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Şimdi çıkılsın mı?</string>
+    <string name="onboarding_finish_introduction">"Her şey hazır. Google'ın planınızı öğrenmesi birkaç hafta süreceğinden toplu taşıma güncellemeleriniz işe gidip gelme rotanıza göre uyarlanacaktır."</string>
+    <string name="onboarding_finish_set_transit_card_introduction">"Google Cüzdan'a toplu taşıma kartları da ekleyebilir veya bu kartları yönetebilirsiniz."</string>
+    <string name="onboarding_finish_title">Profil oluşturuluyor</string>
+    <string name="onboarding_get_started">Başlayın</string>
+    <string name="onboarding_home_address">Ev adresi</string>
+    <string name="onboarding_introduction_alternative_sentence_content">İşe gidip gelme rotanızdaki toplu taşıma güncellemelerini zamanında almak için ev ve iş yeri konumunuzu ayarlayın</string>
+    <string name="onboarding_introduction_first_sentence_content">Ana ekranınızda ve kilit ekranınızda gerçek zamanlı güncellemelerle toplu taşıma deneyiminizi optimize edin</string>
+    <string name="onboarding_introduction_first_sentence_title">Hızlı ve sorunsuz</string>
+    <string name="onboarding_introduction_second_sentence_content">"Google'ın kalkış saatleri, gecikmeler ve alternatif rotalar hakkında proaktif güncellemeler gönderebilmesi için konum ayarlarını kurulum sırasında onaylayın"</string>
+    <string name="onboarding_introduction_second_sentence_title">Tamamen özelleştirilmiş</string>
+    <string name="onboarding_introduction_third_sentence_content">"İşe gidip gelirken telefon ayarlarınızı otomatik olarak değiştirmek için Toplu Taşıma Modu'nu ayarlayın"</string>
+    <string name="onboarding_introduction_third_sentence_title">Seyahatinizle senkronize edildi</string>
+    <string name="onboarding_introduction_title">İşe gidip gelmeyi kolaylaştırın</string>
+    <string name="onboarding_maps_timeline_button">Zaman Çizelgesi ayarları</string>
+    <string name="onboarding_maps_timeline_dialog_message">"Zaman Çizelgesi'ni kapatmak için sonraki ekranda ayarlarınızı değiştirin."</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google Hesabı etkinlik kontrollerine gidilsin mi?</string>
+    <string name="onboarding_maps_timeline_negative_content">"Google'ın işe gidip gelme geçmişinize göre güncel gelişmeleri zamanında gönderebilmesi için bu ayarı açık tutun."</string>
+    <string name="onboarding_maps_timeline_negative_title">Zaman Çizelgesi açık</string>
+    <string name="onboarding_maps_timeline_positive_content">İşe gidip gelme geçmişinize göre güncel gelişmelerin zamanında gönderilmesi için Google Hesabı ayarlarınızda bu ayarını açın.</string>
+    <string name="onboarding_maps_timeline_positive_title">Zaman Çizelgesi kapalı</string>
+    <string name="onboarding_no_data_network_dialog_message">"Ağ bağlantınız yok.
+Bu geçici bir sorun olabilir. Tekrar deneyin veya farklı bir kablosuz ağa bağlanın."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Kapat</string>
+    <string name="onboarding_no_data_network_dialog_title">Bir hata oluştu</string>
+    <string name="onboarding_permission_dialog_negative">İptal</string>
+    <string name="onboarding_permission_dialog_positive">Zaman Çizelgesi ayarları</string>
+    <string name="onboarding_permissions_error_dialog_message">Devam etmek için her iki ayar da etkinleştirilmelidir. Bu sayede Google Haritalar, işe gidip gelme bilgilerinize erişebilir. Böylece, toplu taşıma planınızı optimize edebilirsiniz.</string>
+    <string name="onboarding_permissions_error_dialog_title">İki konum ayarını da onaylayın</string>
+    <string name="onboarding_permissions_introduction">Toplu taşıma planınızı optimize etmek için Google Haritalar’ın işe gidip gelme bilgilerinize erişmesine izin verin. Devam etmek için her iki ayar da etkinleştirilmelidir.</string>
+    <string name="onboarding_set_location">Ev ve iş konumlarını ayarlayın</string>
+    <string name="onboarding_setup_transit_mode">"Toplu Taşıma Modu'nu ayarlayın"</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Kulaklık kullanabilmek için her zaman etkinleştirin</string>
+    <string name="onboarding_transit_mode_bluetooth_title">"İşe gidip gelirken Bluetooth'u kullan"</string>
+    <string name="onboarding_transit_mode_introduction">"Hızlı Ayarlar'daki \"Modlar\" kutusuna dokunarak Toplu Taşıma Modu'nu etkinleştirebilir ve ayarlarına erişebilirsiniz."</string>
+    <string name="onboarding_transit_mode_introduction_link">Modlar hakkında daha fazla bilgi edinin</string>
+    <string name="onboarding_transit_mode_main_footer_title">"Toplu Taşıma Modu'nu kullanma"</string>
+    <string name="onboarding_transit_mode_setting_category">Cihaz sesi ve bağlantısı</string>
+    <string name="onboarding_transit_mode_settings_introduction">"İşe gidip gelirken ses düzeyini ayarlayın ve Bluetooth'u açın"</string>
+    <string name="onboarding_transit_mode_silent">Sessiz</string>
+    <string name="onboarding_transit_mode_sound_on">Ses açık</string>
+    <string name="onboarding_transit_mode_vibrate_only">Yalnızca titreşim</string>
+    <string name="onboarding_transit_mode_volume_introduction">Toplu taşımadayken ses düzeyi ayarlarını değiştirin</string>
+    <string name="onboarding_work_address">İş adresi</string>
+    <string name="transit_mode_connectivity_settings_category">"Toplu Taşıma Modu'nda bağlantı"</string>
+    <string name="transit_mode_footer_introduction">Kalkış saatleri, gecikmeler ve alternatif rotalar hakkındaki anlık güncellemelerle işe gidip gelirken her zaman bir adım önde olun.</string>
+    <string name="transit_mode_footer_learn_more_text">İşe gidip gelme bildirimlerini ayarlayın</string>
+    <string name="transit_mode_settings_introduction">"Toplu Taşıma Modu'nun otomatik olarak tekrar açılacağı saatleri planlayın, cihazınızın ses düzeyi ve Bluetooth ile ilgili tercihleri ayarlayın."</string>
+    <string name="transit_mode_settings_title">Mod ayarları</string>
+    <string name="transit_mode_subtext">Ses düzeyi, Bluetooth ve diğer özellikleri ayarlayın</string>
+    <string name="transit_mode_title">Toplu Taşıma</string>
+    <string name="transit_mode_volume_settings_category">"Toplu Taşıma Modu'nda ses düzeyi ayarları"</string>
+</resources>

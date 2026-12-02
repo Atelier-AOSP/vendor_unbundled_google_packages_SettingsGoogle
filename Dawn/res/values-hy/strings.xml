@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Ավելացնել հաշիվ</string>
+    <string name="onboarding_add_location">Ավելացնել վայր</string>
+    <string name="onboarding_address_confirm_introduction">Համոզվեք, որ ձեր հասցեները, այդ թվում՝ նախկինում պահվածները, արդիական են և ճիշտ են գրված։ Առանց դրա հնարավոր չի լինի տրամադրել տեղեկություններ հասարակական տրանսպորտի տեղաշարժի մասին։</string>
+    <string name="onboarding_address_error_dialog_message">Դուք կկարողանաք ժամանակին ստանալ տեղեկություններ հասարակական տրանսպորտի տեղաշարժերի մասին, երբ դեռ տանը կամ աշխատավայրում եք</string>
+    <string name="onboarding_address_error_dialog_title">Շարունակելու համար նշեք տան և աշխատավայրի հասցեները</string>
+    <string name="onboarding_address_introduction">Դուք կկարողանաք ժամանակին ստանալ տեղեկություններ հասարակական տրանսպորտի տեղաշարժերի մասին, երբ դեռ տանը կամ աշխատավայրում եք։</string>
+    <string name="onboarding_address_introduction_link">Իմանալ ավելին տան և աշխատավայրի հասցեների մասին</string>
+    <string name="onboarding_allset_introduction">Կողպէկրանին ցուցադրվող ծանուցումներն ավելի օգտակար կդառնան, քանի որ դրանք կսովորեն ձեր մշտական երթուղին։</string>
+    <string name="onboarding_allset_title">Պատրա՛ստ է</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Իմանալ ավելին տեղորոշման թույլտվության մասին</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Հասարակական տրանսպորտի մշտական երթուղիների մասին թարմացումներ ստանալու համար թարմացրեք Google Քարտեզներում ֆոնային ռեժիմում տեղադրության տվյալների հասանելիության կարգավորումները՝ սահմանելով «Միշտ թույլատրել» և «Օգտագործել ճշգրիտ տեղադրությունը» պարամետրերը։</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Ոչ, շնորհակալություն</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Կարգավորումներ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Անհրաժեշտ է տեղորոշման թույլտվություն</string>
+    <string name="onboarding_background_location_button">Կարգավորումներ</string>
+    <string name="onboarding_background_location_dialog_message">"Հաջորդ էկրանին չեղարկեք «Միշտ թույլատրել» պարամետրի ընտրությունը, որպեսզի փոխեք ձեր տեղադրության տվյալների օգտագործման թույլտվությունը Քարտեզների համար։
+
+Այս կարգավորման փոփոխությունը կազդի նաև Քարտեզների մյուս գործառույթների վրա։"</string>
+    <string name="onboarding_background_location_dialog_positive">Անցնել Կարգավորումներ</string>
+    <string name="onboarding_background_location_dialog_title">Անցնե՞լ Քարտեզների կարգավորումներ</string>
+    <string name="onboarding_background_location_negative_content">Մի անջատեք այս թույլտվությունը, որպեսզի Google-ից ճիշտ ժամանակին ստանաք տեղեկություններ հասարակական տրանսպորտի տեղաշարժի մասին, երբ դեռ տանն եք կամ աշխատավայրում։</string>
+    <string name="onboarding_background_location_negative_title">Ֆոնային ռեժիմում տեղադրության տվյալների հասանելիությունը միացված է</string>
+    <string name="onboarding_background_location_positive_content">Միացրեք այս թույլտվությունը կարգավորումներում, որպեսզի Google-ից ճիշտ ժամանակին ստանաք տեղեկություններ հասարակական տրանսպորտի տեղաշարժի մասին, երբ դեռ տանն եք կամ աշխատավայրում։</string>
+    <string name="onboarding_background_location_positive_title">Ֆոնային ռեժիմում տեղադրության տվյալների հասանելիություն անջատված է</string>
+    <string name="onboarding_button_close">Փակել</string>
+    <string name="onboarding_button_done">Պատրաստ է</string>
+    <string name="onboarding_button_next">Առաջ</string>
+    <string name="onboarding_button_settings">Մշտական երթուղիների կարգավորումներ</string>
+    <string name="onboarding_button_skip">Բաց թողնել</string>
+    <string name="onboarding_button_to_google_wallet">Անցնել Google Wallet</string>
+    <string name="onboarding_choose_account">Ընտրեք հաշիվ</string>
+    <string name="onboarding_confirm_location">Հաստատեք տան և աշխատավայրի հասցեները</string>
+    <string name="onboarding_confirm_permissions">Հաստատեք տեղադրության կարգավորումները</string>
+    <string name="onboarding_enable_location_dialog_message">Ձեր սարքի տեղորոշումն անջատված է։ Միացրեք այն, որպեսզի Google-ին հասանելի լինեն ձեր մշտական երթուղու մանրամասները։</string>
+    <string name="onboarding_enable_location_dialog_positive">Շարունակել</string>
+    <string name="onboarding_enable_location_dialog_title">Միացնե՞լ սարքի տեղորոշումը</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Դուք միշտ կարող եք վերագործարկել կարգավորումը՝ «Իմ Pixel-ը» հավելվածում անցնելով «Ամենօրյա օգտագործման գործիքներ»</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Ելք</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Դուրս գա՞լ հիմա</string>
+    <string name="onboarding_finish_introduction">Ամեն ինչ պատրաստ է։ Հասարակական տրանսպորտի տեղաշարժի մասին ծանուցումները կանհատականացվեն ձեր մշտական երթուղու հիման վրա։ Ձեր ժամանակացույցը հասկանալու համար Google-ից մի քանի շաբաթ կպահանջվի։</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Դուք նաև կարող եք հասարակական տրանսպորտի ուղետոմսեր ավելացնել Google Wallet-ում և կառավարել դրանք։</string>
+    <string name="onboarding_finish_title">Պրոֆիլի ստեղծում</string>
+    <string name="onboarding_get_started">Սկսել</string>
+    <string name="onboarding_home_address">Տան հասցե</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Նշեք տան և աշխատավայրի հասցեները՝ մշտական երթուղիների մասին ժամանակին տեղեկություններ ստանալու համար</string>
+    <string name="onboarding_introduction_first_sentence_content">Օպտիմալացրեք հասարակական տրանսպորտի ձեր երթուղիները՝ միացնելով իրական ժամանակում ծանուցումները գլխավոր էկրանին և կողպէկրանին</string>
+    <string name="onboarding_introduction_first_sentence_title">Արագ և հարմար</string>
+    <string name="onboarding_introduction_second_sentence_content">Կարգավորման ժամանակ հաստատեք տեղադրության կարգավորումները, որպեսզի Google-ը կարողանա ժամանակին ուղարկել մեկնման ժամերի, ուշացումների և այլընտրանքային երթուղիների մասին ծանուցումներ</string>
+    <string name="onboarding_introduction_second_sentence_title">Կատարյալ անհատականացում</string>
+    <string name="onboarding_introduction_third_sentence_content">Կարգավորեք մշտական երթուղու ռեժիմը՝ ավտոմատ ճշգրտելու հեռախոսի կարգավորումները, երբ ճանապարհին եք</string>
+    <string name="onboarding_introduction_third_sentence_title">Կարգավորումների համաժամացում</string>
+    <string name="onboarding_introduction_title">Պարզեցրեք ձեր ամենօրյա երթուղին</string>
+    <string name="onboarding_maps_timeline_button">Ժամանակագրության կարգավորումներ</string>
+    <string name="onboarding_maps_timeline_dialog_message">Ժամանակագրությունն անջատելու համար հաջորդ էկրանին փոխեք ձեր կարգավորումները։</string>
+    <string name="onboarding_maps_timeline_dialog_title">Բացե՞լ Google հաշվի վիճակագրությունը</string>
+    <string name="onboarding_maps_timeline_negative_content">Մի անջատեք այս թույլտվությունը, որպեսզի Google-ից ճիշտ ժամանակին ստանաք ծանուցումներ՝ ձեր մշտական երթուղիների պատմության հիման վրա։</string>
+    <string name="onboarding_maps_timeline_negative_title">Ժամանակագրությունը միացված է</string>
+    <string name="onboarding_maps_timeline_positive_content">Միացրեք այս թույլտվությունը ձեր Google հաշվի կարգավորումներում, որպեսզի ճիշտ ժամանակին ստանաք ծանուցումներ՝ ձեր մշտական երթուղիների պատմության հիման վրա։</string>
+    <string name="onboarding_maps_timeline_positive_title">Ժամանակագրությունն անջատված է</string>
+    <string name="onboarding_no_data_network_dialog_message">"Դուք միացած չեք ցանցին։
+Հնարավոր է՝ ժամանակավոր խնդիր է առաջացել։ Նորից փորձեք կամ միացեք այլ Wi-Fi ցանցի։"</string>
+    <string name="onboarding_no_data_network_dialog_positive">Փակել</string>
+    <string name="onboarding_no_data_network_dialog_title">Սխալ առաջացավ</string>
+    <string name="onboarding_permission_dialog_negative">Չեղարկել</string>
+    <string name="onboarding_permission_dialog_positive">Ժամանակագրության կարգավորումներ</string>
+    <string name="onboarding_permissions_error_dialog_message">Որպեսզի կարողանաք շարունակել, երկու կարգավորումները պետք է միացված լինեն։ Սա թույլ կտա Google Քարտեզներին տեսնել ձեր մշտական երթուղիների մասին տվյալները, որպեսզի դուք կարողանաք ավելի արդյունավետ կերպով օգտվել հասարակական տրանսպորտից։</string>
+    <string name="onboarding_permissions_error_dialog_title">Հաստատեք տեղադրության երկու կարգավորումները</string>
+    <string name="onboarding_permissions_introduction">Հասանելի դարձրեք Google Քարտեզներին ձեր մշտական երթուղիների մասին տվյալները, որպեսզի կարողանաք ավելի արդյունավետ կերպով օգտվել հասարակական տրանսպորտից։ Որպեսզի կարողանաք շարունակել, երկու կարգավորումները պետք է միացված լինեն։</string>
+    <string name="onboarding_set_location">Նշեք տան և աշխատավայրի հասցեները</string>
+    <string name="onboarding_setup_transit_mode">Կարգավորեք հասարակական տրանսպորտի ռեժիմը</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Միշտ միացնել, որպեսզի հնարավոր լինի օգտագործել ականջակալները</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Միացնել Bluetooth-ը երթևեկելիս</string>
+    <string name="onboarding_transit_mode_introduction">Արագ կարգավորումներում հպեք «Ռեժիմներ» սալիկին՝ հասարակական տրանսպորտի ռեժիմը միացնելու և դրա կարգավորումները բացելու համար։</string>
+    <string name="onboarding_transit_mode_introduction_link">Իմանալ ավելին ռեժիմների մասին</string>
+    <string name="onboarding_transit_mode_main_footer_title">Օգտագործվում է տրանսպորտի ռեժիմը</string>
+    <string name="onboarding_transit_mode_setting_category">Սարքի ձայնի ուժգնությունը և կապը</string>
+    <string name="onboarding_transit_mode_settings_introduction">Կարգավորեք սարքի ձայնի ուժգնությունը և միացրեք Bluetooth-ը հասարակական տրանսպորտով երթևեկելու ժամանակ</string>
+    <string name="onboarding_transit_mode_silent">Անձայն</string>
+    <string name="onboarding_transit_mode_sound_on">Ձայնը միացված է</string>
+    <string name="onboarding_transit_mode_vibrate_only">Միայն թրթռոց</string>
+    <string name="onboarding_transit_mode_volume_introduction">Կարգավորեք սարքի ձայնի ուժգնությունը, երբ հասարակական տրանսպորտում եք</string>
+    <string name="onboarding_work_address">Աշխատավայրի հասցե</string>
+    <string name="transit_mode_connectivity_settings_category">Կապ՝ հասարակական տրանսպորտից օգտվելիս</string>
+    <string name="transit_mode_footer_introduction">Ստացեք իրական ժամանակում թարմացումներ ձեր մշտական երթուղիների մասին, այդ թվում՝ տրանսպորտի մեկնման ժամերի, ուշացումների և այլընտրանքային երթուղիների մասին։</string>
+    <string name="transit_mode_footer_learn_more_text">Կարգավորել մշտական երթուղիների մասին ծանուցումներ</string>
+    <string name="transit_mode_settings_introduction">Պլանավորեք ժամեր, թե երբ տրանսպորտի ռեժիմը պետք է նորից ավտոմատ միանա։ Ընտրեք սարքի ձայնի ուժգնության մակարդակը և Bluetooth-ի կարգավորումները։</string>
+    <string name="transit_mode_settings_title">Ռեժիմի կարգավորումներ</string>
+    <string name="transit_mode_subtext">Կարգավորեք ձայնի ուժգնությունը, Bluetooth-ը և այլ պարամետրեր</string>
+    <string name="transit_mode_title">Հասարակական տրանսպորտ</string>
+    <string name="transit_mode_volume_settings_category">Ձայնի ուժգնության կարգավորումներ հասարակական տրանսպորտում</string>
+</resources>

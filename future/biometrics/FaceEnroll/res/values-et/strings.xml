@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Proovi uuesti</string>
+    <string name="face_enroll_partial_dialog_message">"Kõik on valmis, kuid teie nägu ei õnnestunud kõikide nurkade alt jäädvustada.
+
+Saate seadetes proovida näoga avamise hiljem uuesti seadistada."</string>
+    <string name="face_enroll_partial_dialog_title">Näoga avamine on seadistatud</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Näoga avamise seadistamine aegus</string>
+    <string name="face_enroll_timeout_dialog_title">Kas teil on probleeme?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Hoidke nägu ringi keskel ja vaadake otse telefoni, kallutades samal ajal pead.
+
+Kui teil on oma pea liigutamisega probleeme, proovige kiirseadistust. Kiirseadistuse puhul on vaja pead vähem liigutada, kuid näotuvastus võib seetõttu alguses ebatäpsem olla."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Proovige kohe uuesti või seadistage näoga avamine hiljem seadetes</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Proovige kiirseadistust</string>
+    <string name="face_enrolling_cancel">Tühista</string>
+    <string name="face_enrolling_center_head_circle">Asetage oma pea ringi keskele.</string>
+    <string name="face_enrolling_do_it_later">Teen seda hiljem</string>
+    <string name="face_enrolling_error_dialog_message">Midagi läks valesti. Proovige hiljem uuesti.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Registreerimist ei viidud lõpule</string>
+    <string name="face_enrolling_low_quality_dialog_message">Näo üksikasjad olid ebaselged. Vältige hämarat valgust, varje või tugevat taustavalgustust.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Reguleerige valgustust ja hoidke kaamera paigal</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Korraga saab seadistada ainult ühe näo</string>
+    <string name="face_enrolling_multiple_faces_title">Tuvastati teine nägu</string>
+    <string name="face_enrolling_poor_gaze">Vaadake otse telefoni</string>
+    <string name="face_enrolling_posture_changed_message">Näoga avamise seadistamiseks peab telefon jääma kokku või lahti voldituks.</string>
+    <string name="face_enrolling_sensor_dirty">Puhastage ekraani ülaosa, sh musta värvi riba.</string>
+    <string name="face_enrolling_stay_still">Olge mõni sekund paigal</string>
+    <string name="face_enrolling_tilt_head_down">Kallutage pead allapoole</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Kallutage pead noole suunas</string>
+    <string name="face_enrolling_tilt_head_up">Kallutage pead ülespoole.</string>
+    <string name="face_enrolling_title_accessibility">Hoidke telefoni oma näo ees</string>
+    <string name="face_enrolling_title_accessibility_progress">Vaadake jätkuvalt otse telefoni.</string>
+    <string name="face_enrolling_too_close">Liigutage telefoni kaugemale.</string>
+    <string name="face_enrolling_too_dark">Teie nägu pole näha. Proovige paremas valgustuses.</string>
+    <string name="face_enrolling_too_far">Liigutage telefoni lähemale.</string>
+    <string name="face_enrolling_too_high">Liigutage telefoni allapoole.</string>
+    <string name="face_enrolling_too_left">Liigutage telefoni paremale.</string>
+    <string name="face_enrolling_too_low">Liigutage telefoni ülespoole.</string>
+    <string name="face_enrolling_too_right">Liigutage telefoni vasakule.</string>
+</resources>

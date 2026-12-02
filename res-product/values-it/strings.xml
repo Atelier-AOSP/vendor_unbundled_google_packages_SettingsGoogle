@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">"Riduce l'intensità della vibrazione quando lo smartphone è fermo e lo schermo è rivolto verso l'alto"</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">"Riduce l'intensità della vibrazione quando il tablet è fermo e lo schermo è rivolto verso l'alto"</string>
+    <string name="adaptive_charging_footer" product="default">Per prolungare la durata della batteria, lo smartphone apprende la tua routine di ricarica e attende fino a quando ne hai bisogno per caricarsi completamente.</string>
+    <string name="adaptive_charging_footer" product="tablet">Per prolungare la durata della batteria, il tablet apprende la tua routine di ricarica e attende fino a quando ne hai bisogno per caricarsi completamente.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Per prolungare la durata della batteria, la ricarica si interrompe al 90% mentre lo smartphone è agganciato alla base</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Per prolungare la durata della batteria, la ricarica si interrompe al 90% mentre il tablet è agganciato alla base</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Per prolungare la durata della batteria, la ricarica verrà interrotta al 90% mentre lo smartphone è agganciato alla base</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Per prolungare la durata della batteria, la ricarica verrà interrotta al 90% mentre il tablet è agganciato alla base</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">La prossima volta che lo smartphone sarà agganciato alla base, la ricarica verrà interrotta al 90% per proteggere la batteria</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">La prossima volta che il tablet sarà agganciato alla base, la ricarica verrà interrotta al 90% per proteggere la batteria</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Per proteggere la batteria, la ricarica viene messa in pausa a %1$s mentre lo smartphone è agganciato alla base</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Per proteggere la batteria, la ricarica viene messa in pausa a %1$s mentre il tablet è agganciato alla base</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Ora quando sollevi lo smartphone o tocchi lo schermo, puoi usare il volto per sbloccarlo.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Ora quando sollevi il tablet o tocchi lo schermo, puoi usare il volto per sbloccarlo.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Si attiva automaticamente per un breve periodo quando lo smartphone è collegato a un caricabatterie</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Si attiva automaticamente per un breve periodo quando il tablet è collegato a un caricabatterie</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Ora puoi usare il volto per sbloccare il tuo smartphone o per verificare la tua identità, ad esempio per accedere alle app o approvare un acquisto</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Ora puoi usare il volto per sbloccare il tuo tablet o per verificare la tua identità, ad esempio per accedere alle app o approvare un acquisto</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Ora puoi usare il volto per sbloccare il tuo smartphone o per verificare la tua identità, ad esempio quando vuoi accedere alle app o approvare un acquisto.
+
+Lo Sblocco con il Volto funziona meglio quando c'è abbastanza luce e non indossi una mascherina oppure occhiali scuri."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Ora puoi usare il volto per sbloccare il tuo tablet o per verificare la tua identità, ad esempio quando vuoi accedere alle app o approvare un acquisto.
+
+Lo Sblocco con il Volto funziona meglio quando c'è abbastanza luce e non indossi una mascherina oppure occhiali scuri."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Ora quando sollevi lo smartphone o tocchi lo schermo, puoi usare il volto per sbloccarlo.\n\nLo Sblocco con il Volto funziona meglio quando c\'è abbastanza luce e non indossi una mascherina oppure occhiali scuri.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Ora quando sollevi il tablet o tocchi lo schermo, puoi usare il volto per sbloccarlo.\n\nLo Sblocco con il Volto funziona meglio quando c\'è abbastanza luce e non indossi una mascherina oppure occhiali scuri.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Ora quando sollevi lo smartphone o tocchi lo schermo, puoi usare il volto per sbloccarlo. Per poter usare lo Sblocco con il Volto, lo smartphone deve essere chiuso.\n\nLo Sblocco con il Volto funziona meglio quando c\'è abbastanza luce e non indossi una mascherina oppure occhiali scuri.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Ora quando sollevi il tablet o tocchi lo schermo, puoi usare il volto per sbloccarlo. Per poter usare lo Sblocco con il Volto, il tablet deve essere chiuso.\n\nLo Sblocco con il Volto funziona meglio quando c\'è abbastanza luce e non indossi una mascherina oppure occhiali scuri.</string>
+    <string name="suw_warranty_description" product="default">"Per visualizzare la tua garanzia limitata, seleziona il paese in cui hai acquistato questo dispositivo.&lt;br />&lt;br />La garanzia è disponibile anche in &lt;b>Impostazioni > Informazioni sullo smartphone > Garanzia limitata&lt;/b> e all'indirizzo g.co/devicewarranty."</string>
+    <string name="suw_warranty_description" product="tablet">"Per visualizzare la tua garanzia limitata, seleziona il paese in cui hai acquistato questo dispositivo.&lt;br />&lt;br />La garanzia è disponibile anche in &lt;b>Impostazioni > Informazioni sul tablet > Garanzia limitata&lt;/b> e all'indirizzo g.co/devicewarranty."</string>
+    <string name="suw_warranty_description_content" product="default">"Per visualizzare la tua garanzia limitata, seleziona il paese in cui hai acquistato questo dispositivo. La garanzia è disponibile anche in Impostazioni, Informazioni sul telefono, Garanzia limitata e all'indirizzo g.co/devicewarranty."</string>
+    <string name="suw_warranty_description_content" product="tablet">"Per visualizzare la tua garanzia limitata, seleziona il paese in cui hai acquistato questo dispositivo. La garanzia è disponibile anche in Impostazioni, Informazioni sul tablet, Garanzia limitata e all'indirizzo g.co/devicewarranty."</string>
+    <string name="unified_battery_saver_page_intro" product="default">Risparmia energia per far durare di più la batteria dello smartphone tra una ricarica e l\'altra</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Risparmia energia per far durare di più la batteria del tablet tra una ricarica e l\'altra</string>
+</resources>

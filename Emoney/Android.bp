@@ -1,0 +1,21 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock compiles i18n.EmoneyUtils with the Compose compiler plugin (it keeps
+// $stable), so it is in core; EmoneyPreferenceController is kept whole by
+// Settings' proguard rules and has no $stable, so it is not. This library
+// therefore depends on core, and the reset dashboard that uses the controller
+// (GoogleResetDashboardActivity/Fragment, only referenced from XML) lives here.
+android_library {
+    name: "SettingsGoogle-Emoney",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+    ],
+    use_resource_processor: true,
+    static_libs: [
+        "SettingsGoogle-core",
+    ],
+    manifest: "AndroidManifest.xml",
+}

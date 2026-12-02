@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Δοκιμάστε ξανά</string>
+    <string name="face_enroll_partial_dialog_message">"Είστε έτοιμοι, παρόλο που δεν έγινε λήψη ορισμένων γωνιών του προσώπου σας.
+
+Μπορείτε να δοκιμάσετε αργότερα να ρυθμίσετε ξανά τη λειτουργία Ξεκλείδωμα με το πρόσωπο στις Ρυθμίσεις."</string>
+    <string name="face_enroll_partial_dialog_title">Το Ξεκλείδωμα με το πρόσωπο έχει ρυθμιστεί</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Λήξη χρον. ορίου ρύθμισης λειτουργίας Ξεκλείδωμα με το πρόσωπο</string>
+    <string name="face_enroll_timeout_dialog_title">Παρουσιάστηκε κάποιο πρόβλημα;</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Κρατήστε το πρόσωπό σας στο κέντρο του κύκλου και κοιτάξτε απευθείας το τηλέφωνό σας γέρνοντας το κεφάλι σας.
+
+Αν δυσκολεύεστε να μετακινήσετε το κεφάλι σας, δοκιμάστε τη Γρήγορη ρύθμιση. Το Fast Setup απαιτεί λιγότερη κίνηση του κεφαλιού, αλλά μπορεί να οδηγήσει σε λιγότερο ακριβή αναγνώριση προσώπου στην αρχή."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Δοκιμάστε ξανά τώρα ή ρυθμίστε τη λειτουργία Ξεκλείδωμα με το πρόσωπο αργότερα στις Ρυθμίσεις</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Δοκιμάστε τη γρήγορη ρύθμιση</string>
+    <string name="face_enrolling_cancel">Ακύρωση</string>
+    <string name="face_enrolling_center_head_circle">Τοποθετήστε το κεφάλι σας στον κύκλο</string>
+    <string name="face_enrolling_do_it_later">Αργότερα</string>
+    <string name="face_enrolling_error_dialog_message">Παρουσιάστηκε κάποιο πρόβλημα. Δοκιμάστε ξανά αργότερα.</string>
+    <string name="face_enrolling_error_dialog_ok">ΟΚ</string>
+    <string name="face_enrolling_error_dialog_title">Η εγγραφή δεν ολοκληρώθηκε</string>
+    <string name="face_enrolling_low_quality_dialog_message">Οι λεπτομέρειες του προσώπου ήταν ασαφείς. Αποφύγετε τον χαμηλό φωτισμό, τις σκιές ή τον έντονο οπίσθιο φωτισμό.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Ρυθμίστε φωτισμό και κρατήστε σταθερά τη συσκευή</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Μπορεί να ρυθμιστεί μόνο ένα πρόσωπο κάθε φορά</string>
+    <string name="face_enrolling_multiple_faces_title">Ανιχνεύεται άλλο πρόσωπο</string>
+    <string name="face_enrolling_poor_gaze">Κοιτάξτε απευθείας το τηλέφωνό σας</string>
+    <string name="face_enrolling_posture_changed_message">Το τηλέφωνο πρέπει να παραμείνει διπλωμένο ή ξεδιπλωμένο για τη ρύθμιση της λειτουργίας Ξεκλείδωμα με το πρόσωπο</string>
+    <string name="face_enrolling_sensor_dirty">Καθαρίστε το επάνω μέρος της οθόνης σας, συμπεριλαμβανομένης της μαύρης γραμμής.</string>
+    <string name="face_enrolling_stay_still">Μείνετε ακίνητοι για λίγα δευτερόλεπτα</string>
+    <string name="face_enrolling_tilt_head_down">Σκύψτε το κεφάλι σας προς τα κάτω</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Γείρετε το κεφάλι σας προς το βέλος</string>
+    <string name="face_enrolling_tilt_head_up">Σηκώστε το κεφάλι σας προς τα επάνω</string>
+    <string name="face_enrolling_title_accessibility">Κρατήστε το τηλέφωνο μπροστά στο πρόσωπό σας</string>
+    <string name="face_enrolling_title_accessibility_progress">Συνεχίστε να κοιτάτε απευθείας το τηλέφωνό σας</string>
+    <string name="face_enrolling_too_close">Μετακινήστε το τηλέφωνό σας πιο μακριά</string>
+    <string name="face_enrolling_too_dark">Δεν εντοπίστηκε πρόσωπο. Δοκιμάστε σε άλλο φως.</string>
+    <string name="face_enrolling_too_far">Μετακινήστε το τηλέφωνό σας πιο κοντά</string>
+    <string name="face_enrolling_too_high">Μετακινήστε το τηλέφωνό σας πιο χαμηλά</string>
+    <string name="face_enrolling_too_left">Μετακινήστε το τηλέφωνό σας προς τα δεξιά</string>
+    <string name="face_enrolling_too_low">Μετακινήστε το τηλέφωνό σας πιο ψηλά</string>
+    <string name="face_enrolling_too_right">Μετακινήστε το τηλέφωνό σας προς τα αριστερά</string>
+</resources>

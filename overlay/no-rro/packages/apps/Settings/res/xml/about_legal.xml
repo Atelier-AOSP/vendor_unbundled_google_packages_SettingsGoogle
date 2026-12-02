@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2015 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/legal_information">
+
+    <!-- Note: The titles given here probably won't be used.  Instead, we programmatically
+       fill the title with the label of the activity with the corresponding action.
+       If there is not an activity for an action, the item will be removed from the
+       list. -->
+
+    <!-- Copyright information -->
+    <Preference
+        android:key="copyright"
+        android:title="@string/copyright_title"
+        settings:controller="com.android.settings.deviceinfo.legal.CopyrightPreferenceController"/>
+
+    <!-- License information -->
+    <Preference
+        android:key="license"
+        android:title="@string/license_title"
+        settings:controller="com.android.settings.deviceinfo.legal.LicensePreferenceController"/>
+
+    <!-- Terms and conditions -->
+    <Preference
+        android:key="terms"
+        android:title="@string/terms_title"
+        settings:controller="com.android.settings.deviceinfo.legal.TermsPreferenceController"/>
+
+    <!-- Mainline Module License information -->
+    <Preference
+        android:key="module_license"
+        android:title="@string/module_license_title"
+        android:fragment="com.android.settings.deviceinfo.legal.ModuleLicensesDashboard"
+        settings:controller="com.android.settings.deviceinfo.legal.ModuleLicensesListPreferenceController"/>
+
+    <!-- System WebView License information -->
+    <Preference
+        android:key="webview_license"
+        android:title="@string/webview_license_title"
+        settings:controller="com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController"/>
+
+    <Preference
+        android:key="legal_source_code"
+        android:title="@string/legal_source_code_title"
+        android:summary="@string/legal_source_code_description"
+        settings:controller="com.google.android.settings.deviceinfo.legal.SourceCodeController"/>
+
+    <Preference
+        android:key="wallpaper_attributions"
+        android:title="@string/wallpaper_attributions"
+        android:summary="@string/wallpaper_attributions_values"
+        android:selectable="false"
+        settings:controller="com.android.settings.deviceinfo.legal.WallpaperAttributionsPreferenceController"/>
+</PreferenceScreen>

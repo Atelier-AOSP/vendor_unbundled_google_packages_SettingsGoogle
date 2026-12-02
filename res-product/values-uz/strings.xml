@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Telefon ekrani tepaga qaragan holatda qimirlamay turganda tebranish kuchini pasaytiradi</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Planshet ekrani tepaga qaragan holatda qimirlamay turganda tebranish kuchini pasaytiradi</string>
+    <string name="adaptive_charging_footer" product="default">Batareyaning ishlash muddatini uzaytirish uchun telefoningiz quvvatlash jadvalini oʻrganadi va faqat siz undan foydalanishni boshlashingiz kerak boʻlganda toʻliq quvvatlanadi.</string>
+    <string name="adaptive_charging_footer" product="tablet">Batareyaning ishlash muddatini uzaytirish uchun planshetingiz quvvatlash jadvalini oʻrganadi va faqat siz undan foydalanishni boshlashingiz kerak boʻlganda toʻliq quvvatlanadi.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Batareyaning ishlash muddatini kengaytirishga yordam berish maqsadida qurilma dokka ulanganda quvvatlash 90% da tutib turiladi</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Batareyaning ishlash muddatini kengaytirishga yordam berish maqsadida planshet dokka ulanganda quvvatlash 90% da tutib turiladi</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Batareyaning ishlash muddatini kengaytirishga yordam berish maqsadida telefon dokka ulanganda quvvatlash 90% da tutib turiladi</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Batareyaning ishlash muddatini kengaytirishga yordam berish maqsadida planshet dokka ulanganda, quvvatlash 90% da tutib turiladi</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Keyingi safar telefon dokka ulanganda, batareyani himoyalash maqsadida quvvatlash 90% da tutib turiladi</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Keyingi safar planshet dokka ulanganda, batareyani himoyalash maqsadida quvvatlash 90% da tutib turiladi</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Telefon dokka joylanganda batareyani himoyalash maqsadida quvvatlanish %1$s holatida pauza qilindi</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Planshet dokka joylanganda batareyani himoyalash maqsadida quvvatlanish %1$s holatida pauza qilindi</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Endi telefonni qoʻlingizga olganingizda yoki ekranga teginganingizda, qulfdan chiqarish uchun yuzingizdan foydalanishingiz mumkin.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Endi planshetni qoʻlingizga olganingizda yoki ekranga teginganingizda, qulfdan chiqarish uchun yuzingizdan foydalanishingiz mumkin.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Telefoningiz quvvatlagichga ulanganda qisqa muddatga avtomatik ravishda yoqiladi</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Planshetingiz quvvatlagichga ulanganda qisqa muddatga avtomatik ravishda yoqiladi</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Endi telefonni qulfdan chiqarish, ilovaga kirish yoki xaridni tasdiqlash kabi hisob tekshiruvida yuzingizdan foydalanishingiz mumkin</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Endi planshetni qulfdan chiqarish, ilovaga kirish yoki xaridni tasdiqlash kabi hisob tekshiruvida yuzingizdan foydalanishingiz mumkin</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Endi telefonni qulfdan chiqarish, ilovaga kirish yoki xaridni tasdiqlash kabi hisob tekshiruvida yuzingizdan foydalanishingiz mumkin.
+
+Yuz bilan ochish funksiyasi yorugʻlik yetarli boʻlganda va maska yoki qora koʻzoynak taqmaganingizda yaxshi ishlaydi."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Endi planshetni qulfdan chiqarish, ilovaga kirish yoki xaridni tasdiqlash kabi hisob tekshiruvida yuzingizdan foydalanishingiz mumkin.
+
+Yuz bilan ochish funksiyasi yorugʻlik yetarli boʻlganda va maska yoki qora koʻzoynak taqmaganingizda yaxshi ishlaydi."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Endi telefonni qoʻlingizga olganingizda yoki ekranga teginganingizda qulfdan chiqarish uchun yuzingizdan foydalanishingiz mumkin.\n\nYuz bilan ochish funksiyasi yorugʻlik yetarli boʻlganda va niqob yoki qora koʻzoynak taqmaganingizda yaxshi ishlaydi.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Endi planshetni qoʻlingizga olganingizda yoki ekranga teginganingizda qulfdan chiqarish uchun yuzingizdan foydalanishingiz mumkin.\n\nYuz bilan ochish funksiyasi yorugʻlik yetarli boʻlganda va niqob yoki qora koʻzoynak taqmaganingizda yaxshi ishlaydi.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Endi telefonni qoʻlingizga olganingizda yoki ekranga teginganingizda, qulfdan chiqarish uchun yuzingizdan foydalanishingiz mumkin. Telefon yuz bilan ochilishi uchun buklangan boʻlishi kerak.\n\nYuz bilan ochish funksiyasi yorugʻlik yetarli boʻlganda va maska yoki qora koʻzoynak taqmaganingizda yaxshi ishlaydi.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Endi planshetni qoʻlingizga olganingizda yoki ekranga teginganingizda, qulfdan chiqarish uchun yuzingizdan foydalanishingiz mumkin. Planshet yuz bilan ochilishi uchun buklangan boʻlishi kerak.\n\nYuz bilan ochish funksiyasi yorugʻlik yetarli boʻlganda va maska yoki qora koʻzoynak taqmaganingizda yaxshi ishlaydi.</string>
+    <string name="suw_warranty_description" product="default">Cheklangan kafolatni koʻrish uchun bu qurilmani sotib olgan mamlakatni tanlang.&lt;br />&lt;br />Ushbu maʼlumot &lt;b>Sozlamalar > Telefon haqida > Cheklangan kafolat&lt;/b> va g.co/devicewarranty manzilida ham mavjud.</string>
+    <string name="suw_warranty_description" product="tablet">Cheklangan kafolatni koʻrish uchun bu qurilmani sotib olgan mamlakatni tanlang.&lt;br />&lt;br />Ushbu maʼlumot &lt;b>Sozlamalar> Planshet haqida > Cheklangan kafolat&lt;/b> va g.co/devicewarranty manzilida ham mavjud.</string>
+    <string name="suw_warranty_description_content" product="default">Cheklangan kafolatni koʻrish uchun bu qurilmani sotib olgan mamlakatni tanlang. Shuningdek, g.co/devicewarranty sahifasiga oʻting yoki “Sozlamalar”, telefon haqida va keyin “Cheklangan kafolat” tugmasini bosing.</string>
+    <string name="suw_warranty_description_content" product="tablet">Cheklangan kafolatni koʻrish uchun bu qurilmani sotib olgan mamlakatni tanlang. Shuningdek, g.co/devicewarranty sahifasiga oʻting yoki “Sozlamalar”, planshet haqida va keyin “Cheklangan kafolat” tugmasini bosing.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Quvvatni tejang, telefoningiz batareyasi quvvatlashlar orasida uzoqroq turishiga yordam beradi</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Quvvatni tejang, planshetingiz batareyasi quvvatlashlar orasida uzoqroq turishiga yordam beradi.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Coba lagi</string>
+    <string name="face_enroll_partial_dialog_message">"Anda sudah siap, tetapi beberapa sudut wajah Anda tidak tertangkap kamera.
+
+Anda dapat mencoba untuk menyiapkan Buka dengan Wajah lagi nanti di Setelan."</string>
+    <string name="face_enroll_partial_dialog_title">Buka dengan Wajah sudah disiapkan</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Waktu penyiapan Buka dengan Wajah sudah habis</string>
+    <string name="face_enroll_timeout_dialog_title">Mengalami masalah?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Posisikan wajah di tengah lingkaran dan lihat langsung ke ponsel sambil memiringkan kepala.
+
+Jika Anda mengalami masalah dalam menggerakkan kepala, coba Penyiapan Cepat. Penyiapan Cepat membutuhkan lebih sedikit gerakan kepala, tetapi dapat menghasilkan pengenalan wajah yang kurang akurat pada awalnya."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Coba lagi sekarang atau siapkan Buka dengan Wajah nanti di Setelan</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Coba Penyiapan Cepat</string>
+    <string name="face_enrolling_cancel">Batal</string>
+    <string name="face_enrolling_center_head_circle">Posisikan kepala di tengah lingkaran</string>
+    <string name="face_enrolling_do_it_later">Lakukan nanti</string>
+    <string name="face_enrolling_error_dialog_message">Terjadi error. Coba lagi nanti.</string>
+    <string name="face_enrolling_error_dialog_ok">Oke</string>
+    <string name="face_enrolling_error_dialog_title">Pendaftaran tidak selesai</string>
+    <string name="face_enrolling_low_quality_dialog_message">Detail wajah tidak jelas. Hindari cahaya redup, bayangan, atau pencahayaan latar yang kuat.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Sesuaikan pencahayaan dan tahan dengan stabil</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Hanya satu wajah yang dapat disiapkan pada satu waktu</string>
+    <string name="face_enrolling_multiple_faces_title">Wajah lain terdeteksi</string>
+    <string name="face_enrolling_poor_gaze">Lihat lebih lurus ke arah ponsel</string>
+    <string name="face_enrolling_posture_changed_message">Ponsel harus tetap dilipat atau dibentangkan untuk menyiapkan Buka dengan Wajah</string>
+    <string name="face_enrolling_sensor_dirty">Bersihkan bagian atas layar, termasuk kotak hitam.</string>
+    <string name="face_enrolling_stay_still">Jangan bergerak selama beberapa detik</string>
+    <string name="face_enrolling_tilt_head_down">Tundukkan kepala</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Condongkan kepala Anda mengikuti tanda panah</string>
+    <string name="face_enrolling_tilt_head_up">Dongakkan kepala</string>
+    <string name="face_enrolling_title_accessibility">Pegang ponsel di depan wajah Anda</string>
+    <string name="face_enrolling_title_accessibility_progress">Terus lihat lurus ke arah ponsel</string>
+    <string name="face_enrolling_too_close">Jauhkan ponsel Anda</string>
+    <string name="face_enrolling_too_dark">Wajah tidak terlihat. Coba sesuaikan pencahayaan.</string>
+    <string name="face_enrolling_too_far">Dekatkan ponsel Anda</string>
+    <string name="face_enrolling_too_high">Turunkan ponsel Anda</string>
+    <string name="face_enrolling_too_left">Geser ponsel ke kanan</string>
+    <string name="face_enrolling_too_low">Naikkan ponsel Anda</string>
+    <string name="face_enrolling_too_right">Geser ponsel ke kiri</string>
+</resources>

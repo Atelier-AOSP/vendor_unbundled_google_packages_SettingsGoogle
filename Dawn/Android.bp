@@ -1,0 +1,28 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// My Commute (transit mode) onboarding, R package com.google.android.settings.dawn.
+// The IDataAccessService AIDL is the client side of SettingsIntelligence's transit
+// DataAccessService.
+android_library {
+    name: "SettingsGoogle-Dawn",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+        "src/**/*.aidl",
+        "proto/my_commute_onboarding_state.proto",
+    ],
+    aidl: {
+        local_include_dirs: ["src"],
+    },
+    proto: {
+        type: "lite",
+        local_include_dirs: ["proto"],
+    },
+    use_resource_processor: true,
+    static_libs: [
+        "Settings-core",
+    ],
+    manifest: "AndroidManifest.xml",
+}

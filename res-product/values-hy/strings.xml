@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Նվազեցնում է թրթռոցի ուժգնությունը, երբ հեռախոսն անշարժ դրված է՝ էկրանը դեպի վերև դիրքով</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Նվազեցնում է թրթռոցի ուժգնությունը, երբ պլանշետն անշարժ դրված է՝ էկրանը դեպի վերև դիրքով</string>
+    <string name="adaptive_charging_footer" product="default">Մարտկոցի աշխատաժամանակը երկարացնելու համար հեռախոսը վերլուծում է լիցքավորման ձեր ռեժիմը և ամբողջությամբ լիցքավորում է մարտկոցը, երբ դա ձեզ անհրաժեշտ է։</string>
+    <string name="adaptive_charging_footer" product="tablet">Մարտկոցի աշխատաժամանակը երկարացնելու համար պլանշետը վերլուծում է լիցքավորման ձեր ռեժիմը և ամբողջությամբ լիցքավորում է մարտկոցը, երբ դա ձեզ անհրաժեշտ է։</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Մարտկոցի աշխատաժամանակը երկարացնելու համար լիցքավորումը դադարեցվում է 90% մակարդակում, քանի դեռ հեռախոսը դոկ-կայանում է</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Մարտկոցի աշխատաժամանակը երկարացնելու համար լիցքավորումը դադարեցվում է 90% մակարդակում, քանի դեռ պլանշետը դոկ-կայանում է</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Մարտկոցի աշխատաժամանակը երկարացնելու համար լիցքավորումը կդադարեցվի 90% մակարդակում, քանի դեռ հեռախոսը դոկ-կայանում է</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Մարտկոցի աշխատաժամանակը երկարացնելու համար լիցքավորումը կդադարեցվի 90% մակարդակում, քանի դեռ պլանշետը դոկ-կայանում է</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Հաջորդ անգամ, երբ հեռախոսը դոկ-կայանում լինի, լիցքավորումը կդադարեցվի 90% մակարդակում՝ մարտկոցը պաշտպանելու համար</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Հաջորդ անգամ, երբ պլանշետը դոկ-կայանում լինի, լիցքավորումը կդադարեցվի 90% մակարդակում՝ մարտկոցը պաշտպանելու համար</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Մարտկոցը պաշտպանելու համար լիցքավորումը դադարեցվում է %1$s մակարդակում, քանի դեռ հեռախոսը դոկ-կայանում է</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Մարտկոցը պաշտպանելու համար լիցքավորումը դադարեցվում է %1$s մակարդակում, քանի դեռ պլանշետը դոկ-կայանում է</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Այժմ, երբ դուք վերցնում եք ձեր հեռախոսը կամ հպում եք էկրանին, դուք կարող եք ապակողպել այն ձեր դեմքի միջոցով։</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Այժմ, երբ դուք վերցնում եք ձեր պլանշետը կամ հպում եք էկրանին, դուք կարող եք ապակողպել այն ձեր դեմքի միջոցով։</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Ավտոմատ կերպով կմիանա կարճ ժամանակով, երբ ձեր հեռախոսը միացված լինի լիցքավորիչին</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Ավտոմատ կերպով կմիանա կարճ ժամանակով, երբ ձեր պլանշետը միացված լինի լիցքավորիչին</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Այժմ կարող եք օգտագործել ձեր դեմքը՝ հեռախոսն ապակողպելու կամ ձեր ինքնությունը հաստատելու համար (օրինակ՝ հավելվածներ մտնելիս կամ գնումներ հաստատելիս)</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Այժմ դուք կարող եք օգտագործել ձեր դեմքը՝ պլանշետն ապակողպելու կամ ձեր ինքնությունը հաստատելու համար (օր․՝ հավելվածներ մտնելիս կամ գնումներ հաստատելիս)</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Այժմ կարող եք դեմքով ապակողպել ձեր հեռախոսը կամ հաստատել ձեր ինքնությունը, օր․՝ հավելվածներում մուտք գործելիս կամ գնումներ հաստատելիս։
+
+Դեմքով ապակողպումը լավագույնս աշխատում է լավ լուսավորության պայմաններում, և երբ դուք չեք կրում դիմակ կամ մուգ ակնոց։"</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Այժմ կարող եք դեմքով ապակողպել ձեր պլանշետը կամ հաստատել ձեր ինքնությունը, օր․՝ հավելվածներում մուտք գործելիս կամ գնումներ հաստատելիս։
+
+Դեմքով ապակողպումը լավագույնս աշխատում է լավ լուսավորության պայմաններում, և երբ դուք չեք կրում դիմակ կամ մուգ ակնոց։"</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Այժմ, երբ վերցնում եք ձեր հեռախոսը կամ հպում եք էկրանին, դուք կարող եք ապակողպել այն ձեր դեմքի միջոցով։\n\nԴեմքով ապակողպումը լավագույնս աշխատում է լավ լուսավորության պայմաններում, և երբ դուք չեք կրում դիմակ կամ մուգ ակնոց։</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Այժմ, երբ դուք վերցնում եք ձեր պլանշետը կամ հպում եք էկրանին, դուք կարող եք ապակողպել այն ձեր դեմքի միջոցով։\n\nԴեմքով ապակողպումը լավագույնս աշխատում է լավ լուսավորության պայմաններում, և երբ դուք չեք կրում դիմակ կամ մուգ ակնոց։</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Այժմ, երբ դուք վերցնում եք ձեր հեռախոսը կամ հպում եք էկրանին, դուք կարող եք ապակողպել այն ձեր դեմքի միջոցով։ Դեմքով ապակողպելու համար ձեր հեռախոսը պետք է ծալված լինի։\n\nԴեմքով ապակողպումը լավագույնս աշխատում է լավ լուսավորության պայմաններում, և երբ դուք չեք կրում դիմակ կամ մուգ ակնոց։</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Այժմ, երբ դուք վերցնում եք ձեր պլանշետը կամ հպում եք էկրանին, դուք կարող եք ապակողպել այն ձեր դեմքի միջոցով։ Դեմքով ապակողպելու համար ձեր պլանշետը պետք է ծալված լինի։\n\nԴեմքով ապակողպումը լավագույնս աշխատում է լավ լուսավորության պայմաններում, և երբ դուք չեք կրում դիմակ կամ մուգ ակնոց։</string>
+    <string name="suw_warranty_description" product="default">Ձեր սահմանափակ երաշխիքը տեսնելու համար ընտրեք երկիրը, որտեղ գնել եք այս սարքը։&lt;br />&lt;br />Երաշխիքը կարող եք նաև դիտել՝ անցնելով &lt;b>Կարգավորումներ > Հեռախոսի մասին > Սահմանափակ երաշխիք&lt;/b> և g.co/devicewarranty։</string>
+    <string name="suw_warranty_description" product="tablet">Ձեր սահմանափակ երաշխիքը տեսնելու համար ընտրեք երկիրը, որտեղ գնել եք այս սարքը։&lt;br />&lt;br />Երաշխիքը կարող եք նաև դիտել՝ անցնելով &lt;b>Կարգավորումներ > Պլանշետի մասին > Սահմանափակ երաշխիք&lt;/b> և g.co/devicewarranty։</string>
+    <string name="suw_warranty_description_content" product="default">Ձեր սահմանափակ երաշխիքը տեսնելու համար ընտրեք երկիրը, որտեղ գնել եք այս սարքը։ Երաշխիքը կարող եք նաև դիտել՝ անցնելով Կարգավորումներ, ապա՝ Հեռախոսի մասին, այնուհետև՝ Սահմանափակ երաշխիք և g.co/devicewarranty։</string>
+    <string name="suw_warranty_description_content" product="tablet">Ձեր սահմանափակ երաշխիքը տեսնելու համար ընտրեք երկիրը, որտեղ գնել եք այս սարքը։ Երաշխիքը կարող եք նաև դիտել՝ անցնելով Կարգավորումներ, ապա՝ Պլանշետի մասին, այնուհետև՝ Սահմանափակ երաշխիք և g.co/devicewarranty։</string>
+    <string name="unified_battery_saver_page_intro" product="default">Տնտեսեք մարտկոցի լիցքը, որպեսզի ավելի երկար օգտագործեք հեռախոսը լիցքավորումների միջակայքում</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Տնտեսեք մարտկոցի լիցքը, որպեսզի ավելի երկար օգտագործեք պլանշետը լիցքավորումների միջակայքում</string>
+</resources>

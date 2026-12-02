@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Přidat účet</string>
+    <string name="onboarding_add_location">Přidat polohu</string>
+    <string name="onboarding_address_confirm_introduction">Potvrďte, že jsou adresy aktuální a přesné (včetně dříve uložených). Je to potřeba pro aktuality o veřejné dopravě.</string>
+    <string name="onboarding_address_error_dialog_message">Budete dostávat dostávat včasné informace o dopravě na cestu do práce nebo domů, ještě než vyrazíte.</string>
+    <string name="onboarding_address_error_dialog_title">Pokud chcete pokračovat, nastavte si domov a pracoviště</string>
+    <string name="onboarding_address_introduction">Budete dostávat včasné aktuality o veřejné dopravě na vaší trase dojíždění, když ještě budete doma nebo v práci.</string>
+    <string name="onboarding_address_introduction_link">Další informace o adrese do práce a domů</string>
+    <string name="onboarding_allset_introduction">Oznámení na obrazovce uzamčení budou užitečnější, jakmile se systém naučí vaše trasy dojíždění.</string>
+    <string name="onboarding_allset_title">A je to!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Další informace o oprávněních pro přístup k poloze</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Pokud chcete do zařízení dostávat aktuality o dojíždění, aktualizujte oprávnění pro přístup k poloze na pozadí pro Mapy Google na Povolit vždy a Používat přesnou polohu.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Ne, díky</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Nastavení</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Je potřeba přístup k poloze</string>
+    <string name="onboarding_background_location_button">Nastavení</string>
+    <string name="onboarding_background_location_dialog_message">"Na další obrazovce zrušte výběr možnosti Povolit vždy a určete, jak budou Mapy přistupovat k vaší poloze.
+
+Změna tohoto nastavení může mít vliv na ostatní funkce Map."</string>
+    <string name="onboarding_background_location_dialog_positive">Přejít do Nastavení</string>
+    <string name="onboarding_background_location_dialog_title">Přejít na nastavení polohy v Mapách?</string>
+    <string name="onboarding_background_location_negative_content">Toto nastavení nechte zapnuté, aby vám Google mohl zasílat včasné informace o veřejné dopravě, když jste doma nebo v práci.</string>
+    <string name="onboarding_background_location_negative_title">Poloha na pozadí je zapnutá</string>
+    <string name="onboarding_background_location_positive_content">Tuto možnost v Nastavení zapněte, aby vám Google mohl zasílat aktuální informace o veřejné dopravě, když jste doma nebo v práci.</string>
+    <string name="onboarding_background_location_positive_title">Poloha na pozadí je vypnutá</string>
+    <string name="onboarding_button_close">Zavřít</string>
+    <string name="onboarding_button_done">Hotovo</string>
+    <string name="onboarding_button_next">Další</string>
+    <string name="onboarding_button_settings">Nastavení dojíždění</string>
+    <string name="onboarding_button_skip">Přeskočit</string>
+    <string name="onboarding_button_to_google_wallet">Přejít do Peněženky Google</string>
+    <string name="onboarding_choose_account">Vybrat účet</string>
+    <string name="onboarding_confirm_location">Potvrzení adresy domů a do práce</string>
+    <string name="onboarding_confirm_permissions">Potvrďte nastavení polohy</string>
+    <string name="onboarding_enable_location_dialog_message">Určování polohy zařízení je vypnuté. Zapněte ho, aby měl Google přístup k vašim údajům o dojíždění.</string>
+    <string name="onboarding_enable_location_dialog_positive">Pokračovat</string>
+    <string name="onboarding_enable_location_dialog_title">Zapnout určování polohy zařízení?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Proces můžete kdykoli restartovat tím, že otevřete aplikaci Můj Pixel a přejdete na Každodenní nástroje</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Ukončit</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Ukončit?</string>
+    <string name="onboarding_finish_introduction">Vše je nastaveno a aktuality o dopravě se přizpůsobí vašemu dojíždění během několika týdnů, během kterých Google pozná váš program.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">V Peněžence Google můžete taky přidávat nebo spravovat karty veřejné dopravy.</string>
+    <string name="onboarding_finish_title">Vytváření profilu</string>
+    <string name="onboarding_get_started">Začít</string>
+    <string name="onboarding_home_address">Adresa domů</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Nastavte si domov a pracoviště, ať můžete dostávat včasné aktuality o dojíždění veřejnou dopravou</string>
+    <string name="onboarding_introduction_first_sentence_content">Cestujte veřejnou dopravou optimálně díky oznámením v reálném čase na ploše a na obrazovce uzamčení</string>
+    <string name="onboarding_introduction_first_sentence_title">Rychlé a bezproblémové</string>
+    <string name="onboarding_introduction_second_sentence_content">Při nastavování potvrďte nastavení polohy, aby vám Google mohl proaktivně posílat aktuální zprávy o časech odjezdů, zpožděních a alternativních trasách</string>
+    <string name="onboarding_introduction_second_sentence_title">Dokonale přizpůsobené</string>
+    <string name="onboarding_introduction_third_sentence_content">Nastavte režim dopravy, aby při dojíždění automaticky upravoval nastavení telefonu</string>
+    <string name="onboarding_introduction_third_sentence_title">Synchronizováno na cesty</string>
+    <string name="onboarding_introduction_title">Usnadněte si dojíždění</string>
+    <string name="onboarding_maps_timeline_button">Nastavení časové osy</string>
+    <string name="onboarding_maps_timeline_dialog_message">Pokud chcete vypnout časovou osu, na další obrazovce změňte nastavení.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Přejít na Ovládací prvky aktivity účtu?</string>
+    <string name="onboarding_maps_timeline_negative_content">Toto nastavení nechte zapnuté, aby vám Google mohl v pravý čas zasílat aktuality na základě vaší historie dojíždění.</string>
+    <string name="onboarding_maps_timeline_negative_title">Časová osa je zapnutá</string>
+    <string name="onboarding_maps_timeline_positive_content">Tuto možnost v nastavení účtu Google zapněte, ať můžete ve správnou chvíli podle své historie dojíždění dostávat aktuální informace.</string>
+    <string name="onboarding_maps_timeline_positive_title">Časová osa je vypnutá</string>
+    <string name="onboarding_no_data_network_dialog_message">"Není k dispozici připojení k síti.
+Mohlo by se jednat o dočasný problém. Zkuste to znovu nebo se připojte k jiné síti Wi-Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Zavřít</string>
+    <string name="onboarding_no_data_network_dialog_title">Něco se pokazilo</string>
+    <string name="onboarding_permission_dialog_negative">Zrušit</string>
+    <string name="onboarding_permission_dialog_positive">Nastavení časové osy</string>
+    <string name="onboarding_permissions_error_dialog_message">Aby bylo možné pokračovat, musí být zapnutá obě nastavení. Mapy Google tak budou mít přístup k podrobnostem o vašem dojíždění a budou vám moct cestu optimalizovat.</string>
+    <string name="onboarding_permissions_error_dialog_title">Potvrďte obě nastavení polohy</string>
+    <string name="onboarding_permissions_introduction">Povolte Mapám Google přístup k podrobnostem o dojíždění, ať si můžete cestu optimalizovat. Aby bylo možné pokračovat, musí být zapnutá obě nastavení.</string>
+    <string name="onboarding_set_location">Nastavení adresy domů a do práce</string>
+    <string name="onboarding_setup_transit_mode">Nastavení režimu dopravy</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Bluetooth bude vždy zapnutý, aby šlo používat sluchátka</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Při dojíždění používat Bluetooth</string>
+    <string name="onboarding_transit_mode_introduction">Režim dopravy můžete zapnout klepnutím na dlaždici Režimy v Rychlém nastavení, kde také najdete jeho nastavení.</string>
+    <string name="onboarding_transit_mode_introduction_link">Další informace o režimech</string>
+    <string name="onboarding_transit_mode_main_footer_title">Používání režimu dopravy</string>
+    <string name="onboarding_transit_mode_setting_category">Hlasitost a připojení zařízení</string>
+    <string name="onboarding_transit_mode_settings_introduction">Upravte při dojíždění hlasitost a zapněte Bluetooth</string>
+    <string name="onboarding_transit_mode_silent">Tichý režim</string>
+    <string name="onboarding_transit_mode_sound_on">Zapnutý zvuk</string>
+    <string name="onboarding_transit_mode_vibrate_only">Pouze vibrace</string>
+    <string name="onboarding_transit_mode_volume_introduction">Upravte nastavení hlasitosti, když jste ve veřejné dopravě</string>
+    <string name="onboarding_work_address">Adresa do práce</string>
+    <string name="transit_mode_connectivity_settings_category">Připojení ve veřejné dopravě</string>
+    <string name="transit_mode_footer_introduction">Díky včasným informacím o odjezdech, zpožděních a alternativních trasách budete mít při dojíždění dobrý přehled o aktuální dopravní situaci.</string>
+    <string name="transit_mode_footer_learn_more_text">Nastavit oznámení pro dojíždění</string>
+    <string name="transit_mode_settings_introduction">Naplánujte časy automatického obnovení režimu dopravy a nastavte předvolby pro hlasitost zařízení a Bluetooth.</string>
+    <string name="transit_mode_settings_title">Nastavení režimu</string>
+    <string name="transit_mode_subtext">Nastavení hlasitosti, rozhraní Bluetooth a dalších funkcí</string>
+    <string name="transit_mode_title">Veřejná doprava</string>
+    <string name="transit_mode_volume_settings_category">Nastavení hlasitosti ve veřejné dopravě</string>
+</resources>

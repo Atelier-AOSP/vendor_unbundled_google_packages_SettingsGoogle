@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Pridėti paskyrą</string>
+    <string name="onboarding_add_location">Pridėti vietą</string>
+    <string name="onboarding_address_confirm_introduction">Patvirtinkite, kad jūsų adresai yra dabartiniai ir tikslūs, įskaitant anksčiau išsaugotus. Tai būtina, kad galėtume jums teikti viešojo transporto atnaujinimus.</string>
+    <string name="onboarding_address_error_dialog_message">Galėsite laiku gauti viešojo transporto atnaujinimus, kai dar esate namuose ar darbe</string>
+    <string name="onboarding_address_error_dialog_title">Nustatykite namų ir darbo vietoves, kad galėtumėte tęsti</string>
+    <string name="onboarding_address_introduction">Galėsite laiku gauti viešojo transporto atnaujinimus, kai dar esate namuose ar darbe.</string>
+    <string name="onboarding_address_introduction_link">Sužinokite daugiau apie namų ir darbo adresus</string>
+    <string name="onboarding_allset_introduction">Užrakinimo ekrano pranešimai taps naudingesni, kai bus sužinota apie jūsų kasdienį važiavimą į darbą ir atgal.</string>
+    <string name="onboarding_allset_title">Viskas nustatyta!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Sužinokite daugiau apie leidimus pasiekti vietovės duomenis</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Jei norite gauti kasdienės kelionės į darbą ir atgal viešuoju transportu atnaujinimus įrenginyje, atnaujinkite „Google“ žemėlapių leidimus pasiekti fone veikiančias vietovės nustatymo funkcijas į „Leisti visą laiką“ ir „Naudoti tikslią vietovę“.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Ne, ačiū</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Nustatymai</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Reikalinga prieiga prie vietovės duomenų</string>
+    <string name="onboarding_background_location_button">Nustatymai</string>
+    <string name="onboarding_background_location_dialog_message">"Kitame ekrane panaikinkite parinkties „Leisti visą laiką“ pasirinkimą, kad pakeistumėte, kaip Žemėlapiai gali pasiekti jūsų vietovę.
+
+Šio nustatymo pakeitimas gali paveikti kitas Žemėlapių funkcijas."</string>
+    <string name="onboarding_background_location_dialog_positive">Eiti į nustatymus</string>
+    <string name="onboarding_background_location_dialog_title">Eiti į „Google“ žemėlapių vietovės nustatymus?</string>
+    <string name="onboarding_background_location_negative_content">Palikite šią funkciją įjungtą, kad „Google“ galėtų laiku siųsti viešojo transporto informaciją, kai esate namuose ar darbe.</string>
+    <string name="onboarding_background_location_negative_title">Fone veikianti vietovės nustatymo funkcija įjungta</string>
+    <string name="onboarding_background_location_positive_content">Įjunkite nustatymuose, kad „Google“ galėtų laiku siųsti viešojo transporto informaciją, kai esate namuose ar darbe.</string>
+    <string name="onboarding_background_location_positive_title">Fone veikianti vietovės nustatymo funkcija išjungta</string>
+    <string name="onboarding_button_close">Uždaryti</string>
+    <string name="onboarding_button_done">Atlikta</string>
+    <string name="onboarding_button_next">Kitas</string>
+    <string name="onboarding_button_settings">Kelionės į darbą ir atgal nustatymai</string>
+    <string name="onboarding_button_skip">Praleisti</string>
+    <string name="onboarding_button_to_google_wallet">Eiti į „Google Wallet“</string>
+    <string name="onboarding_choose_account">Paskyros pasirinkimas</string>
+    <string name="onboarding_confirm_location">Namų ir darbo vietovių patvirtinimas</string>
+    <string name="onboarding_confirm_permissions">Vietovės nustatymų patvirtinimas</string>
+    <string name="onboarding_enable_location_dialog_message">Įrenginio vietovės nustatymas išjungtas. Įjunkite šį nustatymą, kad „Google“ galėtų pasiekti išsamią informaciją apie jūsų kasdienę kelionę į darbą ir atgal.</string>
+    <string name="onboarding_enable_location_dialog_positive">Tęsti</string>
+    <string name="onboarding_enable_location_dialog_title">Įjungti įrenginio vietovės nustatymą?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Visada galite iš naujo paleisti procesą atidarydami programą „Mano Pixel“ ir pasirinkdami „Kasdieniai įrankiai“</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Išeiti</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Išeiti dabar?</string>
+    <string name="onboarding_finish_introduction">Viskas paruošta, o viešojo transporto atnaujinimai bus pritaikyti atsižvelgiant į jūsų kasdienę kelionę į darbą ir atgal, nes „Google“ reikia kelių savaičių, kad išmoktų jūsų tvarkaraštį.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Taip pat galite pridėti arba tvarkyti viešojo transporto bilietus programoje „Google Wallet“.</string>
+    <string name="onboarding_finish_title">Kuriamas profilis</string>
+    <string name="onboarding_get_started">Pradėti</string>
+    <string name="onboarding_home_address">Namų adresas</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Nustatykite namų ir darbo vietoves, kad galėtumėte laiku gauti viešojo transporto atnaujinimus apie kasdienę kelionę į darbą ir atgal</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimizuokite viešojo transporto paslaugas naudodami atnaujinimus, kurie pateikiami realiuoju laiku pagrindiniame ir užrakinimo ekranuose</string>
+    <string name="onboarding_introduction_first_sentence_title">Greita ir sklandi</string>
+    <string name="onboarding_introduction_second_sentence_content">Patvirtinkite vietovės nustatymus atlikdami sąranką, kad „Google“ galėtų laiku siųsti atnaujinimus apie išvykimo laiką, vėlavimus ir alternatyvius maršrutus</string>
+    <string name="onboarding_introduction_second_sentence_title">Puikiai tinkinta</string>
+    <string name="onboarding_introduction_third_sentence_content">Nustatykite transporto rūšis, kad telefono nustatymai būtų koreguojami automatiškai, kai kasdien keliaujate į darbą ir atgal</string>
+    <string name="onboarding_introduction_third_sentence_title">Sinchronizuota su jūsų kelione</string>
+    <string name="onboarding_introduction_title">Supaprastinkite kasdienę kelionę į darbą ir atgal</string>
+    <string name="onboarding_maps_timeline_button">Laiko skalės nustatymai</string>
+    <string name="onboarding_maps_timeline_dialog_message">Jei norite išjungti Laiko skalę, pakeiskite nustatymus kitame ekrane.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Eiti į „Google“ paskyros veiklos valdiklius?</string>
+    <string name="onboarding_maps_timeline_negative_content">Palikite šią funkciją įjungtą, kad „Google“ galėtų siųsti atnaujinimus tinkamu laiku pagal jūsų kasdienės kelionės į darbą ir atgal istoriją.</string>
+    <string name="onboarding_maps_timeline_negative_title">Laiko skalė įjungta</string>
+    <string name="onboarding_maps_timeline_positive_content">Įjunkite „Google“ paskyros nustatymuose, kad atnaujinimai būtų siunčiami tinkamu laiku pagal jūsų kasdienės kelionės į darbą ir atgal istoriją.</string>
+    <string name="onboarding_maps_timeline_positive_title">Laiko skalė išjungta</string>
+    <string name="onboarding_no_data_network_dialog_message">"Nėra tinklo ryšio.
+Tai gali būti laikina problema. Bandykite dar kartą arba prisijunkite prie kito „Wi-Fi“ tinklo."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Uždaryti</string>
+    <string name="onboarding_no_data_network_dialog_title">Kažkas nepavyko</string>
+    <string name="onboarding_permission_dialog_negative">Atšaukti</string>
+    <string name="onboarding_permission_dialog_positive">Laiko skalės nustatymai</string>
+    <string name="onboarding_permissions_error_dialog_message">Jei norite tęsti, abu nustatymai turi būti įjungti. Tai leidžia „Google“ žemėlapiams pasiekti išsamią informaciją apie jūsų kasdienę kelionę į darbą ir atgal, kad galėtumėte optimizuoti viešojo transporto maršrutus.</string>
+    <string name="onboarding_permissions_error_dialog_title">Patvirtinkite abu vietovės nustatymus</string>
+    <string name="onboarding_permissions_introduction">Leiskite „Google“ žemėlapiams pasiekti išsamią informaciją apie jūsų kasdienę kelionę į darbą ir atgal, kad galėtumėte optimizuoti viešojo transporto maršrutus. Jei norite tęsti, abu nustatymai turi būti įjungti.</string>
+    <string name="onboarding_set_location">Namų ir darbo vietovių nustatymas</string>
+    <string name="onboarding_setup_transit_mode">Transporto rūšių nustatymas</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Visada įjungti, kad galėtumėte naudoti ausines</string>
+    <string name="onboarding_transit_mode_bluetooth_title">„Bluetooth“ naudojimas kasdien keliaujant į darbą ir atgal</string>
+    <string name="onboarding_transit_mode_introduction">Skiltyje „Spartieji nustatymai“ palieskite išklotinės elementą „Transporto rūšys“, kad įjungtumėte transporto rūšis ir pasiektumėte nustatymus.</string>
+    <string name="onboarding_transit_mode_introduction_link">Sužinokite daugiau apie transporto rūšis</string>
+    <string name="onboarding_transit_mode_main_footer_title">Nustatymo „Transporto rūšys“ naudojimas</string>
+    <string name="onboarding_transit_mode_setting_category">Įrenginio garsumas ir ryšys</string>
+    <string name="onboarding_transit_mode_settings_introduction">Koreguokite garsumą ir įjunkite „Bluetooth“ ryšį, kai kasdien keliaujate į darbą ir atgal</string>
+    <string name="onboarding_transit_mode_silent">Tylos režimas</string>
+    <string name="onboarding_transit_mode_sound_on">Garsas įjungtas</string>
+    <string name="onboarding_transit_mode_vibrate_only">Tik vibravimo režimas</string>
+    <string name="onboarding_transit_mode_volume_introduction">Koreguokite garsumo nustatymus, kai esate viešajame transporte</string>
+    <string name="onboarding_work_address">Darbo adresas</string>
+    <string name="transit_mode_connectivity_settings_category">Ryšys keliaujant viešuoju transportu</string>
+    <string name="transit_mode_footer_introduction">Būkite pasiruošę kasdienei kelionei į darbą ir atgal, naudodami atnaujinimus realiuoju laiku apie išvykimo laiką, vėlavimus ir alternatyvius maršrutus.</string>
+    <string name="transit_mode_footer_learn_more_text">Kasdienių kelionių į darbą ir atgal pranešimų nustatymas</string>
+    <string name="transit_mode_settings_introduction">Nustatykite nustatymo „Transporto rūšys“ įjungimo automatiškai suplanuotą laiką ir įrenginio garsumo bei „Bluetooth“ nuostatas.</string>
+    <string name="transit_mode_settings_title">Transporto rūšių nustatymai</string>
+    <string name="transit_mode_subtext">Nustatykite garsumą, „Bluetooth“ ir kt.</string>
+    <string name="transit_mode_title">Viešasis transportas</string>
+    <string name="transit_mode_volume_settings_category">Garsumo nustatymai keliaujant viešuoju transportu</string>
+</resources>

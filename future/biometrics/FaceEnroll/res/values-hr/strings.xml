@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Pokušaj ponovno</string>
+    <string name="face_enroll_partial_dialog_message">"Spremni ste, no neki kutovi vašeg lica nisu snimljeni.
+
+Otključavanje licem možete ponovno pokušati postaviti kasnije u postavkama."</string>
+    <string name="face_enroll_partial_dialog_title">Otključavanje licem je postavljeno</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Postavljanje otključavanja licem je isteklo</string>
+    <string name="face_enroll_timeout_dialog_title">Naišli ste na poteškoće?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Postavite lice u sredinu kruga i gledajte izravno u telefon dok naginjete glavu.
+
+Ako imate poteškoća s pomicanjem glave, pokušajte s brzim postavljanjem. Brzo postavljanje zahtijeva manje pomicanja glave, no u početku može dovesti do nepreciznijeg prepoznavanja lica."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Pokušajte ponovno odmah ili postavite otključavanje licem kasnije u postavkama</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Isprobajte brzo postavljanje</string>
+    <string name="face_enrolling_cancel">Odustani</string>
+    <string name="face_enrolling_center_head_circle">Postavite glavu u središte kruga</string>
+    <string name="face_enrolling_do_it_later">Kasnije ću</string>
+    <string name="face_enrolling_error_dialog_message">Nešto nije u redu. Pokušajte ponovno kasnije.</string>
+    <string name="face_enrolling_error_dialog_ok">U redu</string>
+    <string name="face_enrolling_error_dialog_title">Registracija nije dovršena</string>
+    <string name="face_enrolling_low_quality_dialog_message">Pojedinosti lica nisu bile jasne. Izbjegavajte slabo osvjetljenje, sjene ili jako pozadinsko osvjetljenje.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Prilagodite osvjetljenje i držite mirno</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Može se postaviti samo jedno lice istovremeno</string>
+    <string name="face_enrolling_multiple_faces_title">Otkriveno je drugo lice</string>
+    <string name="face_enrolling_poor_gaze">Gledajte ravno u telefon</string>
+    <string name="face_enrolling_posture_changed_message">Za postavljanje otključavanja licem telefon mora biti zatvoren ili otvoren</string>
+    <string name="face_enrolling_sensor_dirty">Očistite vrh zaslona, uključujući crnu traku.</string>
+    <string name="face_enrolling_stay_still">Budite mirni nekoliko sekundi</string>
+    <string name="face_enrolling_tilt_head_down">Nagnite glavu prema dolje</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Nagnite glavu prema strelici</string>
+    <string name="face_enrolling_tilt_head_up">Nagnite glavu prema gore</string>
+    <string name="face_enrolling_title_accessibility">Držite telefon ispred lica</string>
+    <string name="face_enrolling_title_accessibility_progress">Nastavite gledati izravno u telefon</string>
+    <string name="face_enrolling_too_close">Udaljite telefon</string>
+    <string name="face_enrolling_too_dark">Ne vidi vam se lice. Pokušajte pri boljem osvjetljenju.</string>
+    <string name="face_enrolling_too_far">Približite telefon</string>
+    <string name="face_enrolling_too_high">Pomaknite telefon prema dolje</string>
+    <string name="face_enrolling_too_left">Pomaknite telefon udesno</string>
+    <string name="face_enrolling_too_low">Pomaknite telefon prema gore</string>
+    <string name="face_enrolling_too_right">Pomaknite telefon ulijevo</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">ລອງໃໝ່</string>
+    <string name="face_enroll_partial_dialog_message">"ທ່ານພ້ອມແລ້ວ, ແຕ່ລະບົບຍັງບໍ່ໄດ້ຖ່າຍຮູບໃບໜ້າທ່ານບາງມຸມ.
+
+ທ່ານສາມາດລອງຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າອີກຄັ້ງໃນພາຍຫຼັງໄດ້ໃນການຕັ້ງຄ່າ."</string>
+    <string name="face_enroll_partial_dialog_title">ຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າແລ້ວ</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">ການຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າໝົດເວລາແລ້ວ</string>
+    <string name="face_enroll_timeout_dialog_title">ມີບັນຫາບໍ?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"ໃຫ້ໃບໜ້າຂອງທ່ານຢູ່ເຄິ່ງກາງວົງມົນ ແລ້ວເບິ່ງຊື່ໆໄປໃສ່ໂທລະສັບຂອງທ່ານໃນຂະນະທີ່ອຽງຫົວຂອງທ່ານ.
+
+ຫາກທ່ານພົບບັນຫາໃນການຫຍັບຫົວຂອງທ່ານ, ໃຫ້ລອງໃຊ້ການຕັ້ງຄ່າດ່ວນ. ການຕັ້ງຄ່າດ່ວນໃຊ້ການຫຍັບຫົວໜ້ອຍລົງ ແຕ່ອາດສົ່ງຜົນໃຫ້ການຈຳແນກໃບໜ້າເບື້ອງຕົ້ນມີຄວາມຖືກຕ້ອງໜ້ອຍລົງ."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ລອງໃໝ່ຕອນນີ້ ຫຼື ຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າພາຍຫຼັງໃນການຕັ້ງຄ່າ</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">ລອງໃຊ້ການຕັ້ງຄ່າດ່ວນ</string>
+    <string name="face_enrolling_cancel">ຍົກເລີກ</string>
+    <string name="face_enrolling_center_head_circle">ໃຫ້ຫົວຂອງທ່ານຢູ່ໃນວົງມົນ</string>
+    <string name="face_enrolling_do_it_later">ເຮັດໃນພາຍຫຼັງ</string>
+    <string name="face_enrolling_error_dialog_message">ມີບາງຢ່າງຜິດພາດເກີດຂຶ້ນ. ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ.</string>
+    <string name="face_enrolling_error_dialog_ok">ຕົກລົງ</string>
+    <string name="face_enrolling_error_dialog_title">ການລົງທະບຽນບໍ່ສຳເລັດ</string>
+    <string name="face_enrolling_low_quality_dialog_message">ລາຍລະອຽດໃບໜ້າບໍ່ຊັດເຈນ. ຫຼີກເວັ້ນແສງສະຫຼົວ, ເງົາ ຫຼື ແສງຈາກທາງຫຼັງທີ່ແຮງ.</string>
+    <string name="face_enrolling_low_quality_dialog_title">ປັບແສງ ແລະ ຖືໄວ້ຊື່ໆ</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ສາມາດຕັ້ງຄ່າໜ້າໄດ້ເທື່ອລະໜ້າເທົ່ານັ້ນ</string>
+    <string name="face_enrolling_multiple_faces_title">ກວດພົບໜ້າອື່ນ</string>
+    <string name="face_enrolling_poor_gaze">ເບິ່ງຊື່ໆໄປຫາໂທລະສັບຂອງທ່ານໃຫ້ຫຼາຍຂຶ້ນ</string>
+    <string name="face_enrolling_posture_changed_message">ໂທລະສັບຕ້ອງພັບ ຫຼື ກາງອອກເພື່ອຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າ</string>
+    <string name="face_enrolling_sensor_dirty">ທຳຄວາມສະອາດສ່ວນເທິງສຸດຂອງໜ້າຈໍທ່ານ, ຮວມທັງແຖບດຳນຳ.</string>
+    <string name="face_enrolling_stay_still">ຢູ່ລ້າໆສອງສາມວິນາທີ</string>
+    <string name="face_enrolling_tilt_head_down">ອຽງຫົວຂອງທ່ານລົງ</string>
+    <string name="face_enrolling_tilt_head_to_arrow">ອຽງຫົວຂອງທ່ານໄປທາງລູກສອນ</string>
+    <string name="face_enrolling_tilt_head_up">ອຽງຫົວຂອງທ່ານຂຶ້ນ</string>
+    <string name="face_enrolling_title_accessibility">ຖືໂທລະສັບໄວ້ທາງໜ້າຂອງທ່ານ</string>
+    <string name="face_enrolling_title_accessibility_progress">ເບິ່ງຊື່ໆໄປໃສ່ໂທລະສັບຂອງທ່ານຄ້າງໄວ້</string>
+    <string name="face_enrolling_too_close">ຫຍັບໂທລະສັບຂອງທ່ານໃຫ້ຫ່າງກວ່ານີ້</string>
+    <string name="face_enrolling_too_dark">ບໍ່ເຫັນໃບໜ້າຂອງທ່ານ. ລອງໄປບ່ອນທີ່ມີແສງແຈ້ງຂຶ້ນ.</string>
+    <string name="face_enrolling_too_far">ຫຍັບໂທລະສັບຂອງທ່ານເຂົ້າມາໃກ້ຂຶ້ນ</string>
+    <string name="face_enrolling_too_high">ຖືໂທລະສັບຂອງທ່ານໃຫ້ຕ່ຳລົງ</string>
+    <string name="face_enrolling_too_left">ຫຍັບໂທລະສັບຂອງທ່ານໄປທາງຂວາ</string>
+    <string name="face_enrolling_too_low">ຖືໂທລະສັບຂອງທ່ານໃຫ້ສູງຂຶ້ນ</string>
+    <string name="face_enrolling_too_right">ຫຍັບໂທລະສັບຂອງທ່ານໄປທາງຊ້າຍ</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="onboarding_permissions_title"
+    android:persistent="false"
+    android:title="@string/onboarding_confirm_permissions">
+
+    <Preference android:key="onboarding_account_preference"/>
+
+    <PreferenceCategory
+        android:key="onboarding_permissions_introduction_category"
+        settings:selectable="false">
+
+        <com.android.settingslib.widget.TopIntroPreference
+            android:key="onboarding_permissions_introduction"
+            android:title="@string/onboarding_permissions_introduction"/>
+    </PreferenceCategory>
+
+    <com.google.android.settings.dawn.CustomizedIllustrationPreference
+        android:key="onboarding_permissions_preview"
+        settings:dynamicColor="true"
+        settings:lottie_rawRes="@drawable/dawn_permission"/>
+
+    <com.google.android.settings.dawn.CustomizedButtonPreference android:key="onboarding_background_location_switch"/>
+
+    <com.google.android.settings.dawn.CustomizedButtonPreference android:key="onboarding_maps_timeline_switch"/>
+</PreferenceScreen>

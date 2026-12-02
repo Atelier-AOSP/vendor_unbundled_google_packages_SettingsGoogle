@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">ಖಾತೆಯನ್ನು ಸೇರಿಸಿ</string>
+    <string name="onboarding_add_location">ಸ್ಥಳ ಸೇರಿಸಿ</string>
+    <string name="onboarding_address_confirm_introduction">ಈ ಹಿಂದೆ ಸೇವ್ ಮಾಡಲಾದ ವಿಳಾಸಗಳು ಸೇರಿದಂತೆ, ನಿಮ್ಮ ವಿಳಾಸವು ಪ್ರಸ್ತುತ ಮತ್ತು ನಿಖರವಾಗಿದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ನಿಮಗೆ ಸಾರಿಗೆ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ನೀಡಲು ಇದು ಅಗತ್ಯವಿದೆ.</string>
+    <string name="onboarding_address_error_dialog_message">ನೀವು ಮನೆಯಲ್ಲಿ ಅಥವಾ ಕೆಲಸದಲ್ಲಿದ್ದಾಗ ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣದ ಕುರಿತು ಸಕಾಲಿಕ ಸಾರಿಗೆ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಪಡೆಯಲು ಇದು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ</string>
+    <string name="onboarding_address_error_dialog_title">ಮುಂದುವರಿಯಲು ಮನೆ ಮತ್ತು ಕೆಲಸದ ಸ್ಥಳಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="onboarding_address_introduction">ನೀವು ಮನೆಯಲ್ಲಿ ಅಥವಾ ಕೆಲಸದಲ್ಲಿದ್ದಾಗ ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣದ ಕುರಿತು ಸಕಾಲಿಕ ಸಾರಿಗೆ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಪಡೆಯಲು ಇದು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ.</string>
+    <string name="onboarding_address_introduction_link">ನಿಮ್ಮ ಮನೆ ಮತ್ತು ಕೆಲಸದ ಸ್ಥಳಗಳ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</string>
+    <string name="onboarding_allset_introduction">ಲಾಕ್‌ಸ್ಕ್ರೀನ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ನಿಮ್ಮ ಪ್ರಯಾಣದ ಕುರಿತು ತಿಳಿದುಕೊಳ್ಳುವುದರಿಂದ ಅವು ಹೆಚ್ಚು ಉಪಯುಕ್ತವಾಗುತ್ತವೆ.</string>
+    <string name="onboarding_allset_title">ನೀವು ಎಲ್ಲ ರೀತಿಯಲ್ಲಿಯೂ ಸಿದ್ಧರಾಗಿರುವಿರಿ!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ಸ್ಥಳ ಅನುಮತಿಗಳ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಸಾರಿಗೆ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣದ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಪಡೆಯಲು, ನಿಮ್ಮ Google Maps ಹಿನ್ನೆಲೆ ಸ್ಥಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು \"ಎಲ್ಲಾ ಸಮಯದಲ್ಲೂ ಅನುಮತಿಸಿ\" ಮತ್ತು \"ನಿಖರವಾದ ಸ್ಥಳವನ್ನು ಬಳಸಿ\" ಎಂಬುದಕ್ಕೆ ಅಪ್‌ಡೇಟ್‌ ಮಾಡಿ.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">ಬೇಡ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">ಸ್ಥಳದ ಮಾಹಿತಿಯನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡುವ ಅಗತ್ಯವಿದೆ</string>
+    <string name="onboarding_background_location_button">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="onboarding_background_location_dialog_message">"ಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ, Maps ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಹೇಗೆ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು ಎಂಬುದನ್ನು ಬದಲಾಯಿಸಲು \"ಎಲ್ಲಾ ಸಮಯದಲ್ಲೂ ಅನುಮತಿಸಿ\" ಆಯ್ಕೆ ರದ್ದುಮಾಡಿ.
+
+ಈ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಇತರ Maps ಫೀಚರ್‌ಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."</string>
+    <string name="onboarding_background_location_dialog_positive">ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೋಗಿ</string>
+    <string name="onboarding_background_location_dialog_title">Google Maps ಸ್ಥಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೋಗಬೇಕೇ?</string>
+    <string name="onboarding_background_location_negative_content">ನೀವು ಮನೆಯಲ್ಲಿ ಅಥವಾ ಕೆಲಸದಲ್ಲಿರುವಾಗ, Google ಸಕಾಲಿಕ ಸಾರಿಗೆ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸಲು ಇದನ್ನು ಆನ್‌ನಲ್ಲಿ ಇರಿಸಿ.</string>
+    <string name="onboarding_background_location_negative_title">ಹಿನ್ನೆಲೆ ಸ್ಥಳ ಆನ್ ಆಗಿದೆ</string>
+    <string name="onboarding_background_location_positive_content">ನೀವು ಮನೆಯಲ್ಲಿ ಅಥವಾ ಕೆಲಸದಲ್ಲಿರುವಾಗ, Google ಸಕಾಲಿಕ ಸಾರಿಗೆ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸುವುದಕ್ಕೆ ಅನುಮತಿಸಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಿ.</string>
+    <string name="onboarding_background_location_positive_title">ಹಿನ್ನೆಲೆ ಸ್ಥಳ ಆಫ್ ಆಗಿದೆ</string>
+    <string name="onboarding_button_close">ಮುಚ್ಚಿರಿ</string>
+    <string name="onboarding_button_done">ಮುಗಿದಿದೆ</string>
+    <string name="onboarding_button_next">ಮುಂದಿನದು</string>
+    <string name="onboarding_button_settings">ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="onboarding_button_skip">ಸ್ಕಿಪ್ ಮಾಡಿ</string>
+    <string name="onboarding_button_to_google_wallet">Google Wallet ಗೆ ಹೋಗಿ</string>
+    <string name="onboarding_choose_account">ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onboarding_confirm_location">ಮನೆ ಮತ್ತು ಕೆಲಸದ ಸ್ಥಳಗಳನ್ನು ದೃಢೀಕರಿಸಿ</string>
+    <string name="onboarding_confirm_permissions">ಸ್ಥಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ದೃಢೀಕರಿಸಿ</string>
+    <string name="onboarding_enable_location_dialog_message">ನಿಮ್ಮ ಸಾಧನದ ಸ್ಥಳ ಆಫ್ ಆಗಿದೆ. ಅದನ್ನು ಆನ್ ಮಾಡಿ ಇದರಿಂದ Google ನಿಮ್ಮ ಪ್ರಯಾಣದ ವಿವರಗಳನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು.</string>
+    <string name="onboarding_enable_location_dialog_positive">ಮುಂದುವರಿಸಿ</string>
+    <string name="onboarding_enable_location_dialog_title">ಸಾಧನದ ಸ್ಥಳವನ್ನು ಆನ್ ಮಾಡಬೇಕೇ?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">ನಿಮ್ಮ My Pixel ಆ್ಯಪ್ ಅನ್ನು ತೆರೆಯುವ ಮೂಲಕ ಮತ್ತು \"ದೈನಂದಿನ ಟೂಲ್‌ಗಳು\" ಎಂಬಲ್ಲಿಗೆ ನ್ಯಾವಿಗೇಟ್ ಮಾಡುವ ಮೂಲಕ ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಫ್ಲೋ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಬಹುದು</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">ನಿರ್ಗಮಿಸಿ</string>
+    <string name="onboarding_exit_confirmation_dialog_title">ಈಗ ನಿರ್ಗಮಿಸಬೇಕೇ?</string>
+    <string name="onboarding_finish_introduction">ನೀವು ಸಿದ್ಧರಾಗಿದ್ದೀರಿ, ಮತ್ತು ನಿಮ್ಮ ಸಾರಿಗೆ ಅಪ್‌ಡೇಟ್‌ಗಳು ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣಕ್ಕೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತವೆ ಏಕೆಂದರೆ ನಿಮ್ಮ ವೇಳಾಪಟ್ಟಿಯನ್ನು ತಿಳಿಯಲು Google ಕೆಲವು ವಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">ನೀವು Google Wallet ನಲ್ಲಿ ಸಾರಿಗೆ ಪಾಸ್‌ಗಳನ್ನು ಸೇರಿಸಬಹುದು ಅಥವಾ ನಿರ್ವಹಿಸಬಹುದು.</string>
+    <string name="onboarding_finish_title">ಪ್ರೊಫೈಲ್ ಅನ್ನು ರಚಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="onboarding_get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="onboarding_home_address">ಮನೆ ವಿಳಾಸ</string>
+    <string name="onboarding_introduction_alternative_sentence_content">ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣ ಕುರಿತು ಸಕಾಲಿಕ ಸಾರಿಗೆ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಪಡೆಯಲು ಮನೆ ಮತ್ತು ಕೆಲಸದ ಸ್ಥಳಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="onboarding_introduction_first_sentence_content">ನಿಮ್ಮ ಹೋಮ್ ಮತ್ತು ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿನ ನೈಜ-ಸಮಯದ ಅಪ್‌ಡೇಟ್‌ಗಳ ಮೂಲಕ ನಿಮ್ಮ ಸಾರಿಗೆಯ ಅನುಭವವನ್ನು ಆಪ್ಟಿಮೈಸ್ ಮಾಡಿ</string>
+    <string name="onboarding_introduction_first_sentence_title">ವೇಗ ಮತ್ತು ತಡೆರಹಿತ</string>
+    <string name="onboarding_introduction_second_sentence_content">ಸೆಟಪ್ ಸಮಯದಲ್ಲಿ ಸ್ಥಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ದೃಢೀಕರಿಸಿ, ಇದರಿಂದ Google ನಿರ್ಗಮನ ಸಮಯ, ವಿಳಂಬಗಳು ಮತ್ತು ಪರ್ಯಾಯ ಮಾರ್ಗಗಳ ಕುರಿತು ಪೂರ್ವಭಾವಿ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಕಳುಹಿಸಬಹುದು</string>
+    <string name="onboarding_introduction_second_sentence_title">ಸಂಪೂರ್ಣವಾಗಿ ಕಸ್ಟಮೈಸ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="onboarding_introduction_third_sentence_content">ನೀವು ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣಿಸುವಾಗ ನಿಮ್ಮ ಫೋನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹೊಂದಿಸಲು ಸಾರಿಗೆ ಮೋಡ್ ಅನ್ನು ಸೆಟಪ್ ಮಾಡಿ</string>
+    <string name="onboarding_introduction_third_sentence_title">ನಿಮ್ಮ ಪ್ರಯಾಣಕ್ಕೆ ಸಿಂಕ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="onboarding_introduction_title">ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣವನ್ನು ಸುಲಭವಾಗಿಸಿ</string>
+    <string name="onboarding_maps_timeline_button">ಟೈಮ್‍ಲೈನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="onboarding_maps_timeline_dialog_message">ಟೈಮ್‌ಲೈನ್ ಅನ್ನು ಆಫ್ ಮಾಡಲು, ಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಿ.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google ಖಾತೆ ಚಟುವಟಿಕೆ ನಿಯಂತ್ರಣಗಳಿಗೆ ಹೋಗಬೇಕೇ?</string>
+    <string name="onboarding_maps_timeline_negative_content">ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣ ಇತಿಹಾಸದ ಆಧಾರದ ಮೇಲೆ Google ಸರಿಯಾದ ಸಮಯದಲ್ಲಿ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಕಳುಹಿಸಲು ಇದನ್ನು ಆನ್‌ನಲ್ಲಿ ಇರಿಸಿ.</string>
+    <string name="onboarding_maps_timeline_negative_title">ಟೈಮ್‌ಲೈನ್ ಆನ್ ಆಗಿದೆ</string>
+    <string name="onboarding_maps_timeline_positive_content">ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣ ಇತಿಹಾಸವನ್ನು ಆಧರಿಸಿ, ಸರಿಯಾದ ಸಮಯದಲ್ಲಿ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಕಳುಹಿಸಲು ನಿಮ್ಮ Google ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಿ.</string>
+    <string name="onboarding_maps_timeline_positive_title">ಟೈಮ್‍ಲೈನ್ ಆಫ್ ಆಗಿದೆ</string>
+    <string name="onboarding_no_data_network_dialog_message">"ನೀವು ನೆಟ್‌ವರ್ಕ್ ಕನೆಕ್ಷನ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ. 
+ಇದು ತಾತ್ಕಾಲಿಕ ಸಮಸ್ಯೆ ಆಗಿರಬಹುದು. ಪುನಃ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಮತ್ತೊಂದು ವೈ-ಫೈ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಕನೆಕ್ಟ್ ಮಾಡಿ."</string>
+    <string name="onboarding_no_data_network_dialog_positive">ಮುಚ್ಚಿರಿ</string>
+    <string name="onboarding_no_data_network_dialog_title">ಏನೋ ತಪ್ಪಾಗಿದೆ</string>
+    <string name="onboarding_permission_dialog_negative">ರದ್ದುಮಾಡಿ</string>
+    <string name="onboarding_permission_dialog_positive">ಟೈಮ್‍ಲೈನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="onboarding_permissions_error_dialog_message">ಮುಂದುವರಿಯಲು ಎರಡೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆನ್ ಮಾಡಬೇಕು. ಇದು ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣದ ವಿವರಗಳನ್ನು Google Maps ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಅನುವು ಮಾಡಿಕೊಡುತ್ತದೆ, ಇದರಿಂದಾಗಿ ನೀವು ನಿಮ್ಮ ಸಾರಿಗೆಯನ್ನು ಅತ್ಯುತ್ತಮವಾಗಿಸಬಹುದು.</string>
+    <string name="onboarding_permissions_error_dialog_title">ಎರಡೂ ಸ್ಥಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ದೃಢೀಕರಿಸಿ</string>
+    <string name="onboarding_permissions_introduction">ನಿಮ್ಮ ಸಾರಿಗೆಯನ್ನು ಅತ್ಯುತ್ತಮವಾಗಿಸಲು Google Maps ನಿಮ್ಮ ಪ್ರಯಾಣದ ವಿವರಗಳನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಅವಕಾಶ ನೀಡಿ. ಮುಂದುವರಿಯಲು ಎರಡೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆನ್ ಮಾಡಬೇಕು.</string>
+    <string name="onboarding_set_location">ಮನೆ ಮತ್ತು ಕೆಲಸದ ಸ್ಥಳಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="onboarding_setup_transit_mode">ಸಾರಿಗೆ ಮೋಡ್ ಅನ್ನು ಸೆಟಪ್ ಮಾಡಿ</string>
+    <string name="onboarding_transit_mode_bluetooth_text">ಹೆಡ್‌ಫೋನ್‌ಗಳನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಾಗುವಂತೆ ಯಾವಾಗಲೂ ಆನ್ ಮಾಡಿ</string>
+    <string name="onboarding_transit_mode_bluetooth_title">ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣ ಮಾಡುವಾಗ ಬ್ಲೂಟೂತ್ ಬಳಸಿ</string>
+    <string name="onboarding_transit_mode_introduction">ಸಾರಿಗೆ ಮೋಡ್ ಅನ್ನು ಆನ್ ಮಾಡಲು ಮತ್ತು ಅದರ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ \"ಮೋಡ್‌ಗಳು\" ಎಂಬ ಟೈಲ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="onboarding_transit_mode_introduction_link">ಮೋಡ್‌ಗಳ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</string>
+    <string name="onboarding_transit_mode_main_footer_title">ಸಾರಿಗೆ ಮೋಡ್ ಅನ್ನು ಬಳಸುವುದು</string>
+    <string name="onboarding_transit_mode_setting_category">ಸಾಧನದ ವಾಲ್ಯೂಮ್ ಮತ್ತು ಕನೆಕ್ಟಿವಿಟಿ</string>
+    <string name="onboarding_transit_mode_settings_introduction">ನೀವು ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣಿಸುತ್ತಿರುವಾಗ ನಿಮ್ಮ ವಾಲ್ಯೂಮ್ ಅನ್ನು ಅಡ್ಜಸ್ಟ್ ಮಾಡಿ ಮತ್ತು ಬ್ಲೂಟೂತ್ ಆನ್ ಮಾಡಿ</string>
+    <string name="onboarding_transit_mode_silent">ಸೈಲೆಂಟ್</string>
+    <string name="onboarding_transit_mode_sound_on">ಸೌಂಡ್ ಆನ್ ಮಾಡಿ</string>
+    <string name="onboarding_transit_mode_vibrate_only">ವೈಬ್ರೇಟ್ ಮಾತ್ರ</string>
+    <string name="onboarding_transit_mode_volume_introduction">ನೀವು ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಯಲ್ಲಿರುವಾಗ ವಾಲ್ಯೂಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅಡ್ಜಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="onboarding_work_address">ಕೆಲಸದ ಸ್ಥಳ</string>
+    <string name="transit_mode_connectivity_settings_category">ಸಾರಿಗೆ ಸಮಯದಲ್ಲಿ ಕನೆಕ್ಟಿವಿಟಿ</string>
+    <string name="transit_mode_footer_introduction">ನಿರ್ಗಮನ ಸಮಯಗಳು, ವಿಳಂಬಗಳು ಮತ್ತು ಪರ್ಯಾಯ ಮಾರ್ಗಗಳ ಕುರಿತು ನೈಜ-ಸಮಯದ ಅಪ್‌ಡೇಟ್‌ಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣದಲ್ಲಿ ಮುಂಚೂಣಿಯಲ್ಲಿರಿ.</string>
+    <string name="transit_mode_footer_learn_more_text">ಪ್ರತಿನಿತ್ಯದ ಪ್ರಯಾಣದ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸೆಟಪ್ ಮಾಡಿ</string>
+    <string name="transit_mode_settings_introduction">ಸಾರಿಗೆ ಮೋಡ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆನ್ ಆಗಲು ಸಮಯವನ್ನು ನಿಗದಿಪಡಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನದ ವಾಲ್ಯೂಮ್ ಮತ್ತು ಬ್ಲೂಟೂತ್‌ಗಾಗಿ ಆದ್ಯತೆಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ.</string>
+    <string name="transit_mode_settings_title">ಮೋಡ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="transit_mode_subtext">ವಾಲ್ಯೂಮ್, ಬ್ಲೂಟೂತ್ ಹಾಗೂ ಇತ್ಯಾದಿಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="transit_mode_title">ಸಾರಿಗೆ</string>
+    <string name="transit_mode_volume_settings_category">ಸಾರಿಗೆ ಸಮಯದಲ್ಲಿನ ವಾಲ್ಯೂಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+</resources>

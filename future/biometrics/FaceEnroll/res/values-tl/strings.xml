@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Subukan ulit</string>
+    <string name="face_enroll_partial_dialog_message">"Handa ka na, pero hindi na-capture ang ilang anggulo ng iyong mukha.
+
+Puwede mong subukan ulit na i-set up ang Pag-unlock Gamit ang Mukha sa Mga Setting sa ibang pagkakataon."</string>
+    <string name="face_enroll_partial_dialog_title">Na-set up na ang Pag-unlock Gamit ang Mukha</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Nag-time out ang pag-set up ng Pag-unlock Gamit ang Mukha</string>
+    <string name="face_enroll_timeout_dialog_title">Nagkakaproblema?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Panatilihing nasa gitna ng bilog ang iyong mukha at tumingin nang direkta sa telepono mo habang nakatagilid ang iyong ulo.
+
+Kung nagkakaproblema ka sa paggalaw ng iyong ulo, subukan ang Mabilis na Pag-set Up. Nangangailangan ang Mabilis na Pag-set Up ng mas kaunting paggalaw ng ulo pero puwedeng magresulta ito sa hindi gaanong tumpak na pagkilala sa mukha sa simula."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Subukan ulit ngayon o i-set up ang Pag-unlock Gamit ang Mukha sa Mga Setting sa ibang pagkakataon</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Subukan ang Mabilis na Setup</string>
+    <string name="face_enrolling_cancel">Kanselahin</string>
+    <string name="face_enrolling_center_head_circle">Igitna sa bilog ang iyong ulo</string>
+    <string name="face_enrolling_do_it_later">Gawin sa ibang oras</string>
+    <string name="face_enrolling_error_dialog_message">Nagkaproblema. Pakisubukan ulit sa ibang pagkakataon.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Hindi nakumpleto ang pag-enroll</string>
+    <string name="face_enrolling_low_quality_dialog_message">Hindi malinaw ang mga detalye ng mukha. Iwasan ang madilim na paligid, mga anino, o malakas na backlighting.</string>
+    <string name="face_enrolling_low_quality_dialog_title">I-adjust ang liwanag at huwag gumalaw</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Isang mukha lang ang puwedeng i-set up sa bawat pagkakataon</string>
+    <string name="face_enrolling_multiple_faces_title">May na-detect na ibang mukha</string>
+    <string name="face_enrolling_poor_gaze">Tumingin nang mas direkta sa iyong telepono</string>
+    <string name="face_enrolling_posture_changed_message">Dapat manatiling naka-fold o hindi naka-fold ang telepono para ma-set up ang Pag-unlock Gamit ang Mukha</string>
+    <string name="face_enrolling_sensor_dirty">Linisin ang itaas ng iyong screen, kabilang ang itim na bar.</string>
+    <string name="face_enrolling_stay_still">Huwag gumalaw sa loob nang ilang segundo</string>
+    <string name="face_enrolling_tilt_head_down">I-tilt pababa ang iyong ulo</string>
+    <string name="face_enrolling_tilt_head_to_arrow">I-tilt patungo sa arrow ang iyong ulo</string>
+    <string name="face_enrolling_tilt_head_up">I-tilt pataas ang iyong ulo</string>
+    <string name="face_enrolling_title_accessibility">Itapat ang iyong telepono sa harap ng mukha mo</string>
+    <string name="face_enrolling_title_accessibility_progress">Patuloy na tumingin nang direkta sa iyong telepono</string>
+    <string name="face_enrolling_too_close">Ilayo pa ang iyong telepono</string>
+    <string name="face_enrolling_too_dark">Hindi kita ang mukha mo. Dapat may magandang ilaw.</string>
+    <string name="face_enrolling_too_far">Ilapit pa ang iyong telepono</string>
+    <string name="face_enrolling_too_high">Ibaba pa ang iyong telepono</string>
+    <string name="face_enrolling_too_left">Ilipat pakanan ang iyong telepono</string>
+    <string name="face_enrolling_too_low">Itaas pa ang iyong telepono</string>
+    <string name="face_enrolling_too_right">Ilipat ang iyong telepono pakaliwa</string>
+</resources>

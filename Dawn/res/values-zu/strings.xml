@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Faka i-akhawunti</string>
+    <string name="onboarding_add_location">Faka indawo</string>
+    <string name="onboarding_address_confirm_introduction">Qinisekisa ukuthi amakheli akho awakamuva nokuthi anembile, kuhlanganise nalawo ayelondolozwe ngaphambilini. Lokhu kuyadingeka ukuze ukwazi ukuthola izibuyekezo zoshintsho.</string>
+    <string name="onboarding_address_error_dialog_message">Lokhu kuzokwenza ukuthi uthole izibuyekezo zoshintsho ezimayelana nohambo lwakho ngesikhathi lapho usasekhaya noma emsebenzini</string>
+    <string name="onboarding_address_error_dialog_title">Setha izindawo zasekhaya nezasemsebenzini ukuze uqhubeke</string>
+    <string name="onboarding_address_introduction">Lokhu kuzokwenza ukuthi uzithole ngesikhathi izibuyekezo zoshintsho mayelana nohambo lwakho lapho usasekhaya noma emsebenzini.</string>
+    <string name="onboarding_address_introduction_link">Funda kabanzi mayelana namakheli akho asekhaya nawasemsebenzini</string>
+    <string name="onboarding_allset_introduction">Izaziso zesikrini sokukhiya zizoba usizo kakhulu njengoba zifunda uhambo lwakho lokuya emsebenzini.</string>
+    <string name="onboarding_allset_title">Usumi ngomumo!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Funda kabanzi ngezimvume zezindawo</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Ukuze uthole imininingwane ebuyekeziwe yezokuthutha ngohambo olujwayelekile kudivayisi yakho, buyekeza amasethingi akho eGoogle Maps endawo engemuva ukuze athi \"Vumela zonke izikhathi\" nokuthi \"Sebenzisa indawo eqondile.\"</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Cha ngiyabonga</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Amasethingi</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Kudingeka ukufinyelela endaweni</string>
+    <string name="onboarding_background_location_button">Amasethingi</string>
+    <string name="onboarding_background_location_dialog_message">"Esikrinini esilandelayo, susa okwakukhethiwe okuthi \"Vumela zonke izikhathi\" ukuze ushintshe indlela iMaps engafinyelela ngayo endaweni okuyo.
+
+Ukushintsha le sethingi kungathinta ezinye izakhi zeMaps."</string>
+    <string name="onboarding_background_location_dialog_positive">Iya Kumasethingi</string>
+    <string name="onboarding_background_location_dialog_title">Ufuna ukungena kumasethingi endawo kuGoogle Maps?</string>
+    <string name="onboarding_background_location_negative_content">Kugcine kuvuliwe lokhu ukuze iGoogle ikwazi ukuyithumela ngesikhathi imininingwane yezokuthutha lapho usemsebenzini noma usekhaya.</string>
+    <string name="onboarding_background_location_negative_title">Indawo engemuva ivuliwe</string>
+    <string name="onboarding_background_location_positive_content">Kuvule kumasethingi ukuze uvumele iGoogle ukuba iyithumele ngesikhathi imininingwane yezokuthutha lapho usemsebenzini noma usekhaya.</string>
+    <string name="onboarding_background_location_positive_title">Indawo engemuva ivaliwe</string>
+    <string name="onboarding_button_close">Vala</string>
+    <string name="onboarding_button_done">Kwenziwe</string>
+    <string name="onboarding_button_next">Okulandelayo</string>
+    <string name="onboarding_button_settings">Amasethingi ohambo lokuya emsebenzini</string>
+    <string name="onboarding_button_skip">Yeqa</string>
+    <string name="onboarding_button_to_google_wallet">Iya kuGoogle Wallet</string>
+    <string name="onboarding_choose_account">Khetha i-akhawunti</string>
+    <string name="onboarding_confirm_location">Qinisekisa ikhaya nendawo yomsebenzi</string>
+    <string name="onboarding_confirm_permissions">Qinisekisa amasethingi endawo</string>
+    <string name="onboarding_enable_location_dialog_message">Indawo yedivayisi yakho ivaliwe. Yivule ukuze iGoogle ikwazi ukufinyelela emininingwaneni yohambo lwakho olujwayelekile.</string>
+    <string name="onboarding_enable_location_dialog_positive">Qhubeka</string>
+    <string name="onboarding_enable_location_dialog_title">Ufuna ukuvula indawo yedivayisi?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Ungahlala uqala kabusha ukugeleza ngokuvula i-app yakho yePixel Yami bese ufuna okuthi \"Amathuluzi Ansuku Zonke\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Phuma</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Ufuna ukuphuma manje?</string>
+    <string name="onboarding_finish_introduction">Usulungile manje, futhi imininingwane yakho ebuyekeziwe yezokuthutha izovumelana nokuhamba kwakho njengoba iGoogle izothatha amaviki ambalwa ukufunda ishejuli yakho.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Ungaphinda ufake noma ulawule izimvume zokuthutha kuGoogle Wallet.</string>
+    <string name="onboarding_finish_title">Isungula iphrofayela</string>
+    <string name="onboarding_get_started">Qala manje</string>
+    <string name="onboarding_home_address">Ikheli lasekhaya</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Faka indawo yasekhaya neyomsebenzi ukuze uyithole ngesikhathi imininingwane ebuyekeziwe yezokuthutha ngohambo lwakho olujwayelekile</string>
+    <string name="onboarding_introduction_first_sentence_content">Yenze ibe yinhle indlela ozolujabulela ngayo uhambo lwakho ngemininingwane ebuyekeziwe oyithola bukhoma eskrinini sakho sasekhaya noma esivaliwe</string>
+    <string name="onboarding_introduction_first_sentence_title">Kuyashesha futhi akunazihibe</string>
+    <string name="onboarding_introduction_second_sentence_content">Qinisekisa amasethingi endawo ngesikhathi kusethwa ukuze iGoogle ikwazi ukuthumela kusengaphambili imininingwane yokubuyekeziwe ngezikhathi zokuhamba, ukulibaziseka neminye imizila</string>
+    <string name="onboarding_introduction_second_sentence_title">Kwenziwe ngokuvumelana ngokuphelele nomuntu namunye</string>
+    <string name="onboarding_introduction_third_sentence_content">Setha imodi Yezokuthutha ukuze iwalungise ngokuzenzekelayo amasethingi efoni yakho lapho uthatha uhambo olujwayelekile</string>
+    <string name="onboarding_introduction_third_sentence_title">Kuvumelaniswe nohambo lwakho</string>
+    <string name="onboarding_introduction_title">Yenza kube lula ukuhamba kwakho</string>
+    <string name="onboarding_maps_timeline_button">Amasethingi okuhamba kwesikhathi</string>
+    <string name="onboarding_maps_timeline_dialog_message">Ukuze uvale Ukuhamba kwesikhathi, shintsha amasethingi akho esikrinini esilandelayo.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Ufuna ukungena ezilawulini zemisebenzi yeGoogle Account?</string>
+    <string name="onboarding_maps_timeline_negative_content">Kugcine kuvuliwe lokhu ukuze iGoogle ukwazi ukuthumela imininingwane ebuyekeziwe ngesikhathi esifanele, kuye ngomlando wohambo lwakho olujwayelekile.</string>
+    <string name="onboarding_maps_timeline_negative_title">Ukuhamba kwesikhathi kuvuliwe</string>
+    <string name="onboarding_maps_timeline_positive_content">Kuvule kumasethingi eGoogle Account yakho ukuthumela okubuyekeziwe ngesikhathi esifanele, kuye ngomlando wohambo lwakho olujwayelekile.</string>
+    <string name="onboarding_maps_timeline_positive_title">Ukuhamba kwesikhathi kuvaliwe</string>
+    <string name="onboarding_no_data_network_dialog_message">"Awunauyo i-inthanethi.
+Lokhu kungaba yinkinga yesikhashana. Zama futhi noma uxhume kwenye inethiwekhi ye-Wi-Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Vala</string>
+    <string name="onboarding_no_data_network_dialog_title">Kukhona okungahambanga kahle</string>
+    <string name="onboarding_permission_dialog_negative">Khansela</string>
+    <string name="onboarding_permission_dialog_positive">Amasethingi okuhamba kwesikhathi</string>
+    <string name="onboarding_permissions_error_dialog_message">Womabili amasethingi kumele avulwe ukuze uqhubeke. Lokhu kuvumela iGoogle Maps ukuba ifinyelele imininingwane yohambo lwakho lokuya emsebenzini ukuze ulungiselele ezokuthutha kwakho.</string>
+    <string name="onboarding_permissions_error_dialog_title">Qinisekisa womabili amasethingi endawo</string>
+    <string name="onboarding_permissions_introduction">Vumela iGoogle Maps ifinyelele emininingwaneni yohambo lwakho olujwayelekile ukuze uhambo lwakho lube luhle. Womabili amasethingi kumele avulwe ukuze uqhubeke.</string>
+    <string name="onboarding_set_location">Faka indawo yasekhaya neyomsebenzi</string>
+    <string name="onboarding_setup_transit_mode">Setha imodi Yezokuthutha</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Kuvule njalo ukuze ukwazi ukusebenzisa ama-headphone</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Sebenzisa i-Bluetooth uma unohambo olujwayelekile</string>
+    <string name="onboarding_transit_mode_introduction">Thepha ithayela \"Lamamodi\" kokuthi Amasethingi Asheshayo ukuze uvule Imodi Yokuthutha Umphakathi futhi ufinyelele amasethingi ayo.</string>
+    <string name="onboarding_transit_mode_introduction_link">Funda kabanzi ngamamodi</string>
+    <string name="onboarding_transit_mode_main_footer_title">Sebenzisa imodi Yezokuthutha</string>
+    <string name="onboarding_transit_mode_setting_category">Ivolumu nokuxhumeka kwedivayisi</string>
+    <string name="onboarding_transit_mode_settings_introduction">Lungisa ivolumu yakho futhi uvule i-Bluetooth lapho usohambweni olujwayelekile</string>
+    <string name="onboarding_transit_mode_silent">Kuthulile</string>
+    <string name="onboarding_transit_mode_sound_on">Umsindo uvuliwe</string>
+    <string name="onboarding_transit_mode_vibrate_only">Ukudlidliza kuphela</string>
+    <string name="onboarding_transit_mode_volume_introduction">Lungisa amasethingi evolumu lapho uhamba ngezokuthutha zomphakathi</string>
+    <string name="onboarding_work_address">Ikheli lasemsebenzini</string>
+    <string name="transit_mode_connectivity_settings_category">Ukuxhumeka lapho ukwezokuthutha</string>
+    <string name="transit_mode_footer_introduction">Thola izikhathi zohambo olujwayelekile ezibuyekeziwe ngaphambi kwesikhathi bukhoma, ukubambezeleka, neminye imizila.</string>
+    <string name="transit_mode_footer_learn_more_text">Setha izaziso zohambo olujwayelekile</string>
+    <string name="transit_mode_settings_introduction">Hlela izikhathi zemodi Yezokuthutha ukuze ivuleke ngokuzenzekela, usethe nothanda kwenziwe idivayisi yakho ngevolomu ne-Bluetooth.</string>
+    <string name="transit_mode_settings_title">Amasethingi emodi</string>
+    <string name="transit_mode_subtext">Setha ivolomu, i-Bluetooth, nokuningi</string>
+    <string name="transit_mode_title">Ezokuthutha</string>
+    <string name="transit_mode_volume_settings_category">Amasethingi evolomu lapho usebenzisa ezokuthutha</string>
+</resources>

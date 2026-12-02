@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/settingslib_button_ripple">
+    <item>
+        <shape
+            android:tint="@color/settingslib_btn_colored_background_material"
+            android:shape="rectangle">
+            <corners android:radius="@dimen/button_corner_radius"/>
+        </shape>
+    </item>
+</ripple>

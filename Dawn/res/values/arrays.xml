@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string-array name="authorized_list">
+        <item>com.google.android.gms</item>
+        <item>com.google.android.apps.tips</item>
+        <item>com.google.android.settings.intelligence</item>
+    </string-array>
+
+    <string-array name="onboarding_allow_list">
+        <item>com.google.android.gms</item>
+        <item>com.google.android.apps.walletnfcrel</item>
+        <item>com.google.android.apps.tips</item>
+        <item>com.google.android.settings.intelligence</item>
+        <item>com.google.android.apps.pixel.dawn</item>
+    </string-array>
+</resources>

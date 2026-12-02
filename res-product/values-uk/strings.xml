@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Зменшує інтенсивність вібрації, коли телефон лежить нерухомо екраном угору</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Зменшує інтенсивність вібрації, коли планшет лежить нерухомо екраном угору</string>
+    <string name="adaptive_charging_footer" product="default">Щоб подовжити строк служби акумулятора, телефон аналізує звичний час заряджання й чекає до моменту, коли вам потрібно повністю його зарядити.</string>
+    <string name="adaptive_charging_footer" product="tablet">Щоб подовжити строк служби акумулятора, планшет аналізує звичний час заряджання й чекає до моменту, коли вам потрібно повністю його зарядити.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Щоб продовжити строк служби акумулятора, заряджання призупиняється на рівні 90%, коли телефон підключено до док-станції</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Щоб продовжити строк служби акумулятора, заряджання призупиняється на рівні 90%, коли планшет підключено до док-станції</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Щоб продовжити строк служби акумулятора, заряджання буде призупинено на рівні 90%, коли телефон підключено до док-станції</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Щоб продовжити строк служби акумулятора, заряджання буде призупинено на рівні 90%, коли планшет підключено до док-станції</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Коли ви наступного разу підключите телефон до док-станції, заряджання буде призупинено на рівні 90%, щоб продовжити строк служби акумулятора</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Коли ви наступного разу підключите планшет до док-станції, заряджання буде призупинено на рівні 90%, щоб продовжити строк служби акумулятора</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Щоб захистити акумулятор, заряджання призупиняється на рівні %1$s, поки телефон у док-станції</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Щоб захистити акумулятор, заряджання призупиняється на рівні %1$s, поки планшет у док-станції</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Тепер, коли ви берете телефон у руки або торкаєтесь екрана, його можна розблокувати за допомогою фейс-контролю.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Тепер, коли ви берете планшет у руки або торкаєтесь екрана, його можна розблокувати за допомогою фейс-контролю.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Автоматично вмикатиметься на короткий час, коли ви підключите телефон до зарядного пристрою</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Автоматично вмикатиметься на короткий час, коли ви підключите планшет до зарядного пристрою</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Тепер за допомогою фейс-контролю можна розблоковувати телефон або підтверджувати свою особу (наприклад, щоб входити в додатки чи схвалювати покупки)</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Тепер за допомогою фейс-контролю можна розблоковувати планшет або підтверджувати свою особу (наприклад, щоб входити в додатки чи схвалювати покупки)</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Тепер за допомогою фейс-контролю ви можете розблоковувати телефон або підтверджувати свою особу (наприклад, щоб входити в додатки чи схвалювати покупки).
+
+Фейс-контроль працює краще, коли освітлення гарне, а на обличчі немає маски чи темних окулярів."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Тепер за допомогою фейс-контролю ви можете розблоковувати планшет або підтверджувати свою особу (наприклад, щоб входити в додатки чи схвалювати покупки).
+
+Фейс-контроль працює краще, коли освітлення гарне, а на обличчі немає маски чи темних окулярів."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Тепер, коли ви берете телефон у руки або торкаєтеся екрана, його можна розблокувати за допомогою фейс-контролю.\n\nФейс-контроль працює краще, коли освітлення гарне, а на обличчі немає маски чи темних окулярів.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Тепер, коли ви берете планшет у руки або торкаєтеся екрана, його можна розблокувати за допомогою фейс-контролю.\n\nФейс-контроль працює краще, коли освітлення гарне, а на обличчі немає маски чи темних окулярів.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Тепер, коли ви берете телефон у руки або торкаєтесь екрана, його можна розблокувати за допомогою фейс-контролю. Щоб можна було скористатися фейс-контролем, телефон має бути складений.\n\nФейс-контроль працює краще, коли освітлення гарне, а на обличчі немає маски чи темних окулярів.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Тепер, коли ви берете планшет у руки або торкаєтесь екрана, його можна розблокувати за допомогою фейс-контролю. Щоб можна було скористатися фейс-контролем, планшет має бути складений.\n\nФейс-контроль працює краще, коли освітлення гарне, а на обличчі немає маски чи темних окулярів.</string>
+    <string name="suw_warranty_description" product="default">Щоб переглянути обмежену гарантію, виберіть країну покупки цього пристрою.&lt;br />&lt;br />З нею можна також ознайомитися, вибравши &lt;b>Налаштування > Про телефон > Обмежена гарантія&lt;/b> і на сторінці g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Щоб переглянути обмежену гарантію, виберіть країну покупки цього пристрою.&lt;br />&lt;br />З нею можна також ознайомитися, вибравши &lt;b>Налаштування > Про планшет > Обмежена гарантія&lt;/b> і на сторінці g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Щоб переглянути обмежену гарантію, виберіть країну покупки цього пристрою. З нею можна також ознайомитися, вибравши \"Налаштування\" > \"Про телефон\" > \"Обмежена гарантія\", а також на сторінці g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Щоб переглянути обмежену гарантію, виберіть країну покупки цього пристрою. З нею можна також ознайомитися, вибравши \"Налаштування\" > \"Про планшет\" > \"Обмежена гарантія\", а також на сторінці g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Економте заряд акумулятора, щоб довше користуватися телефоном між заряджаннями</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Економте заряд акумулятора, щоб довше користуватися планшетом між заряджаннями.</string>
+</resources>

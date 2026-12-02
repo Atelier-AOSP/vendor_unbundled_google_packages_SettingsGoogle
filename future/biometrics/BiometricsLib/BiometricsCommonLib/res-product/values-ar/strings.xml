@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">سيؤدي هذا الإجراء إلى حذف جميع بصمات أصابعك الحالية ولن يكون بإمكانك استخدام بصمة إصبعك لفتح قفل هاتفك أو إثبات هويتك حتى يتم ضبط ميزة \"فتح الجهاز ببصمة الإصبع\" مرة أخرى.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">سيؤدي هذا الإجراء إلى حذف جميع بصمات أصابعك الحالية ولن يكون بإمكانك استخدام بصمة إصبعك لفتح قفل جهازك اللوحي أو إثبات هويتك حتى يتم ضبط ميزة \"فتح الجهاز ببصمة الإصبع\" مرة أخرى.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">بإمكانك الآن استخدام بصمة إصبعك لفتح قفل هاتفك أو إثبات هويتك. ويمكنك إضافة بصمة إصبع أخرى لمزيد من المرونة.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">يمكنك الآن استخدام بصمة إصبعك لفتح قفل جهازك اللوحي أو إثبات هويتك. وبعد ذلك، بإمكانك إضافة بصمة إصبع أخرى لتعزيز الراحة والأمان.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">يمكنك حذف نموذج وجهك أو إيقاف ميزة \"فتح الجهاز ببصمة الوجه\" في أي وقت من \"الإعدادات\". تبقى نماذج الوجوه مُخزّنة على الهاتف إلى أن يتم حذفها.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">يمكنك حذف نموذج الوجه أو إيقاف ميزة \"فتح الجهاز ببصمة الوجه\" في أي وقت من \"الإعدادات\". ويتم تخزين نماذج الوجوه على الجهاز اللوحي إلى أن يتم حذفها.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">يمكنك استخدام وجهك لفتح قفل هاتفك أو إثبات هويتك في التطبيقات</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">يمكنك استخدام وجهك لفتح قفل جهازك اللوحي أو إثبات هويتك في التطبيقات</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">يمكنك استخدام بصمات الأصابع لفتح قفل الهاتف أو إثبات هويتك في التطبيقات</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">يمكنك استخدام بصمات الأصابع لفتح قفل الجهاز اللوحي أو إثبات هويتك في التطبيقات</string>
+</resources>

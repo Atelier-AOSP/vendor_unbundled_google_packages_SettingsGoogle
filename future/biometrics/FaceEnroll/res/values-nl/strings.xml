@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Opnieuw proberen</string>
+    <string name="face_enroll_partial_dialog_message">"Je bent helemaal klaar, maar we hebben sommige hoeken van je gezicht niet kunnen vastleggen.
+
+Je kunt proberen om Ontgrendelen via gezichtsherkenning later in te stellen via Instellingen."</string>
+    <string name="face_enroll_partial_dialog_title">Ontgrendelen via gezichtsherkenning is ingesteld</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Time-out bij instellen van Ontgrendelen via gezichtsherkenning</string>
+    <string name="face_enroll_timeout_dialog_title">Lukt het niet?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Houd je gezicht in het midden van de cirkel en kijk recht naar je telefoon terwijl je je hoofd kantelt.
+
+Als je je hoofd moeilijk kunt bewegen, probeer je Snel instellen. Snel instellen vereist minder hoofdbewegingen, maar kan in eerste instantie leiden tot een minder nauwkeurige gezichtsherkenning."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Probeer het nu opnieuw of stel Ontgrendelen via gezichtsherkenning later in via Instellingen</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Snel instellen proberen</string>
+    <string name="face_enrolling_cancel">Annuleren</string>
+    <string name="face_enrolling_center_head_circle">Centreer je gezicht in de cirkel</string>
+    <string name="face_enrolling_do_it_later">Later doen</string>
+    <string name="face_enrolling_error_dialog_message">Er ging iets mis. Probeer het later opnieuw.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Registratie is niet voltooid</string>
+    <string name="face_enrolling_low_quality_dialog_message">De details van het gezicht waren onduidelijk. Vermijd weinig licht, schaduwen en veel tegenlicht.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Pas de belichting aan en houd je apparaat stil</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Er kan maar 1 gezicht tegelijk worden ingesteld</string>
+    <string name="face_enrolling_multiple_faces_title">Er is een ander gezicht waargenomen</string>
+    <string name="face_enrolling_poor_gaze">Kijk goed recht naar je telefoon</string>
+    <string name="face_enrolling_posture_changed_message">De telefoon moet dichtgevouwen of opengevouwen blijven om Ontgrendelen via gezichtsherkenning in te stellen</string>
+    <string name="face_enrolling_sensor_dirty">Reinig de bovenkant van je scherm, inclusief de zwarte balk.</string>
+    <string name="face_enrolling_stay_still">Houd je hoofd een paar seconden stil</string>
+    <string name="face_enrolling_tilt_head_down">Buig je hoofd lichtjes omlaag</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Kantel je hoofd richting de pijl</string>
+    <string name="face_enrolling_tilt_head_up">Hef je hoofd lichtjes omhoog</string>
+    <string name="face_enrolling_title_accessibility">Houd de telefoon voor je gezicht</string>
+    <string name="face_enrolling_title_accessibility_progress">Blijf recht naar je telefoon kijken</string>
+    <string name="face_enrolling_too_close">Houd je telefoon verder weg</string>
+    <string name="face_enrolling_too_dark">Je gezicht is niet te zien. Probeer beter licht.</string>
+    <string name="face_enrolling_too_far">Houd je telefoon dichterbij</string>
+    <string name="face_enrolling_too_high">Houd je telefoon lager</string>
+    <string name="face_enrolling_too_left">Beweeg je telefoon naar rechts</string>
+    <string name="face_enrolling_too_low">Houd je telefoon hoger</string>
+    <string name="face_enrolling_too_right">Beweeg je telefoon naar links</string>
+</resources>

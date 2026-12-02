@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">កាត់បន្ថយកម្លាំងរំញ័រ ពេលទូរសព្ទរបស់អ្នកនៅស្ងៀម ហើយអេក្រង់កំពុងផ្ងារឡើង</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">កាត់បន្ថយកម្លាំងរំញ័រ ពេលថេប្លេតរបស់អ្នកនៅស្ងៀម ហើយអេក្រង់កំពុងផ្ងារឡើង</string>
+    <string name="adaptive_charging_footer" product="default">ដើម្បីជួយបង្កើនអាយុកាលថ្ម ទូរសព្ទរបស់អ្នកស្វែងយល់ពីទម្លាប់សាកថ្មរបស់អ្នក និងរង់ចាំរហូតដល់ពេលអ្នកត្រូវការសាកថ្មទូរសព្ទឱ្យពេញ។</string>
+    <string name="adaptive_charging_footer" product="tablet">ដើម្បីជួយបង្កើនអាយុកាលថ្ម ថេប្លេតរបស់អ្នកស្វែងយល់ពីទម្លាប់សាកថ្មរបស់អ្នក និងរង់ចាំរហូតដល់ពេលអ្នកត្រូវការសាកថ្មថេប្លេតឱ្យពេញ។</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">ដើម្បីជួយបង្កើនអាយុកាលថ្ម ការសាកថ្មត្រូវបានផ្អាកនៅ 90% នៅពេលទូរសព្ទរបស់អ្នកត្រូវបានភ្ជាប់</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">ដើម្បីជួយបង្កើនអាយុកាលថ្ម ការសាកថ្មត្រូវបានផ្អាកនៅ 90% នៅពេលថេប្លេតរបស់អ្នកត្រូវបានភ្ជាប់</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">ដើម្បីជួយបង្កើនអាយុកាលថ្ម ការសាកថ្មនឹងត្រូវបានផ្អាកនៅ 90% នៅពេលទូរសព្ទរបស់អ្នកត្រូវបានភ្ជាប់</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">ដើម្បីជួយបង្កើនអាយុកាលថ្ម ការសាកថ្មនឹងត្រូវបានផ្អាកនៅ 90% នៅពេលថេប្លេតរបស់អ្នកត្រូវបានភ្ជាប់</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">នៅពេលភ្ជាប់ទូរសព្ទរបស់អ្នកលើកក្រោយ ការសាកថ្មនឹងត្រូវបានផ្អាកនៅ 90% ដើម្បីការពារថ្ម</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">នៅពេលភ្ជាប់ថេប្លេតរបស់អ្នកលើកក្រោយ ការសាកថ្មនឹងត្រូវបានផ្អាកនៅ 90% ដើម្បីការពារថ្ម</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">ដើម្បីការពារថ្មរបស់អ្នក ការសាកថ្មត្រូវបានផ្អាកនៅកម្រិត %1$s ខណៈពេលដែលទូរសព្ទរបស់អ្នកត្រូវបានភ្ជាប់</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">ដើម្បីការពារថ្មរបស់អ្នក ការសាកថ្មត្រូវបានផ្អាកនៅកម្រិត %1$s ខណៈពេលដែលថេប្លេតរបស់អ្នកត្រូវបានភ្ជាប់</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">ឥឡូវនេះ ពេលដែលអ្នកលើកទូរសព្ទរបស់អ្នកឡើង ឬចុចអេក្រង់ អ្នកអាចប្រើមុខរបស់អ្នកដើម្បីដោះសោ។</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">ឥឡូវនេះ ពេលដែលអ្នកលើកថេប្លេតរបស់អ្នកឡើង ឬចុចអេក្រង់ អ្នកអាចប្រើមុខរបស់អ្នកដើម្បីដោះសោ។</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">នឹងបើក​ក្នុងរយៈពេលខ្លី​ដោយស្វ័យប្រវត្តិ នៅពេល​ទូរសព្ទរបស់អ្នក​ត្រូវបានដោតជាមួយ​ឆ្នាំងសាក</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">នឹងបើក​ក្នុងរយៈពេលខ្លី​ដោយស្វ័យប្រវត្តិ នៅពេល​ថេប្លេតរបស់អ្នក​ត្រូវបានដោតជាមួយ​ឆ្នាំងសាក</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">ឥឡូវនេះ អ្នកអាចប្រើ​មុខរបស់អ្នក ដើម្បីដោះសោ​ទូរសព្ទរបស់អ្នក ឬផ្ទៀងផ្ទាត់​ថាជាអ្នក ដូចជា នៅពេលអ្នក​ចូលកម្មវិធី ឬយល់ព្រមលើ​ការទិញជាដើម</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">ឥឡូវនេះ អ្នកអាចប្រើ​មុខរបស់អ្នក ដើម្បីដោះសោ​ថេប្លេតរបស់អ្នក ឬផ្ទៀងផ្ទាត់​ថាជាអ្នកដូចជា នៅពេលអ្នក​ចូលកម្មវិធី ឬយល់ព្រមលើ​ការទិញជាដើម</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"ឥឡូវនេះ អ្នកអាចប្រើមុខ​របស់អ្នក ដើម្បីដោះសោ​ទូរសព្ទរបស់អ្នក ឬផ្ទៀងផ្ទាត់​ថាជាអ្នកដូចជា នៅពេលអ្នក​ចូលកម្មវិធី ឬយល់ព្រមលើ​ការទិញជាដើម។
+
+ការដោះ​សោ​ដោយស្កេន​មុខដំណើរការ​បានល្អបំផុត នៅពេលដែលមានពន្លឺគ្រប់គ្រាន់ ហើយអ្នកមិនពាក់ម៉ាស់ ឬវ៉ែនតាខ្មៅ។"</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"ឥឡូវនេះ អ្នកអាចប្រើ​មុខរបស់អ្នក ដើម្បីដោះសោ​ថេប្លេតរបស់អ្នក ឬផ្ទៀងផ្ទាត់​ថាជាអ្នកដូចជា នៅពេលអ្នក​ចូលកម្មវិធី ឬយល់ព្រមលើ​ការទិញជាដើម។
+
+ការដោះ​សោ​ដោយស្កេន​មុខដំណើរការ​បានល្អបំផុត នៅពេលដែលមានពន្លឺគ្រប់គ្រាន់ ហើយអ្នកមិនពាក់ម៉ាស់ ឬវ៉ែនតាខ្មៅ។"</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">ឥឡូវនេះ ពេលដែលអ្នកលើកទូរសព្ទរបស់អ្នកឡើង ឬចុចអេក្រង់ អ្នកអាចប្រើមុខរបស់អ្នកដើម្បីដោះសោ។\n\nដោះ​សោ​តាម​​ទម្រង់​មុខដំណើរការ​បានល្អបំផុត នៅពេលដែលមានពន្លឺគ្រប់គ្រាន់ ហើយអ្នកមិនពាក់ម៉ាស់ ឬវ៉ែនតាខ្មៅ។</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">ឥឡូវនេះ ពេលដែលអ្នកលើកថេប្លេតរបស់អ្នកឡើង ឬចុចអេក្រង់ អ្នកអាចប្រើមុខរបស់អ្នកដើម្បីដោះសោ។\n\nដោះ​សោ​តាម​​ទម្រង់​មុខដំណើរការ​បានល្អបំផុត នៅពេលដែលមានពន្លឺគ្រប់គ្រាន់ ហើយអ្នកមិនពាក់ម៉ាស់ ឬវ៉ែនតាខ្មៅ។</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">ឥឡូវនេះ ពេលដែលអ្នកលើកទូរសព្ទរបស់អ្នកឡើង ឬចុចអេក្រង់ អ្នកអាចប្រើមុខរបស់អ្នកដើម្បីដោះសោ។ ត្រូវតែបត់ទូរសព្ទរបស់អ្នក ដើម្បីប្រើការដោះ​សោ​ដោយស្កេន​មុខ។\n\nការដោះ​សោ​ដោយស្កេន​មុខដំណើរការ​បានល្អបំផុត នៅពេលដែលមានពន្លឺគ្រប់គ្រាន់ ហើយអ្នកមិនពាក់ម៉ាស់ ឬវ៉ែនតាខ្មៅ។</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">ឥឡូវនេះ ពេលដែលអ្នកលើកថេប្លេតរបស់អ្នកឡើង ឬចុចអេក្រង់ អ្នកអាចប្រើមុខរបស់អ្នកដើម្បីដោះសោ។ ត្រូវតែបត់ថេប្លេតរបស់អ្នក ដើម្បីប្រើការដោះ​សោ​ដោយស្កេន​មុខ។\n\nការដោះ​សោ​ដោយស្កេន​មុខដំណើរការ​បានល្អបំផុត នៅពេលដែលមានពន្លឺគ្រប់គ្រាន់ ហើយអ្នកមិនពាក់ម៉ាស់ ឬវ៉ែនតាខ្មៅ។</string>
+    <string name="suw_warranty_description" product="default">ដើម្បីមើលការធានាមានកំណត់របស់អ្នក សូមជ្រើសរើសប្រទេសដែលអ្នកបានទិញឧបករណ៍នេះ។&lt;br />&lt;br />ការធានានេះក៏មាននៅ&lt;b>ការកំណត់ > អំពីទូរសព្ទ > ការធានាមានកំណត់&lt;/b> និង g.co/devicewarranty ផងដែរ។</string>
+    <string name="suw_warranty_description" product="tablet">ដើម្បីមើលការធានាមានកំណត់របស់អ្នក សូមជ្រើសរើសប្រទេសដែលអ្នកបានទិញឧបករណ៍នេះ។&lt;br />&lt;br />ការធានានេះក៏មាននៅ&lt;b>ការកំណត់ > អំពីថេប្លេត > ការធានាមានកំណត់&lt;/b> និង g.co/devicewarranty ផងដែរ។</string>
+    <string name="suw_warranty_description_content" product="default">ដើម្បីមើលការធានាមានកំណត់របស់អ្នក សូមជ្រើសរើសប្រទេសដែលអ្នកបានទិញឧបករណ៍នេះ។ ការធានានេះក៏មាននៅ \"ការកំណត់\" រួច \"អំពីទូរសព្ទ\" បន្ទាប់មក \"ការធានាមានកំណត់\" និង g.co/devicewarranty ផងដែរ។</string>
+    <string name="suw_warranty_description_content" product="tablet">ដើម្បីមើលការធានាមានកំណត់របស់អ្នក សូមជ្រើសរើសប្រទេសដែលអ្នកបានទិញឧបករណ៍នេះ។ ការធានានេះក៏មាននៅ \"ការកំណត់\" រួច \"អំពីថេប្លេត\" បន្ទាប់មក \"ការធានាមានកំណត់\" និង g.co/devicewarranty ផងដែរ។</string>
+    <string name="unified_battery_saver_page_intro" product="default">សន្សំសំចៃថាមពល ដើម្បីជួយឱ្យថ្មទូរសព្ទរបស់អ្នកប្រើបានកាន់តែយូរក្រោយពេលសាកថ្មរួចម្ដងៗ</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">សន្សំសំចៃថាមពល ដើម្បីជួយឱ្យថ្មថេប្លេតរបស់អ្នកប្រើបានកាន់តែយូរក្រោយពេលសាកថ្មរួចម្ដងៗ</string>
+</resources>

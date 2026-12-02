@@ -1,0 +1,32 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+// Reconstructed from the generated lite classes in stock SettingsGoogle. The
+// file and proto package names are not recoverable; message and field names,
+// numbers and types are.
+syntax = "proto2";
+
+package com.google.android.settings.fuelgauge;
+
+option java_package = "com.google.android.settings.fuelgauge";
+option java_multiple_files = true;
+
+// Wake lock data sent to the Turbo anomaly detection provider.
+message AppWakeLockStats {
+  repeated AppWakeLock wakelocks = 1;
+  repeated AppWakeLock aggregated_wakelocks = 2;
+}
+
+message AppWakeLock {
+  optional int64 timestamp_ms = 1;
+  optional int32 uid = 2;
+  optional string name = 3;
+  optional bool is_aggregated = 4;
+  optional int32 total_count = 5;
+  optional int64 total_duration_ms = 6;
+  optional int64 total_holding_duration_ms = 7;
+  optional int32 background_count = 8;
+  optional int64 background_duration_ms = 9;
+  optional int64 background_holding_duration_ms = 10;
+}

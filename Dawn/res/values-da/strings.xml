@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Tilføj konto</string>
+    <string name="onboarding_add_location">Tilføj en lokation</string>
+    <string name="onboarding_address_confirm_introduction">Bekræft, at dine adresser er aktuelle og nøjagtige, herunder tidligere gemte adresser. Dette er nødvendigt for at give dig opdateringer om offentlig transport.</string>
+    <string name="onboarding_address_error_dialog_message">Dette giver dig mulighed for at få rettidige opdateringer om din pendling, når du stadig er hjemme eller på arbejde</string>
+    <string name="onboarding_address_error_dialog_title">Angiv din hjemme- og arbejdsadresse for at fortsætte</string>
+    <string name="onboarding_address_introduction">Dette giver dig mulighed for at få rettidige opdateringer om offentlig transport, når du stadig er hjemme eller på arbejde.</string>
+    <string name="onboarding_address_introduction_link">Få flere oplysninger om dine hjemme- og arbejdsadresser</string>
+    <string name="onboarding_allset_introduction">Notifikationer på låseskærmen bliver mere nyttige, efterhånden som de lærer din pendling at kende.</string>
+    <string name="onboarding_allset_title">Så er du klar!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Få flere oplysninger om lokationstilladelser</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Hvis du vil have opdateringer om pendling med offentlig transport på din enhed, skal du opdatere dine indstillinger for lokation i baggrunden for Google Maps til \"Tillad altid\" og \"Brug præcis lokation\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Nej tak</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Indstillinger</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Kræver lokationsadgang</string>
+    <string name="onboarding_background_location_button">Indstillinger</string>
+    <string name="onboarding_background_location_dialog_message">"På den næste skærm skal du fravælge \"Tillad altid\" for at ændre, hvordan Maps kan tilgå din lokation.
+
+Når du ændrer denne indstilling, kan det påvirke andre Maps-funktioner."</string>
+    <string name="onboarding_background_location_dialog_positive">Gå til Indstillinger</string>
+    <string name="onboarding_background_location_dialog_title">Vil du åbne lokationsindstillinger i Google Maps?</string>
+    <string name="onboarding_background_location_negative_content">Hold dette aktiveret, så Google kan sende dig rettidige oplysninger om offentlig transport, når du er hjemme eller på arbejde.</string>
+    <string name="onboarding_background_location_negative_title">Lokation i baggrunden er aktiveret</string>
+    <string name="onboarding_background_location_positive_content">Aktivér dette under Indstillinger for at give Google tilladelse til at sende dig rettidige oplysninger om offentlig transport, når du er hjemme eller på arbejde.</string>
+    <string name="onboarding_background_location_positive_title">Lokation i baggrunden er deaktiveret</string>
+    <string name="onboarding_button_close">Luk</string>
+    <string name="onboarding_button_done">Udfør</string>
+    <string name="onboarding_button_next">Næste</string>
+    <string name="onboarding_button_settings">Pendlerindstillinger</string>
+    <string name="onboarding_button_skip">Spring over</string>
+    <string name="onboarding_button_to_google_wallet">Gå til Google Wallet</string>
+    <string name="onboarding_choose_account">Vælg en konto</string>
+    <string name="onboarding_confirm_location">Bekræft hjemme- og arbejdslokationer</string>
+    <string name="onboarding_confirm_permissions">Bekræft lokationsindstillingerne</string>
+    <string name="onboarding_enable_location_dialog_message">Din enheds lokation er deaktiveret. Aktivér den, så Google kan få adgang til dine pendleroplysninger.</string>
+    <string name="onboarding_enable_location_dialog_positive">Fortsæt</string>
+    <string name="onboarding_enable_location_dialog_title">Vil du aktivere enhedens lokation?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Du kan altid genstarte flowet ved at åbne appen Min Pixel og gå til \"Værktøjer til hverdagen\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Afslut</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Vil du lukke nu?</string>
+    <string name="onboarding_finish_introduction">Du er klar, og dine opdateringer om offentlig transport tilpasses din pendlerrute, da Google skal bruge et par uger på at lære din tidsplan at kende.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Du kan også tilføje eller administrere rejsekort i Google Wallet.</string>
+    <string name="onboarding_finish_title">Profil oprettes</string>
+    <string name="onboarding_get_started">Kom godt i gang</string>
+    <string name="onboarding_home_address">Hjemmeadresse</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Angiv din hjemme- og arbejdsadresse for at få rettidige opdateringer om offentlig transport, når du pendler</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimer din rejseoplevelse med opdateringer i realtid på din startskærm og låseskærm</string>
+    <string name="onboarding_introduction_first_sentence_title">Hurtig og problemfri</string>
+    <string name="onboarding_introduction_second_sentence_content">Bekræft lokationsindstillingerne under konfigurationen, så Google kan sende proaktive opdateringer om afgangstider, forsinkelser og alternative ruter</string>
+    <string name="onboarding_introduction_second_sentence_title">Perfekt tilpasset</string>
+    <string name="onboarding_introduction_third_sentence_content">Konfigurer tilstanden Offentlig transport for automatisk at justere dine telefonindstillinger, når du pendler</string>
+    <string name="onboarding_introduction_third_sentence_title">Synkroniseret med din rejse</string>
+    <string name="onboarding_introduction_title">Gør din pendling nemmere</string>
+    <string name="onboarding_maps_timeline_button">Indstillinger for Tidslinje</string>
+    <string name="onboarding_maps_timeline_dialog_message">Hvis du vil deaktivere Tidslinje, skal du ændre dine indstillinger på næste skærm.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Vil du åbne indstillinger for Google-kontoaktivitet?</string>
+    <string name="onboarding_maps_timeline_negative_content">Hold denne funktion aktiveret, så Google kan sende opdateringer på det rigtige tidspunkt baseret på din pendlingshistorik.</string>
+    <string name="onboarding_maps_timeline_negative_title">Tidslinje er aktiveret</string>
+    <string name="onboarding_maps_timeline_positive_content">Aktivér dette i indstillingerne på din Google-konto for at få sendt opdateringer på det rigtige tidspunkt baseret på din pendlingshistorik.</string>
+    <string name="onboarding_maps_timeline_positive_title">Tidslinje er deaktiveret</string>
+    <string name="onboarding_no_data_network_dialog_message">"Du har ingen netværksforbindelse. 
+Dette kan være et midlertidigt problem. Prøv igen, eller opret forbindelse til et andet Wi-Fi-netværk."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Luk</string>
+    <string name="onboarding_no_data_network_dialog_title">Noget gik galt</string>
+    <string name="onboarding_permission_dialog_negative">Annuller</string>
+    <string name="onboarding_permission_dialog_positive">Indstillinger for Tidslinje</string>
+    <string name="onboarding_permissions_error_dialog_message">Begge indstillinger skal være aktiveret for at fortsætte. Dette giver Google Maps adgang til dine pendleroplysninger, så du kan optimere din pendling med offentlig transport.</string>
+    <string name="onboarding_permissions_error_dialog_title">Bekræft begge lokationsindstillinger</string>
+    <string name="onboarding_permissions_introduction">Giv Google Maps adgang til dine pendleroplysninger, så du kan optimere din pendling med offentlig transport. Begge indstillinger skal være aktiveret for at fortsætte.</string>
+    <string name="onboarding_set_location">Angiv dine hjemme- og arbejdslokationer</string>
+    <string name="onboarding_setup_transit_mode">Konfigurer tilstanden Offentlig transport</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Aktivér altid, så du kan bruge høretelefoner</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Brug Bluetooth, når du pendler</string>
+    <string name="onboarding_transit_mode_introduction">Tryk på handlingsfeltet \"Tilstande\" i kvikmenuen for at aktivere tilstanden Offentlig transport og få adgang til dens indstillinger.</string>
+    <string name="onboarding_transit_mode_introduction_link">Få flere oplysninger om tilstande</string>
+    <string name="onboarding_transit_mode_main_footer_title">Bruger tilstanden Offentlig transport</string>
+    <string name="onboarding_transit_mode_setting_category">Enhedens lydstyrke og forbindelsesmuligheder</string>
+    <string name="onboarding_transit_mode_settings_introduction">Juster lydstyrken, og aktivér Bluetooth, når du pendler</string>
+    <string name="onboarding_transit_mode_silent">Lydløs</string>
+    <string name="onboarding_transit_mode_sound_on">Lyden er slået til</string>
+    <string name="onboarding_transit_mode_vibrate_only">Vibrer kun</string>
+    <string name="onboarding_transit_mode_volume_introduction">Juster lydstyrkeindstillinger, når du rejser med offentlig transport</string>
+    <string name="onboarding_work_address">Arbejdsadresse</string>
+    <string name="transit_mode_connectivity_settings_category">Forbindelse under transport</string>
+    <string name="transit_mode_footer_introduction">Hold styr på din pendling med opdateringer i realtid om afgangstider, forsinkelser og alternative ruter.</string>
+    <string name="transit_mode_footer_learn_more_text">Konfigurer notifikationer om pendling</string>
+    <string name="transit_mode_settings_introduction">Planlæg, hvornår tilstanden Offentlig transport automatisk skal aktiveres igen, og angiv præferencer for enhedens lydstyrke og Bluetooth.</string>
+    <string name="transit_mode_settings_title">Indstillinger for tilstand</string>
+    <string name="transit_mode_subtext">Juster lydstyrke, Bluetooth og meget mere</string>
+    <string name="transit_mode_title">Offentlig transport</string>
+    <string name="transit_mode_volume_settings_category">Lydstyrkeindstillinger under transport</string>
+</resources>

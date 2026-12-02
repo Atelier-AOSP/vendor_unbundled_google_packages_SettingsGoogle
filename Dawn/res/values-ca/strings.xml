@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Afegeix un compte</string>
+    <string name="onboarding_add_location">Afegeix una ubicació</string>
+    <string name="onboarding_address_confirm_introduction">Confirma que les teves adreces són actuals i exactes, incloses les que has desat anteriorment. És necessari per proporcionar-te actualitzacions sobre el transport públic.</string>
+    <string name="onboarding_address_error_dialog_message">"D'aquesta manera, podràs obtenir actualitzacions puntuals sobre els teus desplaçaments diaris quan encara siguis a casa o a la feina"</string>
+    <string name="onboarding_address_error_dialog_title">Defineix les ubicacions de casa i de la feina per continuar</string>
+    <string name="onboarding_address_introduction">"D'aquesta manera, podràs obtenir actualitzacions puntuals sobre els teus desplaçaments diaris quan encara siguis a casa o a la feina."</string>
+    <string name="onboarding_address_introduction_link">Més informació sobre les adreces de casa i de la feina</string>
+    <string name="onboarding_allset_introduction">Les notificacions de la pantalla de bloqueig seran més útils a mesura que aprenguin els teus desplaçaments diaris.</string>
+    <string name="onboarding_allset_title">Ja estàs a punt!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">"Més informació sobre els permisos d'ubicació"</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">"Per obtenir actualitzacions sobre els desplaçaments diaris en transport públic al dispositiu, actualitza la configuració d'ubicació en segon pla de Google Maps a Permet sempre i a Utilitza la ubicació precisa."</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">No, gràcies</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Configuració</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Cal accés a la ubicació</string>
+    <string name="onboarding_background_location_button">Configuració</string>
+    <string name="onboarding_background_location_dialog_message">"A la pantalla següent, desselecciona \"Permet sempre\" per canviar la manera com Maps pot accedir a la teva ubicació.
+
+Canviar aquesta opció de configuració pot afectar altres funcions de Maps."</string>
+    <string name="onboarding_background_location_dialog_positive">Ves a Configuració</string>
+    <string name="onboarding_background_location_dialog_title">"Vols anar a la configuració d'ubicació de Google Maps?"</string>
+    <string name="onboarding_background_location_negative_content">Mantén aquesta opció activada perquè Google pugui enviar-te informació sobre el transport públic en temps real quan estiguis a casa o a la feina.</string>
+    <string name="onboarding_background_location_negative_title">La ubicació en segon pla està activada</string>
+    <string name="onboarding_background_location_positive_content">"Activa aquesta opció a Configuració per permetre que Google t'enviï informació sobre el transport públic en temps real quan estiguis a casa o a la feina."</string>
+    <string name="onboarding_background_location_positive_title">La ubicació en segon pla està desactivada</string>
+    <string name="onboarding_button_close">Tanca</string>
+    <string name="onboarding_button_done">Fet</string>
+    <string name="onboarding_button_next">Següent</string>
+    <string name="onboarding_button_settings">Configuració dels desplaçaments diaris</string>
+    <string name="onboarding_button_skip">Omet</string>
+    <string name="onboarding_button_to_google_wallet">Ves a Google Wallet</string>
+    <string name="onboarding_choose_account">Tria un compte</string>
+    <string name="onboarding_confirm_location">Confirma les ubicacions de casa i de la feina</string>
+    <string name="onboarding_confirm_permissions">"Confirma la configuració d'ubicació"</string>
+    <string name="onboarding_enable_location_dialog_message">La ubicació del dispositiu està desactivada. Activa-la perquè Google pugui accedir als detalls dels teus desplaçaments.</string>
+    <string name="onboarding_enable_location_dialog_positive">Continua</string>
+    <string name="onboarding_enable_location_dialog_title">Vols activar la ubicació del dispositiu?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">"Pots reiniciar el flux en qualsevol moment. Per fer-ho, obre l'aplicació El meu Pixel i navega fins a Eines per al dia a dia."</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Surt</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Vols sortir ara?</string>
+    <string name="onboarding_finish_introduction">"Ja està tot a punt i les actualitzacions sobre el transport públic s'adaptaran al teu trajecte diari, ja que Google tarda unes quantes setmanes a aprendre el teu horari."</string>
+    <string name="onboarding_finish_set_transit_card_introduction">També pots afegir o gestionar passis de transport públic a Google Wallet.</string>
+    <string name="onboarding_finish_title">"S'està creant el perfil"</string>
+    <string name="onboarding_get_started">Comença</string>
+    <string name="onboarding_home_address">Adreça de casa</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Defineix les ubicacions de casa i de la feina per obtenir actualitzacions puntuals sobre els teus desplaçaments diaris</string>
+    <string name="onboarding_introduction_first_sentence_content">"Optimitza la teva experiència amb el transport públic amb actualitzacions en temps real a la pantalla d'inici i a la pantalla de bloqueig"</string>
+    <string name="onboarding_introduction_first_sentence_title">Ràpid i pràctic</string>
+    <string name="onboarding_introduction_second_sentence_content">"Confirma la configuració d'ubicació durant la configuració perquè Google pugui enviar actualitzacions proactives sobre els horaris de sortida, els retards i les rutes alternatives"</string>
+    <string name="onboarding_introduction_second_sentence_title">Perfectament personalitzat</string>
+    <string name="onboarding_introduction_third_sentence_content">Configura el mode Transport públic per ajustar automàticament la configuració del telèfon quan et desplacis diàriament</string>
+    <string name="onboarding_introduction_third_sentence_title">"S'ha sincronitzat amb el teu viatge"</string>
+    <string name="onboarding_introduction_title">Simplifica els desplaçaments diaris</string>
+    <string name="onboarding_maps_timeline_button">Configuració de la cronologia</string>
+    <string name="onboarding_maps_timeline_dialog_message">Per desactivar la cronologia, canvia la configuració a la pantalla següent.</string>
+    <string name="onboarding_maps_timeline_dialog_title">"Vols anar als controls d'activitat del Compte de Google?"</string>
+    <string name="onboarding_maps_timeline_negative_content">Mantén aquesta opció activada perquè Google pugui enviar-te actualitzacions en el moment adequat, en funció del teu historial de desplaçaments diaris.</string>
+    <string name="onboarding_maps_timeline_negative_title">La cronologia està activada</string>
+    <string name="onboarding_maps_timeline_positive_content">Activa-la a la configuració del teu Compte de Google per rebre actualitzacions en el moment adequat, en funció del teu historial de desplaçaments diaris.</string>
+    <string name="onboarding_maps_timeline_positive_title">La cronologia està desactivada</string>
+    <string name="onboarding_no_data_network_dialog_message">"No tens connexió de xarxa. 
+Podria tractar-se d'un problema temporal. Torna-ho a provar, o bé connecta't a una altra xarxa Wi‑Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Tanca</string>
+    <string name="onboarding_no_data_network_dialog_title">Hi ha hagut un error</string>
+    <string name="onboarding_permission_dialog_negative">Cancel·la</string>
+    <string name="onboarding_permission_dialog_positive">Configuració de la cronologia</string>
+    <string name="onboarding_permissions_error_dialog_message">Per continuar, cal activar les dues opcions de configuració. Això permet que Google Maps accedeixi als detalls dels teus desplaçaments diaris perquè puguis optimitzar-los.</string>
+    <string name="onboarding_permissions_error_dialog_title">"Confirma les dues opcions de configuració d'ubicació"</string>
+    <string name="onboarding_permissions_introduction">Permet que Google Maps accedeixi als detalls dels teus desplaçaments diaris perquè puguis optimitzar-los. Per continuar, cal activar les dues opcions de configuració.</string>
+    <string name="onboarding_set_location">Defineix les ubicacions de casa i de la feina</string>
+    <string name="onboarding_setup_transit_mode">Configura el mode Transport públic</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Activa aquesta opció sempre per utilitzar auriculars</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Utilitza el Bluetooth en desplaçaments diaris</string>
+    <string name="onboarding_transit_mode_introduction">Toca la icona Modes a la configuració ràpida per activar el mode Transport públic i accedir a la configuració.</string>
+    <string name="onboarding_transit_mode_introduction_link">Més informació sobre els modes</string>
+    <string name="onboarding_transit_mode_main_footer_title">"S'està utilitzant el mode Transport públic"</string>
+    <string name="onboarding_transit_mode_setting_category">Volum i connectivitat del dispositiu</string>
+    <string name="onboarding_transit_mode_settings_introduction">Ajusta el volum i activa el Bluetooth mentre et desplaces diàriament</string>
+    <string name="onboarding_transit_mode_silent">Silenci</string>
+    <string name="onboarding_transit_mode_sound_on">So activat</string>
+    <string name="onboarding_transit_mode_vibrate_only">Només vibració</string>
+    <string name="onboarding_transit_mode_volume_introduction">Ajusta la configuració del volum quan siguis en transport públic</string>
+    <string name="onboarding_work_address">Adreça de la feina</string>
+    <string name="transit_mode_connectivity_settings_category">Connectivitat al transport públic</string>
+    <string name="transit_mode_footer_introduction">"Prepara't per als teus desplaçaments diaris amb actualitzacions en temps real sobre els horaris de sortida, els retards i les rutes alternatives."</string>
+    <string name="transit_mode_footer_learn_more_text">Configura les notificacions sobre els desplaçaments diaris</string>
+    <string name="transit_mode_settings_introduction">"Programa els horaris perquè el mode Transport públic s'activi automàticament i defineix les preferències del volum i del Bluetooth del dispositiu."</string>
+    <string name="transit_mode_settings_title">Configuració del mode</string>
+    <string name="transit_mode_subtext">Defineix el volum, el Bluetooth i més</string>
+    <string name="transit_mode_title">Transport públic</string>
+    <string name="transit_mode_volume_settings_category">Configuració del volum al transport públic</string>
+</resources>

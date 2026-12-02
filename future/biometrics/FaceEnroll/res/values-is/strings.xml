@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Reyna aftur</string>
+    <string name="face_enroll_partial_dialog_message">"Nú er allt klárt en ekki er búið að mynda andlitið á þér frá öllum sjónarhornum.
+
+Þú getur reynt aftur að setja upp andlitskenni í stillingunum síðar."</string>
+    <string name="face_enroll_partial_dialog_title">Andlitskenni er uppsett</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Uppsetning andlitskennis rann út á tíma</string>
+    <string name="face_enroll_timeout_dialog_title">Áttu í vandræðum?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Haltu andlitinu í miðjum hringnum og horfðu beint á símann á meðan þú hallar höfðinu.
+
+Ef þú átt erfitt með að hreyfa höfuðið skaltu prófa hraða uppsetningu. Hröð uppsetning krefst færri höfuðhreyfinga en andlitsgreining gæti þar af leiðandi verið síður nákvæm til að byrja með."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Prófaðu aftur núna eða settu andlitskenni upp síðar í stillingunum</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Prófa hraða uppsetningu</string>
+    <string name="face_enrolling_cancel">Hætta við</string>
+    <string name="face_enrolling_center_head_circle">Hafðu höfuðið í miðju hringsins</string>
+    <string name="face_enrolling_do_it_later">Gera þetta seinna</string>
+    <string name="face_enrolling_error_dialog_message">Eitthvað fór úrskeiðis. Reyndu aftur síðar.</string>
+    <string name="face_enrolling_error_dialog_ok">Í lagi</string>
+    <string name="face_enrolling_error_dialog_title">Skráningu var ekki lokið</string>
+    <string name="face_enrolling_low_quality_dialog_message">Andlit var óskýrt. Forðastu daufa lýsingu, skugga eða sterka baklýsingu.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Lagaðu lýsinguna og haltu myndavélinni kyrri</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Aðeins er hægt að setja upp eitt andlit í einu</string>
+    <string name="face_enrolling_multiple_faces_title">Annað andlit greindist</string>
+    <string name="face_enrolling_poor_gaze">Horfðu beint á símann</string>
+    <string name="face_enrolling_posture_changed_message">Síminn verður að vera samanbrotinn eða opinn til að setja upp andlitskenni</string>
+    <string name="face_enrolling_sensor_dirty">Hreinsaðu efsta hluta skjásins, þ.m.t. svörtu stikuna.</string>
+    <string name="face_enrolling_stay_still">Vertu kyrr í nokkrar sekúndur</string>
+    <string name="face_enrolling_tilt_head_down">Hallaðu höfðinu niður</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Hallaðu höfðinu í átt að örinni</string>
+    <string name="face_enrolling_tilt_head_up">Hallaðu höfðinu upp</string>
+    <string name="face_enrolling_title_accessibility">Haltu símanum fyrir framan andlitið</string>
+    <string name="face_enrolling_title_accessibility_progress">Horfðu beint í símann</string>
+    <string name="face_enrolling_too_close">Færðu símann lengra frá</string>
+    <string name="face_enrolling_too_dark">Andlitið þitt sést ekki. Prófaðu betri lýsingu.</string>
+    <string name="face_enrolling_too_far">Færðu símann nær</string>
+    <string name="face_enrolling_too_high">Færðu símann neðar</string>
+    <string name="face_enrolling_too_left">Færðu símann til hægri</string>
+    <string name="face_enrolling_too_low">Færðu símann ofar</string>
+    <string name="face_enrolling_too_right">Færðu símann til vinstri</string>
+</resources>

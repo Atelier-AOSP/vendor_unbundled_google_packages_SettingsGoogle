@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">Teraz nie</string>
+    <string name="delete_all_fps_dialog_delete_button">Nastaviť</string>
+    <string name="delete_all_fps_dialog_title">Chcete nastaviť odomknutie odtlačkom prsta?</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">Pridať ďalší odtlačok prsta</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Čím viac budete odomknutie odtlačkom prsta používať, tým lepšie bude fungovať. A môžete pridať ďalšie odtlačky prstov.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Čím viac budete odomknutie odtlačkom prsta používať, tým lepšie bude fungovať. Pre ešte väčšie pohodlie môžete pridať ďalšie odtlačky prsta.</string>
+    <string name="fingerprint_enroll_finish_title">Vyzerá to dobre!</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Bol pridaný 1 odtlačok prsta</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">Senzor odtlačkov prstov bude na ďalšej obrazovke. Najväčšiu flexibilitu dosiahnete nastavením aspoň jedného odtlačku prsta na každej ruke.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Vyčistením obrazovku zbavte šmúh či škvŕn. Pomôže to zaznamenať jasnejšie snímky odtlačkov prstov.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Pred pokračovaním vyčistite obrazovku</string>
+    <string name="frr_notification_button_got_it">Dobre</string>
+    <string name="frr_notification_description">Najlepšie výsledky dosiahnete takto:</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Ďalšie informácie&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">Používajte ochranu obrazovky s certifikátom Made for Google. Iné ochrany obrazovky môžu rušiť senzor a brániť jeho spoľahlivému fungovaniu.</string>
+    <string name="frr_notification_non_mfg_sp_title">Používajte certifikovanú ochranu obrazovky</string>
+    <string name="frr_notification_reset_fingerprint_button">Odstráňte a nastavte odomknutie odtlačkom prsta</string>
+    <string name="frr_notification_reset_fingerprint_description">Niekedy to môže pomôcť vyriešiť problémy, najmä ak ste nedávno pridali alebo odstránili ochranu obrazovky</string>
+    <string name="frr_notification_reset_fingerprint_title">Znova nastavte odomknutie odtlačkom prsta</string>
+    <string name="frr_notification_screen_protector_description">Môže to ovplyvniť rozpoznávanie odtlačku prsta. Používajte ochranu obrazovky s certifikátom Made for Google. Iné ochrany obrazovky môžu rušiť senzor a brániť jeho spoľahlivému fungovaniu.</string>
+    <string name="frr_notification_screen_protector_title">Ak používate ochranu obrazovky…</string>
+    <string name="frr_notification_set_face_unlock_description">Použite odomknutie tvárou, keď odtlačok prsta nefunguje, napríklad keď máte mokré prsty</string>
+    <string name="frr_notification_set_face_unlock_title">Nastavte odomknutie tvárou</string>
+    <string name="frr_notification_title">Máte problémy s odomknutím odtlačkom prsta?</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">Viac sa dozviete na &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Vaša tvár sa ukladá iba v zariadení a Googlu sa nikdy neodošle.</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Najlepšie výsledky dosiahnete, keď nastavíte odomknutie tvárou spolu s odomknutím odtlačkom prsta.</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Bezpečné a užitočné</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Ak máte ochranu obrazovky, prilepte ju pred tým, než začnete nastavovať odtlačok prsta, aby ste zaistili lepšiu funkčnosť.\n\nNajlepšie výsledky dosiahnete, keď budete používať ochranu obrazovky s certifikátom Made for Google. S inými ochranami obrazovky nemusí odtlačok prsta fungovať.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Vaše odtlačky prstov budú uložené iba v zariadení a Googlu sa nikdy neodošlú.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Najlepšie výsledky dosiahnete, keď pridáte aspoň dva odtlačky prstov a nastavíte odomknutie tvárou.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Viac sa dozviete na &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Ukazovateľ priebehu. Ak chcete %2$s, dvakrát klepnite</string>
+    <string name="security_settings_udfps_enroll_start_message_new">Držte prst na senzore, kým nezacítite vibrácie. Súčasne nastavujte iba jeden prst.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">Držte prst na senzore, kým sa ukazovateľ priebehu nevyplní. Súčasne nastavujte iba jeden prst.</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Jy kan nou jou vingerafdruk gebruik om jou foon te ontsluit of te verifieer dat dit jy is. Voeg nog ’n vingerafdruk by vir die meeste buigsaamheid.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Raak met jou vingerpunt</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Raak die linkerrand</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Raak die regterrand</string>
+    <string name="find_usudfps_subtitle_simple">Die vingerafdruksensor sal op die volgende skerm wees</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Stel met skermbeskermer op</string>
+    <string name="fingerprint_acquired_immobile_simple">Pas elke keer effens aan</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Geldige QR-kode</string>
+    <string name="fingerprint_sp_qr_code_error">Hierdie QR-kode is nie vir ’n gesertifiseerde skermbeskermer nie</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Jy het ’n %s.\nPas dit toe voordat jy Vingerafdrukslot opstel.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Jy het ’n %1$s %2$s.
+ Pas dit toe voordat jy Vingerafdrukslot opstel."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Plaas die kode op die skermbeskermer se verpakking in die raam</string>
+    <string name="fingerprint_sp_title_got_it">Het dit!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Skandeer die QR-kode</string>
+    <string name="protector_edu_subtitle">’n Skermbeskermer kan vingerafdrukherkenning beïnvloed. Vir die beste werkverrigting van Vingerafdrukslot met ’n skermbeskermer:</string>
+    <string name="screen_protector_edu_apply_instruction">Indien moontlik, moet jy die skermbeskermer opplak voordat jy Vingerafdrukslot opstel en enige borrels platdruk. As jy dit ná opstelling moet opplak, kan jy die QR-kode later met jou kamera skandeer.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Kry meer inligting by g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Gebruik ’n skermbeskermer wat Gemaak vir Google-gesertifiseer is</string>
+    <string name="screen_protector_edu_no_qr_code">Geen QR-kode nie</string>
+    <string name="screen_protector_edu_scan_it_later">Skandeer dit later</string>
+    <string name="screen_protector_edu_scan_qr_code">Skandeer QR-kode</string>
+    <string name="screen_protector_edu_title">Skandeer die QR-kode op die skermbeskermer se verpakking</string>
+    <string name="screen_protector_no_qr_code_msg">’n Skermbeskermer wat Gemaak vir Google-gesertifiseer is, het ’n QR-kode op die verpakking. Ander skermbeskermers kan met die sensor inmeng en verhoed dat dit betroubaar werk.\n\nKry meer inligting by g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Het dit</string>
+    <string name="screen_protector_no_qr_code_title">Het jy nie ’n QR-kode gesien nie?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Bevestig</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Geen skermbeskermer nie</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Skermbeskermer</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Verwyder jou skermbeskermer voordat jy skermbeskermeroptimering afskakel om vingerafdrukherkenning te verbeter</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Verwyder skermbeskermer</string>
+    <string name="security_settings_udfps_screen_protector_title">Optimeer vir skermbeskermer</string>
+    <string name="sp_apply_dialog_button_got_it">Het dit</string>
+    <string name="sp_apply_dialog_msg_incompatible">Jou skermbeskermer is dalk onversoenbaar met jou foon. Om seker te maak, moet jy jou foon na die jongste weergawe van Android opdateer en weer probeer.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Ongeldige QR-kode</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Hierdie handeling is tot slegs die toesteleienaar beperk</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Ja</string>
+</resources>

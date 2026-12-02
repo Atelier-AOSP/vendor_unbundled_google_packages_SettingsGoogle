@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Dregur úr styrk titrings þegar síminn er kyrr og skjárinn snýr upp</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Dregur úr styrk titrings þegar spjaldtölvan er kyrr og skjárinn snýr upp</string>
+    <string name="adaptive_charging_footer" product="default">Síminn lærir á hleðslurútínuna þína og bíður með að fullhlaða þar til þú þarft á því að halda. Þetta er gert til að stuðla að lengri endingartíma rafhlöðunnar.</string>
+    <string name="adaptive_charging_footer" product="tablet">Spjaldtölvan lærir á hleðslurútínuna þína og bíður með að fullhlaða þar til þú þarft á því að halda. Þetta er gert til að stuðla að lengri endingartíma rafhlöðunnar.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Þegar síminn er tengdur við dokku og hefur náð 90% hleðslu verður gert hlé á hleðslunni til að lengja endingartíma rafhlöðunnar</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Þegar spjaldtölvan er tengd við dokku og hefur náð 90% hleðslu verður gert hlé á hleðslunni til að lengja endingartíma rafhlöðunnar</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Þegar síminn er tengdur við dokku og hefur náð 90% hleðslu verður gert hlé á hleðslunni til að lengja endingartíma rafhlöðunnar</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Þegar spjaldtölvan er tengd við dokku og hefur náð 90% hleðslu verður gert hlé á hleðslunni til að lengja endingartíma rafhlöðunnar</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Næst þegar síminn er tengdur við dokku og nær 90% hleðslu verður gert hlé á hleðslunni til að vernda rafhlöðuna</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Næst þegar spjaldtölvan er tengd við dokku og nær 90% hleðslu verður gert hlé á hleðslunni til að vernda rafhlöðuna</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Til að vernda rafhlöðuna verður gert hlé á hleðslu við %1$s þegar síminn er tengdur við dokku</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Til að vernda rafhlöðuna verður gert hlé á hleðslu við %1$s þegar spjaldtölvan er tengd við dokku</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Nú geturðu notað andlitið til að taka símann úr lás þegar þú tekur hann upp eða ýtir á skjáinn.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Nú geturðu notað andlitið til að taka spjaldtölvuna úr lás þegar þú tekur hana upp eða ýtir á skjáinn.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Kviknar sjálfkrafa í stutta stund þegar síminn er settur í hleðslu</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Kviknar sjálfkrafa í stutta stund þegar spjaldtölvan er sett í hleðslu</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Nú geturðu notað andlitið til að taka símann úr lás eða til að staðfesta hver þú ert, t.d. þegar þú skráir þig inn í forrit eða samþykkir kaup</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Nú geturðu notað andlitið til að taka spjaldtölvuna úr lás eða til að staðfesta hver þú ert, t.d. þegar þú skráir þig inn í forrit eða samþykkir kaup</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Nú geturðu notað andlitið þitt til að taka símann úr lás eða til að staðfesta hver þú ert, t.d. þegar þú skráir þig inn í forrit eða samþykkir kaup.
+
+Andlitskenni virkar best þegar birtan er næg og þú ert ekki með grímu eða dökk gleraugu."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Nú geturðu notað andlitið þitt til að taka spjaldtölvuna úr lás eða til að staðfesta hver þú ert, t.d. þegar þú skráir þig inn í forrit eða samþykkir kaup.
+
+Andlitskenni virkar best þegar birtan er næg og þú ert ekki með grímu eða dökk gleraugu."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Nú geturðu notað andlitið til að taka símann úr lás þegar þú tekur hann upp eða ýtir á skjáinn.\n\nAndlitskenni virkar best þegar birtan er næg og þú ert ekki með grímu eða dökk gleraugu.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Nú geturðu notað andlitið til að taka spjaldtölvuna úr lás þegar þú tekur hana upp eða ýtir á skjáinn.\n\nAndlitskenni virkar best þegar birtan er næg og þú ert ekki með grímu eða dökk gleraugu.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Nú geturðu notað andlitið til að taka símann úr lás þegar þú tekur hann upp eða ýtir á skjáinn. Síminn þarf að vera samanbrotinn svo andlitskenni virki.\n\nAndlitskenni virkar best þegar birtan er næg og þú ert ekki með grímu eða dökk gleraugu.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Nú geturðu notað andlitið til að taka spjaldtölvuna úr lás þegar þú tekur hana upp eða ýtir á skjáinn. Spjaldtölvan þarf að vera samanbrotin svo andlitskenni virki.\n\nAndlitskenni virkar best þegar birtan er næg og þú ert ekki með grímu eða dökk gleraugu.</string>
+    <string name="suw_warranty_description" product="default">Til að skoða takmörkuðu ábyrgðina þína skaltu velja landið sem þú keyptir tækið í.&lt;br />&lt;br />Þú getur líka fundið ábyrgðina undir&lt;b>„Stillingar > Um síma > Takmörkuð ábyrgð“&lt;/b> og á g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Til að skoða takmörkuðu ábyrgðina þína skaltu velja landið sem þú keyptir tækið í.&lt;br />&lt;br />Þú getur líka fundið ábyrgðina undir&lt;b>„Stillingar > Um spjaldtölvu > Takmörkuð ábyrgð“&lt;/b> og á g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Til að skoða takmörkuðu ábyrgðina þína skaltu velja landið sem þú keyptir tækið í. Þú getur einnig séð ábyrgðina með því að opna „Stillingar > Um síma > Takmörkuð ábyrgð“ eða á g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Til að skoða takmörkuðu ábyrgðina þína skaltu velja landið sem þú keyptir tækið í. Þú getur einnig séð ábyrgðina með því að opna „Stillingar > Um spjaldtölvu > Takmörkuð ábyrgð“ eða á g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Sparaðu rafhlöðuna til að rafhleðsla símans endist lengur á milli hleðslna</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Sparaðu rafhlöðuna til að rafhleðsla spjaldtölvunnar endist lengur á milli hleðslna</string>
+</resources>

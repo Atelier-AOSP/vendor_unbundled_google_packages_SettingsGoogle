@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Réessayer</string>
+    <string name="face_enroll_partial_dialog_message">"Tout est prêt, mais votre visage n'a pas été pris sous tous les angles.
+
+Vous pourrez réessayer de configurer le déverrouillage par reconnaissance faciale plus tard dans les paramètres."</string>
+    <string name="face_enroll_partial_dialog_title">Déverrouillage par reconnaissance faciale configuré</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Délai de configuration du déverrouillage par reconnaissance faciale dépassé</string>
+    <string name="face_enroll_timeout_dialog_title">Vous rencontrez des difficultés ?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Positionnez votre visage au centre du cercle et regardez directement votre téléphone tout en inclinant votre tête.
+
+Si vous rencontrez des difficultés pour incliner votre tête, essayez la configuration rapide. Avec cette fonctionnalité, vous n'avez pas besoin de faire de grands mouvements de tête. Cependant, la reconnaissance faciale pourrait être moins précise dans un premier temps."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Réessayez maintenant ou configurez le déverrouillage par reconnaissance faciale plus tard dans les paramètres</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Essayer la configuration rapide</string>
+    <string name="face_enrolling_cancel">Annuler</string>
+    <string name="face_enrolling_center_head_circle">Centrez votre tête dans le cercle</string>
+    <string name="face_enrolling_do_it_later">Plus tard</string>
+    <string name="face_enrolling_error_dialog_message">Un problème est survenu. Veuillez réessayer plus tard.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">"L'enregistrement n'est pas terminé"</string>
+    <string name="face_enrolling_low_quality_dialog_message">"Les détails du visage n'étaient pas clairs. Évitez les zones peu éclairées, les ombres ou le contre-jour."</string>
+    <string name="face_enrolling_low_quality_dialog_title">Réglez la luminosité et ne bougez plus</string>
+    <string name="face_enrolling_multiple_faces_subtitle">"Vous ne pouvez configurer qu'un seul visage à la fois"</string>
+    <string name="face_enrolling_multiple_faces_title">Un autre visage est détecté</string>
+    <string name="face_enrolling_poor_gaze">Mettez-vous bien de face et regardez le téléphone</string>
+    <string name="face_enrolling_posture_changed_message">Le téléphone doit rester plié ou déplié pour configurer le déverrouillage par reconnaissance faciale</string>
+    <string name="face_enrolling_sensor_dirty">"Nettoyez la partie supérieure de l'écran, y compris la barre noire."</string>
+    <string name="face_enrolling_stay_still">Restez immobile quelques secondes</string>
+    <string name="face_enrolling_tilt_head_down">Baissez la tête</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Penchez la tête dans le sens de la flèche</string>
+    <string name="face_enrolling_tilt_head_up">Relevez la tête</string>
+    <string name="face_enrolling_title_accessibility">Tenez votre téléphone face à votre visage</string>
+    <string name="face_enrolling_title_accessibility_progress">Continuez à regarder directement votre téléphone</string>
+    <string name="face_enrolling_too_close">Éloignez votre téléphone</string>
+    <string name="face_enrolling_too_dark">Visage non détecté. Essayez un meilleur éclairage.</string>
+    <string name="face_enrolling_too_far">Rapprochez votre téléphone</string>
+    <string name="face_enrolling_too_high">Déplacez votre téléphone vers le bas</string>
+    <string name="face_enrolling_too_left">Déplacez votre téléphone vers la droite</string>
+    <string name="face_enrolling_too_low">Déplacez votre téléphone vers le haut</string>
+    <string name="face_enrolling_too_right">Déplacez votre téléphone vers la gauche</string>
+</resources>

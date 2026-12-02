@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Смањује јачину вибрације док је телефон у стању мировања, а екран окренут нагоре</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Смањује јачину вибрације док је таблет у стању мировања, а екран окренут нагоре</string>
+    <string name="adaptive_charging_footer" product="default">Да би се продужио век трајања батерије, телефон учи рутину пуњења и чека док не треба да га напуните до краја.</string>
+    <string name="adaptive_charging_footer" product="tablet">Да би се продужио век трајања батерије, таблет учи рутину пуњења и чека док не треба да га напуните до краја.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Да би се продужио век трајања батерије, пуњење је на чекању на 90% док је телефон на базној станици</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Да би се продужио век трајања батерије, пуњење је на чекању на 90% док је таблет на базној станици</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Да би се продужио век трајања батерије, пуњење ће бити на чекању на 90% док је телефон на базној станици</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Да би се продужио век трајања батерије, пуњење ће бити на чекању на 90% док је таблет на базној станици</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Следећи пут када телефон буде на базној станици, пуњење ће бити на чекању на 90% да би се заштитила батерија</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Следећи пут када таблет буде на базној станици, пуњење ће бити на чекању на 90% да би се заштитила батерија</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Да би се заштитила батерија, пуњење се паузира на %1$s док је телефон на базној станици</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Да би се заштитила батерија, пуњење се паузира на %1$s док је таблет на базној станици</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Сада можете да откључате телефон помоћу лица када га узмете или додирнете екран.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Сада можете да откључате таблет помоћу лица када га узмете или додирнете екран.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Аутоматски ће се укључити током кратког периода када је телефон прикључен на пуњач</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Аутоматски ће се укључити током кратког периода када је таблет прикључен на пуњач</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Сада можете да користите лице за откључавање телефона или потврду идентитета, на пример, кад се пријављујете у апликације или одобравате куповину</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Сада можете да користите лице за откључавање таблета или потврду идентитета, на пример, кад се пријављујете у апликације или одобравате куповину</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Сада можете да користите лице за откључавање телефона или потврду идентитета, на пример, кад се пријављујете у апликације или одобравате куповину.
+
+Откључавање лицем најбоље ради када има довољно светла и не носите маску или тамне наочаре."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Сада можете да користите лице за откључавање таблета или потврду идентитета, на пример, кад се пријављујете у апликације или одобравате куповину.
+
+Откључавање лицем најбоље ради када има довољно светла и не носите маску или тамне наочаре."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Сада можете да откључате телефон помоћу лица када га узмете или додирнете екран.\n\nОткључавање лицем најбоље ради када има довољно светла и не носите маску или тамне наочаре.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Сада можете да откључате таблет помоћу лица када га узмете или додирнете екран.\n\nОткључавање лицем најбоље ради када има довољно светла и не носите маску или тамне наочаре.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Сада можете помоћу лица да откључате телефон када га узмете или додирнете екран. Телефон мора да буде преклопљен да бисте користили откључавање лицем.\n\nОткључавање лицем најбоље ради када има довољно светла и не носите маску или тамне наочаре.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Сада можете помоћу лица да откључате таблет када га узмете или додирнете екран. Таблет мора да буде преклопљен да бисте користили откључавање лицем.\n\nОткључавање лицем најбоље ради када има довољно светла и не носите маску или тамне наочаре.</string>
+    <string name="suw_warranty_description" product="default">Да бисте прегледали ограничену гаранцију, изаберите земљу у којој сте купили овај уређај.&lt;br />&lt;br />Гаранција је доступна и у &lt;b>Подешавањима > О телефону &amp;gt Ограничена гаранција&lt;/b> и на g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Да бисте прегледали ограничену гаранцију, изаберите земљу у којој сте купили овај уређај.&lt;br />&lt;br />Гаранција је доступна и у &lt;b>Подешавањима > О таблету &amp;gt Ограничена гаранција&lt;/b> и на g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Да бисте прегледали ограничену гаранцију, изаберите земљу у којој сте купили овај уређај. Гаранција је доступна и у Подешавањима, у одељку О телефону, па Ограничена гаранција, као и на g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Да бисте прегледали ограничену гаранцију, изаберите земљу у којој сте купили овај уређај. Гаранција је доступна и у Подешавањима, у одељку О таблету, па Ограничена гаранција, као и на g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Штедите енергију да би батерија телефона трајала дуже између пуњења</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Штедите енергију да би батерија таблета трајала дуже између пуњења</string>
+</resources>

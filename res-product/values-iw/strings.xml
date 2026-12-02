@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">כדי להפחית את עוצמת הרטט כשהטלפון יציב והמסך שלו פונה כלפי מעלה</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">כדי להפחית את עוצמת הרטט כשהטאבלט יציב והמסך שלו פונה כלפי מעלה</string>
+    <string name="adaptive_charging_footer" product="default">כדי לשפר את משך חיי הסוללה, הטלפון מנתח את שגרת הטעינה שלך ונמנע מטעינה מתמשכת. המכשיר מתזמן את הטעינה כך שיהיה טעון לגמרי בדיוק בזמן לפעם הבאה שיהיה לך צורך בו.</string>
+    <string name="adaptive_charging_footer" product="tablet">כדי לשפר את משך חיי הסוללה, הטאבלט מנתח את שגרת הטעינה שלך ונמנע מטעינה מתמשכת. המכשיר מתזמן את הטעינה כך שיהיה טעון לגמרי בדיוק בזמן לפעם הבאה שיהיה לך צורך בו.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">כדי לשפר את משך חיי הסוללה, הטעינה מושהית כשהסוללה מגיעה ל-90% בזמן שהטלפון באביזר העגינה</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">כדי לשפר את משך חיי הסוללה, הטעינה מושהית כשהסוללה מגיעה ל-90% בזמן שהטאבלט באביזר העגינה</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">כדי לשפר את משך חיי הסוללה, הטעינה תושהה כשהסוללה תגיע ל-90% בזמן שהטלפון באביזר העגינה</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">כדי לשפר את משך חיי הסוללה, הטעינה תושהה כשהסוללה תגיע ל-90% בזמן שהטאבלט באביזר העגינה</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">בפעם הבאה שהטלפון יהיה באביזר העגינה, הטעינה תושהה במצב של 90% כדי להגן על הסוללה</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">בפעם הבאה שהטאבלט יהיה באביזר העגינה, הטעינה תושהה במצב של 90% כדי להגן על הסוללה</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">כדי להגן על הסוללה, הטעינה מושהית במצב של %1$s כשהטאבלט נמצא באביזר העגינה</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">כדי להגן על הסוללה, הטעינה מושהית במצב של %1$s כשהטאבלט נמצא באביזר העגינה</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">עכשיו אפשר להרים את הטלפון או ללחוץ על המסך ולהשתמש בזיהוי פנים כדי לפתוח את הטלפון.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">עכשיו אפשר להרים את הטאבלט או ללחוץ על המסך ולהשתמש בזיהוי פנים כדי לבטל את הנעילה</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">יופעל אוטומטית לפרק זמן קצר כשהטלפון יחובר למטען</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">יופעל אוטומטית לפרק זמן קצר כשהטאבלט יחובר למטען</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">עכשיו אפשר להשתמש בזיהוי פנים כדי לפתוח את הטלפון או כדי לאמת את הזהות שלך, למשל בכניסה לחשבון באפליקציות או באישור של רכישה</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">עכשיו אפשר להשתמש בזיהוי פנים כדי לבטל את נעילת הטאבלט או כדי לאמת את זהותך, למשל בכניסה לחשבון באפליקציות או באישור רכישה</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"עכשיו אפשר להשתמש בזיהוי הפנים כדי לפתוח את נעילת הטלפון או לאמת את הזהות – למשל בשביל להיכנס לחשבון באפליקציות או לאשר רכישה.
+
+פתיחה בזיהוי הפנים פועלת הכי טוב בלי מסכה ובלי משקפיים כהים, וכשיש מספיק אור."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"עכשיו אתה יכול להשתמש בזיהוי הפנים כדי לפתוח את נעילת הטאבלט או לאמת את הזהות שלך – למשל בשביל להיכנס לחשבון באפליקציות או לאשר רכישה.
+
+פתיחה בזיהוי הפנים פועלת הכי טוב בלי מסכה ובלי משקפיים כהים, וכשיש מספיק אור."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">עכשיו אפשר להרים את הטלפון או ללחוץ על המסך ולהשתמש בזיהוי פנים כדי לפתוח את הטלפון.\n\nפתיחה בזיהוי הפנים פועלת הכי טוב כשיש מספיק אור, וכשאין על הפנים מסכה או משקפיים כהים.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">עכשיו אפשר להרים את הטאבלט או ללחוץ על המסך ולהשתמש בזיהוי פנים כדי לבטל את הנעילה.\n\nפתיחה ע\"י זיהוי הפנים פועלת בצורה הטובה ביותר כשיש מספיק אור, ללא מסכה וללא משקפיים כהים.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">עכשיו אפשר להרים את הטלפון או ללחוץ על המסך ולהשתמש בזיהוי פנים כדי לבטל את הנעילה. כדי להשתמש בפתיחה ע\"י זיהוי הפנים, הטלפון חייב להיות מקופל.\n\nפתיחה ע\"י זיהוי הפנים פועלת בצורה הטובה ביותר כשיש מספיק אור, ללא מסכה וללא משקפיים כהים.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">עכשיו אפשר להרים את הטאבלט או ללחוץ על המסך ולהשתמש בזיהוי פנים כדי לבטל את הנעילה. כדי להשתמש בפתיחה ע\"י זיהוי הפנים, הטאבלט חייב להיות מקופל.\n\nפתיחה ע\"י זיהוי הפנים פועלת בצורה הטובה ביותר כשיש מספיק אור, ללא מסכה וללא משקפיים כהים.</string>
+    <string name="suw_warranty_description" product="default">‏כדי לראות את האחריות המוגבלת, צריך לבחור את המדינה שבה קנית את המכשיר הזה.&lt;br />&lt;br />תנאי האחריות זמינים גם ב&lt;b>הגדרות > מידע על הטלפון > אחריות מוגבלת&lt;/b> ובכתובת g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">‏כדי לראות את האחריות המוגבלת, צריך לבחור את המדינה שבה קנית את המכשיר הזה.&lt;br />&lt;br />תנאי האחריות זמינים גם ב&lt;b>הגדרות > מידע על הטאבלט > אחריות מוגבלת&lt;/b> ובכתובת g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">"‏כדי לראות את האחריות המוגבלת, צריך לבחור את המדינה שבה קנית את המכשיר הזה. תנאי האחריות זמינים גם ב'הגדרות' > 'מידע על הטלפון' > 'אחריות מוגבלת', ובכתובת g.co/devicewarranty."</string>
+    <string name="suw_warranty_description_content" product="tablet">"‏כדי לראות את האחריות המוגבלת, צריך לבחור את המדינה שבה קנית את המכשיר הזה. תנאי האחריות זמינים גם ב'הגדרות' > 'מידע על הטאבלט' > 'אחריות מוגבלת', ובכתובת g.co/devicewarranty."</string>
+    <string name="unified_battery_saver_page_intro" product="default">שימוש חסכוני בסוללת הטלפון יכול להאריך את פרק הזמן בין טעינות</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">כדאי לחסוך בשימוש בסוללת הטאבלט כדי להאריך את חיי הסוללה בין טעינות</string>
+</resources>

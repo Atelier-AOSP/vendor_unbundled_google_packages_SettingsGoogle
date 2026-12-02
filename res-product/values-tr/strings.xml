@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Telefonunuz sabit ve ekranı yukarı bakarken titreşim kuvvetini azaltır</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Tabletiniz sabit ve ekranı yukarı bakarken titreşim kuvvetini azaltır</string>
+    <string name="adaptive_charging_footer" product="default">Pil ömrünü uzatmaya yardımcı olmak için telefonunuz şarj rutininizi öğrenir ve siz tamamen şarj etme ihtiyacı duyana kadar bekler.</string>
+    <string name="adaptive_charging_footer" product="tablet">Pil ömrünü uzatmaya yardımcı olmak için tabletiniz şarj rutininizi öğrenir ve siz tamamen şarj etme ihtiyacı duyana kadar bekler.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Telefonunuz yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pil kullanım ömrünü uzatmaya yardımcı olmak için şarj işlemi beklemeye alındı</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Tabletiniz yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pil kullanım ömrünü uzatmaya yardımcı olmak için şarj işlemi beklemeye alındı</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Telefonunuz yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pil kullanım ömrünü uzatmaya yardımcı olmak için şarj işlemi beklemeye alınacak</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Tabletiniz yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pil kullanım ömrünü uzatmaya yardımcı olmak için şarj işlemi beklemeye alınacak</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Telefonunuz bir sonraki sefer yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pilini korumak için şarj işlemi beklemeye alınacak</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Tabletiniz bir sonraki sefer yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pilini korumak için şarj işlemi beklemeye alınacak</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Pilinizi korumak için telefonunuz yuvadayken şarj işlemi %1$s seviyesinde duraklatıldı</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Pilinizi korumak için tabletiniz yuvadayken şarj işlemi %1$s seviyesinde duraklatıldı</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Artık telefonunuzu elinize aldığınızda veya ekranına dokunduğunuzda kilidini açmak için yüzünüzü kullanabilirsiniz.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Artık tabletinizi elinize aldığınızda veya ekranına dokunduğunuzda kilidini açmak için yüzünüzü kullanabilirsiniz.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Telefonunuz şarj cihazına bağlıyken kısa bir süreliğine otomatik olarak açılır</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Tabletiniz şarj cihazına bağlıyken kısa bir süreliğine otomatik olarak açılır</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Artık telefonunuzun kilidini açmak veya uygulamalarda oturum açma ya da satın alma işlemlerini onaylama gibi durumlarda kimliğinizi doğrulamak için yüzünüzü kullanabilirsiniz.</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Artık tabletinizin kilidini açmak veya uygulamalarda oturum açma ya da satın alma işlemlerini onaylama gibi durumlarda kimliğinizi doğrulamak için yüzünüzü kullanabilirsiniz</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Artık telefonunuzun kilidini açarken veya uygulamalarda oturum açmak ya da satın alma işlemlerini onaylamak gibi işlemler için kimliğinizi doğrularken yüzünüzü kullanabilirsiniz.
+
+Yüz Tanıma Kilidi'nin iyi bir şekilde çalışabilmesi için yeterli ışık olması ve maske ya da koyu renk gözlük takmıyor olmanız gerekir."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Artık tabletinizin kilidini açarken veya uygulamalarda oturum açmak ya da satın alma işlemlerini onaylamak gibi işlemler için kimliğinizi doğrularken yüzünüzü kullanabilirsiniz.
+
+Yüz Tanıma Kilidi'nin iyi bir şekilde çalışabilmesi için yeterli ışık olması ve maske ya da koyu renk gözlük takmıyor olmanız gerekir."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Artık telefonunuzu elinize aldığınızda veya ekranına dokunduğunuzda kilidini açmak için yüzünüzü kullanabilirsiniz.\n\nYüz Tanıma Kilidi\'nin iyi bir şekilde çalışabilmesi için yeterli ışık olması ve maske ya da koyu renk gözlük takmıyor olmanız gerekir.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Artık tabletinizi elinize aldığınızda veya ekranına dokunduğunuzda kilidini açmak için yüzünüzü kullanabilirsiniz.\n\nYüz Tanıma Kilidi\'nin iyi bir şekilde çalışabilmesi için yeterli ışık olması ve maske ya da koyu renk gözlük takmıyor olmanız gerekir.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Artık telefonunuzu elinize aldığınızda veya ekranına dokunduğunuzda kilidini açmak için yüzünüzü kullanabilirsiniz. Yüz Tanıma Kilidi\'ni kullanabilmek için telefonunuzun katlanmış olması gerekir.\n\nYüz Tanıma Kilidi\'nin iyi bir şekilde çalışabilmesi için yeterli ışık olması ve maske ya da koyu renk gözlük takmıyor olmanız gerekir.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Artık tabletinizi elinize aldığınızda veya ekranına dokunduğunuzda kilidini açmak için yüzünüzü kullanabilirsiniz. Yüz Tanıma Kilidi\'ni kullanabilmek için tabletinizin katlanmış olması gerekir.\n\nYüz Tanıma Kilidi\'nin iyi bir şekilde çalışabilmesi için yeterli ışık olması ve maske ya da koyu renk gözlük takmıyor olmanız gerekir.</string>
+    <string name="suw_warranty_description" product="default">Sınırlı garantinizi görüntülemek için bu cihazı satın aldığınız ülkeyi seçin.&lt;br />&lt;br />Garantiyi &lt;b>Ayarlar > Telefon hakkında > Sınırlı garanti&lt;/b> bölümünde ve g.co/devicewarranty sayfasında da bulabilirsiniz.</string>
+    <string name="suw_warranty_description" product="tablet">Sınırlı garantinizi görüntülemek için bu cihazı satın aldığınız ülkeyi seçin.&lt;br />&lt;br />Garantiyi &lt;b>Ayarlar > Tablet hakkında > Sınırlı garanti&lt;/b> bölümünde ve g.co/devicewarranty sayfasında da bulabilirsiniz.</string>
+    <string name="suw_warranty_description_content" product="default">Sınırlı garantinizi görüntülemek için bu cihazı satın aldığınız ülkeyi seçin. Garantiyi Ayarlar, telefon hakkında, sınırlı garanti bölümünde ve g.co/devicewarranty sayfasında da bulabilirsiniz.</string>
+    <string name="suw_warranty_description_content" product="tablet">Sınırlı garantinizi görüntülemek için bu cihazı satın aldığınız ülkeyi seçin. Garantiyi Ayarlar, tablet hakkında, sınırlı garanti bölümünde ve g.co/devicewarranty sayfasında da bulabilirsiniz.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Telefon pilinizin, şarj ettikten sonra daha fazla kullanım süresine sahip olması için güçten tasarruf edin</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Tablet pilinizin, şarj ettikten sonra daha fazla kullanım süresine sahip olması için güçten tasarruf edin</string>
+</resources>

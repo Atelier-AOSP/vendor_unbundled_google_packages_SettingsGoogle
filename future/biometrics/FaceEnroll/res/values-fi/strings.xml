@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Yritä uudelleen</string>
+    <string name="face_enroll_partial_dialog_message">"Valmista tuli, mutta kaikkia kasvojesi kuvakulmia ei saatu kuvattua.
+
+Voit myöhemmin yrittää kasvojentunnistusavauksen käyttöönottoa uudelleen asetuksissa."</string>
+    <string name="face_enroll_partial_dialog_title">Kasvojentunnistusavaus on otettu käyttöön</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Kasvojentunnistusavauksen käyttöönotto aikakatkaistu</string>
+    <string name="face_enroll_timeout_dialog_title">Ongelmia?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Pidä kasvosi ympyrän keskellä ja katso suoraan puhelimeen samalla, kun kallistat päätäsi.
+
+Jos et pysty liikuttamaan päätäsi, kokeile nopeaa käyttöönottoa. Päätä ei tarvitse liikuttaa yhtä paljon nopeassa käyttöönotossa, mutta kasvojentunnistus ei ole välttämättä yhtä tarkka aluksi."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Yritä uudelleen nyt tai ota kasvojentunnistusavaus käyttöön myöhemmin asetuksista</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Kokeile nopeaa käyttöönottoa</string>
+    <string name="face_enrolling_cancel">Peru</string>
+    <string name="face_enrolling_center_head_circle">Keskitä pää ympyrän sisälle</string>
+    <string name="face_enrolling_do_it_later">Tee myöhemmin</string>
+    <string name="face_enrolling_error_dialog_message">Jotain meni pieleen. Yritä myöhemmin uudelleen.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Käyttöönottoa ei tehty loppuun</string>
+    <string name="face_enrolling_low_quality_dialog_message">Kasvojen yksityiskohdat olivat epäselviä. Vältä hämärää valaistusta, varjoja tai voimakasta taustavaloa.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Säädä valaistusta ja pidä laite paikallaan</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Vain yhdet kasvot voidaan ottaa käyttöön kerralla</string>
+    <string name="face_enrolling_multiple_faces_title">Toiset kasvot havaittu</string>
+    <string name="face_enrolling_poor_gaze">Katso suoremmin puhelimeen</string>
+    <string name="face_enrolling_posture_changed_message">Pidä puhelin taitettuna tai avattuna kasvojentunnistusavauksen käyttöönotossa</string>
+    <string name="face_enrolling_sensor_dirty">Puhdista näytön yläreuna, mukaan lukien musta palkki.</string>
+    <string name="face_enrolling_stay_still">Pysy paikallasi muutaman sekunnin ajan</string>
+    <string name="face_enrolling_tilt_head_down">Kallista päätäsi alaspäin</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Kallista päätäsi kohti nuolta</string>
+    <string name="face_enrolling_tilt_head_up">Kallista päätäsi ylöspäin</string>
+    <string name="face_enrolling_title_accessibility">Pidä puhelinta kasvojesi edessä</string>
+    <string name="face_enrolling_title_accessibility_progress">Katso suoraan puhelimeen</string>
+    <string name="face_enrolling_too_close">Siirrä puhelinta kauemmas</string>
+    <string name="face_enrolling_too_dark">Kasvojasi ei näy. Kokeile parempaa valaistusta.</string>
+    <string name="face_enrolling_too_far">Siirrä puhelinta lähemmäs</string>
+    <string name="face_enrolling_too_high">Siirrä puhelinta alemmas</string>
+    <string name="face_enrolling_too_left">Siirrä puhelinta oikealle</string>
+    <string name="face_enrolling_too_low">Siirrä puhelinta ylemmäs</string>
+    <string name="face_enrolling_too_right">Siirrä puhelinta vasemmalle</string>
+</resources>

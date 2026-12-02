@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">फिर से कोशिश करें</string>
+    <string name="face_enroll_partial_dialog_message">"यह सुविधा इस्तेमाल के लिए तैयार है, लेकिन आपके चेहरे को कुछ ऐंगल से कैप्चर नहीं किया जा सका.
+
+हालांकि, बाद में 'सेटिंग' पर जाकर फ़ेस अनलॉक की सुविधा को दोबारा सेट अप किया जा सकता है."</string>
+    <string name="face_enroll_partial_dialog_title">फ़ेस अनलॉक की सुविधा सेट अप की गई</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">फ़ेस अनलॉक की सुविधा को सेट अप करने का समय खत्म हुआ</string>
+    <string name="face_enroll_timeout_dialog_title">क्या कोई समस्या आ रही है?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"चेहरे को सर्कल के बीच में रखें और सिर झुकाते हुए सीधे अपने फ़ोन की तरफ़ देखें.
+
+अगर आपको सिर हिलाने में परेशानी हो रही है, तो फ़ेस अनलॉक से फटाफट स्क्रीन खोलने का विकल्प आज़माएं. इसके लिए, आपको सिर ज़्यादा नहीं हिलाना पड़ेगा. हालांकि, इससे ऐसा हो सकता है कि पहली बार में चेहरे की सटीक पहचान न हो पाए."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">"अभी दोबारा कोशिश करें या बाद में 'सेटिंग' पर जाकर, फ़ेस अनलॉक की सुविधा सेट अप करें"</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">फ़ास्ट सेटअप का विकल्प आज़माएं</string>
+    <string name="face_enrolling_cancel">अभी नहीं</string>
+    <string name="face_enrolling_center_head_circle">अपने सिर को गोल घेरे के बीच में रखें</string>
+    <string name="face_enrolling_do_it_later">बाद में करें</string>
+    <string name="face_enrolling_error_dialog_message">कोई गड़बड़ी हुई. कृपया कुछ देर बाद कोशिश करें.</string>
+    <string name="face_enrolling_error_dialog_ok">ठीक है</string>
+    <string name="face_enrolling_error_dialog_title">चेहरा जोड़ने की प्रक्रिया पूरी नहीं हो सकी</string>
+    <string name="face_enrolling_low_quality_dialog_message">चेहरे की साफ़ तस्वीर नहीं ली जा सकी. कम रोशनी या परछाई वाली जगहों पर तस्वीर न लें. यह भी पक्का करें कि आपके पीछे तेज़ रोशनी वाला कोई सोर्स न हो.</string>
+    <string name="face_enrolling_low_quality_dialog_title">लाइटिंग अडजस्ट करें और डिवाइस को स्थिर रखें</string>
+    <string name="face_enrolling_multiple_faces_subtitle">एक बार में सिर्फ़ एक ही चेहरे को सेट अप किया जा सकता है</string>
+    <string name="face_enrolling_multiple_faces_title">किसी दूसरे चेहरे की पहचान की गई</string>
+    <string name="face_enrolling_poor_gaze">अपने फ़ोन की तरफ़ बिलकुल सीधा देखें</string>
+    <string name="face_enrolling_posture_changed_message">फ़ेस अनलॉक की सुविधा सेट अप करने के लिए, फ़ोन को फ़ोल्ड या अनफ़ोल्ड करके रखें</string>
+    <string name="face_enrolling_sensor_dirty">स्क्रीन के सबसे ऊपरी हिस्से के साथ-साथ काले रंग के बार को भी साफ़ करें.</string>
+    <string name="face_enrolling_stay_still">कुछ समय तक, अपना चेहरा बिलकुल न हिलाएं</string>
+    <string name="face_enrolling_tilt_head_down">सिर को नीचे झुकाएं</string>
+    <string name="face_enrolling_tilt_head_to_arrow">सिर को तीर के निशान वाली दिशा में घुमाएं</string>
+    <string name="face_enrolling_tilt_head_up">सिर को ऊपर उठाएं</string>
+    <string name="face_enrolling_title_accessibility">फ़ोन को अपने चेहरे के सामने रखें</string>
+    <string name="face_enrolling_title_accessibility_progress">सीधे अपने फ़ोन की तरफ़ देखें</string>
+    <string name="face_enrolling_too_close">फ़ोन को थोड़ा दूर ले जाएं</string>
+    <string name="face_enrolling_too_dark">चेहरा नहीं दिख रहा है. बेहतर रोशनी में कोशिश करें</string>
+    <string name="face_enrolling_too_far">फ़ोन को थोड़ा पास लाएं</string>
+    <string name="face_enrolling_too_high">फ़ोन को नीचे की ओर ले जाएं</string>
+    <string name="face_enrolling_too_left">फ़ोन को दाईं ओर ले जाएं</string>
+    <string name="face_enrolling_too_low">फ़ोन को ऊपर की ओर ले जाएं</string>
+    <string name="face_enrolling_too_right">फ़ोन को बाईं ओर ले जाएं</string>
+</resources>

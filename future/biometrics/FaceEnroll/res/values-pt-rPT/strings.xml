@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Tentar novamente</string>
+    <string name="face_enroll_partial_dialog_message">"Está tudo pronto, mas alguns ângulos do seu rosto não foram captados.
+
+Pode tentar configurar o Desbloqueio facial novamente mais tarde nas Definições."</string>
+    <string name="face_enroll_partial_dialog_title">O Desbloqueio facial está configurado</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">A configuração do Desbloqueio facial excedeu o tempo limite</string>
+    <string name="face_enroll_timeout_dialog_title">Está a ter problemas?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantenha o seu rosto no centro do círculo e olhe diretamente para o telemóvel enquanto inclina a cabeça.
+
+Se tiver dificuldades em mover a cabeça, experimente a configuração rápida. A configuração rápida requer menos movimentos da cabeça, mas pode resultar num reconhecimento facial menos preciso no início."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Tente novamente agora ou configure o Desbloqueio facial mais tarde nas Definições</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Tentar configuração rápida</string>
+    <string name="face_enrolling_cancel">Cancelar</string>
+    <string name="face_enrolling_center_head_circle">Centre a cabeça no círculo</string>
+    <string name="face_enrolling_do_it_later">Configurar mais tarde</string>
+    <string name="face_enrolling_error_dialog_message">Algo correu mal. Tente mais tarde.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">A inscrição não foi concluída</string>
+    <string name="face_enrolling_low_quality_dialog_message">Os detalhes da cara não eram nítidos. Evite luz fraca, sombras ou luz de fundo forte.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Ajuste a iluminação e mantenha-se imóvel</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Só é possível configurar um rosto de cada vez</string>
+    <string name="face_enrolling_multiple_faces_title">Foi detetado outro rosto</string>
+    <string name="face_enrolling_poor_gaze">Olhe mais diretamente para o telemóvel</string>
+    <string name="face_enrolling_posture_changed_message">O telemóvel tem de permanecer dobrado ou aberto para configurar o Desbloqueio facial</string>
+    <string name="face_enrolling_sensor_dirty">Limpe a parte superior do ecrã, incluindo a barra preta.</string>
+    <string name="face_enrolling_stay_still">Fique imóvel durante alguns segundos</string>
+    <string name="face_enrolling_tilt_head_down">Incline a cabeça para baixo</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Incline a cabeça em direção à seta</string>
+    <string name="face_enrolling_tilt_head_up">Incline a cabeça para cima</string>
+    <string name="face_enrolling_title_accessibility">Mantenha o telemóvel à frente da sua cara</string>
+    <string name="face_enrolling_title_accessibility_progress">Continue a olhar diretamente para o telemóvel</string>
+    <string name="face_enrolling_too_close">Afaste o telemóvel</string>
+    <string name="face_enrolling_too_dark">Impossível ver o rosto. Tente com uma iluminação melhor.</string>
+    <string name="face_enrolling_too_far">Aproxime o telemóvel</string>
+    <string name="face_enrolling_too_high">Mova o telemóvel para baixo</string>
+    <string name="face_enrolling_too_left">Mova o telemóvel para a direita</string>
+    <string name="face_enrolling_too_low">Mova o telemóvel para cima</string>
+    <string name="face_enrolling_too_right">Mova o telemóvel para a esquerda</string>
+</resources>

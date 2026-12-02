@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Додајте сметка</string>
+    <string name="onboarding_add_location">Додајте локација</string>
+    <string name="onboarding_address_confirm_introduction">Потврдете дека вашите адреси се тековни и точни, вклучително и претходно зачуваните. Ова е потребно за да ви испраќаме информации за јавниот превоз.</string>
+    <string name="onboarding_address_error_dialog_message">Ова ќе ви овозможи да добивате навремени информации за јавниот превоз за вашето патување кога сѐ уште сте дома или на работа</string>
+    <string name="onboarding_address_error_dialog_title">Поставете ги локациите на вашиот дом и работа за да продолжите</string>
+    <string name="onboarding_address_introduction">Ова ќе ви овозможи да добивате навремени информации за јавниот превоз за вашето патување кога сѐ уште сте дома или на работа.</string>
+    <string name="onboarding_address_introduction_link">Дознајте повеќе за домашната и адресата на работа</string>
+    <string name="onboarding_allset_introduction">Известувањата на заклучениот екран ќе стануваат покорисни како што го учат вашето патување на работа.</string>
+    <string name="onboarding_allset_title">Подготвени сте!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Дознајте повеќе за дозволите за локација</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">За да добивате новости за јавниот превоз за патувањето на работа на вашиот уред, ажурирајте ги поставките за локација во заднина на „Карти на Google“ на „Дозволи цело време“ и „Користи прецизна локација“.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Не, фала</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Поставки</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Потребен е пристап до локацијата</string>
+    <string name="onboarding_background_location_button">Поставки</string>
+    <string name="onboarding_background_location_dialog_message">"На следниот екран, поништете го изборот на „Дозволи цело време“ за да го промените начинот на кој „Карти“ може да пристапува до вашата локација.
+
+Промената на поставкава може да влијае на другите функции на „Карти“."</string>
+    <string name="onboarding_background_location_dialog_positive">Одете во „Поставки“</string>
+    <string name="onboarding_background_location_dialog_title">Да се отворат поставките за локација на „Карти на Google“?</string>
+    <string name="onboarding_background_location_negative_content">Оставете го ова вклучено за да може Google да испраќа навремени информации за јавниот превоз кога сте дома или на работа.</string>
+    <string name="onboarding_background_location_negative_title">Локацијата во заднина е вклучена</string>
+    <string name="onboarding_background_location_positive_content">Вклучете во „Поставки“ за да му дозволите на Google да испраќа навремени информации за јавниот превоз кога сте дома или на работа.</string>
+    <string name="onboarding_background_location_positive_title">Локацијата во заднина е исклучена</string>
+    <string name="onboarding_button_close">Затвори</string>
+    <string name="onboarding_button_done">Готово</string>
+    <string name="onboarding_button_next">Следно</string>
+    <string name="onboarding_button_settings">Поставки за патување на работа</string>
+    <string name="onboarding_button_skip">Прескокни</string>
+    <string name="onboarding_button_to_google_wallet">Отвори ја Google Wallet</string>
+    <string name="onboarding_choose_account">Изберете сметка</string>
+    <string name="onboarding_confirm_location">Потврдете ги локациите на вашиот дом и работа</string>
+    <string name="onboarding_confirm_permissions">Потврдете ги поставките за локација</string>
+    <string name="onboarding_enable_location_dialog_message">Локацијата на уредот е исклучена. Вклучете ја за да може Google да пристапи до вашите детали за патување на работа.</string>
+    <string name="onboarding_enable_location_dialog_positive">Продолжи</string>
+    <string name="onboarding_enable_location_dialog_title">Да се вклучи локацијата на уредот?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Секогаш може да го рестартирате текот така што ќе ја отворите апликацијата „Мојот Pixel“ и ќе одите во „Секојдневни алатки“</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Излези</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Ќе излезете сега?</string>
+    <string name="onboarding_finish_introduction">Подготвени сте, а известувањата за јавниот превоз ќе се приспособат на вашето патување на работа откако Google за неколку седмици ќе го научи вашиот распоред.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Може и да додавате пропусници за јавен превоз или да управувате со нив во Google Wallet.</string>
+    <string name="onboarding_finish_title">Се создава профил</string>
+    <string name="onboarding_get_started">Започнете</string>
+    <string name="onboarding_home_address">Домашна адреса</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Поставете ги локациите на вашиот дом и работа за да добивате навремени информации за јавниот превоз за вашето патување на работа</string>
+    <string name="onboarding_introduction_first_sentence_content">Оптимизирајте го вашето доживување со јавниот превоз со известувањата во реално време на почетниот и заклучениот екран</string>
+    <string name="onboarding_introduction_first_sentence_title">Брзо и непречено</string>
+    <string name="onboarding_introduction_second_sentence_content">Потврдете ги поставките за локација при поставувањето за да може Google да испраќа проактивни известувања за времето на поаѓање, доцнењата и алтернативните маршрути</string>
+    <string name="onboarding_introduction_second_sentence_title">Совршено приспособено</string>
+    <string name="onboarding_introduction_third_sentence_content">Поставете го режимот „Јавен превоз“ за автоматско приспособување на поставките за телефонот кога патувате на работа</string>
+    <string name="onboarding_introduction_third_sentence_title">Синхронизирано со вашето патување</string>
+    <string name="onboarding_introduction_title">Поедноставете го патувањето на работа</string>
+    <string name="onboarding_maps_timeline_button">Поставки за „Времеплов“</string>
+    <string name="onboarding_maps_timeline_dialog_message">За да ја исклучите „Времеплов“, променете ги поставките на следниот екран.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Да се отворат контролите на активноста на сметката на Google?</string>
+    <string name="onboarding_maps_timeline_negative_content">Оставете го ова вклучено за да може Google да испраќа известувања во вистинско време, според вашата историја на патување на работа.</string>
+    <string name="onboarding_maps_timeline_negative_title">„Времеплов“ е вклучена</string>
+    <string name="onboarding_maps_timeline_positive_content">Вклучете во „Поставки“ за сметката на Google за да се испраќаат известувања во вистинско време, според вашата историја на патување на работа.</string>
+    <string name="onboarding_maps_timeline_positive_title">„Времеплов“ е исклучена</string>
+    <string name="onboarding_no_data_network_dialog_message">"Немате мрежна врска.
+Ова може да биде привремен проблем. Обидете се повторно или поврзете се на друга Wi-Fi мрежа."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Затвори</string>
+    <string name="onboarding_no_data_network_dialog_title">Нешто тргна наопаку</string>
+    <string name="onboarding_permission_dialog_negative">Откажи</string>
+    <string name="onboarding_permission_dialog_positive">Поставки за „Времеплов“</string>
+    <string name="onboarding_permissions_error_dialog_message">Двете поставки мора да се вклучени за да продолжите. Ова ѝ дозволува на „Карти на Google“ да пристапува до деталите за патување на работа за да може да го оптимизирате вашиот јавен превоз.</string>
+    <string name="onboarding_permissions_error_dialog_title">Потврдете ги двете поставки за локација</string>
+    <string name="onboarding_permissions_introduction">Дозволете ѝ на „Карти на Google“ да пристапува до деталите за патување на работа за да може да го оптимизирате вашиот јавен превоз. Двете поставки мора да се вклучени за да продолжите.</string>
+    <string name="onboarding_set_location">Поставете ги локациите на вашиот дом и работа</string>
+    <string name="onboarding_setup_transit_mode">Поставете го режимот „Јавен превоз“</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Секогаш ќе биде вклучено за да може да користите слушалки</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Користи Bluetooth при патување на работа</string>
+    <string name="onboarding_transit_mode_introduction">Допрете ја плочката „Режими“ во „Брзи поставки“ за да го вклучите режимот „Јавен превоз“ и да пристапувате до поставките.</string>
+    <string name="onboarding_transit_mode_introduction_link">Дознајте повеќе за режимите</string>
+    <string name="onboarding_transit_mode_main_footer_title">Користење на режимот „Јавен превоз“</string>
+    <string name="onboarding_transit_mode_setting_category">Поврзливост и јачина на звукот на уредот</string>
+    <string name="onboarding_transit_mode_settings_introduction">Приспособете ја јачината на звукот и вклучете Bluetooth додека патувате на работа</string>
+    <string name="onboarding_transit_mode_silent">Безгласно</string>
+    <string name="onboarding_transit_mode_sound_on">Звукот е вклучен</string>
+    <string name="onboarding_transit_mode_vibrate_only">Само вибрации</string>
+    <string name="onboarding_transit_mode_volume_introduction">Приспособете ги поставките за јачина на звукот додека сте во јавен превоз</string>
+    <string name="onboarding_work_address">Адреса на работа</string>
+    <string name="transit_mode_connectivity_settings_category">Поврзливост при јавен превоз</string>
+    <string name="transit_mode_footer_introduction">Информирајте се за патувањето на работа со известувања во реално време за времето на поаѓање, доцнењата и алтернативните маршрути.</string>
+    <string name="transit_mode_footer_learn_more_text">Поставете известувања за патување на работа</string>
+    <string name="transit_mode_settings_introduction">Направете распоред за автоматско вклучување на режимот „Јавен превоз“ и одредете ги поставките за јачина на звукот и Bluetooth на вашиот уред.</string>
+    <string name="transit_mode_settings_title">Поставки за режимот</string>
+    <string name="transit_mode_subtext">Одредете поставки за јачина на звукот, Bluetooth и друго</string>
+    <string name="transit_mode_title">Јавен превоз</string>
+    <string name="transit_mode_volume_settings_category">Поставки за јачина на звукот при јавен превоз</string>
+</resources>

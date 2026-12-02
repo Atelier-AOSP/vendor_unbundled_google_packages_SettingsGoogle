@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">In questo modo verranno eliminate tutte le impronte attuali e non potrai usare la tua impronta per sbloccare lo smartphone o verificare la tua identità finché non viene configurato di nuovo lo Sblocco con l\'Impronta.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">"In questo modo verranno eliminate tutte le impronte attuali e non potrai usare la tua impronta per sbloccare il tablet o verificare la tua identità finché Sblocco con l'Impronta non viene nuovamente configurato."</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Ora puoi usare l\'impronta per sbloccare lo smartphone o verificare la tua identità. Poi aggiungere un\'altra impronta per maggiore praticità.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">"Ora puoi usare l'impronta per sbloccare il tablet o verificare la tua identità. Poi aggiungere un'altra impronta per maggiore praticità."</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">Puoi eliminare il modello del volto o disattivare Sblocco con il Volto in qualsiasi momento nelle Impostazioni. I modelli del volto rimangono memorizzati sullo smartphone finché non li elimini.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">Puoi eliminare il modello del volto o disattivare Sblocco con il Volto in qualsiasi momento nelle Impostazioni. I modelli del volto rimangono memorizzati sul tablet finché non li elimini.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Usa il volto per sbloccare lo smartphone o verificare la tua identità nelle app</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Usa il volto per sbloccare il tablet o verificare la tua identità nelle app</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Usa le impronte per sbloccare lo smartphone o verificare la tua identità nelle app</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Usa le impronte per sbloccare il tablet o verificare la tua identità nelle app</string>
+</resources>

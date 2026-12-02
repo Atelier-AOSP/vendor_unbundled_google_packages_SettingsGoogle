@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">Cette action supprimera toutes vos empreintes digitales actuelles. Vous ne pourrez plus utiliser votre empreinte digitale pour déverrouiller votre téléphone ou confirmer votre identité jusqu\'à ce que la fonctionnalité Déverrouillage par empreinte digitale soit à nouveau configurée.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">"Cette action supprimera toutes vos empreintes digitales actuelles. Vous ne pourrez plus utiliser votre empreinte digitale pour déverrouiller votre tablette ou confirmer votre identité jusqu'à ce que la fonctionnalité Déverrouillage par empreinte digitale soit à nouveau configurée."</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Vous pouvez maintenant utiliser votre empreinte digitale pour déverrouiller votre téléphone ou confirmer qu\'il s\'agit bien de vous. Vous pouvez ajouter une autre empreinte digitale pour plus de commodité.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Vous pouvez maintenant utiliser votre empreinte digitale pour déverrouiller votre tablette ou confirmer votre identité. Vous pouvez ajouter une autre empreinte digitale pour plus de commodité.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">Vous pouvez supprimer votre modèle facial ou désactiver le Déverrouillage par reconnaissance faciale à tout moment dans Paramètres. Les modèles faciaux sont stockés sur le téléphone jusqu\'à ce que vous les supprimiez.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">"Vous pouvez supprimer votre modèle facial ou désactiver le Déverrouillage par reconnaissance faciale à tout moment dans Paramètres. Les modèles faciaux sont stockés sur la tablette jusqu'à ce que vous les supprimiez."</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Utilisez votre visage pour déverrouiller votre téléphone ou confirmer qu\'il s\'agit bien de vous dans les applis</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Utilisez votre visage pour déverrouiller votre tablette ou confirmer votre identité dans les applis</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Utilisez vos empreintes digitales pour déverrouiller votre téléphone ou confirmer qu\'il s\'agit bien de vous dans les applis</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Utilisez vos empreintes digitales pour déverrouiller votre tablette ou confirmer votre identité dans les applis</string>
+</resources>

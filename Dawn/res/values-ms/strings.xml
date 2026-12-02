@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Tambahkan akaun</string>
+    <string name="onboarding_add_location">Tambahkan lokasi</string>
+    <string name="onboarding_address_confirm_introduction">Sahkan bahawa alamat anda adalah terkini dan tepat, termasuk alamat yang telah disimpan sebelum ini. Langkah ini diperlukan untuk memberi anda kemaskinian transit.</string>
+    <string name="onboarding_address_error_dialog_message">Langkah ini membolehkan anda mendapatkan kemaskinian transit tentang perjalanan ulang-alik anda tepat pada masanya ketika anda masih berada di rumah atau tempat kerja</string>
+    <string name="onboarding_address_error_dialog_title">Tetapkan lokasi rumah dan tempat kerja untuk meneruskan proses</string>
+    <string name="onboarding_address_introduction">Langkah ini membolehkan anda mendapatkan kemaskinian transit tentang perjalanan ulang-alik anda tepat pada masanya ketika anda masih berada di rumah atau tempat kerja.</string>
+    <string name="onboarding_address_introduction_link">Ketahui perihal alamat rumah dan tempat kerja anda dengan lebih lanjut</string>
+    <string name="onboarding_allset_introduction">Pemberitahuan skrin kunci akan menjadi lebih berguna apabila pemberitahuan tersebut mempelajari perjalanan ulang-alik anda.</string>
+    <string name="onboarding_allset_title">Anda sudah sedia!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Ketahui perihal kebenaran lokasi dengan lebih lanjut</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Untuk mendapatkan kemaskinian perjalanan ulang-alik transit pada peranti anda, kemas kinikan tetapan lokasi latar Google Maps anda kepada \"Benarkan sepanjang masa\" dan \"Gunakan lokasi tepat\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Tidak perlu</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Tetapan</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Akses lokasi diperlukan</string>
+    <string name="onboarding_background_location_button">Tetapan</string>
+    <string name="onboarding_background_location_dialog_message">"Pada skrin seterusnya, nyahpilih \"Benarkan sepanjang masa\" untuk menukar cara Maps boleh mengakses lokasi anda.
+
+Penukaran tetapan ini mungkin menjejaskan ciri Maps yang lain."</string>
+    <string name="onboarding_background_location_dialog_positive">Akses Tetapan</string>
+    <string name="onboarding_background_location_dialog_title">Akses tetapan lokasi Google Maps?</string>
+    <string name="onboarding_background_location_negative_content">Biarkan tetapan ini dihidupkan supaya Google dapat menghantar maklumat transit tepat pada masanya apabila anda berada di rumah atau di tempat kerja.</string>
+    <string name="onboarding_background_location_negative_title">Lokasi latar dihidupkan</string>
+    <string name="onboarding_background_location_positive_content">Hidupkan dalam Tetapan untuk membolehkan Google menghantar maklumat transit tepat pada masanya apabila anda berada di rumah atau di tempat kerja.</string>
+    <string name="onboarding_background_location_positive_title">Lokasi latar dimatikan</string>
+    <string name="onboarding_button_close">Tutup</string>
+    <string name="onboarding_button_done">Selesai</string>
+    <string name="onboarding_button_next">Seterusnya</string>
+    <string name="onboarding_button_settings">Tetapan perjalanan ulang-alik</string>
+    <string name="onboarding_button_skip">Langkau</string>
+    <string name="onboarding_button_to_google_wallet">Akses Google Wallet</string>
+    <string name="onboarding_choose_account">Pilih akaun</string>
+    <string name="onboarding_confirm_location">Sahkan lokasi rumah &amp; tempat kerja</string>
+    <string name="onboarding_confirm_permissions">Sahkan tetapan lokasi</string>
+    <string name="onboarding_enable_location_dialog_message">Lokasi peranti anda dimatikan. Hidupkan ciri ini supaya Google boleh mengakses butiran perjalanan ulang-alik anda.</string>
+    <string name="onboarding_enable_location_dialog_positive">Teruskan</string>
+    <string name="onboarding_enable_location_dialog_title">Hidupkan lokasi peranti?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Anda boleh memulakan semula aliran pada bila-bila masa dengan membuka apl Pixel Saya dan menavigasi kepada \"Alatan Harian\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Keluar</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Keluar sekarang?</string>
+    <string name="onboarding_finish_introduction">Anda sudah bersedia dan kemaskinian transit anda akan disesuaikan dengan perjalanan ulang-alik anda kerana Google mengambil masa beberapa minggu untuk mengetahui jadual anda.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Anda juga boleh menambahkan atau mengurus pas transit dalam Google Wallet.</string>
+    <string name="onboarding_finish_title">Membuat profil</string>
+    <string name="onboarding_get_started">Bermula</string>
+    <string name="onboarding_home_address">Alamat rumah</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Tetapkan lokasi rumah dan tempat kerja untuk mendapatkan kemaskinian transit yang tepat pada masanya tentang perjalanan ulang-alik anda</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimumkan pengalaman transit anda dengan kemaskinian masa nyata pada laman utama dan skrin kunci anda</string>
+    <string name="onboarding_introduction_first_sentence_title">Pantas &amp; lancar</string>
+    <string name="onboarding_introduction_second_sentence_content">Sahkan tetapan lokasi semasa persediaan supaya Google boleh menghantar kemaskinian proaktif tentang masa berlepas, kelewatan dan laluan alternatif</string>
+    <string name="onboarding_introduction_second_sentence_title">Disesuaikan dengan sempurna</string>
+    <string name="onboarding_introduction_third_sentence_content">Sediakan mod Transit untuk melaraskan tetapan telefon anda secara automatik apabila anda melakukan perjalanan ulang-alik</string>
+    <string name="onboarding_introduction_third_sentence_title">Disegerakkan kepada perjalanan anda</string>
+    <string name="onboarding_introduction_title">Ringkaskan perjalanan ulang-alik anda</string>
+    <string name="onboarding_maps_timeline_button">Tetapan Garis Masa</string>
+    <string name="onboarding_maps_timeline_dialog_message">Untuk mematikan Garis Masa, tukar tetapan anda pada skrin seterusnya.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Akses kawalan aktiviti Google Account?</string>
+    <string name="onboarding_maps_timeline_negative_content">Pastikan tetapan ini dihidupkan supaya Google dapat menghantar kemaskinian pada masa yang tepat, berdasarkan sejarah perjalanan ulang-alik anda.</string>
+    <string name="onboarding_maps_timeline_negative_title">Garis Masa dihidupkan</string>
+    <string name="onboarding_maps_timeline_positive_content">Hidupkan dalam tetapan Google Account anda untuk menghantar kemaskinian pada masa yang tepat, berdasarkan sejarah perjalanan ulang-alik anda.</string>
+    <string name="onboarding_maps_timeline_positive_title">Garis Masa dimatikan</string>
+    <string name="onboarding_no_data_network_dialog_message">"Anda tidak mempunyai sambungan rangkaian.
+Perkara ini mungkin masalah sementara. Cuba lagi atau sambungkan kepada rangkaian Wi-Fi yang lain."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Tutup</string>
+    <string name="onboarding_no_data_network_dialog_title">Ada kesilapan</string>
+    <string name="onboarding_permission_dialog_negative">Batal</string>
+    <string name="onboarding_permission_dialog_positive">Tetapan Garis Masa</string>
+    <string name="onboarding_permissions_error_dialog_message">Kedua-dua tetapan mestilah dihidupkan untuk meneruskan proses. Langkah ini membolehkan Google Maps mengakses butiran perjalanan ulang-alik anda supaya anda dapat mengoptimumkan transit anda.</string>
+    <string name="onboarding_permissions_error_dialog_title">Sahkan kedua-dua tetapan lokasi</string>
+    <string name="onboarding_permissions_introduction">Benarkan Google Maps mengakses butiran perjalanan ulang-alik anda supaya anda dapat mengoptimumkan transit anda. Kedua-dua tetapan mestilah dihidupkan untuk meneruskan proses.</string>
+    <string name="onboarding_set_location">Tetapkan lokasi rumah &amp; tempat kerja</string>
+    <string name="onboarding_setup_transit_mode">Sediakan mod Transit</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Sentiasa hidupkan supaya anda boleh menggunakan fon kepala</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Gunakan Bluetooth semasa berulang-alik</string>
+    <string name="onboarding_transit_mode_introduction">Ketik jubin \"Mod\" dalam Tetapan Pantas untuk menghidupkan mod Transit dan mengakses tetapan mod.</string>
+    <string name="onboarding_transit_mode_introduction_link">Ketahui perihal mod dengan lebih lanjut</string>
+    <string name="onboarding_transit_mode_main_footer_title">Menggunakan mod Transit</string>
+    <string name="onboarding_transit_mode_setting_category">Kelantangan &amp; kesambungan peranti</string>
+    <string name="onboarding_transit_mode_settings_introduction">Laraskan kelantangan anda dan hidupkan Bluetooth semasa anda melakukan perjalanan ulang-alik</string>
+    <string name="onboarding_transit_mode_silent">Senyap</string>
+    <string name="onboarding_transit_mode_sound_on">Bunyi dihidupkan</string>
+    <string name="onboarding_transit_mode_vibrate_only">Getaran sahaja</string>
+    <string name="onboarding_transit_mode_volume_introduction">Laraskan tetapan kelantangan semasa anda menggunakan transit awam</string>
+    <string name="onboarding_work_address">Alamat tempat kerja</string>
+    <string name="transit_mode_connectivity_settings_category">Kesambungan semasa transit</string>
+    <string name="transit_mode_footer_introduction">Ketahui perkembangan terkini perjalanan ulang-alik anda dengan kemaskinian masa nyata untuk waktu berlepas, kelewatan dan laluan alternatif.</string>
+    <string name="transit_mode_footer_learn_more_text">Sediakan pemberitahuan perjalanan ulang-alik</string>
+    <string name="transit_mode_settings_introduction">Jadualkan masa untuk mod Transit dihidupkan kembali secara automatik dan tetapkan pilihan untuk kelantangan serta Bluetooth peranti anda.</string>
+    <string name="transit_mode_settings_title">Tetapan mod</string>
+    <string name="transit_mode_subtext">Tetapkan kelantangan, Bluetooth dan pelbagai lagi</string>
+    <string name="transit_mode_title">Transit</string>
+    <string name="transit_mode_volume_settings_category">Tetapan kelantangan semasa transit</string>
+</resources>

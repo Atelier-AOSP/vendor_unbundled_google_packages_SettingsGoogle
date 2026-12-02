@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Binabawasan ang lakas ng pag-vibrate kapag nakalapag ang iyong telepono nang nakaangat ang screen</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Binabawasan ang lakas ng pag-vibrate kapag nakalapag ang iyong tablet nang nakaangat ang screen</string>
+    <string name="adaptive_charging_footer" product="default">Para makatulong na pahabain ang tagal ng baterya, inaalam ng telepono mo ang iyong routine sa pag-charge at naghihintay ito hanggang sa kailanganin mo itong i-charge nang puno.</string>
+    <string name="adaptive_charging_footer" product="tablet">Para makatulong na pahabain ang tagal ng baterya, inaalam ng tablet mo ang iyong routine sa pag-charge at naghihintay ito hanggang sa kailanganin mo itong i-charge nang puno.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Para makatulong na patagalin ang baterya, naka-hold ang pag-charge sa 90% habang naka-dock ang telepono mo</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Para makatulong na patagalin ang baterya, naka-hold ang pag-charge sa 90% habang naka-dock ang tablet mo</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Para makatulong na mas patagalin ang baterya, iho-hold ang pag-charge sa 90% habang naka-dock ang telepono mo</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Para makatulong na mas patagalin ang baterya, iho-hold ang pag-charge sa 90% habang naka-dock ang tablet mo</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Sa susunod na ma-dock ang iyong telepono, iho-hold ang pag-charge sa 90% para protektahan ang baterya</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Sa susunod na ma-dock ang iyong tablet, iho-hold ang pag-charge sa 90% para protektahan ang baterya</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Para protektahan ang iyong baterya, mapo-pause ang pag-charge sa %1$s habang naka-dock ang telepono mo</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Para protektahan ang iyong baterya, mapo-pause ang pag-charge sa %1$s habang naka-dock ang tablet mo</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Ngayon, kapag kinuha mo ang iyong telepono o nag-tap ka sa screen, puwede mong gamitin ang iyong mukha para mag-unlock.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Ngayon, kapag kinuha mo ang iyong tablet o nag-tap ka sa screen, puwede mong gamitin ang iyong mukha para mag-unlock.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Awtomatikong mag-o-on nang saglit kapag nakasaksak sa charger ang iyong telepono</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Awtomatikong mag-o-on nang saglit kapag nakasaksak sa charger ang iyong tablet</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Ngayon, magagamit mo na ang iyong mukha para i-unlock ang telepono mo o i-verify na ikaw ito, tulad ng kapag nagsa-sign in ka sa mga app o nag-aapruba ng pagbili</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Ngayon, magagamit mo na ang iyong mukha para i-unlock ang tablet mo o i-verify na ikaw ito, tulad ng kapag nagsa-sign in ka sa mga app o nag-aapruba ng pagbili</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Magagamit mo na ang iyong mukha para i-unlock ang iyong telepono o i-verify na ikaw iyan, halimbawa, para mag-sign in sa mga app o mag-apruba ng pagbili.
+
+Pinakamahusay na gumagana ang Pag-unlock Gamit ang Mukha kapag sapat ang liwanag at wala kang suot na mask o madilim na salamin sa mata."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Magagamit mo na ang iyong mukha para i-unlock ang iyong tablet o i-verify na ikaw iyan, halimbawa, para mag-sign in sa mga app o mag-apruba ng pagbili.
+
+Pinakamahusay na gumagana ang Pag-unlock Gamit ang Mukha kapag sapat ang liwanag at wala kang suot na mask o madilim na salamin sa mata."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Ngayon, kapag kinuha mo ang iyong telepono o nag-tap ka sa screen, puwede mong gamitin ang iyong mukha para mag-unlock.\n\nPinakamahusay na gumagana ang Pag-unlock Gamit ang Mukha kapag sapat ang liwanag at wala kang suot na mask o madilim na salamin.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Ngayon, kapag kinuha mo ang iyong tablet o nag-tap ka sa screen, puwede mong gamitin ang iyong mukha para mag-unlock.\n\nPinakamahusay na gumagana ang Pag-unlock Gamit ang Mukha kapag sapat ang liwanag at wala kang suot na mask o madilim na salamin.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Magagamit mo na ang iyong mukha para mag-unlock kapag kinuha mo ang iyong telepono o nag-tap ka sa screen. Naka-fold dapat ang iyong telepono para magamit ang Pag-unlock Gamit ang Mukha.\n\nPinakamahusay na gumagana ang Pag-unlock Gamit ang Mukha kapag sapat ang liwanag at wala kang suot na mask o madilim na salamin sa mata.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Magagamit mo na ang iyong mukha para mag-unlock kapag kinuha mo ang iyong tablet o nag-tap ka sa screen. Naka-fold dapat ang iyong tablet para magamit ang Pag-unlock Gamit ang Mukha.\n\nPinakamahusay na gumagana ang Pag-unlock Gamit ang Mukha kapag sapat ang liwanag at wala kang suot na mask o madilim na salamin sa mata.</string>
+    <string name="suw_warranty_description" product="default">Para matingnan ang iyong limitadong warranty, piliin ang bansa kung saan mo binili ang device na ito.&lt;br />&lt;br />Available din ang warranty sa &lt;b>Mga Setting > Tungkol sa telepono > Limitadong warranty&lt;/b> at g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Para matingnan ang iyong limitadong warranty, piliin ang bansa kung saan mo binili ang device na ito.&lt;br />&lt;br />Available din ang warranty sa &lt;b>Mga Setting > Tungkol sa tablet > Limitadong warranty&lt;/b> at g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Para matingnan ang iyong limitadong warranty, piliin ang bansa kung saan mo binili ang device na ito. Available din ang warranty sa Mga Setting, pagkatapos ay tungkol sa telepono, pagkatapos ay Limitadong warranty at g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Para matingnan ang iyong limitadong warranty, piliin ang bansa kung saan mo binili ang device na ito. Available din ang warranty sa Mga Setting, pagkatapos ay tungkol sa tablet, pagkatapos ay Limitadong warranty at g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Magtipid ng baterya para tulungan ang baterya ng iyong telepono na mas tumagal sa pagitan ng mga pag-charge</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Magtipid ng baterya para matulungan ang baterya ng iyong tablet na mas tumagal sa pagitan ng mga pag-charge.</string>
+</resources>

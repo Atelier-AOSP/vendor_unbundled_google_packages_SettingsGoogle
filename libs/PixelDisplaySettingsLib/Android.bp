@@ -1,0 +1,18 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// com.google.android.pixel.display.settingslib (comfortview, nightlight). It
+// has no resources of its own and only uses the framework and coroutines.
+android_library {
+    name: "PixelDisplaySettingsLib",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+    ],
+    use_resource_processor: true,
+    static_libs: [
+        "kotlinx_coroutines",
+    ],
+    manifest: "AndroidManifest.xml",
+}

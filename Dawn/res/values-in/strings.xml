@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Tambahkan akun</string>
+    <string name="onboarding_add_location">Tambahkan lokasi</string>
+    <string name="onboarding_address_confirm_introduction">Konfirmasi bahwa alamat Anda sudah yang terbaru dan presisi, termasuk alamat yang disimpan sebelumnya. Tindakan ini diperlukan untuk memberikan info transportasi umum terbaru.</string>
+    <string name="onboarding_address_error_dialog_message">Setelan ini akan memungkinkan Anda mendapatkan info transportasi umum terbaru terkait perjalanan Anda secara tepat waktu, saat Anda di rumah maupun di kantor</string>
+    <string name="onboarding_address_error_dialog_title">Setel lokasi rumah dan kantor untuk melanjutkan</string>
+    <string name="onboarding_address_introduction">Setelan ini akan memungkinkan Anda mendapatkan info transportasi umum terbaru terkait perjalanan Anda secara tepat waktu, saat Anda di rumah maupun di kantor.</string>
+    <string name="onboarding_address_introduction_link">Pelajari lebih lanjut alamat rumah dan kantor Anda</string>
+    <string name="onboarding_allset_introduction">Notifikasi layar kunci akan menjadi lebih bermanfaat karena dapat mempelajari perjalanan Anda.</string>
+    <string name="onboarding_allset_title">Selesai.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Pelajari lebih lanjut izin akses lokasi</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Untuk mendapatkan info terbaru tentang perjalanan dengan transportasi umum di perangkat, perbarui setelan lokasi latar belakang Google Maps ke \"Selalu izinkan\" dan \"Gunakan lokasi presisi\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Lain kali</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Setelan</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Akses lokasi diperlukan</string>
+    <string name="onboarding_background_location_button">Setelan</string>
+    <string name="onboarding_background_location_dialog_message">"Di layar berikutnya, batalkan pilihan \"Selalu izinkan\" untuk mengubah cara Maps mengakses lokasi Anda.
+
+Mengubah setelan ini mungkin memengaruhi fitur Maps lainnya."</string>
+    <string name="onboarding_background_location_dialog_positive">Buka Setelan</string>
+    <string name="onboarding_background_location_dialog_title">Buka setelan lokasi Google Maps?</string>
+    <string name="onboarding_background_location_negative_content">Tetap aktifkan setelan ini agar Google dapat mengirimkan info transportasi umum secara tepat waktu saat Anda berada di rumah atau kantor.</string>
+    <string name="onboarding_background_location_negative_title">Lokasi latar belakang aktif</string>
+    <string name="onboarding_background_location_positive_content">Aktifkan di Setelan untuk mengizinkan Google mengirimkan info transportasi umum secara tepat waktu saat Anda berada di rumah atau kantor.</string>
+    <string name="onboarding_background_location_positive_title">Lokasi latar belakang nonaktif</string>
+    <string name="onboarding_button_close">Tutup</string>
+    <string name="onboarding_button_done">Selesai</string>
+    <string name="onboarding_button_next">Berikutnya</string>
+    <string name="onboarding_button_settings">Setelan perjalanan</string>
+    <string name="onboarding_button_skip">Lewati</string>
+    <string name="onboarding_button_to_google_wallet">Buka Google Wallet</string>
+    <string name="onboarding_choose_account">Pilih akun</string>
+    <string name="onboarding_confirm_location">Konfirmasi lokasi rumah &amp; kantor</string>
+    <string name="onboarding_confirm_permissions">Konfirmasi setelan lokasi</string>
+    <string name="onboarding_enable_location_dialog_message">Lokasi perangkat Anda dinonaktifkan. Aktifkan lokasi perangkat agar Google dapat mengakses detail perjalanan Anda.</string>
+    <string name="onboarding_enable_location_dialog_positive">Lanjutkan</string>
+    <string name="onboarding_enable_location_dialog_title">Aktifkan lokasi perangkat?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Anda dapat memulai ulang alur kapan saja dengan membuka aplikasi Pixel Saya dan membuka \"Alat Sehari-Hari\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Keluar</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Keluar sekarang?</string>
+    <string name="onboarding_finish_introduction">Anda sudah siap, dan info transportasi umum akan disesuaikan dengan perjalanan Anda karena Google memerlukan waktu beberapa minggu untuk mempelajari jadwal Anda.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Anda juga dapat menambahkan atau mengelola tiket transportasi umum di Google Wallet.</string>
+    <string name="onboarding_finish_title">Membuat profil</string>
+    <string name="onboarding_get_started">Mulai</string>
+    <string name="onboarding_home_address">Alamat rumah</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Setel lokasi rumah dan kantor untuk mendapatkan info transportasi umum terbaru terkait perjalanan secara tepat waktu</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimalkan pengalaman transportasi umum Anda dengan info terbaru secara real-time di layar utama dan layar kunci</string>
+    <string name="onboarding_introduction_first_sentence_title">Cepat &amp; lancar</string>
+    <string name="onboarding_introduction_second_sentence_content">Konfirmasi setelan lokasi selama penyiapan agar Google dapat mengirimkan info terbaru secara proaktif tentang waktu keberangkatan, keterlambatan, dan rute alternatif</string>
+    <string name="onboarding_introduction_second_sentence_title">Disesuaikan dengan tepat</string>
+    <string name="onboarding_introduction_third_sentence_content">Siapkan Mode Transportasi Umum untuk otomatis menyesuaikan setelan ponsel saat Anda bepergian</string>
+    <string name="onboarding_introduction_third_sentence_title">Disinkronkan dengan perjalanan Anda</string>
+    <string name="onboarding_introduction_title">Sederhanakan perjalanan Anda</string>
+    <string name="onboarding_maps_timeline_button">Setelan Linimasa</string>
+    <string name="onboarding_maps_timeline_dialog_message">Untuk menonaktifkan Linimasa, ubah setelan Anda di layar berikutnya.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Buka kontrol aktivitas Akun Google?</string>
+    <string name="onboarding_maps_timeline_negative_content">Tetap aktifkan setelan ini agar Google dapat mengirimkan info terbaru pada waktu yang tepat, berdasarkan histori perjalanan Anda.</string>
+    <string name="onboarding_maps_timeline_negative_title">Linimasa aktif</string>
+    <string name="onboarding_maps_timeline_positive_content">Aktifkan di setelan Akun Google Anda untuk mengirimkan info terbaru pada waktu yang tepat, berdasarkan histori perjalanan Anda.</string>
+    <string name="onboarding_maps_timeline_positive_title">Linimasa nonaktif</string>
+    <string name="onboarding_no_data_network_dialog_message">"Anda tidak memiliki koneksi jaringan.
+Hal ini mungkin adalah masalah sementara. Coba lagi atau hubungkan ke jaringan Wi-Fi lain."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Tutup</string>
+    <string name="onboarding_no_data_network_dialog_title">Terjadi error</string>
+    <string name="onboarding_permission_dialog_negative">Batal</string>
+    <string name="onboarding_permission_dialog_positive">Setelan linimasa</string>
+    <string name="onboarding_permissions_error_dialog_message">Kedua setelan harus diaktifkan untuk melanjutkan. Hal ini mengizinkan Google Maps mengakses detail perjalanan Anda agar dapat mengoptimalkan perjalanan transportasi umum Anda.</string>
+    <string name="onboarding_permissions_error_dialog_title">Konfirmasi kedua setelan lokasi</string>
+    <string name="onboarding_permissions_introduction">Izinkan Google Maps mengakses detail perjalanan Anda agar dapat mengoptimalkan perjalanan transportasi umum Anda. Kedua setelan harus diaktifkan untuk melanjutkan.</string>
+    <string name="onboarding_set_location">Atur lokasi rumah &amp; kantor</string>
+    <string name="onboarding_setup_transit_mode">Siapkan Mode Transportasi Umum</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Selalu aktifkan agar Anda dapat menggunakan headphone</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Gunakan Bluetooth saat bepergian</string>
+    <string name="onboarding_transit_mode_introduction">Ketuk kartu \"Mode\" di Setelan Cepat untuk mengaktifkan Mode Transportasi Umum dan mengakses setelannya.</string>
+    <string name="onboarding_transit_mode_introduction_link">Pelajari lebih lanjut mode</string>
+    <string name="onboarding_transit_mode_main_footer_title">Menggunakan Mode Transportasi Umum</string>
+    <string name="onboarding_transit_mode_setting_category">Volume &amp; konektivitas perangkat</string>
+    <string name="onboarding_transit_mode_settings_introduction">Sesuaikan volume dan aktifkan Bluetooth saat Anda bepergian</string>
+    <string name="onboarding_transit_mode_silent">Senyap</string>
+    <string name="onboarding_transit_mode_sound_on">Suara aktif</string>
+    <string name="onboarding_transit_mode_vibrate_only">Hanya getar</string>
+    <string name="onboarding_transit_mode_volume_introduction">Sesuaikan setelan volume saat Anda berada di transportasi umum</string>
+    <string name="onboarding_work_address">Alamat kantor</string>
+    <string name="transit_mode_connectivity_settings_category">Konektivitas di transportasi umum</string>
+    <string name="transit_mode_footer_introduction">Dapatkan info terbaru tentang perjalanan Anda secara real-time tentang waktu keberangkatan, keterlambatan, dan rute alternatif.</string>
+    <string name="transit_mode_footer_learn_more_text">Setel notifikasi perjalanan</string>
+    <string name="transit_mode_settings_introduction">Jadwalkan waktu untuk otomatis mengaktifkan kembali Mode Transportasi Umum, serta setel preferensi volume dan Bluetooth perangkat Anda.</string>
+    <string name="transit_mode_settings_title">Setelan mode</string>
+    <string name="transit_mode_subtext">Setel volume, Bluetooth, dan lainnya</string>
+    <string name="transit_mode_title">Transportasi Umum</string>
+    <string name="transit_mode_volume_settings_category">Setelan volume di transportasi umum</string>
+</resources>

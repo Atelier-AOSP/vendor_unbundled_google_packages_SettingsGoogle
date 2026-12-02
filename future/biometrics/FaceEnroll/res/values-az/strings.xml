@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Yenə sınayın</string>
+    <string name="face_enroll_partial_dialog_message">"Hər şey hazırdır, lakin üzünüzün bəzi hissələri düşmədi.
+
+Daha sonra Ayarlarda Üz ilə Kiliddən Açmanı yenidən ayarlaya bilərsiniz."</string>
+    <string name="face_enroll_partial_dialog_title">Üz ilə Kiliddən Açma ayarlanıb</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Üz ilə Kiliddən Açma funksiyasının ayarlanma vaxtı bitdi</string>
+    <string name="face_enroll_timeout_dialog_title">Problem var?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Üzünüzü dairənin mərkəzində saxlayın və başınızı əyərək birbaşa telefona baxın.
+
+Başınızı hərəkət etdirməkdə çətinlik çəksəniz, Sürətli Quraşdırmanı yoxlayın. Sürətli Quraşdırma üçün az baş hərəkəti tələb edilir. Lakin ilk mərhələdə üz tanınmasında dəqiqlik az ola bilər."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">İndi yenidən cəhd edin, yaxud daha sonra Ayarlarda Üz ilə Kiliddən Açma funksiyasını ayarlayın</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Sürətli quraşdırmanı sınayın</string>
+    <string name="face_enrolling_cancel">Ləğv edin</string>
+    <string name="face_enrolling_center_head_circle">Başınızı dairənin mərkəzində saxlayın</string>
+    <string name="face_enrolling_do_it_later">Sonraya saxlayın</string>
+    <string name="face_enrolling_error_dialog_message">Xəta oldu. Sonra cəhd edin.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Qeydiyyat tamamlanmadı</string>
+    <string name="face_enrolling_low_quality_dialog_message">Üz detalları aydın deyildi. Zəif işıq, kölgələr və ya güclü arxa işıqlandırmadan çəkinin.</string>
+    <string name="face_enrolling_low_quality_dialog_title">İşıqlandırmanı tənzimləyin və sabit saxlayın</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Hər dəfə yalnız bir üz ayarlana bilər</string>
+    <string name="face_enrolling_multiple_faces_title">Başqa bir üz aşkarlandı</string>
+    <string name="face_enrolling_poor_gaze">Telefonunuza düz baxın</string>
+    <string name="face_enrolling_posture_changed_message">Üz ilə Kiliddən Açma funksiyasını ayarlamaq üçün telefon qatlanmış və ya açıq vəziyyətdə qalmalıdır</string>
+    <string name="face_enrolling_sensor_dirty">Qara panel daxil olmaqla, ekranın yuxarısını təmizləyin.</string>
+    <string name="face_enrolling_stay_still">Bir neçə saniyə hərəkətsiz qalın</string>
+    <string name="face_enrolling_tilt_head_down">Başınızı aşağı əyin</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Başınızı oxa tərəf əyin</string>
+    <string name="face_enrolling_tilt_head_up">Başınızı yuxarı qaldırın</string>
+    <string name="face_enrolling_title_accessibility">Telefonu üzünüzün önündə saxlayın</string>
+    <string name="face_enrolling_title_accessibility_progress">Birbaşa telefonunuza baxmağa davam edin</string>
+    <string name="face_enrolling_too_close">Telefonu uzaqlaşdırın</string>
+    <string name="face_enrolling_too_dark">Üzünüz görünmür. İşıqlı yerdə sınayın.</string>
+    <string name="face_enrolling_too_far">Telefonu yaxınlaşdırın</string>
+    <string name="face_enrolling_too_high">Telefonu aşağı salın</string>
+    <string name="face_enrolling_too_left">Telefonu sağa hərəkət etdirin</string>
+    <string name="face_enrolling_too_low">Telefonu yuxarı qaldırın</string>
+    <string name="face_enrolling_too_right">Telefonu sola hərəkət etdirin</string>
+</resources>

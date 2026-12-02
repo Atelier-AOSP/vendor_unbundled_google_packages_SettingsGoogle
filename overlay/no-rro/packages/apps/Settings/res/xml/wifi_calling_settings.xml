@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2015 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="wifi_calling"
+    android:title="@string/wifi_calling_settings_title">
+
+    <com.android.settingslib.widget.IntroPreference
+        android:key="key_wfc_banner_message"
+        android:icon="@drawable/wfc_recovery_icon"
+        android:summary="@string/summary_placeholder"
+        settings:controller="com.google.android.settings.wifi.calling.WfcAssistMessageController"
+        settings:searchable="false"/>
+
+    <PreferenceCategory
+        android:key="key_category_wfc_instructions"
+        android:title="@string/category_wfc_assistance_recovery_instruction"
+        settings:searchable="false">
+
+        <com.android.settingslib.widget.ExpandablePreference
+            android:key="key_wfc_instructions"
+            android:title="@string/title_wfc_assistance_recovery_instruction"
+            settings:searchable="false">
+
+            <Preference
+                android:selectable="false"
+                android:title="@string/description_wfc_assistance_recovery_instruction"
+                settings:searchable="false"/>
+        </com.android.settingslib.widget.ExpandablePreference>
+
+        <com.android.settingslib.widget.ExpandablePreference
+            android:title="@string/footer_title_wfc_assistance_contact_carrier"
+            settings:searchable="false">
+
+            <Preference
+                android:selectable="false"
+                android:title="@string/footer_detail_wfc_assistance_contact_carrier"
+                settings:searchable="false"/>
+        </com.android.settingslib.widget.ExpandablePreference>
+    </PreferenceCategory>
+
+    <com.android.settings.widget.SettingsMainSwitchPreference
+        android:key="wifi_calling_switch_bar"
+        android:title="@string/wifi_calling_main_switch_title"/>
+
+    <com.android.settings.wifi.calling.ListWithEntrySummaryPreference
+        android:key="wifi_calling_mode"
+        isPreferenceVisible="false"
+        android:title="@string/wifi_calling_mode_title"
+        android:summary="@string/wifi_calling_mode_title"
+        android:entries="@array/wifi_calling_mode_choices"
+        android:entryValues="@array/wifi_calling_mode_values"
+        android:dialogTitle="@string/wifi_calling_mode_dialog_title"
+        settings:entrySummaries="@array/wifi_calling_mode_summaries"/>
+
+    <com.android.settings.wifi.calling.ListWithEntrySummaryPreference
+        android:key="wifi_calling_roaming_mode"
+        isPreferenceVisible="false"
+        android:title="@string/wifi_calling_roaming_mode_title"
+        android:summary="@string/wifi_calling_roaming_mode_summary"
+        android:entries="@array/wifi_calling_mode_choices_v2"
+        android:entryValues="@array/wifi_calling_mode_values"
+        android:dialogTitle="@string/wifi_calling_roaming_mode_dialog_title"
+        settings:entrySummaries="@array/wifi_calling_mode_summaries"/>
+
+    <Preference
+        android:key="emergency_address_key"
+        isPreferenceVisible="false"
+        android:title="@string/emergency_address_title"
+        android:summary="@string/emergency_address_summary"/>
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="no_options_description"
+        settings:searchable="false"/>
+</PreferenceScreen>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Sada otiskom prsta možete otključati telefon ili potvrditi svoj identitet. Za najveću fleksibilnost dodajte drugi otisak prsta.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Dodirnite vrhom prsta</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Dodirnite lijevim rubom</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Dodirnite desnim rubom</string>
+    <string name="find_usudfps_subtitle_simple">Senzor otiska prsta pojavit će se na sljedećem zaslonu</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Postavite uz zaštitu zaslona</string>
+    <string name="fingerprint_acquired_immobile_simple">Svaki put malo prilagodite</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Važeći QR kôd</string>
+    <string name="fingerprint_sp_qr_code_error">Ovaj QR kôd ne odnosi se na certificiranu zaštitu zaslona</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Imate zaštitu zaslona %s.\nStavite je prije postavljanja otključavanja otiskom prsta.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Imate zaštitu zaslona %1$s %2$s.
+ Stavite je prije postavljanja otključavanja otiskom prsta."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Kôd na pakiranju zaštite zaslona postavite u okvir</string>
+    <string name="fingerprint_sp_title_got_it">Shvaćam!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Skenirajte QR kôd</string>
+    <string name="protector_edu_subtitle">Zaštita zaslona može utjecati na prepoznavanje otiska prsta. Za najbolju izvedbu otključavanja otiskom prsta sa zaštitom zaslona:</string>
+    <string name="screen_protector_edu_apply_instruction">Kad je moguće, stavite zaštitu zaslona prije postavljanja otključavanja otiskom prsta i uklonite mjehuriće zraka. Ako zaštitu stavljate nakon postavljanja, kasnije skenirajte QR kôd kamerom.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Saznajte više na g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Upotrebljavajte zaštitu zaslona koja ima certifikat Made for Google</string>
+    <string name="screen_protector_edu_no_qr_code">Nema QR koda</string>
+    <string name="screen_protector_edu_scan_it_later">Skenirajte kasnije</string>
+    <string name="screen_protector_edu_scan_qr_code">Skenirajte QR kôd</string>
+    <string name="screen_protector_edu_title">Skenirajte QR kôd na pakiranju zaštite zaslona</string>
+    <string name="screen_protector_no_qr_code_msg">Zaštita zaslona s certifikatom Made for Google ima QR kôd na pakiranju. Druge zaštite zaslona mogu ometati senzor i spriječiti njegovo pouzdano funkcioniranje.\n\nSaznajte više na g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Shvaćam</string>
+    <string name="screen_protector_no_qr_code_title">Niste vidjeli QR kôd?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Potvrdi</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Nema zaštite zaslona</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Zaštita zaslona</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Da biste poboljšali prepoznavanje otiska prsta, uklonite zaštitu zaslona prije nego što isključite optimizaciju zaštite zaslona</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Uklonite zaštitu zaslona</string>
+    <string name="security_settings_udfps_screen_protector_title">Optimiziranje za zaštitu zaslona</string>
+    <string name="sp_apply_dialog_button_got_it">Shvaćam</string>
+    <string name="sp_apply_dialog_msg_incompatible">Vaša zaštita zaslona možda nije kompatibilna s vašim telefonom. Da biste to provjerili, ažurirajte telefon na najnoviju verziju Androida i pokušajte ponovno.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Nevažeći QR kôd</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Ta je radnja ograničena samo na vlasnika uređaja</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Da</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Încearcă din nou</string>
+    <string name="face_enroll_partial_dialog_message">"Ești gata, dar anumite unghiuri ale chipului tău nu au fost capturate.
+
+Poți încerca din nou să configurezi Deblocarea facială mai târziu în Setări."</string>
+    <string name="face_enroll_partial_dialog_title">Deblocarea facială a fost configurată</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Configurarea Deblocării faciale a expirat</string>
+    <string name="face_enroll_timeout_dialog_title">Întâmpini probleme?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Menține-ți fața în centrul cercului și privește direct spre telefon, înclinând capul.
+
+Dacă ai probleme legate de mișcarea capului, încearcă funcția Configurare rapidă. Configurare rapidă necesită mai puține mișcări ale capului, dar inițial poate determina o recunoaștere facială mai puțin precisă."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Încearcă din nou acum sau configurează Deblocarea facială mai târziu în Setări</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Încearcă configurarea rapidă</string>
+    <string name="face_enrolling_cancel">Anulează</string>
+    <string name="face_enrolling_center_head_circle">Încadrează-ți capul în cerc</string>
+    <string name="face_enrolling_do_it_later">Mai târziu</string>
+    <string name="face_enrolling_error_dialog_message">A apărut o eroare. Încearcă din nou mai târziu.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Înregistrarea nu a fost finalizată</string>
+    <string name="face_enrolling_low_quality_dialog_message">Detaliile feței au fost neclare. Evită lumina slabă, umbrele sau lumina puternică din spate.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Ajustează luminozitatea și ține dispozitivul nemișcat</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Poți configura un singur chip odată</string>
+    <string name="face_enrolling_multiple_faces_title">S-a detectat încă un chip</string>
+    <string name="face_enrolling_poor_gaze">Privește mai direct spre telefon</string>
+    <string name="face_enrolling_posture_changed_message">Pentru a configura Deblocarea facială, trebuie ca telefonul să rămână închis sau deschis</string>
+    <string name="face_enrolling_sensor_dirty">Curăță partea de sus a ecranului, inclusiv bara neagră.</string>
+    <string name="face_enrolling_stay_still">Nu te mișca câteva secunde</string>
+    <string name="face_enrolling_tilt_head_down">Înclină capul în jos</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Înclină capul spre săgeată</string>
+    <string name="face_enrolling_tilt_head_up">Înclină capul în sus</string>
+    <string name="face_enrolling_title_accessibility">Ține telefonul în fața ta</string>
+    <string name="face_enrolling_title_accessibility_progress">Continuă să privești direct spre telefon</string>
+    <string name="face_enrolling_too_close">Îndepărtează telefonul</string>
+    <string name="face_enrolling_too_dark">Nu ți se vede fața. Încearcă o lumină mai bună.</string>
+    <string name="face_enrolling_too_far">Apropie telefonul</string>
+    <string name="face_enrolling_too_high">Ține telefonul mai jos</string>
+    <string name="face_enrolling_too_left">Mișcă telefonul spre dreapta</string>
+    <string name="face_enrolling_too_low">Ține telefonul mai sus</string>
+    <string name="face_enrolling_too_right">Mișcă telefonul spre stânga</string>
+</resources>

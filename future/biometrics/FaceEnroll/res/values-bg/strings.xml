@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Нов опит</string>
+    <string name="face_enroll_partial_dialog_message">"Всичко е готово, но някои ъгли на лицето ви не бяха уловени.
+
+По-късно можете отново да опитате да настроите отключването с лице от настройките."</string>
+    <string name="face_enroll_partial_dialog_title">Отключването с лице е настроено</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Настройването на отключването с лице не завърши навреме</string>
+    <string name="face_enroll_timeout_dialog_title">Имате проблем?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Лицето ви трябва да е в центъра на кръга и да погледнете директно към телефона, докато накланяте главата си.
+
+Ако имате проблеми с движението на главата, изпробвайте функцията за бързо настройване. Тя изисква по-малко движение на главата, но първоначално може да доведе до по-неточно разпознаване на лицето."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Опитайте отново сега или настройте отключването с лице по-късно от настройките</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Пробвайте бързото настройване</string>
+    <string name="face_enrolling_cancel">Отказ</string>
+    <string name="face_enrolling_center_head_circle">Центрирайте главата си в кръга</string>
+    <string name="face_enrolling_do_it_later">По-късно</string>
+    <string name="face_enrolling_error_dialog_message">Нещо се обърка. Моля, опитайте отново по-късно.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Регистрирането не бе завършено</string>
+    <string name="face_enrolling_low_quality_dialog_message">Подробностите за лицето бяха неясни. Избягвайте слабо осветление, сенки или силно осветление на заден план.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Коригирайте осветлението и не мърдайте</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Лицата трябва да бъдат настроени едно по едно</string>
+    <string name="face_enrolling_multiple_faces_title">Засечено е друго лице</string>
+    <string name="face_enrolling_poor_gaze">Гледайте директно към телефона си</string>
+    <string name="face_enrolling_posture_changed_message">Телефонът трябва да остане затворен или отворен, за да настроите отключването с лице</string>
+    <string name="face_enrolling_sensor_dirty">Почистете горната част на екрана си, включително черната лента.</string>
+    <string name="face_enrolling_stay_still">Стойте неподвижно няколко секунди</string>
+    <string name="face_enrolling_tilt_head_down">Наведете главата си</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Наклонете главата си по посоката на стрелката</string>
+    <string name="face_enrolling_tilt_head_up">Повдигнете главата си</string>
+    <string name="face_enrolling_title_accessibility">Задръжте телефона си пред лицето си</string>
+    <string name="face_enrolling_title_accessibility_progress">Продължавайте да гледате директно към телефона</string>
+    <string name="face_enrolling_too_close">Отдалечете телефона си</string>
+    <string name="face_enrolling_too_dark">Лицето не се вижда. Опитайте на по-добра светлина.</string>
+    <string name="face_enrolling_too_far">Приближете телефона си</string>
+    <string name="face_enrolling_too_high">Преместете телефона си по-ниско</string>
+    <string name="face_enrolling_too_left">Преместете телефона си надясно</string>
+    <string name="face_enrolling_too_low">Преместете телефона си по-високо</string>
+    <string name="face_enrolling_too_right">Преместете телефона си наляво</string>
+</resources>

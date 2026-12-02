@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Spróbuj ponownie</string>
+    <string name="face_enroll_partial_dialog_message">"Wszystko gotowe, ale nie udało się zarejestrować obrazu twarzy pod niektórymi kątami.
+
+Możesz później ponownie skonfigurować rozpoznawanie twarzy w Ustawieniach."</string>
+    <string name="face_enroll_partial_dialog_title">Rozpoznawanie twarzy zostało skonfigurowane</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Przekroczono limit czasu konfiguracji rozpoznawania twarzy</string>
+    <string name="face_enroll_timeout_dialog_title">Nie wiesz, jak to zrobić?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Twarz musi znajdować się pośrodku okręgu. Patrz bezpośrednio na ekran telefonu, gdy przechylasz głowę.
+
+Jeśli masz trudność z poruszaniem głową, wypróbuj szybką konfigurację. Choć szybka konfiguracja wymaga poruszania głową w mniejszym zakresie, może okazać się mniej dokładna w rozpoznawaniu twarzy na początkowym etapie."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Spróbuj ponownie teraz lub skonfiguruj rozpoznawanie twarzy później w Ustawieniach</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Użyj szybkiej konfiguracji</string>
+    <string name="face_enrolling_cancel">Anuluj</string>
+    <string name="face_enrolling_center_head_circle">Ustaw głowę w środku okręgu</string>
+    <string name="face_enrolling_do_it_later">Później</string>
+    <string name="face_enrolling_error_dialog_message">Coś poszło nie tak. Spróbuj ponownie później.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Nie ukończono rejestracji</string>
+    <string name="face_enrolling_low_quality_dialog_message">Szczegóły twarzy były niewyraźne. Unikaj słabego oświetlenia, cieni i silnego oświetlenia z tyłu.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Dostosuj oświetlenie i nie ruszaj się</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Nie można konfigurować jednocześnie kilku twarzy</string>
+    <string name="face_enrolling_multiple_faces_title">Wykryto kolejną twarz</string>
+    <string name="face_enrolling_poor_gaze">Patrz prosto na telefon</string>
+    <string name="face_enrolling_posture_changed_message">Podczas konfigurowania rozpoznawania twarzy nie zamykaj ani nie otwieraj telefonu</string>
+    <string name="face_enrolling_sensor_dirty">Wyczyść górną krawędź ekranu, w tym czarny pasek.</string>
+    <string name="face_enrolling_stay_still">Pozostań bez ruchu przez kilka sekund</string>
+    <string name="face_enrolling_tilt_head_down">Pochyl głowę</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Przechyl głowę w kierunku wskazywanym strzałką</string>
+    <string name="face_enrolling_tilt_head_up">Podnieś głowę</string>
+    <string name="face_enrolling_title_accessibility">Trzymaj telefon przed sobą na wysokości twarzy</string>
+    <string name="face_enrolling_title_accessibility_progress">Cały czas patrz prosto na telefon</string>
+    <string name="face_enrolling_too_close">Oddal telefon</string>
+    <string name="face_enrolling_too_dark">Nie widzę Twojej twarzy. Stań w lepszym świetle.</string>
+    <string name="face_enrolling_too_far">Zbliż telefon</string>
+    <string name="face_enrolling_too_high">Przesuń telefon niżej</string>
+    <string name="face_enrolling_too_left">Przesuń telefon w prawo</string>
+    <string name="face_enrolling_too_low">Przesuń telefon wyżej</string>
+    <string name="face_enrolling_too_right">Przesuń telefon w lewo</string>
+</resources>

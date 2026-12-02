@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Újra</string>
+    <string name="face_enroll_partial_dialog_message">"Kész is van, viszont arcáról nem minden szögből készült felvétel.
+
+A Beállítások között később is megpróbálhatja beállítani az Arcalapú feloldást."</string>
+    <string name="face_enroll_partial_dialog_title">Az Arcalapú feloldás be van állítva</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Időtúllépés az Arcalapú feloldás beállításakor</string>
+    <string name="face_enroll_timeout_dialog_title">Probléma merült fel?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Az arca legyen a kör közepén, és nézzen egyenesen a telefonjára, miközben megbillenti a fejét.
+
+Ha nehezen tudja mozgatni a fejét, próbálja ki a gyors beállítás funkciót. A gyors beállításhoz kevesebb fejmozgás szükséges, de előfordulhat, hogy eleinte kevésbé lesz pontos az arcfelismerés."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Próbálja meg újra beállítani az Arcalapú feloldást most, vagy később a Beállítások menüben</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Gyors beállítás kipróbálása</string>
+    <string name="face_enrolling_cancel">Mégse</string>
+    <string name="face_enrolling_center_head_circle">Helyezze fejét a körbe</string>
+    <string name="face_enrolling_do_it_later">Később</string>
+    <string name="face_enrolling_error_dialog_message">Hiba történt. Próbálja meg újra később.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">A regisztráció nincs kész</string>
+    <string name="face_enrolling_low_quality_dialog_message">Az arc részletei nem voltak tisztán láthatók. Kerülje a gyenge fényt, az árnyékokat és az erős ellenfényt.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Állítsa be a megvilágítást, és tartsa stabilan</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Egyszerre csak egy arcot lehet beállítani</string>
+    <string name="face_enrolling_multiple_faces_title">A rendszer észlelt egy másik arcot is</string>
+    <string name="face_enrolling_poor_gaze">Nézzen egyenesen a telefonjára</string>
+    <string name="face_enrolling_posture_changed_message">A telefonnak össze- vagy kihajtott állapotban kell maradnia az Arcalapú feloldás beállításához.</string>
+    <string name="face_enrolling_sensor_dirty">Tisztítsa meg a képernyő tetejét, a fekete sávot is beleértve.</string>
+    <string name="face_enrolling_stay_still">Pár másodpercig ne mozogjon</string>
+    <string name="face_enrolling_tilt_head_down">Hajtsa lejjebb a fejét</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Döntse a fejét a nyíl irányába</string>
+    <string name="face_enrolling_tilt_head_up">Emelje feljebb a fejét</string>
+    <string name="face_enrolling_title_accessibility">Tartsa a telefont az arca előtt</string>
+    <string name="face_enrolling_title_accessibility_progress">Nézzen továbbra is egyenesen a telefonjára</string>
+    <string name="face_enrolling_too_close">Tartsa távolabb a telefont</string>
+    <string name="face_enrolling_too_dark">Nem látszik az arca. Próbálja jobb fényekkel.</string>
+    <string name="face_enrolling_too_far">Tartsa közelebb a telefont</string>
+    <string name="face_enrolling_too_high">Tartsa alacsonyabban a telefont</string>
+    <string name="face_enrolling_too_left">Mozgassa jobbra a telefont</string>
+    <string name="face_enrolling_too_low">Emelje magasabbra a telefont</string>
+    <string name="face_enrolling_too_right">Mozgassa balra a telefont</string>
+</resources>

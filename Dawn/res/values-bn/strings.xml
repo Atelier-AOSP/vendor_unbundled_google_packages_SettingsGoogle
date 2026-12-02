@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">অ্যাকাউন্ট যোগ করুন</string>
+    <string name="onboarding_add_location">লোকেশন যোগ করুন</string>
+    <string name="onboarding_address_confirm_introduction">আপনার ঠিকানা আপ-টু-ডেট ও সঠিক কিনা তা কনফার্ম করুন, এর মধ্যে আগে থেকে সেভ করা ঠিকানাও অন্তর্ভুক্ত। আপনাকে ট্রানজিট সংক্রান্ত আপডেট দেওয়ার জন্য এটি প্রয়োজন।</string>
+    <string name="onboarding_address_error_dialog_message">আপনি বাড়িতে বা অফিসে থাকলেও এটি যাতায়াতের সময় অনুযায়ী ট্রানজিট সংক্রান্ত আপডেট আপনাকে দিয়ে থাকে</string>
+    <string name="onboarding_address_error_dialog_title">চালিয়ে যেতে বাড়ি ও অফিসের লোকেশন সেট করুন</string>
+    <string name="onboarding_address_introduction">আপনি বাড়িতে বা কর্মস্থলে থাকলেও এটি যাতায়াতের সময় অনুযায়ী ট্রানজিট সংক্রান্ত আপডেট আপনাকে দিয়ে থাকে।</string>
+    <string name="onboarding_address_introduction_link">আপনার বাড়ি ও কর্মস্থলের ঠিকানা সম্পর্কে আরও জানুন</string>
+    <string name="onboarding_allset_introduction">লকস্ক্রিন বিজ্ঞপ্তি আপনার যাতায়াত সম্পর্কে জানার সাথে সাথে আরও বেশি সহায়ক হয়ে উঠবে।</string>
+    <string name="onboarding_allset_title">আপনি একদম রেডি!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">লোকেশন সংক্রান্ত অনুমতির বিষয়ে আরও জানুন</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">আপনার ডিভাইসে ট্রানজিট যাতায়াত সংক্রান্ত আপডেট পেতে, Google Maps-এর ব্যাকগ্রাউন্ড লোকেশন সেটিংস \"সবসময় অনুমতি দিন\" এবং \"সুনির্দিষ্ট লোকেশন ব্যবহার করুন\" হিসেবে আপডেট করুন।</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">না থাক</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">সেটিংস</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">লোকেশন অ্যাক্সেস করতে দিতে হবে</string>
+    <string name="onboarding_background_location_button">সেটিংস</string>
+    <string name="onboarding_background_location_dialog_message">"পরবর্তী স্ক্রিনে, Maps কীভাবে আপনার লোকেশন অ্যাক্সেস করতে পারবে তা পরিবর্তন করতে, \"সবসময়ের জন্য অনুমতি দিন\" থেকে টিকচিহ্ন সরান।
+
+এই সেটিংস পরিবর্তন করলে Maps-এর অন্যান্য ফিচারের উপরে প্রভাব পড়তে পারে।"</string>
+    <string name="onboarding_background_location_dialog_positive">"'সেটিংস'-এ যান"</string>
+    <string name="onboarding_background_location_dialog_title">Google Maps-এর লোকেশন সেটিংসে যেতে চান?</string>
+    <string name="onboarding_background_location_negative_content">এই সেটিং চালু রাখুন যাতে, আপনি বাড়ি বা অফিসে থাকাকালীন Google আপনাকে সময়মতো ট্রানজিট সংক্রান্ত তথ্য পাঠাতে পারে।</string>
+    <string name="onboarding_background_location_negative_title">ব্যাকগ্রাউন্ড লোকেশন চালু আছে</string>
+    <string name="onboarding_background_location_positive_content">আপনি বাড়ি বা অফিসে থাকাকালীন, Google যাতে সময়মতো ট্রানজিট সংক্রান্ত তথ্য পাঠাতে পারে তার জন্য সেটিংসে এটি চালু করুন।</string>
+    <string name="onboarding_background_location_positive_title">ব্যাকগ্রাউন্ড লোকেশন বন্ধ করা আছে</string>
+    <string name="onboarding_button_close">বন্ধ করুন</string>
+    <string name="onboarding_button_done">হয়ে গেছে</string>
+    <string name="onboarding_button_next">পরবর্তী</string>
+    <string name="onboarding_button_settings">যাতায়াত সম্পর্কিত সেটিংস</string>
+    <string name="onboarding_button_skip">এড়িয়ে যান</string>
+    <string name="onboarding_button_to_google_wallet">Google Wallet-এ যান</string>
+    <string name="onboarding_choose_account">অ্যাকাউন্ট বেছে নিন</string>
+    <string name="onboarding_confirm_location">বাড়ি &amp; অফিসের লোকেশন কনফার্ম করুন</string>
+    <string name="onboarding_confirm_permissions">লোকেশন সেটিংস কনফার্ম করুন</string>
+    <string name="onboarding_enable_location_dialog_message">আপনার ডিভাইসের লোকেশন বন্ধ করা আছে। এটি চালু করুন যাতে Google আপনার যাতায়াতের বিবরণ অ্যাক্সেস করতে পারে।</string>
+    <string name="onboarding_enable_location_dialog_positive">চালিয়ে যান</string>
+    <string name="onboarding_enable_location_dialog_title">ডিভাইস লোকেশন চালু করবেন?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">আপনি যখন খুশি My Pixel অ্যাপ খুলে \"প্রতিদিনের টুল\" বিকল্পে নেভিগেট করে ফ্লো রিস্টার্ট করতে পারবেন</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">বেরিয়ে আসুন</string>
+    <string name="onboarding_exit_confirmation_dialog_title">এখন বেরিয়ে আসবেন?</string>
+    <string name="onboarding_finish_introduction">আপনি রেডি এবং আপনার ট্রানজিট সংক্রান্ত আপডেট যাতায়াতের উপর নির্ভর করে পরিবর্তিত হবে কারণ আপনার শিডিউল সম্পর্কে জানতে Google-এর কয়েক সপ্তাহ সময় লাগে।</string>
+    <string name="onboarding_finish_set_transit_card_introduction">এছাড়াও, আপনি Google Wallet-এ ট্রানজিট পাস যোগ বা ম্যানেজ করতে পারবেন।</string>
+    <string name="onboarding_finish_title">প্রোফাইল তৈরি করা হচ্ছে</string>
+    <string name="onboarding_get_started">শুরু করুন</string>
+    <string name="onboarding_home_address">বাড়ির ঠিকানা</string>
+    <string name="onboarding_introduction_alternative_sentence_content">আপনার যাতায়াত সম্পর্কে সময়মতো ট্রানজিট আপডেট পেতে বাড়ি ও অফিসের লোকেশন সেট করুন</string>
+    <string name="onboarding_introduction_first_sentence_content">আপনার হোম ও লক স্ক্রিনে রিয়েল-টাইম আপডেটের মাধ্যমে যাতায়াতের অভিজ্ঞতা অপ্টিমাইজ করুন</string>
+    <string name="onboarding_introduction_first_sentence_title">দ্রুত ও নির্বিঘ্নে</string>
+    <string name="onboarding_introduction_second_sentence_content">সেট-আপ করাকালীন লোকেশন সেটিংস কনফার্ম করুন যাতে Google ছেড়ে যাওয়ার সময়, দেরি হওয়া এবং বিকল্প রুট সম্পর্কে প্রোঅ্যাক্টিভ আপডেট পাঠাতে পারে</string>
+    <string name="onboarding_introduction_second_sentence_title">সঠিকভাবে কাস্টমাইজ করা হয়েছে</string>
+    <string name="onboarding_introduction_third_sentence_content">আপনি যাতায়াত করাকালীন নিজের ফোনের সেটিংস অটোমেটিক অ্যাডজাস্ট করতে ট্রানজিট মোড সেট-আপ করুন</string>
+    <string name="onboarding_introduction_third_sentence_title">আপনার ভ্রমণের সাথে সিঙ্ক করা আছে</string>
+    <string name="onboarding_introduction_title">আপনার যাতায়াত সহজ করে তুলুন</string>
+    <string name="onboarding_maps_timeline_button">টাইমলাইন সেটিংস</string>
+    <string name="onboarding_maps_timeline_dialog_message">টাইমলাইন বন্ধ করতে, পরবর্তী স্ক্রিনে আপনার সেটিংস পরিবর্তন করুন।</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google অ্যাকাউন্ট অ্যাক্টিভিটি কন্ট্রোলে যেতে চান?</string>
+    <string name="onboarding_maps_timeline_negative_content">এটি চালু রাখুন যাতে Google আপনার যাতায়াত সম্পর্কিত ইতিহাসের উপর নির্ভর করে, সঠিক সময়ে আপডেট পাঠাতে পারে।</string>
+    <string name="onboarding_maps_timeline_negative_title">টাইমলাইন চালু আছে</string>
+    <string name="onboarding_maps_timeline_positive_content">আপনার যাতায়াত সম্পর্কিত ইতিহাসের উপর নির্ভর করে, সঠিক সময়ে আপডেট পাঠাতে, Google অ্যাকাউন্ট সেটিংসে গিয়ে এটি চালু করুন।</string>
+    <string name="onboarding_maps_timeline_positive_title">টাইমলাইন বন্ধ আছে</string>
+    <string name="onboarding_no_data_network_dialog_message">"আপনার কাছে কোনও নেটওয়ার্ক কানেকশন নেই।
+এটি কোনও সাময়িক সমস্যা হতে পারে। আবার চেষ্টা করুন অথবা অন্য ওয়াই-ফাই নেটওয়ার্কের সাথে কানেক্ট করুন।"</string>
+    <string name="onboarding_no_data_network_dialog_positive">বন্ধ করুন</string>
+    <string name="onboarding_no_data_network_dialog_title">কোনও সমস্যা হয়েছে</string>
+    <string name="onboarding_permission_dialog_negative">বাতিল করুন</string>
+    <string name="onboarding_permission_dialog_positive">টাইমলাইন সেটিংস</string>
+    <string name="onboarding_permissions_error_dialog_message">চালিয়ে যেতে দুটি সেটিংসই চালু করতে হবে। এটি Google Maps-কে আপনার যাতায়াত সম্পর্কিত তথ্য অ্যাক্সেস করার অনুমতি দেয় যাতে আপনি নিজের ট্রানজিট অপ্টিমাইজ করতে পারেন।</string>
+    <string name="onboarding_permissions_error_dialog_title">দুটি লোকেশন সেটিংস কনফার্ম করুন</string>
+    <string name="onboarding_permissions_introduction">Google Maps-কে আপনার যাতায়াত সম্পর্কিত তথ্য অ্যাক্সেস করার অনুমতি দিন যাতে আপনি নিজের ট্রানজিট অপ্টিমাইজ করতে পারেন। চালিয়ে যেতে দুটি সেটিংসই চালু করতে হবে।</string>
+    <string name="onboarding_set_location">বাড়ি ও অফিসের লোকেশন সেট করুন</string>
+    <string name="onboarding_setup_transit_mode">ট্রানজিট মোড সেট-আপ করুন</string>
+    <string name="onboarding_transit_mode_bluetooth_text">সবসময় চালু করুন যাতে আপনি হেডফোন ব্যবহার করতে পারেন</string>
+    <string name="onboarding_transit_mode_bluetooth_title">যাতায়াত করার সময় ব্লুটুথ ব্যবহার করুন</string>
+    <string name="onboarding_transit_mode_introduction">ট্রানজিট মোড চালু করতে, দ্রুত সেটিংস থেকে মোডের টাইলে ট্যাপ করুন এবং এর সেটিংস অ্যাক্সেস করুন।</string>
+    <string name="onboarding_transit_mode_introduction_link">মোড সম্পর্কে আরও জানুন</string>
+    <string name="onboarding_transit_mode_main_footer_title">ট্রানজিট মোড ব্যবহার করা হচ্ছে</string>
+    <string name="onboarding_transit_mode_setting_category">ডিভাইসের ভলিউম &amp; কানেক্টিভিটি</string>
+    <string name="onboarding_transit_mode_settings_introduction">আপনি যাতায়াত করাকালীন আপনার ভলিউম অ্যাডজাস্ট ও ব্লুটুথ চালু করুন</string>
+    <string name="onboarding_transit_mode_silent">সাইলেন্ট</string>
+    <string name="onboarding_transit_mode_sound_on">সাউন্ড চালু করা আছে</string>
+    <string name="onboarding_transit_mode_vibrate_only">শুধুমাত্র ভাইব্রেশন</string>
+    <string name="onboarding_transit_mode_volume_introduction">আপনি সর্বজনীন ট্রানজিটে থাকার সময় ভলিউমের সেটিংস অ্যাডজাস্ট করুন</string>
+    <string name="onboarding_work_address">কর্মস্থলের ঠিকানা</string>
+    <string name="transit_mode_connectivity_settings_category">ট্রানজিটের সময় কানেক্টিভিটি</string>
+    <string name="transit_mode_footer_introduction">ছাড়ার সময়, দেরি হওয়া এবং বিকল্প রুট সম্পর্কে রিয়েল-টাইমে আপডেটের মাধ্যমে যাতায়াতের সময় এক ধাপ এগিয়ে থাকুন।</string>
+    <string name="transit_mode_footer_learn_more_text">যাতায়াত সংক্রান্ত বিজ্ঞপ্তি সেট-আপ করুন</string>
+    <string name="transit_mode_settings_introduction">আপনার ট্রানজিট মোড অটোমেটিক চালু হওয়ার সময়ের শিডিউল সেট এবং নিজের ডিভাইসের ভলিউম ও ব্লুটুথ সম্পর্কিত পছন্দ সেট করুন।</string>
+    <string name="transit_mode_settings_title">মোডের সেটিংস</string>
+    <string name="transit_mode_subtext">ভলিউম, ব্লুটুথ এবং আরও অনেক কিছু সেট করুন</string>
+    <string name="transit_mode_title">ট্রানজিট</string>
+    <string name="transit_mode_volume_settings_category">ট্রানজিটের সময় ভলিউমের সেটিংস</string>
+</resources>

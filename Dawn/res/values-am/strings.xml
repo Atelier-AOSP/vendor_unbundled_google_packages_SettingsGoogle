@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">መለያ ያክሉ</string>
+    <string name="onboarding_add_location">አካባቢ ያክሉ</string>
+    <string name="onboarding_address_confirm_introduction">ከዚህ ቀደም የተቀመጡትን ጨምሮ አድራሻዎችዎ የአሁን እና ትክክለኛ መሆናቸውን ያረጋግጡ። የመጓጓዣ ዝማኔዎችን ለእርስዎ ለመስጠት ይህ ያስፈልጋል።</string>
+    <string name="onboarding_address_error_dialog_message">ይህ ገና ቤት ወይም ሥራ እያሉ ስለ ጉዞዎ ጊዜያቸውን የጠበቁ የመጓጓዣ ዝማኔዎችን እንዲያገኙ ያስችልዎታል</string>
+    <string name="onboarding_address_error_dialog_title">ለመቀጠል የቤት እና የሥራ አካባቢዎችን ያቀናብሩ</string>
+    <string name="onboarding_address_introduction">ይህ ገና ቤት ወይም ሥራ እያሉ ስለ ጉዞዎ ጊዜያቸውን የጠበቁ የመጓጓዣ ዝማኔዎችን እንዲያገኙ ያስችልዎታል።</string>
+    <string name="onboarding_address_introduction_link">ስለ የቤት እና የሥራ አድራሻዎችዎ የበለጠ ይወቁ</string>
+    <string name="onboarding_allset_introduction">የማያ ገጽ ቁልፍ ማሳወቂያዎች መጓጓዣዎን ሲማሩ የበለጠ አጋዥ ይሆናሉ።</string>
+    <string name="onboarding_allset_title">ጨርሰዋል!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ስለ የአካባቢ ፈቃዶች የበለጠ ይወቁ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">በመሣሪያዎ ላይ የመጓጓዣ መጓዝ ዝማኔዎች ለማግኘት የGoogle ካርታዎች የዳራ የአካባቢ ቅንብሮችዎን ወደ «ሁልጊዜ ፍቀድ» እና «ትክክለኛ አካባቢ ተጠቀም» ያዘምኑ።</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">አይ፣ አመሰግናለሁ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">ቅንብሮች</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">የአካባቢ መዳረሻ ያስፈልጋል</string>
+    <string name="onboarding_background_location_button">ቅንብሮች</string>
+    <string name="onboarding_background_location_dialog_message">"በቀጣዩ ማያ ገፅ ላይ፣ ካርታዎች አካባቢዎን እንዴት መድረስ እንደሚችሉ ለመለወጥ «ሁልጊዜ ፍቀድ» የሚለውን አይምረጡ።
+
+ይህን ቅንብር መለወጥ ሌሎች የካርታዎች ባህሪያት ላይ ተጽዕኖ ሊያሳድር ይችላል።"</string>
+    <string name="onboarding_background_location_dialog_positive">ወደ ቅንብሮች ሂድ</string>
+    <string name="onboarding_background_location_dialog_title">ወደ Google Maps የአካባቢ ቅንብሮች ይሄዳሉ?</string>
+    <string name="onboarding_background_location_negative_content">ቤት ወይም ሥራ ሲሆኑ Google ጊዜያዊ የመጓጓዣ መረጃን መላክ እንዲችል ይህን አብርተው ያቆዩ።</string>
+    <string name="onboarding_background_location_negative_title">የዳራ አካባቢ በርቷል</string>
+    <string name="onboarding_background_location_positive_content">ቤት ወይም ሥራ ሲሆኑ Google ጊዜያዊ መጓጓዣ መረጃን እንዲልክ ለመፍቀድ ቅንብሮች ውስጥ ያብሩ።</string>
+    <string name="onboarding_background_location_positive_title">የዳራ አካባቢ ጠፍቷል</string>
+    <string name="onboarding_button_close">ዝጋ</string>
+    <string name="onboarding_button_done">ተከናውኗል</string>
+    <string name="onboarding_button_next">ቀጣይ</string>
+    <string name="onboarding_button_settings">የመጓጓዣ ቅንብሮች</string>
+    <string name="onboarding_button_skip">ዝለል</string>
+    <string name="onboarding_button_to_google_wallet">ወደ Google Wallet ሂድ</string>
+    <string name="onboarding_choose_account">መለያ ይምረጡ</string>
+    <string name="onboarding_confirm_location">የቤት ወይም ሥራ አካባቢዎችን ያረጋግጡ</string>
+    <string name="onboarding_confirm_permissions">የአካባቢ ቅንብሮችን ያረጋግጡ</string>
+    <string name="onboarding_enable_location_dialog_message">የመሣሪያዎ አካባቢ ጠፍቷል። Google የመጓዝ ዝርዝሮችዎን መድረስ እንዲችል ያብሩት።</string>
+    <string name="onboarding_enable_location_dialog_positive">ቀጥል</string>
+    <string name="onboarding_enable_location_dialog_title">የመሣሪያ አካባቢ ይብራ?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">የእርስዎን የእኔ Pixel መተግበሪያ በመክፈት እና ወደ «ዕለታዊ መሣሪያዎች» በማሰስ ሁልጊዜ ፍሰቱን እንደገና ማስጀመር ይችላሉ</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">ውጣ</string>
+    <string name="onboarding_exit_confirmation_dialog_title">አሁን ይወጣሉ?</string>
+    <string name="onboarding_finish_introduction">ዝግጁ ነዎት እና Google መርሐግብርዎን ለማወቅ ጥቂት ሳምንታት ሲወስድ የመጓጓዣ ዝማኔዎችህ ከእርስዎ መጓጓዣ ጋር ይላመዳሉ።</string>
+    <string name="onboarding_finish_set_transit_card_introduction">እንዲሁም Google Wallet ውስጥ የመጓጓዣ ይለፎችን ማከል ወይም ማስተዳደር ይችላሉ።</string>
+    <string name="onboarding_finish_title">መገለጫን በመፍጠር ላይ</string>
+    <string name="onboarding_get_started">ጀምር</string>
+    <string name="onboarding_home_address">የቤት አድራሻ</string>
+    <string name="onboarding_introduction_alternative_sentence_content">ስለ ጉዞዎ ጊዜያቸውን የጠበቁ የመጓጓዣ ዝማኔዎችን ለማግኘት የቤት እና የሥራ አካባቢዎችን ያቀናብሩ</string>
+    <string name="onboarding_introduction_first_sentence_content">ቤትዎ እና ማያ ገፅ ቁልፍዎ ላይ በእውነተኛ ጊዜ ዝማኔዎች የእርስዎን የመጓጓዣ ተሞክሮ ያመቻቹ</string>
+    <string name="onboarding_introduction_first_sentence_title">ፈጣን እና እንከን የለሽ</string>
+    <string name="onboarding_introduction_second_sentence_content">Google ስለ መነሻ ጊዜያት፣ መዘግየቶች እና ተለዋጭ አቅጣጫዎች ንቁ ዝማኔዎችን መላክ እንዲችል በውቅረት ወቅት የአካባቢ ቅንብሮችን ያረጋግጡ</string>
+    <string name="onboarding_introduction_second_sentence_title">በትክክል የተበጀ</string>
+    <string name="onboarding_introduction_third_sentence_content">በመጓዝ ላይ ሳሉ በራስ-ሰር የስልክዎን ቅንብሮች ለማስተካከል የመጓጓዣ ሁነታን ያዋቅሩ</string>
+    <string name="onboarding_introduction_third_sentence_title">ከጉዞዎ ጋር የሠመረ</string>
+    <string name="onboarding_introduction_title">ጉዞዎን ያቃልሉ</string>
+    <string name="onboarding_maps_timeline_button">የጊዜ መስመር ቅንብሮች</string>
+    <string name="onboarding_maps_timeline_dialog_message">የጊዜ መስመርን ያጥፉ፣ በቀጣዩ ማያ ገፅ ላይ ቅንብሮችዎን ይለውጡ።</string>
+    <string name="onboarding_maps_timeline_dialog_title">ወደ የGoogle መለያ እንቅስቃሴ መቆጣጠሪያዎች ይሄዳሉ?</string>
+    <string name="onboarding_maps_timeline_negative_content">በእርስዎ የመጓዝ ታሪክ መሰረት Google በትክክለኛው ጊዜ ዝማኔዎችን መላክ እንዲችል ይህን እንዳበሩ ይቆዩ።</string>
+    <string name="onboarding_maps_timeline_negative_title">የጊዜ መስመር በርቷል</string>
+    <string name="onboarding_maps_timeline_positive_content">በእርስዎ የመጓዝ ታሪክ መሰረት በትክክለኛው ጊዜ ዝማኔዎችን ለመላክ የእርስዎ Google መለያ ቅንብሮች ውስጥ ያብሩ።</string>
+    <string name="onboarding_maps_timeline_positive_title">የጊዜ መስመር ጠፍቷል</string>
+    <string name="onboarding_no_data_network_dialog_message">"የአውታረ መረብ ግንኙነት የለዎትም። 
+ይሄ ጊዜያዊ ችግር ሊሆን ይችላል። እንደገና ይሞክሩ ወይም ከሌላ የWi-Fi አውታረ መረብ ጋር ይገናኙ።"</string>
+    <string name="onboarding_no_data_network_dialog_positive">ዝጋ</string>
+    <string name="onboarding_no_data_network_dialog_title">የሆነ ስህተት ተከስቷል</string>
+    <string name="onboarding_permission_dialog_negative">ይቅር</string>
+    <string name="onboarding_permission_dialog_positive">የጊዜ መስመር ቅንብሮች</string>
+    <string name="onboarding_permissions_error_dialog_message">ለመቀጠል ሁለቱም ቅንብሮች መብራት አለባቸው። ይህ የእርስዎን መጓጓዣ ማትባት እንዲችሉ Google ካርታዎች የመጓዝ ዝርዝሮችዎን እንዲደርስ ይፈቅዳል።</string>
+    <string name="onboarding_permissions_error_dialog_title">ሁለቱንም የአካባቢ ቅንብሮች ያረጋግጡ</string>
+    <string name="onboarding_permissions_introduction">የእርስዎን መጓጓዣ ማትባት እንዲችሉ Google ካርታዎች የመጓዝ ዝርዝሮችዎን እንዲደርስ ይፍቀዱ። ለመቀጠል ሁለቱም ቅንብሮች መብራት አለባቸው።</string>
+    <string name="onboarding_set_location">የቤት እና ሥራ አካባቢዎችን ያቀናብሩ</string>
+    <string name="onboarding_setup_transit_mode">የመጓጓዣ ሁነታን ያዋቅሩ</string>
+    <string name="onboarding_transit_mode_bluetooth_text">የራስ ላይ ማዳመጫዎችን መጠቀም እንዲችሉ ሁልጊዜ ያብሩ</string>
+    <string name="onboarding_transit_mode_bluetooth_title">እየተጓዙ ሳለ ብሉቱዝ ይጠቀሙ</string>
+    <string name="onboarding_transit_mode_introduction">የመጓጓዣ ሁነታን ለማብራት ፈጣን ቅንብሮች ውስጥ «ሁነታዎች» ሰቅ ላይ መታ ያድርጉ እና ቅንብሮቹን ይድረሱ።</string>
+    <string name="onboarding_transit_mode_introduction_link">ስለ ሁነታዎች የበለጠ ይወቁ</string>
+    <string name="onboarding_transit_mode_main_footer_title">የመጓጓዣ ሁነታ መጠቀም</string>
+    <string name="onboarding_transit_mode_setting_category">የመሣሪያ የድምፅ መጠን እና ግንኙነት</string>
+    <string name="onboarding_transit_mode_settings_introduction">በመጓዝ ላይ ሳሉ የድምፅ መጠንዎን ያስተካክሉ እና ብሉቱዝ ያብሩ</string>
+    <string name="onboarding_transit_mode_silent">ጸጥታ</string>
+    <string name="onboarding_transit_mode_sound_on">ድምፅ አብራ</string>
+    <string name="onboarding_transit_mode_vibrate_only">ንዝረት ብቻ</string>
+    <string name="onboarding_transit_mode_volume_introduction">በይፋዊ መጓጓዣ ውስጥ ሲሆኑ የድምፅ መጠን ቅንብሮችን ያስተካክሉ</string>
+    <string name="onboarding_work_address">የሥራ አድራሻ</string>
+    <string name="transit_mode_connectivity_settings_category">በመጓጓዣ ወቅት ግንኙነት</string>
+    <string name="transit_mode_footer_introduction">በእውነተኛ ጊዜ ዝማኔዎች መነሻ ጊዜያት፣ መዘግየቶች እና ተለዋጭ አቅጣጫዎች ላይ ከመጓዝዎ ፊት ሆነው ይቆዩ።</string>
+    <string name="transit_mode_footer_learn_more_text">የመጓዝ ማሳወቂያዎችን ያዋቅሩ</string>
+    <string name="transit_mode_settings_introduction">መጓጓዣ ሁነታዎች በራስ-ሰር ተመልሰው እንዲበሩ ለጊዜያት መርሐግብር ይያዙ እና ለመሣሪያዎ የድምፅ መጠን እና ብሉቱዝ ምርጫዎችን ያቀናብሩ።</string>
+    <string name="transit_mode_settings_title">የሁነታ ቅንብሮች</string>
+    <string name="transit_mode_subtext">የድምፅ መጠን፣ ብሉቱዝ እና ሌሎችንም ያቀናብሩ</string>
+    <string name="transit_mode_title">መጓጓዣ</string>
+    <string name="transit_mode_volume_settings_category">በመጓጓዣ ወቅት የድምፅ ቅንብሮች</string>
+</resources>

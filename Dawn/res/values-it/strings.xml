@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Aggiungi account</string>
+    <string name="onboarding_add_location">Aggiungi un luogo</string>
+    <string name="onboarding_address_confirm_introduction">Verifica che gli indirizzi siano aggiornati e corretti, inclusi quelli salvati in precedenza. È necessario per fornirti aggiornamenti sul trasporto pubblico.</string>
+    <string name="onboarding_address_error_dialog_message">Così potrai ricevere aggiornamenti tempestivi sul trasporto pubblico lungo il tuo tragitto giornaliero quando sei ancora a casa o al lavoro.</string>
+    <string name="onboarding_address_error_dialog_title">Imposta gli indirizzi di casa e lavoro per continuare</string>
+    <string name="onboarding_address_introduction">In questo modo potrai ricevere aggiornamenti tempestivi sul trasporto pubblico lungo il tuo tragitto giornaliero quando sei ancora a casa o al lavoro.</string>
+    <string name="onboarding_address_introduction_link">Scopri di più sugli indirizzi di casa e di lavoro</string>
+    <string name="onboarding_allset_introduction">Le notifiche sulla schermata di blocco diventeranno più utili man mano che impareranno il tuo tragitto giornaliero.</string>
+    <string name="onboarding_allset_title">Ecco fatto!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Scopri di più sulle autorizzazioni di accesso alla posizione</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Per ricevere aggiornamenti sul tragitto giornaliero con trasporto pubblico sul tuo dispositivo, aggiorna le impostazioni della posizione in background di Google Maps su \"Consenti sempre\" e \"Usa posizione esatta\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">No, grazie</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Impostazioni</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">"È necessario l'accesso alla posizione"</string>
+    <string name="onboarding_background_location_button">Impostazioni</string>
+    <string name="onboarding_background_location_dialog_message">"Nella schermata successiva, deseleziona \"Consenti sempre\" per modificare la modalità di accesso di Maps alla tua posizione.
+
+La modifica di questa impostazione potrebbe influire su altre funzionalità di Maps."</string>
+    <string name="onboarding_background_location_dialog_positive">Vai alle Impostazioni</string>
+    <string name="onboarding_background_location_dialog_title">Andare alle impostazioni della posizione di Google Maps?</string>
+    <string name="onboarding_background_location_negative_content">Mantienila attiva in modo che Google possa inviarti informazioni tempestive sul trasporto pubblico quando sei a casa o al lavoro.</string>
+    <string name="onboarding_background_location_negative_title">La posizione in background è attivata</string>
+    <string name="onboarding_background_location_positive_content">Attiva questa opzione nelle Impostazioni per consentire a Google di inviarti informazioni tempestive sul trasporto pubblico quando sei a casa o al lavoro.</string>
+    <string name="onboarding_background_location_positive_title">La posizione in background è disattivata</string>
+    <string name="onboarding_button_close">Chiudi</string>
+    <string name="onboarding_button_done">Fine</string>
+    <string name="onboarding_button_next">Avanti</string>
+    <string name="onboarding_button_settings">Impostazioni del tragitto giornaliero</string>
+    <string name="onboarding_button_skip">Salta</string>
+    <string name="onboarding_button_to_google_wallet">Vai a Google Wallet</string>
+    <string name="onboarding_choose_account">Scegli un account</string>
+    <string name="onboarding_confirm_location">Conferma gli indirizzi di casa e lavoro</string>
+    <string name="onboarding_confirm_permissions">Conferma le impostazioni della posizione</string>
+    <string name="onboarding_enable_location_dialog_message">La posizione del dispositivo è disattivata. Attivala per consentire a Google di accedere ai dettagli del tuo tragitto giornaliero.</string>
+    <string name="onboarding_enable_location_dialog_positive">Continua</string>
+    <string name="onboarding_enable_location_dialog_title">Attivare la posizione del dispositivo?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">"Puoi sempre riavviare il flusso aprendo l'app My Pixel e andando a \"Strumenti di uso quotidiano\""</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Esci</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Uscire ora?</string>
+    <string name="onboarding_finish_introduction">È tutto pronto! Gli aggiornamenti sul trasporto pubblico si adatteranno al tuo tragitto giornaliero. Google impiegherà alcune settimane per imparare la tua pianificazione.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Puoi anche aggiungere o gestire le tessere per il trasporto pubblico in Google Wallet.</string>
+    <string name="onboarding_finish_title">Creazione profilo</string>
+    <string name="onboarding_get_started">Inizia</string>
+    <string name="onboarding_home_address">Indirizzo di casa</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Imposta gli indirizzi di casa e lavoro per ricevere aggiornamenti tempestivi sul trasporto pubblico relativi al tuo tragitto giornaliero</string>
+    <string name="onboarding_introduction_first_sentence_content">"Ottimizza l'esperienza con il trasporto pubblico grazie agli aggiornamenti in tempo reale nella schermata Home e nella schermata di blocco"</string>
+    <string name="onboarding_introduction_first_sentence_title">Veloce e senza interruzioni</string>
+    <string name="onboarding_introduction_second_sentence_content">Conferma le impostazioni di localizzazione durante la configurazione per consentire a Google di inviare aggiornamenti proattivi su orari di partenza, ritardi e percorsi alternativi</string>
+    <string name="onboarding_introduction_second_sentence_title">Perfettamente personalizzato</string>
+    <string name="onboarding_introduction_third_sentence_content">Configura la modalità Mezzi pubblici per regolare automaticamente le impostazioni dello smartphone quando ti sposti</string>
+    <string name="onboarding_introduction_third_sentence_title">Sincronizzato con il tuo viaggio</string>
+    <string name="onboarding_introduction_title">Semplifica il tuo tragitto giornaliero</string>
+    <string name="onboarding_maps_timeline_button">Impostazioni Spostamenti</string>
+    <string name="onboarding_maps_timeline_dialog_message">Per disattivare Spostamenti, modifica le impostazioni nella schermata successiva.</string>
+    <string name="onboarding_maps_timeline_dialog_title">"Andare alla Gestione attività dell'Account Google?"</string>
+    <string name="onboarding_maps_timeline_negative_content">Mantieni questa impostazione attiva per consentire a Google di inviare aggiornamenti al momento giusto in base alla cronologia dei tuoi spostamenti.</string>
+    <string name="onboarding_maps_timeline_negative_title">Gli Spostamenti sono attivati</string>
+    <string name="onboarding_maps_timeline_positive_content">Attiva questa opzione nelle impostazioni del tuo Account Google per ricevere aggiornamenti al momento giusto in base alla cronologia del tuo tragitto giornaliero.</string>
+    <string name="onboarding_maps_timeline_positive_title">Gli Spostamenti sono disattivati</string>
+    <string name="onboarding_no_data_network_dialog_message">"Connessione di rete assente.
+Potrebbe essere un problema temporaneo. Riprova o collegati a un'altra rete Wi-Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Chiudi</string>
+    <string name="onboarding_no_data_network_dialog_title">Si è verificato un problema</string>
+    <string name="onboarding_permission_dialog_negative">Annulla</string>
+    <string name="onboarding_permission_dialog_positive">Impostazioni Spostamenti</string>
+    <string name="onboarding_permissions_error_dialog_message">Per continuare, devi attivare entrambe le impostazioni. Consenti a Google Maps di accedere ai dettagli del tuo tragitto giornaliero per ottimizzare il tuo viaggio.</string>
+    <string name="onboarding_permissions_error_dialog_title">Conferma entrambe le impostazioni di localizzazione</string>
+    <string name="onboarding_permissions_introduction">Consenti a Google Maps di accedere ai dettagli del tuo tragitto giornaliero per ottimizzare il viaggio con il trasporto pubblico. Per continuare, devi attivare entrambe le impostazioni.</string>
+    <string name="onboarding_set_location">Imposta gli indirizzi di casa e lavoro</string>
+    <string name="onboarding_setup_transit_mode">Configura la modalità Mezzi pubblici</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Attiva sempre questa opzione per poter usare le cuffie.</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Usa il Bluetooth durante il tragitto</string>
+    <string name="onboarding_transit_mode_introduction">Tocca il riquadro \"Modalità\" in Impostazioni rapide per attivare la modalità Mezzi pubblici e accedere alle relative impostazioni.</string>
+    <string name="onboarding_transit_mode_introduction_link">Scopri di più sulle modalità</string>
+    <string name="onboarding_transit_mode_main_footer_title">Uso della modalità Mezzi pubblici</string>
+    <string name="onboarding_transit_mode_setting_category">Volume e connettività del dispositivo</string>
+    <string name="onboarding_transit_mode_settings_introduction">Regola il volume e attiva il Bluetooth durante il tragitto</string>
+    <string name="onboarding_transit_mode_silent">Silenzioso</string>
+    <string name="onboarding_transit_mode_sound_on">Audio attivato</string>
+    <string name="onboarding_transit_mode_vibrate_only">Solo vibrazione</string>
+    <string name="onboarding_transit_mode_volume_introduction">Regola le impostazioni del volume quando sei sui mezzi di trasporto pubblico</string>
+    <string name="onboarding_work_address">Indirizzo di lavoro</string>
+    <string name="transit_mode_connectivity_settings_category">Connettività durante il tragitto</string>
+    <string name="transit_mode_footer_introduction">Ricevi informazioni sul tuo tragitto giornaliero con aggiornamenti in tempo reale su orari di partenza, ritardi e percorsi alternativi.</string>
+    <string name="transit_mode_footer_learn_more_text">Configura le notifiche sul tragitto giornaliero</string>
+    <string name="transit_mode_settings_introduction">Programma gli orari in cui la modalità Mezzi pubblici si riattiva automaticamente e imposta le preferenze per il volume del dispositivo e il Bluetooth.</string>
+    <string name="transit_mode_settings_title">Impostazioni della modalità</string>
+    <string name="transit_mode_subtext">Imposta volume, Bluetooth e altro</string>
+    <string name="transit_mode_title">Mezzi pubblici</string>
+    <string name="transit_mode_volume_settings_category">Impostazioni volume durante il tragitto</string>
+</resources>

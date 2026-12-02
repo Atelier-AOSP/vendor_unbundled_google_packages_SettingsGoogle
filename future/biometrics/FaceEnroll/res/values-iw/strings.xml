@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">ניסיון חוזר</string>
+    <string name="face_enroll_partial_dialog_message">"הכול מוכן, אבל זוויות מסוימות של הפנים שלך לא צולמו.
+
+אפשר לנסות שוב להגדיר את התכונה \"פתיחה בזיהוי פנים\" בהמשך בהגדרות."</string>
+    <string name="face_enroll_partial_dialog_title">מוגדרת פתיחה בזיהוי פנים</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">הסתיים הזמן הקצוב להגדרת פתיחה בזיהוי פנים</string>
+    <string name="face_enroll_timeout_dialog_title">נתקלת בבעיה?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"משאירים את הפנים במרכז העיגול ומביטים ישירות לטלפון תוך הטיית הראש.
+
+אם מתקשים להזיז את הראש, אפשר להשתמש ב\"הגדרה מהירה\". האפשרות הזו דורשת פחות תנועות ראש, אבל זיהוי הפנים עשוי להיות פחות מדויק בהתחלה."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">אפשר לנסות שוב עכשיו או להגדיר את התכונה \"פתיחה בזיהוי פנים\" בהמשך בהגדרות</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">לניסיון של ההגדרה המהירה</string>
+    <string name="face_enrolling_cancel">ביטול</string>
+    <string name="face_enrolling_center_head_circle">צריך למקם את הראש במרכז העיגול</string>
+    <string name="face_enrolling_do_it_later">אחר כך</string>
+    <string name="face_enrolling_error_dialog_message">משהו השתבש. אפשר לנסות שוב אחר כך.</string>
+    <string name="face_enrolling_error_dialog_ok">בסדר</string>
+    <string name="face_enrolling_error_dialog_title">הסריקה לא הושלמה</string>
+    <string name="face_enrolling_low_quality_dialog_message">פרטי הפנים לא היו ברורים. חשוב להימנע מאור מעומעם, מצללים ומתאורה אחורית חזקה.</string>
+    <string name="face_enrolling_low_quality_dialog_title">צריך להתאים את התאורה ולהחזיק את המכשיר בצורה יציבה</string>
+    <string name="face_enrolling_multiple_faces_subtitle">אפשר להגדיר פנים של אדם אחד בלבד בכל פעם</string>
+    <string name="face_enrolling_multiple_faces_title">זוהו פנים נוספות</string>
+    <string name="face_enrolling_poor_gaze">צריך להביט ישירות אל הטלפון</string>
+    <string name="face_enrolling_posture_changed_message">כדי להגדיר פתיחה בזיהוי פנים, הטלפון צריך להישאר באותו מצב – מקופל או פתוח</string>
+    <string name="face_enrolling_sensor_dirty">צריך לנקות את החלק העליון של המסך, כולל הסרגל השחור.</string>
+    <string name="face_enrolling_stay_still">אין לזוז למשך מספר שניות</string>
+    <string name="face_enrolling_tilt_head_down">צריך להטות את הראש כלפי מטה</string>
+    <string name="face_enrolling_tilt_head_to_arrow">יש להטות את הראש לכיוון החץ</string>
+    <string name="face_enrolling_tilt_head_up">צריך להטות את הראש כלפי מעלה</string>
+    <string name="face_enrolling_title_accessibility">צריך להחזיק את הטלפון מול הפנים</string>
+    <string name="face_enrolling_title_accessibility_progress">צריך להמשיך להביט ישירות לטלפון</string>
+    <string name="face_enrolling_too_close">צריך להרחיק את הטלפון</string>
+    <string name="face_enrolling_too_dark">אי אפשר לראות את הפנים. צריך לנסות עם תאורה טובה יותר.</string>
+    <string name="face_enrolling_too_far">צריך לקרב את הטלפון</string>
+    <string name="face_enrolling_too_high">צריך להוריד קצת את הטלפון</string>
+    <string name="face_enrolling_too_left">צריך להזיז את הטלפון ימינה</string>
+    <string name="face_enrolling_too_low">צריך להרים קצת את הטלפון</string>
+    <string name="face_enrolling_too_right">צריך להזיז את הטלפון שמאלה</string>
+</resources>

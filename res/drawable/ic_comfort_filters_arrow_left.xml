@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="@dimen/comfort_filters_arrow_size"
+    android:width="@dimen/comfort_filters_arrow_size"
+    android:autoMirrored="true"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:pathData="M0,0h24v24h-24z"/>
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M16.41,18.59L15,20L7,12L15,4L16.41,5.41L9.83,12"
+        android:fillType="evenOdd"/>
+</vector>

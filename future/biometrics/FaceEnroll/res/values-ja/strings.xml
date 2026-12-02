@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">再試行</string>
+    <string name="face_enroll_partial_dialog_message">"完了しましたが、一部の角度から顔を撮影していません。
+
+後から [設定] で顔認証を設定し直すことができます。"</string>
+    <string name="face_enroll_partial_dialog_title">顔認証を設定しました</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">顔認証設定のタイムアウト</string>
+    <string name="face_enroll_timeout_dialog_title">お困りの場合</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"顔が円の中央にくるようにして、頭を傾けながらスマートフォンを正面から見てください。
+
+頭を動かせない場合は、クイック設定をお試しください。クイック設定では頭をあまり動かさずに済みますが、最初は顔認証の精度が低くなる可能性があります。"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">今すぐもう一度顔認証を設定してみるか、後から [設定] で設定してください</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">クイック設定を試す</string>
+    <string name="face_enrolling_cancel">キャンセル</string>
+    <string name="face_enrolling_center_head_circle">顔が円の中央に映るようにしてください</string>
+    <string name="face_enrolling_do_it_later">後で</string>
+    <string name="face_enrolling_error_dialog_message">エラーが発生しました。しばらくしてからもう一度お試しください。</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">登録を完了できませんでした</string>
+    <string name="face_enrolling_low_quality_dialog_message">顔の詳細を確認できませんでした。薄暗い場所、影がある場所、強い逆光が当たる場所は避けてください。</string>
+    <string name="face_enrolling_low_quality_dialog_title">明るさを調整し、ぶれないようにしてください</string>
+    <string name="face_enrolling_multiple_faces_subtitle">一度に 1 つの顔のみを設定できます</string>
+    <string name="face_enrolling_multiple_faces_title">別の顔を検出しました</string>
+    <string name="face_enrolling_poor_gaze">もっとまっすぐスマートフォンに顔を向けてください</string>
+    <string name="face_enrolling_posture_changed_message">顔認証の設定は、スマートフォンを開いたままか閉じたまま行ってください</string>
+    <string name="face_enrolling_sensor_dirty">黒いバーを含め、画面の上部をきれいにしてください。</string>
+    <string name="face_enrolling_stay_still">数秒間、動かないでください</string>
+    <string name="face_enrolling_tilt_head_down">顔を下げてください</string>
+    <string name="face_enrolling_tilt_head_to_arrow">顔を矢印の方向に傾けてください</string>
+    <string name="face_enrolling_tilt_head_up">顔を上げてください</string>
+    <string name="face_enrolling_title_accessibility">スマートフォンを顔の前で持ちます</string>
+    <string name="face_enrolling_title_accessibility_progress">スマートフォンにまっすぐ顔を向けたままにしてください</string>
+    <string name="face_enrolling_too_close">スマートフォンを離してください</string>
+    <string name="face_enrolling_too_dark">顔を確認できません。明るい場所でお試しください。</string>
+    <string name="face_enrolling_too_far">スマートフォンを近づけてください</string>
+    <string name="face_enrolling_too_high">スマートフォンを下げてください</string>
+    <string name="face_enrolling_too_left">スマートフォンを右に移動してください</string>
+    <string name="face_enrolling_too_low">スマートフォンを上げてください</string>
+    <string name="face_enrolling_too_right">スマートフォンを左に移動してください</string>
+</resources>

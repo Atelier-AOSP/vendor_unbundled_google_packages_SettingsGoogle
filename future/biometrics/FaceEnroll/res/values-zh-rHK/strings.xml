@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">再試一次</string>
+    <string name="face_enroll_partial_dialog_message">"你已完成設定，但系統並未拍攝到面孔的某些角度。
+
+你稍後可以前往「設定」嘗試重新設定「面孔解鎖」。"</string>
+    <string name="face_enroll_partial_dialog_title">「面孔解鎖」已設定完成</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">「面孔解鎖」設定已逾時</string>
+    <string name="face_enroll_timeout_dialog_title">遇到問題嗎？</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"請將面孔保持在圓圈中心，並在傾斜頭部時直視手機。
+
+如果利用轉頭的方式無法順利設定，請嘗試使用「快速設定」。這種方法涉及的頭部動作較少，但可能會導致面孔識別功能起初的準確度較低。"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">你可以立即重試，亦可以稍後再前往「設定」設定「面孔解鎖」</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">嘗試快速設定</string>
+    <string name="face_enrolling_cancel">取消</string>
+    <string name="face_enrolling_center_head_circle">將頭部置於圓圈中心</string>
+    <string name="face_enrolling_do_it_later">稍後才做</string>
+    <string name="face_enrolling_error_dialog_message">發生問題，請稍後再試。</string>
+    <string name="face_enrolling_error_dialog_ok">好</string>
+    <string name="face_enrolling_error_dialog_title">註冊未完成</string>
+    <string name="face_enrolling_low_quality_dialog_message">面部細節不清晰。請避免昏暗光線、陰影或強烈背光。</string>
+    <string name="face_enrolling_low_quality_dialog_title">調整光線並握穩</string>
+    <string name="face_enrolling_multiple_faces_subtitle">每次只可設定一個面孔</string>
+    <string name="face_enrolling_multiple_faces_title">系統偵測到其他面孔</string>
+    <string name="face_enrolling_poor_gaze">正面望向手機</string>
+    <string name="face_enrolling_posture_changed_message">手機必須保持摺疊或打開，才能設定「面孔解鎖」</string>
+    <string name="face_enrolling_sensor_dirty">請清理螢幕頂部，包括黑色列。</string>
+    <string name="face_enrolling_stay_still">保持不動幾秒</string>
+    <string name="face_enrolling_tilt_head_down">低頭</string>
+    <string name="face_enrolling_tilt_head_to_arrow">將頭部向箭咀方向傾斜</string>
+    <string name="face_enrolling_tilt_head_up">抬起頭</string>
+    <string name="face_enrolling_title_accessibility">將手機舉到面前</string>
+    <string name="face_enrolling_title_accessibility_progress">保持直視手機</string>
+    <string name="face_enrolling_too_close">請移開手機</string>
+    <string name="face_enrolling_too_dark">系統偵測不到你的面孔，請嘗試提高環境亮度。</string>
+    <string name="face_enrolling_too_far">請移近手機</string>
+    <string name="face_enrolling_too_high">請移低手機</string>
+    <string name="face_enrolling_too_left">請將手機移到右邊</string>
+    <string name="face_enrolling_too_low">請移高手機</string>
+    <string name="face_enrolling_too_right">請將手機移到左邊</string>
+</resources>

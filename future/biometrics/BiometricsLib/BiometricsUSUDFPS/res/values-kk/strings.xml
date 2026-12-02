@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Енді телефон құлпын ашу немесе жеке басыңызды растау үшін саусақ ізін пайдалана аласыз. Барынша ыңғайлы болу үшін тағы бір саусақ ізін қосыңыз.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Саусақ ұшын тигізіңіз</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Сол жақ шетін тигізіңіз</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Оң жақ шетін тигізіңіз</string>
+    <string name="find_usudfps_subtitle_simple">Саусақ ізін оқу сканері келесі экранда көрсетіледі.</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Экран қорғанышымен реттеу</string>
+    <string name="fingerprint_acquired_immobile_simple">Әр жолы саусағыңызды әртүрлі қойыңыз</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Жарамды QR коды</string>
+    <string name="fingerprint_sp_qr_code_error">Бұл QR коды сертификаты бар экран қорғанышына арналмаған.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">Сізде %s бар.\nОны саусақ ізімен ашу функциясын реттемей тұрып жапсырыңыз.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"Сізде %1$s %2$s бар.
+ Оны саусақ ізімен ашу функциясын реттемей тұрып жапсырыңыз."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Экран қорғанышының қаптамасындағы кодты кадрға алыңыз.</string>
+    <string name="fingerprint_sp_title_got_it">Түсінікті!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">QR кодын сканерлеңіз</string>
+    <string name="protector_edu_subtitle">Экран қорғанышы саусақ ізін тануға әсер етуі мүмкін. Экран қорғанышы болғанда, саусақ ізімен ашу функциясы дұрыс жұмыс істеуі үшін:</string>
+    <string name="screen_protector_edu_apply_instruction">Мүмкін болса, саусақ ізімен ашу функциясын реттемей тұрып, экран қорғанышын жапсырып, ауа көпіршіктерін кетіріңіз. Ондай мүмкіндік болмаса, кейін камерамен осы QR кодын сканерлеңіз.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Толық ақпарат: g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">\"Google-ға арнап жасалған\" сертификаты бар экран қорғанышын пайдаланыңыз</string>
+    <string name="screen_protector_edu_no_qr_code">Код жоқ</string>
+    <string name="screen_protector_edu_scan_it_later">Кейін</string>
+    <string name="screen_protector_edu_scan_qr_code">Сканерлеу</string>
+    <string name="screen_protector_edu_title">Экран қорғанышының қаптамасындағы QR кодын сканерлеңіз</string>
+    <string name="screen_protector_no_qr_code_msg">\"Google-ға арнап жасалған\" сертификаты бар экран қорғанышының қаптамасында QR коды берілген. Басқа қорғаныштар сенсордың жұмысына кедергі келтіруі мүмкін.\n\nТолық ақпарат: g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Түсінікті</string>
+    <string name="screen_protector_no_qr_code_title">QR кодын көрмей тұрсыз ба?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Растау</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Экран қорғанышы жоқ</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Экран қорғанышы</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Саусақ ізін тану мүмкіндігін жақсарту үшін экран қорғанышын оңтайландыру мүмкіндігін өшірмей тұрып, экран қорғанышын алып тастаңыз</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Экран қорғанышын алып тастау</string>
+    <string name="security_settings_udfps_screen_protector_title">Экран қорғанышы үшін оңтайландыру</string>
+    <string name="sp_apply_dialog_button_got_it">Түсінікті</string>
+    <string name="sp_apply_dialog_msg_incompatible">Экран қорғанышы телефоныңызбен үйлесімді болмауы мүмкін. Оны тексеру үшін телефоныңызды Android-тың соңғы нұсқасына жаңартып, қайталап көріңіз.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">QR коды дұрыс емес.</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Бұл әрекет құрылғының иесіне ғана қолжетімді.</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Иә</string>
+</resources>

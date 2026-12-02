@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">फेरि प्रयास गर्नुहोस्</string>
+    <string name="face_enroll_partial_dialog_message">"तपाईं पूर्ण रूपमा तयार हुनुहुन्छ तर तपाईंको अनुहार केही कोणहरूबाट खिचिएको छैन।
+
+तपाईं पछि सेटिङमा गई फेरि फेस अनलक सेटअप गरी हेर्न सक्नुहुन्छ।"</string>
+    <string name="face_enroll_partial_dialog_title">फेस अनलक सेटअप गर्ने कार्य पूरा भएको छ</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">फेस अनलक सेटअप गर्ने समय सकियो</string>
+    <string name="face_enroll_timeout_dialog_title">समस्या भइरहेको छ?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"आफ्नो अनुहार सर्कलको बिचमा पार्नुहोस् र टाउको ढल्काउँदै सीधा आफ्नो डिभाइसमा हेर्नुहोस्।
+
+तपाईंलाई टाउको हल्लाउन मुस्किल भइरहेको छ भने द्रुत सेटअप प्रयोग गर्नुहोस्। \"फास्ट सेटअप\" प्रयोग गर्दा टाउको खासै हल्लाउनु पर्दैन तर सुरुमा तपाईंको अनुसार ठ्याक्कै पहिचान नहुन सक्छ।"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">अहिले नै फेरि प्रयास गर्नुहोस् वा पछि सेटिङमा गई फेस अनलक सेटअप गर्नुहोस्</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">फास्ट सेटअप प्रयोग गरी हेर्नुहोस्</string>
+    <string name="face_enrolling_cancel">रद्द गर्नुहोस्</string>
+    <string name="face_enrolling_center_head_circle">आफ्नो टाउको गोलो भागको बिचमा पार्नुहोस्</string>
+    <string name="face_enrolling_do_it_later">यो काम पछि गर्नुहोस्</string>
+    <string name="face_enrolling_error_dialog_message">कुनै समस्या आयो। कृपया पछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="face_enrolling_error_dialog_ok">ठिक छ</string>
+    <string name="face_enrolling_error_dialog_title">अनुहार दर्ता गर्ने प्रक्रिया पूरा भएन</string>
+    <string name="face_enrolling_low_quality_dialog_message">अनुहारका विवरणहरू स्पष्ट देखिएका छैनन्। मधुरो प्रकाश, छाया वा पछाडिबाट प्रकाश आउने ठाउँमा नबस्नुहोस्।</string>
+    <string name="face_enrolling_low_quality_dialog_title">लाइटिङ मिलाउनुहोस् र नहल्लिकन बस्नुहोस्</string>
+    <string name="face_enrolling_multiple_faces_subtitle">एक पटकमा एउटा मात्र अनुहार सेटअप गर्न मिल्छ</string>
+    <string name="face_enrolling_multiple_faces_title">अर्को अनुहार भेटिएको छ</string>
+    <string name="face_enrolling_poor_gaze">आफ्नो फोनमा अझ सीधा गरी हेर्नुहोस्</string>
+    <string name="face_enrolling_posture_changed_message">फेस अनलक सेटअप गर्न फोन अनिवार्य रूपमा फोल्ड वा अनफोल्ड गरेको हुनु पर्छ</string>
+    <string name="face_enrolling_sensor_dirty">कालो रङको बारसहित आफ्नो स्क्रिनको माथिल्लो भाग सफा गर्नुहोस्।</string>
+    <string name="face_enrolling_stay_still">केही सेकेन्डसम्म स्थिर रहनुहोस्</string>
+    <string name="face_enrolling_tilt_head_down">आफ्नो टाउको तलतिर झुकाउनुहोस्</string>
+    <string name="face_enrolling_tilt_head_to_arrow">आफ्नो टाउको एरोतिर घुमाउनुहोस्</string>
+    <string name="face_enrolling_tilt_head_up">आफ्नो टाउको माथितिर उठाउनुहोस्</string>
+    <string name="face_enrolling_title_accessibility">आफ्नो फोन आफ्नो अनुहारको अगाडि पर्ने गरी समात्नुहोस्</string>
+    <string name="face_enrolling_title_accessibility_progress">आफ्नो फोनमा सीधा हेरिराख्नुहोस्</string>
+    <string name="face_enrolling_too_close">आफ्नो फोन अझ टाढा लैजानुहोस्</string>
+    <string name="face_enrolling_too_dark">तपाईंको अनुहार देखिएन। उज्यालो ठाउँमा खिच्नुहोस्।</string>
+    <string name="face_enrolling_too_far">आफ्नो फोन अझ नजिक ल्याउनुहोस्</string>
+    <string name="face_enrolling_too_high">आफ्नो फोन अझ तल लैजानुहोस्</string>
+    <string name="face_enrolling_too_left">आफ्नो फोन दायाँ लैजानुहोस्</string>
+    <string name="face_enrolling_too_low">आफ्नो फोन अझ माथि लैजानुहोस्</string>
+    <string name="face_enrolling_too_right">आफ्नो फोन बायाँतिर लैजानुहोस्</string>
+</resources>

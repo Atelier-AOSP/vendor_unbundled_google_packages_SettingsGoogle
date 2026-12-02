@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Thử lại</string>
+    <string name="face_enroll_partial_dialog_message">"Bạn đã đăng ký xong nhưng camera không chụp được một số góc trên khuôn mặt bạn.
+
+Bạn có thể thử thiết lập lại tính năng Mở khoá bằng khuôn mặt vào lúc khác trong phần Cài đặt."</string>
+    <string name="face_enroll_partial_dialog_title">Đã thiết lập xong tính năng Mở khoá bằng khuôn mặt</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Đã hết giờ thiết lập tính năng Mở khoá bằng khuôn mặt</string>
+    <string name="face_enroll_timeout_dialog_title">Bạn gặp khó khăn?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Hãy giữ khuôn mặt của bạn ở giữa vòng tròn rồi vừa nhìn thẳng vào điện thoại vừa xoay đầu.
+
+Nếu bạn thấy khó di chuyển đầu, hãy thử dùng tính năng Thiết lập nhanh. Khi dùng tính năng Thiết lập nhanh, bạn ít phải di chuyển đầu hơn nhưng khả năng nhận dạng khuôn mặt lúc đầu có thể kém chính xác hơn."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Hãy thử lại ngay hoặc thiết lập tính năng Mở khoá bằng khuôn mặt vào lúc khác trong phần Cài đặt</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Thử tính năng Thiết lập nhanh</string>
+    <string name="face_enrolling_cancel">Hủy</string>
+    <string name="face_enrolling_center_head_circle">Đưa khuôn mặt vào giữa vòng tròn</string>
+    <string name="face_enrolling_do_it_later">Thực hiện sau</string>
+    <string name="face_enrolling_error_dialog_message">Đã xảy ra lỗi. Vui lòng thử lại sau.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Chưa đăng ký được</string>
+    <string name="face_enrolling_low_quality_dialog_message">Thông tin chi tiết về khuôn mặt chưa rõ. Tránh nơi có ánh sáng yếu, khuất bóng hoặc nơi có nguồn sáng mạnh gây ngược sáng.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Điều chỉnh ánh sáng và giữ chắc</string>
+    <string name="face_enrolling_multiple_faces_subtitle">Bạn chỉ có thể thiết lập một khuôn mặt mỗi lần</string>
+    <string name="face_enrolling_multiple_faces_title">Phát hiện thấy một khuôn mặt khác</string>
+    <string name="face_enrolling_poor_gaze">Nhìn thẳng vào điện thoại</string>
+    <string name="face_enrolling_posture_changed_message">Điện thoại phải ở trạng thái gập/mở để thiết lập tính năng Mở khoá bằng khuôn mặt</string>
+    <string name="face_enrolling_sensor_dirty">Vệ sinh phần trên màn hình, bao gồm cả thanh màu đen.</string>
+    <string name="face_enrolling_stay_still">Giữ yên trong vài giây</string>
+    <string name="face_enrolling_tilt_head_down">Cúi đầu xuống</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Nghiêng đầu về phía mũi tên</string>
+    <string name="face_enrolling_tilt_head_up">Ngửa đầu lên</string>
+    <string name="face_enrolling_title_accessibility">Để điện thoại ở trước mặt bạn</string>
+    <string name="face_enrolling_title_accessibility_progress">Tiếp tục nhìn thẳng vào điện thoại</string>
+    <string name="face_enrolling_too_close">Đưa điện thoại ra xa hơn</string>
+    <string name="face_enrolling_too_dark">Không thấy khuôn mặt bạn. Hãy thử tăng độ sáng.</string>
+    <string name="face_enrolling_too_far">Đưa điện thoại lại gần hơn</string>
+    <string name="face_enrolling_too_high">Hạ điện thoại xuống</string>
+    <string name="face_enrolling_too_left">Đưa điện thoại sang phải</string>
+    <string name="face_enrolling_too_low">Nâng điện thoại lên</string>
+    <string name="face_enrolling_too_right">Đưa điện thoại sang trái</string>
+</resources>

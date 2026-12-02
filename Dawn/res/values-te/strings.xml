@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">ఖాతాను జోడించండి</string>
+    <string name="onboarding_add_location">లొకేషన్‌ను జోడించండి</string>
+    <string name="onboarding_address_confirm_introduction">మీ అడ్రస్‌లు లేటెస్ట్‌వి, ఖచ్చితమైనవేనని (ఇంతకుముందు సేవ్ చేసిన వాటితో పాటు) నిర్ధారించండి. మీకు పబ్లిక్ ట్రాన్స్‌పోర్ట్ అప్‌డేట్‌లను అందించడానికి ఇది అవసరం.</string>
+    <string name="onboarding_address_error_dialog_message">మీరు ఇంట్లో ఉన్నప్పుడు లేదా వర్క్ ప్లేస్‌లో ఉన్నప్పుడు మీ రోజువారీ ప్రయాణం గురించి సకాలంలో పబ్లిక్ ట్రాన్స్‌పోర్ట్ అప్‌డేట్‌లను పొందే వీలును ఇది మీకు కల్పిస్తుంది</string>
+    <string name="onboarding_address_error_dialog_title">కొనసాగించడానికి ఇల్లు, వర్క్ ప్లేస్ లొకేషన్‌లను సెట్ చేయండి</string>
+    <string name="onboarding_address_introduction">మీరు ఇంట్లో ఉన్నప్పుడు లేదా వర్క్ ప్లేస్‌లో ఉన్నప్పుడు మీ రోజువారీ ప్రయాణం గురించి సకాలంలో పబ్లిక్ ట్రాన్స్‌పోర్ట్ అప్‌డేట్‌లను పొందే వీలును ఇది మీకు కల్పిస్తుంది.</string>
+    <string name="onboarding_address_introduction_link">మీ ఇంటి, వర్క్ ప్లేస్ అడ్రస్‌ల గురించి మరింత తెలుసుకోండి</string>
+    <string name="onboarding_allset_introduction">లాక్‌స్క్రీన్ నోటిఫికేషన్‌లు మీ రోజువారీ ప్రయాణాన్ని తెలుసుకున్నప్పుడు మరింత సహాయకరంగా ఉంటాయి.</string>
+    <string name="onboarding_allset_title">మీరు సిద్ధంగా ఉన్నారు!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">లొకేషన్ అనుమతుల గురించి మరింత తెలుసుకోండి</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">పబ్లిక్ ట్రాన్స్‌పోర్ట్‌లో రోజువారీ ప్రయాణం తాలూకు అప్‌డేట్‌లను మీ డివైజ్‌లో పొందడానికి, మీ Google Maps బ్యాక్‌గ్రౌండ్ లొకేషన్ సెట్టింగ్‌లను \"ఎల్లప్పుడూ అనుమతించండి\"కి, \"ఖచ్చితమైన లొకేషన్‌ను ఉపయోగించండి\"కి అప్‌డేట్ చేయండి.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">వద్దు, ధన్యవాదాలు</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">సెట్టింగ్‌లు</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">లొకేషన్ యాక్సెస్ అవసరం</string>
+    <string name="onboarding_background_location_button">సెట్టింగ్‌లు</string>
+    <string name="onboarding_background_location_dialog_message">"తర్వాతి స్క్రీన్‌లో, Maps మీ లొకేషన్‌ను యాక్సెస్ చేసే విధానాన్ని మార్చడానికి \"ఎల్లప్పుడూ అనుమతించండి\" ఎంపికను తొలగించండి.
+
+ఈ సెట్టింగ్‌ను మార్చడం వలన ఇతర Maps ఫీచర్‌లు ప్రభావితం కావచ్చు."</string>
+    <string name="onboarding_background_location_dialog_positive">సెట్టింగ్‌లకు వెళ్లండి</string>
+    <string name="onboarding_background_location_dialog_title">Google Maps లొకేషన్ సెట్టింగ్‌లకు వెళ్లాలా?</string>
+    <string name="onboarding_background_location_negative_content">మీరు ఇంట్లో ఉన్నా లేదా బయటికి వెళ్లినా పబ్లిక్ ట్రాన్స్‌పోర్ట్ సమాచారాన్ని Google సకాలంలో అందించాలంటే దీనిని ఆన్‌లో ఉంచండి.</string>
+    <string name="onboarding_background_location_negative_title">బ్యాక్‌గ్రౌండ్ లొకేషన్ ఆన్‌లో ఉంది</string>
+    <string name="onboarding_background_location_positive_content">మీరు ఇంట్లో ఉన్నా లేదా బయటికి వెళ్లినా పబ్లిక్ ట్రాన్స్‌పోర్ట్ సమాచారాన్ని Google సకాలంలో అందించాలంటే, సెట్టింగ్‌లలో దీనిని ఆన్ చేయండి.</string>
+    <string name="onboarding_background_location_positive_title">బ్యాక్‌గ్రౌండ్ లొకేషన్ ఆఫ్ చేయబడింది</string>
+    <string name="onboarding_button_close">మూసివేయండి</string>
+    <string name="onboarding_button_done">పూర్తయింది</string>
+    <string name="onboarding_button_next">తర్వాత</string>
+    <string name="onboarding_button_settings">రోజువారీ ప్రయాణ సెట్టింగ్‌లు</string>
+    <string name="onboarding_button_skip">స్కిప్ చేయండి</string>
+    <string name="onboarding_button_to_google_wallet">Google Walletకు వెళ్లండి</string>
+    <string name="onboarding_choose_account">ఒక ఖాతాను ఎంచుకోండి</string>
+    <string name="onboarding_confirm_location">ఇంటి &amp; వర్క్ లొకేషన్‌లను నిర్ధారించండి</string>
+    <string name="onboarding_confirm_permissions">లొకేషన్ సెట్టింగ్‌లను నిర్ధారించండి</string>
+    <string name="onboarding_enable_location_dialog_message">మీ డివైజ్ లొకేషన్ ఆఫ్‌లో ఉంది. దాన్ని ఆన్ చేయండి, తద్వారా Google మీ ప్రయాణ వివరాలను యాక్సెస్ చేయగలదు.</string>
+    <string name="onboarding_enable_location_dialog_positive">కొనసాగించండి</string>
+    <string name="onboarding_enable_location_dialog_title">డివైజ్ లొకేషన్‌ను ఆన్ చేయాలా?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">మీ నా Pixel యాప్‌ను తెరిచి, \"ప్రతిరోజూ ఉపయోగించే టూల్స్\"కు నావిగేట్ చేయడం ద్వారా మీరు ఎల్లప్పుడూ ఫ్లోను రీస్టార్ట్ చేయవచ్చు</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">ఎగ్జిట్ అవ్వండి</string>
+    <string name="onboarding_exit_confirmation_dialog_title">ఇప్పుడే ఎగ్జిట్ అవ్వాలనుకుంటున్నారా?</string>
+    <string name="onboarding_finish_introduction">మీరు సిద్ధంగా ఉన్నారు, ఇంకా Google కొన్ని వారాల్లో మీ రోజువారీ ప్రయాణ షెడ్యూల్‌ను తెలుసుకుని, తదనుగుణంగా మీ పబ్లిక్ ట్రాన్స్‌పోర్ట్ అప్‌డేట్‌లను సర్దుబాటు చేస్తుంది.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">మీరు Google Walletలో పబ్లిక్ ట్రాన్స్‌పోర్ట్ పాస్‌లను కూడా జోడించవచ్చు లేదా మేనేజ్ చేయవచ్చు.</string>
+    <string name="onboarding_finish_title">ప్రొఫైల్ క్రియేట్ అవుతోంది</string>
+    <string name="onboarding_get_started">ప్రారంభించండి</string>
+    <string name="onboarding_home_address">ఇంటి అడ్రస్</string>
+    <string name="onboarding_introduction_alternative_sentence_content">మీ రోజువారీ ప్రయాణం గురించి సకాలంలో పబ్లిక్ ట్రాన్స్‌పోర్ట్ అప్‌డేట్‌లను పొందడానికి ఇల్లు, వర్క్ లొకేషన్‌లను సెట్ చేయండి</string>
+    <string name="onboarding_introduction_first_sentence_content">మీ మొదటి పేజీలో, లాక్ స్క్రీన్‌పై రియల్-టైమ్ అప్‌డేట్‌లు పొంది పబ్లిక్ ట్రాన్స్‌పోర్ట్‌కు సంబంధించిన మీ రోజువారీ ప్రయాణాన్ని ఆప్టిమైజ్ చేయండి</string>
+    <string name="onboarding_introduction_first_sentence_title">వేగవంతమైనది &amp; నిరంతరాయమైనది</string>
+    <string name="onboarding_introduction_second_sentence_content">సెటప్ సమయంలో లొకేషన్ సెట్టింగ్‌లను నిర్ధారించండి, తద్వారా బయలుదేరే సమయాలు, ఆలస్యాలు, ప్రత్యామ్నాయ రోడ్డు మార్గాల గురించిన లేటెస్ట్ అప్‌డేట్‌లను Google పంపగలదు</string>
+    <string name="onboarding_introduction_second_sentence_title">ఐడియల్ కస్టమైజేషన్</string>
+    <string name="onboarding_introduction_third_sentence_content">మీరు రోజువారీగా ప్రయాణం చేస్తున్నప్పుడు మీ ఫోన్ సెట్టింగ్‌లను ఆటోమేటిక్‌గా సర్దుబాటు చేయడానికి పబ్లిక్ ట్రాన్స్‌పోర్ట్ మోడ్‌ను సెటప్ చేయండి</string>
+    <string name="onboarding_introduction_third_sentence_title">మీ ట్రావెల్‌కు సింక్ అయింది</string>
+    <string name="onboarding_introduction_title">మీ రోజువారీ ప్రయాణాన్ని సులభతరం చేయండి</string>
+    <string name="onboarding_maps_timeline_button">టైమ్‌లైన్ సెట్టింగ్‌లు</string>
+    <string name="onboarding_maps_timeline_dialog_message">టైమ్‌లైన్‌ను ఆఫ్ చేయడానికి, తర్వాతి స్క్రీన్‌లో మీ సెట్టింగ్‌లను మార్చండి.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google ఖాతా యాక్టివిటీ కంట్రోల్స్‌కు వెళ్లాలా?</string>
+    <string name="onboarding_maps_timeline_negative_content">మీ రోజువారీ ప్రయాణ హిస్టరీ ఆధారంగా సరైన సమయంలో Google అప్‌డేట్‌లను పంపాలంటే దీనిని ఆన్‌లో ఉంచండి.</string>
+    <string name="onboarding_maps_timeline_negative_title">టైమ్‌లైన్ ఆన్‌లో ఉంది</string>
+    <string name="onboarding_maps_timeline_positive_content">మీ రోజువారీ ప్రయాణ హిస్టరీ ఆధారంగా సరైన సమయంలో Google అప్‌డేట్‌లను పంపాలంటే, Google ఖాతా సెట్టింగ్‌లలో దీనిని ఆన్ చేయండి.</string>
+    <string name="onboarding_maps_timeline_positive_title">టైమ్‌లైన్ ఆఫ్‌లో ఉంది</string>
+    <string name="onboarding_no_data_network_dialog_message">"మీ వద్ద నెట్‌వర్క్ కనెక్షన్ లేదు.
+ఇది తాత్కాలిక సమస్య కావచ్చు. మళ్లీ ట్రై చేయండి లేదా వేరొక Wi-Fi నెట్‌వర్క్‌కు కనెక్ట్ చేయండి."</string>
+    <string name="onboarding_no_data_network_dialog_positive">మూసివేయండి</string>
+    <string name="onboarding_no_data_network_dialog_title">ఏదో తప్పు జరిగింది</string>
+    <string name="onboarding_permission_dialog_negative">రద్దు చేయండి</string>
+    <string name="onboarding_permission_dialog_positive">టైమ్‌లైన్ సెట్టింగ్‌లు</string>
+    <string name="onboarding_permissions_error_dialog_message">కొనసాగించడానికి, రెండు సెట్టింగ్‌లు తప్పనిసరిగా ఆన్ అయి ఉండాలి. ఇది మీ రోజువారీ ప్రయాణ వివరాలను యాక్సెస్ చేయడానికి Google Mapsను అనుమతిస్తుంది, తద్వారా మీ పబ్లిక్ ట్రాన్స్‌పోర్ట్ వివరాలను ఆప్టిమైజ్ చేసుకోవచ్చు.</string>
+    <string name="onboarding_permissions_error_dialog_title">రెండు లొకేషన్ సెట్టింగ్‌లను నిర్ధారించండి</string>
+    <string name="onboarding_permissions_introduction">మీ రోజువారీ ప్రయాణ వివరాలను యాక్సెస్ చేయడానికి Google Mapsను అనుమతించండి, తద్వారా మీ పబ్లిక్ ట్రాన్స్‌పోర్ట్ వివరాలను ఆప్టిమైజ్ చేసుకోవచ్చు. కొనసాగించడానికి, రెండు సెట్టింగ్‌లు తప్పనిసరిగా ఆన్ అయి ఉండాలి.</string>
+    <string name="onboarding_set_location">ఇంటి, వర్క్ లొకేషన్‌లను సెట్ చేయండి</string>
+    <string name="onboarding_setup_transit_mode">పబ్లిక్ ట్రాన్స్‌పోర్ట్ మోడ్ సెటప్ చేయండి</string>
+    <string name="onboarding_transit_mode_bluetooth_text">ఎల్లప్పుడూ ఆన్ చేసి ఉంచవచ్చు, తద్వారా మీరు హెడ్‌ఫోన్‌లను ఉపయోగించవచ్చు</string>
+    <string name="onboarding_transit_mode_bluetooth_title">రోజువారీ ప్రయాణంలో బ్లూటూత్ ఉపయోగించండి</string>
+    <string name="onboarding_transit_mode_introduction">పబ్లిక్ ట్రాన్స్‌పోర్ట్ మోడ్‌ను ఆన్ చేసి, దాని సెట్టింగ్‌లను యాక్సెస్ చేయడానికి, క్విక్ సెట్టింగ్‌లలో \"మోడ్స్\" టైల్‌ను ట్యాప్ చేయండి.</string>
+    <string name="onboarding_transit_mode_introduction_link">మోడ్స్ గురించి మరింత తెలుసుకోండి</string>
+    <string name="onboarding_transit_mode_main_footer_title">పబ్లిక్ ట్రాన్స్‌పోర్ట్ మోడ్‌ను ఉపయోగిస్తున్నారు</string>
+    <string name="onboarding_transit_mode_setting_category">డివైజ్ వాల్యూమ్ &amp; కనెక్టివిటీ</string>
+    <string name="onboarding_transit_mode_settings_introduction">మీరు రోజువారీగా ప్రయాణం చేస్తున్నప్పుడు మీ వాల్యూమ్‌ను సర్దుబాటు చేసి, బ్లూటూత్‌ను ఆన్ చేయండి</string>
+    <string name="onboarding_transit_mode_silent">నిశ్శబ్ద మోడ్</string>
+    <string name="onboarding_transit_mode_sound_on">శబ్దం ఆన్ చేయండి</string>
+    <string name="onboarding_transit_mode_vibrate_only">వైబ్రేషన్ మాత్రమే</string>
+    <string name="onboarding_transit_mode_volume_introduction">మీరు పబ్లిక్ ట్రాన్స్‌పోర్ట్‌లో ప్రయాణిస్తున్నప్పుడు వాల్యూమ్ సెట్టింగ్‌లను సర్దుబాటు చేయండి</string>
+    <string name="onboarding_work_address">వర్క్ ప్లేస్ అడ్రస్</string>
+    <string name="transit_mode_connectivity_settings_category">ట్రాన్స్‌పోర్ట్ సమయంలో కనెక్టివిటీ</string>
+    <string name="transit_mode_footer_introduction">బయలుదేరే సమయాలు, ఆలస్యాలు, ఇంకా ప్రత్యామ్నాయ మార్గాలపై రియల్-టైం అప్‌డేట్‌లతో మీ ప్రయాణానికి ముందు ఉండండి.</string>
+    <string name="transit_mode_footer_learn_more_text">రోజువారీ ప్రయాణ నోటిఫికేషన్‌లను సెటప్ చేయండి</string>
+    <string name="transit_mode_settings_introduction">పబ్లిక్ ట్రాన్స్‌పోర్ట్ మోడ్ ఆటోమేటిక్‌గా తిరిగి ఆన్ కావడానికి సమయాలను షెడ్యూల్ చేయండి, ఇంకా మీ డివైజ్ వాల్యూమ్, బ్లూటూత్ కోసం ప్రాధాన్యతలను సెట్ చేయండి.</string>
+    <string name="transit_mode_settings_title">మోడ్ సెట్టింగ్‌లు</string>
+    <string name="transit_mode_subtext">వాల్యూమ్‌, బ్లూటూత్‌ లాంటి మరిన్నింటిని సెటప్ చేయండి</string>
+    <string name="transit_mode_title">పబ్లిక్ ట్రాన్స్‌పోర్ట్</string>
+    <string name="transit_mode_volume_settings_category">రవాణా సమయంలో వాల్యూమ్ సెట్టింగ్‌లు</string>
+</resources>

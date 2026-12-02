@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">पुन्हा प्रयत्न करा</string>
+    <string name="face_enroll_partial_dialog_message">"तुम्ही तयार आहात, पण तुमच्या चेहऱ्याच्या काही बाजू कॅप्चर झाल्या नाहीत.
+
+तुम्ही सेटिंग्ज मध्ये नंतर पुन्हा फेस अनलॉक सेट करण्याचा प्रयत्न करू शकता."</string>
+    <string name="face_enroll_partial_dialog_title">फेस अनलॉक सेट केले</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">फेस अनलॉक सेट करणे टाइम आउट झाले</string>
+    <string name="face_enroll_timeout_dialog_title">समस्या येत आहे का?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"तुमचा चेहरा वर्तुळाच्या मध्यभागी ठेवा आणि तुमचे डोके वाकवून थेट तुमच्या फोनकडे पहा.
+
+तुम्हाला तुमचे डोके हलवण्यात समस्या येत असल्यास, जलद सेटअप वापरून पहा. जलद सेटअप ला डोके कमी हलवावे लागते, पण पहिल्यांदा केलेल्या फेस रेकग्निशनची अचूकता कमी असू शकते."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">आता पुन्हा प्रयत्न करा किंवा सेटिंग्ज मध्ये फेस अनलॉक नंतर सेट करा</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">जलद सेटअप वापरून पहा</string>
+    <string name="face_enrolling_cancel">रद्द करा</string>
+    <string name="face_enrolling_center_head_circle">तुमचे डोके वर्तुळाच्या मध्यभागी ठेवा</string>
+    <string name="face_enrolling_do_it_later">हे नंतर करा</string>
+    <string name="face_enrolling_error_dialog_message">काहीतरी चुकले. कृपया नंतर पुन्हा प्रयत्न करा.</string>
+    <string name="face_enrolling_error_dialog_ok">ओके</string>
+    <string name="face_enrolling_error_dialog_title">नोंदणी पूर्ण झाली नाही</string>
+    <string name="face_enrolling_low_quality_dialog_message">चेहऱ्याचे तपशील स्पष्ट नव्हते. मंद प्रकाश, सावल्या किंवा प्रखर बॅकलाइटिंग टाळा.</string>
+    <string name="face_enrolling_low_quality_dialog_title">प्रकाशयोजना ॲडजस्ट करा आणि स्थिर धरा</string>
+    <string name="face_enrolling_multiple_faces_subtitle">एकावेळी फक्त एक चेहरा सेट केला जाऊ शकतो</string>
+    <string name="face_enrolling_multiple_faces_title">दुसरा चेहरा डिटेक्ट केला</string>
+    <string name="face_enrolling_poor_gaze">तुमच्या फोनकडे आणखी थेट पहा</string>
+    <string name="face_enrolling_posture_changed_message">फेस अनलॉक सेट करण्यासाठी फोन फोल्ड केलेला किंवा अनफोल्ड केलेला असणे आवश्यक आहे</string>
+    <string name="face_enrolling_sensor_dirty">ब्लॅक बारसह तुमच्या स्क्रीनची वरची बाजू साफ करा.</string>
+    <string name="face_enrolling_stay_still">काही सेकंदांसाठी स्थिर राहा</string>
+    <string name="face_enrolling_tilt_head_down">तुमचे डोके खाली तिरपे करा</string>
+    <string name="face_enrolling_tilt_head_to_arrow">तुमचे डोके बाणाच्या दिशेने तिरपे करा</string>
+    <string name="face_enrolling_tilt_head_up">तुमचे डोके वरच्या दिशेने तिरपे करा</string>
+    <string name="face_enrolling_title_accessibility">तुमचा फोन तुमच्या चेहऱ्यासमोर धरा</string>
+    <string name="face_enrolling_title_accessibility_progress">तुमच्या फोनकडे थेट पाहात राहा</string>
+    <string name="face_enrolling_too_close">तुमचा फोन आणखी दूर हलवा</string>
+    <string name="face_enrolling_too_dark">चेहरा दिसत नाही. चांगली प्रकाशयोजना वापरून पहा.</string>
+    <string name="face_enrolling_too_far">तुमचा फोन आणखी जवळ हलवा</string>
+    <string name="face_enrolling_too_high">तुमचा फोन आणखी खाली हलवा</string>
+    <string name="face_enrolling_too_left">तुमचा फोन उजवीकडे हलवा</string>
+    <string name="face_enrolling_too_low">तुमचा फोन आणखी वरती हलवा</string>
+    <string name="face_enrolling_too_right">तुमचा फोन डावीकडे हलवा</string>
+</resources>

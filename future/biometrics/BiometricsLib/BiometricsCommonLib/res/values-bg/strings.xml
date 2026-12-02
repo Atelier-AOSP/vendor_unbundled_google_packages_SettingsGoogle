@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">Не сега</string>
+    <string name="delete_all_fps_dialog_delete_button">Настройване сега</string>
+    <string name="delete_all_fps_dialog_title">Искате ли да настроите „Отключване с отпечатък“?</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">Добавяне на друг отпечатък</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Колкото повече използвате функцията „Отключване с отпечатък“, толкова по-добре ще работи тя. Можете също да добавите още отпечатъци.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Колкото повече използвате функцията „Отключване с отпечатък“, толкова по-добре ще работи тя. Можете също да добавите още отпечатъци за допълнително удобство.</string>
+    <string name="fingerprint_enroll_finish_title">Всичко изглежда наред!</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Добавен е 1 отпечатък</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">Сензорът за отпечатъци ще бъде на следващия екран. За най-голяма гъвкавост настройте поне по 1 пръст на всяка ръка.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Забършете екрана, за да отстраните всички зацапвания и петна. Това помага за заснемането на по-ясни изображения на отпечатъците.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Почистете екрана, преди да продължите</string>
+    <string name="frr_notification_button_got_it">Разбрах</string>
+    <string name="frr_notification_description">За най-добра ефективност следвайте тези съвети:</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Научете повече&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">Използвайте защитен слой на екрана, който е сертифициран със „Създадено за Google“. Другите защитни слоеве на екрана може да възпрепятстват сензора и да му попречат да работи правилно.</string>
+    <string name="frr_notification_non_mfg_sp_title">Използвайте сертифициран защитен слой на екрана</string>
+    <string name="frr_notification_reset_fingerprint_button">Изтриване и настройване на „Отключване с отпечатък“</string>
+    <string name="frr_notification_reset_fingerprint_description">Това понякога може да отстрани проблемите, особено ако наскоро сте добавили или премахнали защитен слой на екрана</string>
+    <string name="frr_notification_reset_fingerprint_title">Повторно настройване на „Отключване с отпечатък“</string>
+    <string name="frr_notification_screen_protector_description">Това може да засегне разпознаването на отпечатъци. Използвайте защитен слой на екрана, който е сертифициран със „Създадено за Google“. Другите защитни слоеве на екрана може да възпрепятстват сензора и да му попречат да работи правилно.</string>
+    <string name="frr_notification_screen_protector_title">Ако използвате защитен слой на екрана…</string>
+    <string name="frr_notification_set_face_unlock_description">Използвайте „Отключване с лице“, когато отпечатъкът ви не бъде разпознат, например когато пръстите ви са мокри</string>
+    <string name="frr_notification_set_face_unlock_title">Настройване на „Отключване с лице“</string>
+    <string name="frr_notification_title">Имате проблеми с функцията „Отключване с отпечатък“?</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">Научете повече на адрес &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Моделът на лицето ви се съхранява само на устройството и никога не се изпраща до Google</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">За най-добра практическа работа настройте функцията за отключване с лице, както и тази за отключване с отпечатък</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Сигурно и полезно</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Ако имате защитен слой на екрана, с цел най-добра ефективност трябва да го приложите, преди да настроите отпечатъка си.\n\nЗа най-добри резултати използвайте защитен слой на екрана, който е със сертификат „Създадено за Google“. Отпечатъкът ви може да не работи с други защитни слоеве на екрана.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Отпечатъците ви се съхраняват само на устройството и никога не се изпращат до Google</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">За най-добра практическа работа добавете два или повече отпечатъци и настройте функцията за отключване с лице</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Научете повече на адрес &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Лента за напредъка. Докоснете двукратно за %2$s.</string>
+    <string name="security_settings_udfps_enroll_start_message_new">Задръжте пръста си върху сензора, докато усетите вибриране. В даден момент може да се настрои само един пръст.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">Задръжте пръста си върху сензора, докато лентата за напредъка се запълни. В даден момент може да се настрои само един пръст.</string>
+</resources>

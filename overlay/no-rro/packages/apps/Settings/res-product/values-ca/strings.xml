@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">A la pantalla següent, subjecta el telèfon a l\'altura dels ulls</string>
+    <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">A la pantalla següent, subjecta la tauleta a l\'altura dels ulls</string>
+
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Quan utilitzis Desbloqueig facial, és possible que hagis de col·locar el cap just davant del telèfon.</string>
+    <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Quan utilitzis Desbloqueig facial, és possible que hagis de col·locar el cap just davant de la tauleta.</string>
+
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="default">Utilitza la cara per desbloquejar el telèfon o verificar la teva identitat, com ara quan inicies la sessió en aplicacions o aproves una compra.</string>
+    <!-- Introduction detail message shown in face enrollment dialog [CHAR LIMIT=NONE]-->
+    <string name="security_settings_face_enroll_introduction_message" product="tablet">Utilitza la cara per desbloquejar la tauleta o verificar la teva identitat, com ara quan inicies la sessió en aplicacions o aproves una compra.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Si mires el telèfon, es pot desbloquejar sense voler. També pot desbloquejar el telèfon una persona que s\'assembli molt a tu (per exemple, un bessó idèntic), o algú que te\'l subjecti davant de la cara.</string>
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Si mires la tauleta, es pot desbloquejar sense voler. També pot desbloquejar la tauleta una persona que s\'assembli molt a tu (per exemple, un bessó idèntic), o algú que te\'l subjecti davant de la cara.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="default">Si mira el telèfon, es pot desbloquejar sense voler. També pot desbloquejar el telèfon una persona que s\'hi assembli molt (per exemple, un bessó idèntic), o algú que li apropi el telèfon a la cara.</string>
+    <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_looking" product="tablet">Si mira la tauleta, es pot desbloquejar sense voler. També pot desbloquejar la tauleta una persona que s\'hi assembli molt (per exemple, un bessó idèntic), o algú que li apropi el telèfon a la cara.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">Utilitzar la cara del teu fill o filla per desbloquejar el telèfon pot ser menys segur que un bon patró, PIN o contrasenya.</string>
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">Utilitzar la cara del teu fill o filla per desbloquejar la tauleta pot ser menys segur que un bon patró, PIN o contrasenya</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Utilitzar la cara per desbloquejar el telèfon pot ser menys segur que un bon patró, PIN o contrasenya.</string>
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">Utilitzar la cara per desbloquejar la tauleta pot ser menys segur que un bon patró, PIN o contrasenya</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="default">Desbloqueig facial pot requerir que tinguis els ulls oberts per desbloquejar el telèfon o verificar la teva identitat. Pots activar aquesta opció en qualsevol moment a Configuració.</string>
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_gaze" product="tablet">Desbloqueig facial pot requerir que tinguis els ulls oberts per desbloquejar la tauleta o verificar la teva identitat. Pots activar aquesta opció en qualsevol moment a Configuració.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="default">Desbloqueig facial pot requerir que el teu fill o filla tingui els ulls oberts per desbloquejar el telèfon o verificar la seva identitat. Tu i el teu fill o filla podeu activar aquesta opció en qualsevol moment a Configuració.</string>
+    <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Desbloqueig facial pot requerir que el teu fill o filla tingui els ulls oberts per desbloquejar la tauleta o verificar la seva identitat. Tu i el teu fill o filla podeu activar aquesta opció en qualsevol moment a Configuració.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Desbloqueig facial crea un model únic de la teva cara per verificar la teva identitat. Per crear-lo durant la configuració, et faràs fotos de la cara des de diversos angles.\n\nQuan fas servir Desbloqueig facial, les imatges s\'utilitzen per actualitzar el teu model facial. Les imatges utilitzades per crear-lo no s\'emmagatzemen mai, però el model facial sí que s\'emmagatzema de manera segura i no surt del telèfon. Tot el procés es fa de manera segura al telèfon.</string>
+    <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Desbloqueig facial crea un model únic de la teva cara per verificar la teva identitat. Per crear-lo durant la configuració, et faràs fotos de la cara des de diversos angles.\n\nQuan fas servir Desbloqueig facial, les imatges s\'utilitzen per actualitzar el teu model facial. Les imatges utilitzades per crear-lo no s\'emmagatzemen mai, però el model facial sí que s\'emmagatzema de manera segura i no surt de la tauleta. Tot el procés es fa de manera segura a la tauleta.</string>
+
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">Desbloqueig facial crea un model únic de la cara del teu fill o filla per verificar la seva identitat. Per crear-lo durant la configuració, es farà fotos de la cara des de diversos angles.\n\nQuan fa servir Desbloqueig facial, les imatges s\'utilitzen per actualitzar el seu model facial. Les imatges utilitzades per crear-lo no s\'emmagatzemen, però el model facial sí que s\'emmagatzema de manera segura al telèfon i no en surt mai. Tot el procés es fa de manera segura al telèfon.</string>
+    <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_how_consent_message" product="tablet">Desbloqueig facial crea un model únic de la cara del teu fill o filla per verificar la seva identitat. Per crear-lo durant la configuració, es farà fotos de la cara des de diversos angles.\n\nQuan fa servir Desbloqueig facial, les imatges s\'utilitzen per actualitzar el seu model facial. Les imatges utilitzades per crear-lo no s\'emmagatzemen, però el model facial sí que s\'emmagatzema de manera segura a la tauleta i no en surt mai. Tot el procés es fa de manera segura a la tauleta.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="default">Pots suprimir el teu model facial o desactivar Desbloqueig facial en qualsevol moment a Configuració. Els models facials s\'emmagatzemen al telèfon fins que els suprimeixes.&lt;br&gt;&lt;br&gt;Obtén més informació a &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_message" product="tablet">Pots suprimir el teu model facial o desactivar Desbloqueig facial en qualsevol moment a Configuració. Els models facials s\'emmagatzemen a la tauleta fins que els suprimeixes.&lt;br&gt;&lt;br&gt;Obtén més informació a &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="default">Tu i el teu fill o filla podeu suprimir el seu model facial o desactivar Desbloqueig facial en qualsevol moment a Configuració. Els models facials s\'emmagatzemen al telèfon fins que se suprimeixen.&lt;br&gt;&lt;br&gt;Obtén més informació a &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+    <!-- Message on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">Tu i el teu fill o filla podeu suprimir el seu model facial o desactivar Desbloqueig facial en qualsevol moment a Configuració. Els models facials s\'emmagatzemen a la tauleta fins que se suprimeixen.&lt;br&gt;&lt;br&gt;Obtén més informació a &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
+
+    <!-- Footer description shown on face settings page. -->
+    <string name="security_settings_face_footer_description_class3" product="default">Utilitza la cara per desbloquejar el telèfon o verificar la teva identitat, com ara quan inicies la sessió en aplicacions o aproves una compra.\n\nTingues en compte el següent:\nNomés pots tenir configurada una cara alhora. Per afegir una altra cara, suprimeix l\'actual.\n\nSi mires el telèfon, es pot desbloquejar sense voler.\n\nÉs possible que algú que s\'assembli molt a tu, com ara un bessó idèntic, pugui desbloquejar el telèfon.\n</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">"Quan fas servir Pixel Imprint, les imatges s'utilitzen per actualitzar el teu model d'empremta digital. Les imatges utilitzades per crear-lo no s'emmagatzemen mai, però el model d'empremta digital sí que s'emmagatzema de manera segura al telèfon i no en surt mai. Tot el procés es fa de manera segura al telèfon."</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="tablet">"Quan fas servir Pixel Imprint, les imatges s'utilitzen per actualitzar el teu model d'empremta digital. Les imatges utilitzades per crear-lo no s'emmagatzemen mai, però el model d'empremta digital sí que s'emmagatzema de manera segura a la tauleta i no en surt mai. Tot el procés es fa de manera segura a la tauleta."</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="default">"Quan fa servir Pixel Imprint, les imatges s'utilitzen per actualitzar el seu model d'empremta digital. Les imatges utilitzades per crear-lo no s'emmagatzemen mai, però el model d'empremta digital sí que s'emmagatzema de manera segura al telèfon i no en surt mai. Tot el procés es fa de manera segura al telèfon."</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3" product="tablet">"Quan fa servir Pixel Imprint, les imatges s'utilitzen per actualitzar el seu model d'empremta digital. Les imatges utilitzades per crear-lo no s'emmagatzemen mai, però el model d'empremta digital sí que s'emmagatzema de manera segura a la tauleta i no en surt mai. Tot el procés es fa de manera segura a la tauleta."</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="default">Pots suprimir el model d\'empremta digital o desactivar Pixel Imprint en qualsevol moment a Configuració. Els models d\'empremta digital s\'emmagatzemen al telèfon fins que els suprimeixes.</string>
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4" product="tablet">Pots suprimir el model d\'empremta digital o desactivar Pixel Imprint en qualsevol moment a Configuració. Els models d\'empremta digital s\'emmagatzemen a la tauleta fins que els suprimeixes.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="default">Tu i el teu fill o filla podeu suprimir el seu model d\'empremta digital o desactivar Pixel Imprint en qualsevol moment a Configuració. Els models d\'empremta digital s\'emmagatzemen al telèfon fins que se suprimeixen.</string>
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet">Tu i el teu fill o filla podeu suprimir el seu model d\'empremta digital o desactivar Pixel Imprint en qualsevol moment a Configuració. Els models d\'empremta digital s\'emmagatzemen a la tauleta fins que se suprimeixen.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment dialog, when fingerprint unlock is disabled by device admin [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">Amb Nexus Imprint, pots fer servir la teva empremta digital per autoritzar compres o iniciar la sessió en aplicacions.\n\nVes amb compte a l\'hora d\'afegir empremtes digitals. Tingues present que totes les que afegeixis podran dur a terme aquestes accions.\n\nNota: no pots fer servir l\'empremta digital per desbloquejar aquest dispositiu. Per obtenir més informació, contacta amb l\'administrador de la teva organització.</string>
+
+    <!-- Summary for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_summary" product="default">La bateria adaptativa aprèn de l\'ús que fas del telèfon per optimitzar contínuament el consum de bateria de les aplicacions. Per allargar la durada de la bateria, és possible que es redueixi el rendiment i que hi hagi retards en les notificacions.</string>
+
+    <string name="smart_battery_summary" product="tablet">La bateria adaptativa aprèn de l\'ús que fas de la tauleta per optimitzar contínuament el consum de bateria de les aplicacions. Per allargar la durada de la bateria, és possible que es redueixi el rendiment i que hi hagi retards en les notificacions.</string>
+
+    <!-- Title for Display settings [CHAR LIMIT=30] -->
+    <string name="display_settings" product="default">Pantalla i configuració tàctil</string>
+
+    <!-- Introduction title shown in face enrollment when when asking for parental consent for the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_consent_introduction_title" product="default">Permet Desbloqueig facial</string>
+
+    <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_title" product="default">Configura Desbloqueig facial</string>
+
+    <!-- Footer learn more description shown on face settings page. -->
+    <string name="security_settings_face_footer_learn_more_description" product="default">Més informació sobre Desbloqueig facial</string>
+
+    <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description" product="default">Per a més comoditat, configura Desbloqueig facial com a opció alternativa en cas que tinguis els dits molls o freds.\n\nLes teves empremtes digitals només s\'emmagatzemen al dispositiu i no s\'envien mai a Google.</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Намалява силата на вибрирането, когато телефонът ви е неподвижен и с насочен нагоре екран</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Намалява силата на вибрирането, когато таблетът ви е неподвижен и с насочен нагоре екран</string>
+    <string name="adaptive_charging_footer" product="default">С цел удължаване на живота на батерията телефонът ви научава модела ви за зареждане и изчаква до момента, в който ще ви потрябва, за да се зареди докрай.</string>
+    <string name="adaptive_charging_footer" product="tablet">С цел удължаване на живота на батерията таблетът ви научава модела ви за зареждане и изчаква до момента, в който ще ви потрябва, за да се зареди докрай.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">С цел удължаване на живота на батерията зареждането е поставено на пауза при достигане на 90%, докато телефонът ви е свързан с докинг станция</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">С цел удължаване на живота на батерията зареждането е поставено на пауза при достигане на 90%, докато таблетът ви е свързан с докинг станция</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">С цел удължаване на живота на батерията зареждането ще бъде поставено на пауза при достигане на 90%, докато телефонът ви е свързан с докинг станция</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">С цел удължаване на живота на батерията зареждането ще бъде поставено на пауза при достигане на 90%, докато таблетът ви е свързан с докинг станция</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Следващия път, когато телефонът ви е свързан с докинг станция, зареждането ще бъде поставено на пауза при достигане на 90% с цел защита на батерията</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Следващия път, когато таблетът ви е свързан с докинг станция, зареждането ще бъде поставено на пауза при достигане на 90% с цел защита на батерията</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">С цел запазване на батерията ви зареждането се поставя на пауза при достигане на %1$s, когато телефонът ви е свързан с докинг станция</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">С цел запазване на батерията ви зареждането се поставя на пауза при достигане на %1$s, когато таблетът ви е свързан с докинг станция</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Сега, когато вземете телефона си или докоснете екрана, можете да използвате лицето си за отключване.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Сега, когато вземете таблета си или докоснете екрана, можете да използвате лицето си за отключване.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Ще се включи автоматично за кратък период от време, когато телефонът ви е включен в зарядното устройство</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Ще се включи автоматично за кратък период от време, когато таблетът ви е включен в зарядното устройство</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Вече можете да използвате лицето си, за да отключвате телефона или да потвърждавате самоличността си, например при влизане в приложения или одобряване на покупки</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Вече можете да използвате лицето си, за да отключвате таблета или да потвърждавате самоличността си, например при влизане в приложения или одобряване на покупки</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Вече можете да използвате лицето си, за да отключвате телефона си и да удостоверявате самоличността си, например при влизане в приложения или одобряване на покупка.
+
+Функцията „Отключване с лице“ работи най-добре, когато има достатъчно светлина и не носите маска или тъмни очила."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Вече можете да използвате лицето си, за да отключвате таблета си и да удостоверявате самоличността си, например при влизане в приложения или одобряване на покупка.
+
+Функцията „Отключване с лице“ работи най-добре, когато има достатъчно светлина и не носите маска или тъмни очила."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Сега, когато вземете телефона си или докоснете екрана, можете да използвате лицето си за отключване.\n\nФункцията „Отключване с лице“ работи най-добре, когато има достатъчно светлина и не носите маска или тъмни очила.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Сега, когато вземете таблета си или докоснете екрана, можете да използвате лицето си за отключване.\n\nФункцията „Отключване с лице“ работи най-добре, когато има достатъчно светлина и не носите маска или тъмни очила.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Сега, когато вземете телефона си или докоснете екрана, можете да използвате лицето си за отключване. Телефонът ви трябва да е затворен, за да използвате функцията „Отключване с лице“.\n\nФункцията „Отключване с лице“ работи най-добре, когато има достатъчно светлина и не носите маска или тъмни очила.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Сега, когато вземете таблета си или докоснете екрана, можете да използвате лицето си за отключване. Таблетът ви трябва да е затворен, за да използвате функцията „Отключване с лице“.\n\nФункцията „Отключване с лице“ работи най-добре, когато има достатъчно светлина и не носите маска или тъмни очила.</string>
+    <string name="suw_warranty_description" product="default">За да прегледате ограничената гаранция за това устройство, изберете държавата, в която е закупено.&lt;br />&lt;br />Гаранцията е налице и в &lt;b>Настройки > Всичко за телефона > Ограничена гаранция&lt;/b>, както и на адрес g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">За да прегледате ограничената гаранция за това устройство, изберете държавата, в която е закупено.&lt;br />&lt;br />Гаранцията е налице и в &lt;b>Настройки > Всичко за таблета > Ограничена гаранция&lt;/b>, както и на адрес g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">За да прегледате ограничената гаранция за това устройство, изберете държавата, в която е закупено. Гаранцията е налице и като отворите „Настройки“, след което „Всичко за телефона“ и след това „Ограничена гаранция“, както и на адрес g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">За да прегледате ограничената гаранция за това устройство, изберете държавата, в която е закупено. Гаранцията е налице и като отворите „Настройки“, след което „Всичко за таблета“ и след това „Ограничена гаранция“, както и на адрес g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Пестете енергия, така че батерията на телефона ви да издържа по-дълго между зарежданията</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Пестете енергия, така че батерията на таблета ви да издържа по-дълго между зарежданията</string>
+</resources>

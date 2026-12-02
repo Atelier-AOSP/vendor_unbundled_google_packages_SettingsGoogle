@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Reintentar</string>
+    <string name="face_enroll_partial_dialog_message">"Ya has terminado, pero no se han capturado algunos ángulos de tu cara.
+
+Cuando quieras, puedes configurar Desbloqueo facial de nuevo desde Ajustes."</string>
+    <string name="face_enroll_partial_dialog_title">Desbloqueo facial configurado</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Tiempo agotado para configurar Desbloqueo facial</string>
+    <string name="face_enroll_timeout_dialog_title">¿Necesitas ayuda?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantén la cara en el centro del círculo y mira directamente al teléfono mientras inclinas la cabeza.
+
+Si tienes problemas al mover la cabeza, prueba la configuración rápida. La configuración rápida requiere menos movimiento de la cabeza, pero al principio podría afectar a la precisión del reconocimiento facial."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Inténtalo otra vez ahora o configura Desbloqueo facial en otro momento desde Ajustes</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Probar configuración rápida</string>
+    <string name="face_enrolling_cancel">Cancelar</string>
+    <string name="face_enrolling_center_head_circle">Centra la cabeza en el círculo</string>
+    <string name="face_enrolling_do_it_later">En otro momento</string>
+    <string name="face_enrolling_error_dialog_message">Se ha producido un error. Inténtalo de nuevo más tarde.</string>
+    <string name="face_enrolling_error_dialog_ok">Aceptar</string>
+    <string name="face_enrolling_error_dialog_title">Registro no completado</string>
+    <string name="face_enrolling_low_quality_dialog_message">No se distinguían bien los rasgos faciales. Evita la luz tenue, las sombras o la luz de fondo intensa.</string>
+    <string name="face_enrolling_low_quality_dialog_title">Ajusta la iluminación y no muevas el dispositivo</string>
+    <string name="face_enrolling_multiple_faces_subtitle">No se puede configurar más de una cara a la vez</string>
+    <string name="face_enrolling_multiple_faces_title">Se ha detectado otra cara</string>
+    <string name="face_enrolling_poor_gaze">Mira al teléfono de forma más directa</string>
+    <string name="face_enrolling_posture_changed_message">Mantén el teléfono plegado o desplegado al configurar Desbloqueo facial</string>
+    <string name="face_enrolling_sensor_dirty">Limpia la parte superior de la pantalla, incluida la barra de color negro.</string>
+    <string name="face_enrolling_stay_still">No te muevas durante unos segundos</string>
+    <string name="face_enrolling_tilt_head_down">Inclina la cabeza hacia abajo</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Inclina la cabeza hacia la flecha</string>
+    <string name="face_enrolling_tilt_head_up">Inclina la cabeza hacia arriba</string>
+    <string name="face_enrolling_title_accessibility">Sujeta el teléfono delante de la cara</string>
+    <string name="face_enrolling_title_accessibility_progress">Sigue mirando directamente al teléfono</string>
+    <string name="face_enrolling_too_close">Aleja el teléfono</string>
+    <string name="face_enrolling_too_dark">No se te ve la cara. Prueba con más iluminación.</string>
+    <string name="face_enrolling_too_far">Acerca el teléfono</string>
+    <string name="face_enrolling_too_high">Baja el teléfono</string>
+    <string name="face_enrolling_too_left">Mueve el teléfono hacia la derecha</string>
+    <string name="face_enrolling_too_low">Sube el teléfono</string>
+    <string name="face_enrolling_too_right">Mueve el teléfono hacia la izquierda</string>
+</resources>

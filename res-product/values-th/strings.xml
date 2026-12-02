@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">ลดความแรงของการสั่นขณะที่โทรศัพท์ไม่มีการใช้งานและหน้าจอหงายขึ้น</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">ลดความแรงของการสั่นขณะที่แท็บเล็ตไม่มีการใช้งานและหน้าจอหงายขึ้น</string>
+    <string name="adaptive_charging_footer" product="default">โทรศัพท์จะเรียนรู้กิจวัตรการชาร์จของคุณและรอจนกระทั่งคุณต้องการใช้งานจึงจะชาร์จจนเต็ม เพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="adaptive_charging_footer" product="tablet">แท็บเล็ตจะเรียนรู้กิจวัตรการชาร์จของคุณและรอจนกระทั่งคุณต้องการใช้งานจึงจะชาร์จจนเต็ม เพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">การชาร์จหยุดชั่วคราวที่ 90% ขณะโทรศัพท์วางอยู่บนแท่นชาร์จเพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">การชาร์จหยุดชั่วคราวที่ 90% ขณะแท็บเล็ตวางอยู่บนแท่นชาร์จเพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">การชาร์จจะหยุดชั่วคราวที่ 90% ขณะโทรศัพท์วางอยู่บนแท่นชาร์จเพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">การชาร์จจะหยุดชั่วคราวที่ 90% ขณะแท็บเล็ตวางอยู่บนแท่นชาร์จเพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">ครั้งถัดไปที่โทรศัพท์วางอยู่บนแท่นชาร์จ ระบบจะหยุดการชาร์จชั่วคราวที่ 90% เพื่อถนอมแบตเตอรี่</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">ครั้งถัดไปที่แท็บเล็ตวางอยู่บนแท่นชาร์จ ระบบจะหยุดการชาร์จชั่วคราวที่ 90% เพื่อถนอมแบตเตอรี่</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">การชาร์จหยุดชั่วคราวที่ %1$s ขณะโทรศัพท์วางอยู่บนแท่นชาร์จเพื่อถนอมแบตเตอรี่</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">การชาร์จหยุดชั่วคราวที่ %1$s ขณะแท็บเล็ตวางอยู่บนแท่นชาร์จเพื่อถนอมแบตเตอรี่</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">ตอนนี้เมื่อหยิบโทรศัพท์ขึ้นมาหรือแตะหน้าจอ คุณก็จะใช้ใบหน้าเพื่อปลดล็อกได้</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">ตอนนี้เมื่อหยิบแท็บเล็ตขึ้นมาหรือแตะหน้าจอ คุณก็จะใช้ใบหน้าเพื่อปลดล็อกได้</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">จะเปิดโดยอัตโนมัติเป็นระยะเวลาสั้นๆ เมื่อเสียบโทรศัพท์กับที่ชาร์จ</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">จะเปิดโดยอัตโนมัติเป็นระยะเวลาสั้นๆ เมื่อเสียบแท็บเล็ตกับที่ชาร์จ</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">ตอนนี้คุณใช้ใบหน้าเพื่อปลดล็อกโทรศัพท์หรือยืนยันตัวตนได้ เช่น เมื่อลงชื่อเข้าใช้แอปหรืออนุมัติการซื้อ</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">ตอนนี้คุณใช้ใบหน้าเพื่อปลดล็อกแท็บเล็ตหรือยืนยันตัวตนได้ เช่น เมื่อลงชื่อเข้าใช้แอปหรืออนุมัติการซื้อ</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"ตอนนี้คุณใช้ใบหน้าเพื่อปลดล็อกโทรศัพท์หรือยืนยันตัวตนได้แล้ว เช่น เมื่อลงชื่อเข้าใช้แอปหรืออนุมัติการซื้อ
+
+การปลดล็อกด้วยใบหน้าจะทำงานได้ดีที่สุดเมื่อมีแสงสว่างเพียงพอและคุณไม่ได้สวมหน้ากากหรือแว่นตาดำ"</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"ตอนนี้คุณใช้ใบหน้าเพื่อปลดล็อกแท็บเล็ตหรือยืนยันตัวตนได้แล้ว เช่น เมื่อลงชื่อเข้าใช้แอปหรืออนุมัติการซื้อ
+
+การปลดล็อกด้วยใบหน้าจะทำงานได้ดีที่สุดเมื่อมีแสงสว่างเพียงพอและคุณไม่ได้สวมหน้ากากหรือแว่นตาดำ"</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">ตอนนี้เมื่อหยิบโทรศัพท์ขึ้นมาหรือแตะหน้าจอ คุณก็จะใช้ใบหน้าเพื่อปลดล็อกได้\n\nการปลดล็อกด้วยใบหน้าจะทำงานได้ดีที่สุดเมื่อมีแสงสว่างเพียงพอและไม่สวมหน้ากากหรือแว่นตาดำ</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">ตอนนี้เมื่อหยิบแท็บเล็ตขึ้นมาหรือแตะหน้าจอ คุณก็จะใช้ใบหน้าเพื่อปลดล็อกได้\n\nการปลดล็อกด้วยใบหน้าจะทำงานได้ดีที่สุดเมื่อมีแสงสว่างเพียงพอและไม่สวมหน้ากากหรือแว่นตาดำ</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">ตอนนี้เมื่อหยิบโทรศัพท์ขึ้นมาหรือแตะหน้าจอ คุณก็จะใช้ใบหน้าเพื่อปลดล็อกได้ ต้องพับโทรศัพท์จึงจะใช้ฟีเจอร์ปลดล็อกด้วยใบหน้าได้\n\nการปลดล็อกด้วยใบหน้าจะทำงานได้ดีที่สุดเมื่อมีแสงสว่างเพียงพอและคุณไม่ได้สวมหน้ากากหรือแว่นตาดำ</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">ตอนนี้เมื่อหยิบแท็บเล็ตขึ้นมาหรือแตะหน้าจอ คุณก็จะใช้ใบหน้าเพื่อปลดล็อกได้ ต้องพับแท็บเล็ตจึงจะใช้ฟีเจอร์ปลดล็อกด้วยใบหน้าได้\n\nการปลดล็อกด้วยใบหน้าจะทำงานได้ดีที่สุดเมื่อมีแสงสว่างเพียงพอและคุณไม่ได้สวมหน้ากากหรือแว่นตาดำ</string>
+    <string name="suw_warranty_description" product="default">หากต้องการดูการรับประกันแบบจำกัด ให้เลือกประเทศที่คุณซื้ออุปกรณ์เครื่องนี้มา&lt;br />&lt;br />หรือดูการรับประกันได้ที่&lt;b>การตั้งค่า > เกี่ยวกับโทรศัพท์ > การรับประกันแบบจำกัด&lt;/b> และ g.co/devicewarranty</string>
+    <string name="suw_warranty_description" product="tablet">หากต้องการดูการรับประกันแบบจำกัด ให้เลือกประเทศที่คุณซื้ออุปกรณ์เครื่องนี้มา&lt;br />&lt;br />หรือดูการรับประกันได้ที่&lt;b>การตั้งค่า > เกี่ยวกับแท็บเล็ต > การรับประกันแบบจำกัด&lt;/b> และ g.co/devicewarranty</string>
+    <string name="suw_warranty_description_content" product="default">หากต้องการดูการรับประกันแบบจำกัด ให้เลือกประเทศที่คุณซื้ออุปกรณ์เครื่องนี้มา หรือดูการรับประกันได้ที่การตั้งค่า จากนั้นไปที่เกี่ยวกับโทรศัพท์ แล้วไปที่การรับประกันแบบจำกัด และ g.co/devicewarranty</string>
+    <string name="suw_warranty_description_content" product="tablet">หากต้องการดูการรับประกันแบบจำกัด ให้เลือกประเทศที่คุณซื้ออุปกรณ์เครื่องนี้มา หรือดูการรับประกันได้ที่การตั้งค่า จากนั้นไปที่เกี่ยวกับแท็บเล็ต แล้วไปที่การรับประกันแบบจำกัด และ g.co/devicewarranty</string>
+    <string name="unified_battery_saver_page_intro" product="default">ประหยัดพลังงานเพื่อช่วยให้แบตเตอรี่ของโทรศัพท์ใช้งานได้ยาวนานขึ้นในการชาร์จแต่ละครั้ง</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">ประหยัดพลังงานเพื่อช่วยให้แบตเตอรี่ของแท็บเล็ตใช้งานได้ยาวนานขึ้นในการชาร์จแต่ละครั้ง</string>
+</resources>

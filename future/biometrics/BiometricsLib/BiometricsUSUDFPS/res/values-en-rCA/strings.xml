@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Now you can use your fingerprint to unlock your phone or verify it’s you. For the greatest flexibility, add another fingerprint.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Touch your fingertip</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Touch the left edge</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Touch the right edge</string>
+    <string name="find_usudfps_subtitle_simple">The fingerprint sensor will be on the next screen</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Set up with screen protector</string>
+    <string name="fingerprint_acquired_immobile_simple">Adjust slightly each time</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Valid QR code</string>
+    <string name="fingerprint_sp_qr_code_error">This QR code is not for a certified screen protector</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">You have a %s.\nApply it before setting up Fingerprint Unlock.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"You have a %1$s %2$s.
+ Apply it before setting up Fingerprint Unlock."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Position the code on the screen protector packaging in the frame</string>
+    <string name="fingerprint_sp_title_got_it">Got it!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">Scan the QR code</string>
+    <string name="protector_edu_subtitle">A screen protector can affect fingerprint recognition. For the best Fingerprint Unlock performance with a screen protector:</string>
+    <string name="screen_protector_edu_apply_instruction">When possible, apply the screen protector before setting up Fingerprint Unlock and flatten any bubbles. If you need to apply it after setup, scan the QR code later with your camera.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Learn more at g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">Use a screen protector that’s Made for Google certified</string>
+    <string name="screen_protector_edu_no_qr_code">No QR code</string>
+    <string name="screen_protector_edu_scan_it_later">Scan it later</string>
+    <string name="screen_protector_edu_scan_qr_code">Scan QR code</string>
+    <string name="screen_protector_edu_title">Scan the QR code on the screen protector packaging</string>
+    <string name="screen_protector_no_qr_code_msg">A screen protector that’s Made for Google certified has a QR code on the packaging. Other screen protectors may interfere with the sensor and prevent it from working reliably.\n\nLearn more at g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Got it</string>
+    <string name="screen_protector_no_qr_code_title">Didn’t see a QR code?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Confirm</string>
+    <string name="security_settings_udfps_screen_protector_description_none">No screen protector</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Screen protector</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">To improve fingerprint recognition, remove your screen protector before turning off screen protector optimization</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Remove screen protector</string>
+    <string name="security_settings_udfps_screen_protector_title">Optimize for screen protector</string>
+    <string name="sp_apply_dialog_button_got_it">Got it</string>
+    <string name="sp_apply_dialog_msg_incompatible">Your screen protector may be incompatible with your phone. To make sure, update your phone to the latest version of Android and try again.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Invalid QR code</string>
+    <string name="sp_apply_dialog_msg_main_user_only">This action is restricted to the device owner only</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Yes</string>
+</resources>

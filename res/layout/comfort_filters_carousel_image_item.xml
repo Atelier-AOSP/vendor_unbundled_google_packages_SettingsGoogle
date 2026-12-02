@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<com.google.android.material.carousel.MaskableFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/comfort_filters_carousel_item_margin_horizontal"
+    android:layout_marginEnd="@dimen/comfort_filters_carousel_item_margin_horizontal"
+    app:shapeAppearance="@style/ShapeAppearance.SettingsGoogle.ComfortFilters.Corner">
+    <ImageView
+        android:id="@+id/comfort_filters_carousel_image_item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"/>
+</com.google.android.material.carousel.MaskableFrameLayout>

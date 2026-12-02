@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Thêm tài khoản</string>
+    <string name="onboarding_add_location">Thêm địa điểm</string>
+    <string name="onboarding_address_confirm_introduction">Xác nhận địa chỉ của bạn là mới nhất và chính xác, kể cả các địa chỉ đã lưu trước đó. Việc này là cần thiết để chúng tôi có thể cung cấp cho bạn thông tin cập nhật về phương tiện công cộng.</string>
+    <string name="onboarding_address_error_dialog_message">Bằng cách này, bạn có thể nhận được thông tin cập nhật kịp thời về phương tiện công cộng cho tuyến đường của mình trong khi bạn vẫn ở nhà hoặc ở nơi làm việc</string>
+    <string name="onboarding_address_error_dialog_title">Đặt địa chỉ nhà riêng và nơi làm việc để tiếp tục</string>
+    <string name="onboarding_address_introduction">Tính năng này sẽ giúp bạn có được thông tin cập nhật kịp thời về phương tiện công cộng cho tuyến đường đi làm khi bạn vẫn đang ở nhà hoặc nơi làm việc.</string>
+    <string name="onboarding_address_introduction_link">Tìm hiểu thêm về địa chỉ nhà riêng và địa chỉ nơi làm việc</string>
+    <string name="onboarding_allset_introduction">Thông báo trên màn hình khoá sẽ trở nên hữu ích hơn khi hệ thống tìm hiểu về đường đi làm của bạn.</string>
+    <string name="onboarding_allset_title">Bạn đã hoàn tất!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Tìm hiểu thêm về quyền truy cập thông tin vị trí</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Để nhận thông tin cập nhật về đường đi làm bằng phương tiện công cộng trên thiết bị của bạn, hãy cập nhật quyền truy cập thông tin vị trí của Google Maps ở chế độ nền thành \"Luôn cho phép\" và \"Sử dụng vị trí chính xác\".</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Không, cảm ơn</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Cài đặt</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Cần có quyền truy cập vào thông tin vị trí</string>
+    <string name="onboarding_background_location_button">Cài đặt</string>
+    <string name="onboarding_background_location_dialog_message">"Trên màn hình tiếp theo, hãy bỏ chọn \"Luôn cho phép\" để thay đổi cách Maps có thể truy cập vào thông tin vị trí của bạn.
+
+Việc thay đổi chế độ cài đặt này có thể ảnh hưởng đến các tính năng khác của Maps."</string>
+    <string name="onboarding_background_location_dialog_positive">Chuyển đến phần Cài đặt</string>
+    <string name="onboarding_background_location_dialog_title">Chuyển đến phần cài đặt vị trí của Google Maps?</string>
+    <string name="onboarding_background_location_negative_content">Hãy tiếp tục bật chế độ này để Google có thể gửi thông tin kịp thời về phương tiện công cộng khi bạn ở nhà hoặc nơi làm việc.</string>
+    <string name="onboarding_background_location_negative_title">Quyền truy cập thông tin vị trí ở chế độ nền đang bật</string>
+    <string name="onboarding_background_location_positive_content">Hãy bật chế độ này trong phần Cài đặt để Google có thể gửi thông tin kịp thời về phương tiện công cộng khi bạn ở nhà hoặc nơi làm việc.</string>
+    <string name="onboarding_background_location_positive_title">Quyền truy cập thông tin vị trí ở chế độ nền đang tắt</string>
+    <string name="onboarding_button_close">Đóng</string>
+    <string name="onboarding_button_done">Xong</string>
+    <string name="onboarding_button_next">Tiếp theo</string>
+    <string name="onboarding_button_settings">Cài đặt đường đi làm</string>
+    <string name="onboarding_button_skip">Bỏ qua</string>
+    <string name="onboarding_button_to_google_wallet">Mở Google Wallet</string>
+    <string name="onboarding_choose_account">Chọn tài khoản</string>
+    <string name="onboarding_confirm_location">Xác nhận địa chỉ nhà riêng và nơi làm việc</string>
+    <string name="onboarding_confirm_permissions">Xác nhận chế độ cài đặt vị trí</string>
+    <string name="onboarding_enable_location_dialog_message">Bạn đang tắt dịch vụ vị trí trên thiết bị của mình. Hãy bật dịch vụ này để Google có thể truy cập thông tin về tuyến đường mà bạn đi làm.</string>
+    <string name="onboarding_enable_location_dialog_positive">Tiếp tục</string>
+    <string name="onboarding_enable_location_dialog_title">Bật dịch vụ vị trí trên thiết bị?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Bạn có thể mở ứng dụng Pixel của tôi rồi chuyển đến phần \"Công cụ hằng ngày\" để bắt đầu lại quy trình này bất cứ lúc nào</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Thoát</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Thoát ngay?</string>
+    <string name="onboarding_finish_introduction">Bạn đã hoàn tất. Google cần vài tuần để tìm hiểu lịch trình của bạn và sẽ cập nhật về phương tiện công cộng cho phù hợp với đường bạn đi làm.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Bạn cũng có thể thêm hoặc quản lý thẻ đi phương tiện công cộng trong Google Wallet.</string>
+    <string name="onboarding_finish_title">Đang tạo hồ sơ</string>
+    <string name="onboarding_get_started">Bắt đầu</string>
+    <string name="onboarding_home_address">Địa chỉ nhà riêng</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Đặt địa chỉ nhà riêng và nơi làm việc để nhận thông tin cập nhật kịp thời về phương tiện công cộng cho tuyến đường mà bạn đi làm</string>
+    <string name="onboarding_introduction_first_sentence_content">Cập nhật theo thời gian thực trên màn hình chính và màn hình khoá, giúp bạn tối ưu hoá trải nghiệm khi sử dụng phương tiện công cộng</string>
+    <string name="onboarding_introduction_first_sentence_title">Nhanh chóng và liền mạch</string>
+    <string name="onboarding_introduction_second_sentence_content">Xác nhận các chế độ cài đặt vị trí trong quá trình thiết lập để Google có thể chủ động gửi thông tin cập nhật về thời gian khởi hành, tình trạng chậm trễ và tuyến đường thay thế</string>
+    <string name="onboarding_introduction_second_sentence_title">Tuỳ chỉnh hoàn hảo</string>
+    <string name="onboarding_introduction_third_sentence_content">Thiết lập Chế độ trên phương tiện công cộng để điện thoại tự động điều chỉnh chế độ cài đặt khi bạn đang di chuyển</string>
+    <string name="onboarding_introduction_third_sentence_title">Đồng bộ hoá với hành trình của bạn</string>
+    <string name="onboarding_introduction_title">Đơn giản hoá việc đi lại</string>
+    <string name="onboarding_maps_timeline_button">Cài đặt Dòng thời gian</string>
+    <string name="onboarding_maps_timeline_dialog_message">Để tắt tính năng Dòng thời gian, hãy thay đổi chế độ cài đặt trên màn hình tiếp theo.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Đến phần kiểm soát hoạt động trong Tài khoản Google?</string>
+    <string name="onboarding_maps_timeline_negative_content">Hãy tiếp tục bật chế độ này để Google có thể kịp thời gửi thông tin cập nhật dựa trên nhật ký về tuyến đường đi làm của bạn.</string>
+    <string name="onboarding_maps_timeline_negative_title">Dòng thời gian đang bật</string>
+    <string name="onboarding_maps_timeline_positive_content">Hãy bật chế độ này trong phần Cài đặt Tài khoản Google để Google kịp thời gửi thông tin cập nhật dựa trên nhật ký về tuyến đường đi làm của bạn.</string>
+    <string name="onboarding_maps_timeline_positive_title">Dòng thời gian đang tắt</string>
+    <string name="onboarding_no_data_network_dialog_message">"Bạn không có kết nối mạng.
+Đây có thể là sự cố tạm thời. Hãy thử lại hoặc kết nối với một mạng Wi-Fi khác."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Đóng</string>
+    <string name="onboarding_no_data_network_dialog_title">Đã xảy ra lỗi</string>
+    <string name="onboarding_permission_dialog_negative">Huỷ</string>
+    <string name="onboarding_permission_dialog_positive">Cài đặt Dòng thời gian</string>
+    <string name="onboarding_permissions_error_dialog_message">Bạn phải bật cả hai chế độ cài đặt để tiếp tục. Nhờ đó, Google Maps có thể truy cập thông tin về đường đi làm của bạn để giúp bạn sử dụng phương tiện công cộng một cách tối ưu.</string>
+    <string name="onboarding_permissions_error_dialog_title">Xác nhận cả hai chế độ cài đặt vị trí</string>
+    <string name="onboarding_permissions_introduction">Cho phép Google Maps truy cập thông tin về đường đi làm của bạn để giúp bạn sử dụng phương tiện công cộng một cách tối ưu. Bạn phải bật cả hai chế độ cài đặt để tiếp tục.</string>
+    <string name="onboarding_set_location">Thiết lập địa chỉ nhà riêng và nơi làm việc</string>
+    <string name="onboarding_setup_transit_mode">Thiết lập Chế độ trên phương tiện công cộng</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Luôn bật để bạn có thể dùng tai nghe</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Dùng Bluetooth trên đường đi làm</string>
+    <string name="onboarding_transit_mode_introduction">Nhấn vào ô \"Chế độ\" trong phần Cài đặt nhanh để bật Chế độ trên phương tiện công cộng và truy cập vào phần cài đặt.</string>
+    <string name="onboarding_transit_mode_introduction_link">Tìm hiểu thêm về các chế độ</string>
+    <string name="onboarding_transit_mode_main_footer_title">Sử dụng Chế độ trên phương tiện công cộng</string>
+    <string name="onboarding_transit_mode_setting_category">Âm lượng và khả năng kết nối của thiết bị</string>
+    <string name="onboarding_transit_mode_settings_introduction">Điều chỉnh âm lượng và bật Bluetooth khi bạn đang trên đường đi làm</string>
+    <string name="onboarding_transit_mode_silent">Im lặng</string>
+    <string name="onboarding_transit_mode_sound_on">Bật âm thanh</string>
+    <string name="onboarding_transit_mode_vibrate_only">Chỉ rung</string>
+    <string name="onboarding_transit_mode_volume_introduction">Điều chỉnh chế độ cài đặt âm lượng khi bạn đi phương tiện công cộng</string>
+    <string name="onboarding_work_address">Địa chỉ nơi làm việc</string>
+    <string name="transit_mode_connectivity_settings_category">Kết nối khi dùng phương tiện công cộng</string>
+    <string name="transit_mode_footer_introduction">Nắm bắt thông tin liên quan đến đường đi làm nhờ thông tin cập nhật theo thời gian thực về thời gian khởi hành, tình trạng chậm trễ và tuyến đường thay thế.</string>
+    <string name="transit_mode_footer_learn_more_text">Thiết lập thông báo về đường đi làm</string>
+    <string name="transit_mode_settings_introduction">Lên lịch để Chế độ trên phương tiện công cộng tự động bật lại và đặt các lựa chọn ưu tiên cho âm lượng thiết bị và Bluetooth.</string>
+    <string name="transit_mode_settings_title">Cài đặt Chế độ</string>
+    <string name="transit_mode_subtext">Đặt âm lượng, Bluetooth và nhiều chế độ khác</string>
+    <string name="transit_mode_title">Phương tiện công cộng</string>
+    <string name="transit_mode_volume_settings_category">Cài đặt âm lượng khi đi phương tiện công cộng</string>
+</resources>

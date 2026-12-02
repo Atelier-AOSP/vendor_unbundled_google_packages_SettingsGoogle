@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">ເພີ່ມບັນຊີ</string>
+    <string name="onboarding_add_location">ເພີ່ມສະຖານທີ່</string>
+    <string name="onboarding_address_confirm_introduction">ຢືນຢັນວ່າທີ່ຢູ່ຂອງທ່ານເປັນປັດຈຸບັນ ແລະ ຖືກຕ້ອງ, ຮວມທັງທີ່ຢູ່ທີ່ເຄີຍບັນທຶກໄວ້. ຂໍ້ມູນນີ້ຈຳເປັນເພື່ອອັບເດດການໂດຍສານໃຫ້ທ່ານ.</string>
+    <string name="onboarding_address_error_dialog_message">ສິ່ງນີ້ຈະຊ່ວຍໃຫ້ທ່ານຮັບການອັບເດດການເດີນທາງຂອງທ່ານໄດ້ຢ່າງທັນເວລາໃນຕອນທີ່ທ່ານຍັງຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ</string>
+    <string name="onboarding_address_error_dialog_title">ຕັ້ງສະຖານທີ່ເຮືອນ ແລະ ບ່ອນເຮັດວຽກເພື່ອສືບຕໍ່</string>
+    <string name="onboarding_address_introduction">ສິ່ງນີ້ຈະຊ່ວຍໃຫ້ທ່ານໄດ້ຮັບການອັບເດດການໂດຍສານຢ່າງທັນເວລາກ່ຽວກັບການທຽວຂອງທ່ານໃນເວລາທີ່ທ່ານຍັງຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ.</string>
+    <string name="onboarding_address_introduction_link">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບທີ່ຢູ່ເຮືອນ ແລະ ທີ່ຢູ່ບ່ອນເຮັດວຽກຂອງທ່ານ</string>
+    <string name="onboarding_allset_introduction">ການແຈ້ງເຕືອນຢູ່ໜ້າຈໍລັອກຈະມີປະໂຫຍດຫຼາຍຂຶ້ນເມື່ອຮຽນຮູ້ການເດີນທາງຂອງທ່ານ.</string>
+    <string name="onboarding_allset_title">ທ່ານພ້ອມໝົດແລ້ວ!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການອະນຸຍາດສະຖານທີ່</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">ເພື່ອຮັບຂໍ້ມູນອັບເດດການທຽວໂດຍໃຊ້ການໂດຍສານຢູ່ອຸປະກອນຂອງທ່ານ, ໃຫ້ອັບເດດການຕັ້ງຄ່າສະຖານທີ່ໃນພື້ນຫຼັງຂອງ Google ແຜນທີ່ຂອງທ່ານເປັນ \"ອະນຸຍາດຕະຫຼອດເວລາ\" ແລະ \"ໃຊ້ສະຖານທີ່ແບບລະອຽດ.\"</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">ບໍ່, ຂອບໃຈ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">ການຕັ້ງຄ່າ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">ຕ້ອງໄດ້ຮັບສິດເຂົ້າເຖິງສະຖານທີ່</string>
+    <string name="onboarding_background_location_button">ການຕັ້ງຄ່າ</string>
+    <string name="onboarding_background_location_dialog_message">"ໃນໜ້າຈໍຕໍ່ໄປ, ໃຫ້ເຊົາເລືອກ \"ອະນຸຍາດຕະຫຼອດເວລາ\" ເພື່ອປ່ຽນວິທີທີ່ແຜນທີ່ສາມາດເຂົ້າເຖິງສະຖານທີ່ຂອງທ່ານ.
+
+ການປ່ຽນການຕັ້ງຄ່ານີ້ອາດສົ່ງຜົນຕໍ່ຄຸນສົມບັດອື່ນໆຂອງແຜນທີ່."</string>
+    <string name="onboarding_background_location_dialog_positive">ເຂົ້າໄປການຕັ້ງຄ່າ</string>
+    <string name="onboarding_background_location_dialog_title">ເຂົ້າໄປການຕັ້ງຄ່າສະຖານທີ່ຂອງ Google ແຜນທີ່ບໍ?</string>
+    <string name="onboarding_background_location_negative_content">ເປີດການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອໃຫ້ Google ສາມາດສົ່ງຂໍ້ມູນການໂດຍສານໃຫ້ທ່ານໄດ້ທັນທີເມື່ອທ່ານຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ.</string>
+    <string name="onboarding_background_location_negative_title">ສະຖານທີ່ໃນພື້ນຫຼັງເປີດຢູ່</string>
+    <string name="onboarding_background_location_positive_content">ເປີດໃນການຕັ້ງຄ່ານີ້ເພື່ອໃຫ້ Google ສາມາດສົ່ງຂໍ້ມູນການໂດຍສານໃຫ້ທ່ານໄດ້ທັນທີເມື່ອທ່ານຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ.</string>
+    <string name="onboarding_background_location_positive_title">ສະຖານທີ່ໃນພື້ນຫຼັງຖືກປິດໄວ້ຢູ່</string>
+    <string name="onboarding_button_close">ປິດ</string>
+    <string name="onboarding_button_done">ແລ້ວໆ</string>
+    <string name="onboarding_button_next">ຕໍ່ໄປ</string>
+    <string name="onboarding_button_settings">ການຕັ້ງຄ່າການເດີນທາງ</string>
+    <string name="onboarding_button_skip">ຂ້າມ</string>
+    <string name="onboarding_button_to_google_wallet">ເຂົ້າໄປ Google Wallet</string>
+    <string name="onboarding_choose_account">ເລືອກບັນຊີ</string>
+    <string name="onboarding_confirm_location">ຢືນຢັນສະຖານທີ່ເຮືອນ ແລະ ສະຖານທີ່ເຮັດວຽກ</string>
+    <string name="onboarding_confirm_permissions">ຢືນຢັນການຕັ້ງຄ່າສະຖານທີ່</string>
+    <string name="onboarding_enable_location_dialog_message">ສະຖານທີ່ຂອງອຸປະກອນຂອງທ່ານປິດຢູ່. ເປີດໃຊ້ມັນເພື່ອໃຫ້ Google ສາມາດເຂົ້າເຖິງລາຍລະອຽດການທຽວຂອງທ່ານ.</string>
+    <string name="onboarding_enable_location_dialog_positive">ສືບຕໍ່</string>
+    <string name="onboarding_enable_location_dialog_title">ເປີດສະຖານທີ່ຂອງອຸປະກອນບໍ?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">ທ່ານສາມາດເລີ່ມຂັ້ນຕອນອີກຄັ້ງໄດ້ທຸກເວລາໂດຍການເປີດແອັບ Pixel ຂອງຂ້ອຍຂອງທ່ານ ແລ້ວເຂົ້າໄປ \"ເຄື່ອງມືໃນຊີວິດປະຈຳວັນ\"</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">ອອກ</string>
+    <string name="onboarding_exit_confirmation_dialog_title">ອອກຕອນນີ້ບໍ?</string>
+    <string name="onboarding_finish_introduction">ທ່ານພ້ອມແລ້ວ ແລະ ການອັບເດດການໂດຍສານຂອງທ່ານຈະປັບຕົວເຂົ້າກັບການເດີນທາງຂອງທ່ານ ເນື່ອງຈາກ Google ໃຊ້ເວລາສອງສາມອາທິດເພື່ອຮຽນຮູ້ຕາຕະລາງຂອງທ່ານ.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">ນອກຈາກນີ້, ທ່ານຍັງສາມາດເພີ່ມ ຫຼື ຈັດການບັດໂດຍສານໃນ Google Wallet ໄດ້ນຳ.</string>
+    <string name="onboarding_finish_title">ການສ້າງໂປຣໄຟລ໌</string>
+    <string name="onboarding_get_started">ເລີ່ມຕົ້ນ</string>
+    <string name="onboarding_home_address">ທີ່ຢູ່ເຮືອນ</string>
+    <string name="onboarding_introduction_alternative_sentence_content">ຕັ້ງຄ່າທີ່ຢູ່ເຮືອນ ແລະ ສະຖານທີ່ເຮັດວຽກເພື່ອຮັບຂໍ້ມູນອັບເດດກ່ຽວກັບການໂດຍສານໄດ້ທັນຕາມເວລາເມື່ອທ່ານທຽວ</string>
+    <string name="onboarding_introduction_first_sentence_content">ປັບປຸງປະສົບການການໂດຍສານຂອງທ່ານດ້ວຍການອັບເດດແບບສົດໆຢູ່ເຮືອນ ແລະ ໜ້າຈໍລັອກຂອງທ່ານ</string>
+    <string name="onboarding_introduction_first_sentence_title">ໄວ ແລະ ລ່ຽນໄຫຼ</string>
+    <string name="onboarding_introduction_second_sentence_content">ຢືນຢັນການຕັ້ງຄ່າສະຖານທີ່ໃນລະຫວ່າງການຕັ້ງເພື່ອໃຫ້ Google ສາມາດສົ່ງການອັບເດດແບບບຸກກ່ຽວກັບເວລາອອກເດີນທາງ, ຄວາມຫຼ້າຊ້າ ແລະ ເສັ້ນທາງທາງເລືອກ</string>
+    <string name="onboarding_introduction_second_sentence_title">ປັບແຕ່ງໄດ້ຢ່າງສົມບູນແບບ</string>
+    <string name="onboarding_introduction_third_sentence_content">ຕັ້ງຄ່າໂໝດການໂດຍສານເພື່ອປັບການຕັ້ງຄ່າໂທລະສັບຂອງທ່ານໂດຍອັດຕະໂນມັດໃນເວລາທີ່ທ່ານກຳລັງເດີນທາງ</string>
+    <string name="onboarding_introduction_third_sentence_title">ຊິ້ງຫາການທ່ອງທ່ຽວຂອງທ່ານແລ້ວ</string>
+    <string name="onboarding_introduction_title">ເດີນທາງໄດ້ສະດວກສະບາຍຂຶ້ນ</string>
+    <string name="onboarding_maps_timeline_button">ການຕັ້ງຄ່າທາມລາຍ</string>
+    <string name="onboarding_maps_timeline_dialog_message">ເພື່ອປິດທາມລາຍ, ໃຫ້ປ່ຽນການຕັ້ງຄ່າຂອງທ່ານໃນໜ້າຈໍຕໍ່ໄປ.</string>
+    <string name="onboarding_maps_timeline_dialog_title">ເຂົ້າໄປການຄວບຄຸມການເຄື່ອນໄຫວບັນຊີ Google ບໍ?</string>
+    <string name="onboarding_maps_timeline_negative_content">ເປີດການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອໃຫ້ Google ສາມາດສົ່ງຂໍ້ມູນອັບເດດໄດ້ໃນເວລາທີ່ເໝາະສົມ, ໂດຍອີງຕາມປະຫວັດການທຽວຂອງທ່ານ.</string>
+    <string name="onboarding_maps_timeline_negative_title">ທາມລາຍເປີດຢູ່</string>
+    <string name="onboarding_maps_timeline_positive_content">ເປີດໃນການຕັ້ງຄ່າບັນຊີ Google ຂອງທ່ານເພື່ອສົ່ງຂໍ້ມູນອັບເດດໄດ້ໃນເວລາທີ່ເໝາະສົມ, ໂດຍອີງຕາມປະຫວັດການທຽວຂອງທ່ານ.</string>
+    <string name="onboarding_maps_timeline_positive_title">ທາມລາຍປິດຢູ່</string>
+    <string name="onboarding_no_data_network_dialog_message">"ທ່ານບໍ່ມີການເຊື່ອມຕໍ່ເຄືອຂ່າຍ.
+ສິ່ງນີ້ສາມາດເປັນບັນຫາຊົ່ວຄາວໄດ້. ລອງອີກຄັ້ງ ຫຼື ເຊື່ອມຕໍ່ຫາເຄືອຂ່າຍ Wi-Fi ອື່ນ."</string>
+    <string name="onboarding_no_data_network_dialog_positive">ປິດ</string>
+    <string name="onboarding_no_data_network_dialog_title">ມີບາງຢ່າງຜິດພາດເກີດຂຶ້ນ</string>
+    <string name="onboarding_permission_dialog_negative">ຍົກເລີກ</string>
+    <string name="onboarding_permission_dialog_positive">ການຕັ້ງຄ່າທາມລາຍ</string>
+    <string name="onboarding_permissions_error_dialog_message">ການຕັ້ງຄ່າທັງສອງຈະຕ້ອງເປີດໃຊ້ຢູ່ເພື່ອດຳເນີນການຕໍ່. ນີ້ຈະເຮັດໃຫ້ Google ແຜນທີ່ສາມາດເຂົ້າເຖິງລາຍລະອຽດການເດີນທາງຂອງທ່ານເພື່ອໃຫ້ທ່ານສາມາດເພີ່ມປະສິດທິພາບໂດຍສານຂອງທ່ານໄດ້.</string>
+    <string name="onboarding_permissions_error_dialog_title">ຢືນຢັນການຕັ້ງຄ່າສະຖານທີ່ທັງສອງ</string>
+    <string name="onboarding_permissions_introduction">ອະນຸຍາດໃຫ້ Google ແຜນທີ່ເຂົ້າເຖິງລາຍລະອຽດການທຽວຂອງທ່ານເພື່ອໃຫ້ທ່ານສາມາດປັບການໂດຍສານຂອງທ່ານໄດ້ຢ່າງມີປະສິດທິພາບ. ການຕັ້ງຄ່າທັງສອງຢ່າງຕ້ອງເປີດໃຊ້ຢູ່ເພື່ອດຳເນີນການຕໍ່.</string>
+    <string name="onboarding_set_location">ຕັ້ງສະຖານທີ່ເຮືອນ ແລະ ສະຖານທີ່ເຮັດວຽກ</string>
+    <string name="onboarding_setup_transit_mode">ຕັ້ງຄ່າໂໝດການໂດຍສານ</string>
+    <string name="onboarding_transit_mode_bluetooth_text">ເປີດໃຊ້ຕະຫຼອດເພື່ອໃຫ້ທ່ານສາມາດໃຊ້ຫູຟັງໄດ້</string>
+    <string name="onboarding_transit_mode_bluetooth_title">ໃຊ້ Bluetooth ໃນຂະນະເດີນທາງ</string>
+    <string name="onboarding_transit_mode_introduction">ແຕະແຜ່ນ \"ໂໝດ\" ໃນການຕັ້ງຄ່າດ່ວນເພື່ອເປີດໂໝດການໂດຍສານ ແລະ ເຂົ້າເຖິງການຕັ້ງຄ່າຂອງໂໝດດັ່ງກ່າວ.</string>
+    <string name="onboarding_transit_mode_introduction_link">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບໂໝດ</string>
+    <string name="onboarding_transit_mode_main_footer_title">ກຳລັງໃຊ້ໂໝດການໂດຍສານ</string>
+    <string name="onboarding_transit_mode_setting_category">ສຽງ ແລະ ການເຊື່ອມຕໍ່ອຸປະກອນ</string>
+    <string name="onboarding_transit_mode_settings_introduction">ປັບລະດັບສຽງຂອງທ່ານ ແລະ ເປີດໃຊ້ Bluetooth ໃນຂະນະທີ່ທ່ານກຳລັງເດີນທາງ</string>
+    <string name="onboarding_transit_mode_silent">ປິດສຽງ</string>
+    <string name="onboarding_transit_mode_sound_on">ເປີດສຽງ</string>
+    <string name="onboarding_transit_mode_vibrate_only">ສັ່ນເທົ່ານັ້ນ</string>
+    <string name="onboarding_transit_mode_volume_introduction">ປັບແກ້ການຕັ້ງຄ່າລະດັບສຽງໃນຂະນະທີ່ທ່ານກຳລັງຢູ່ໃນການໂດຍສານສາທາລະນະ</string>
+    <string name="onboarding_work_address">ທີ່ຢູ່ບ່ອນເຮັດວຽກ</string>
+    <string name="transit_mode_connectivity_settings_category">ການເຊື່ອມຕໍ່ໃນລະຫວ່າງການໂດຍສານ</string>
+    <string name="transit_mode_footer_introduction">ກຽມພ້ອມກ່ອນການທຽວຂອງທ່ານດ້ວຍຂໍ້ມູນອັບເດດແບບສົດໆກ່ຽວກັບເວລາອອກເດີນທາງ, ຄວາມຫຼ້າຊ້າ ແລະ ເສັ້ນທາງທາງເລືອກ.</string>
+    <string name="transit_mode_footer_learn_more_text">ຕັ້ງຄ່າການແຈ້ງເຕືອນການທຽວ</string>
+    <string name="transit_mode_settings_introduction">ກຳນົດເວລາໃຫ້ໂໝດການໂດຍສານກັບຄືນມາເຮັດວຽກໂດຍອັດຕະໂນມັດ ແລະ ຕັ້ງຄ່າກຳນົດສຳລັບລະດັບສຽງ ແລະ Bluetooth ຂອງອຸປະກອນຂອງທ່ານ.</string>
+    <string name="transit_mode_settings_title">ການຕັ້ງຄ່າໂໝດ</string>
+    <string name="transit_mode_subtext">ຕັ້ງລະດັບສຽງ, Bluetooth ແລະ ອື່ນໆ</string>
+    <string name="transit_mode_title">ການໂດຍສານ</string>
+    <string name="transit_mode_volume_settings_category">ການຕັ້ງຄ່າລະດັບສຽງລະຫວ່າງການໂດຍສານ</string>
+</resources>

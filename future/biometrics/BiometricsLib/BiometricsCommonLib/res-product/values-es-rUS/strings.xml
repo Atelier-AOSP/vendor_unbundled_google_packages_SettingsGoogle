@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">Se borrarán todas las huellas dactilares actuales y no podrás usar la huella para desbloquear el teléfono ni verificar tu identidad hasta que vuelvas a configurar el Desbloqueo con huellas dactilares.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">Se borrarán todas las huellas dactilares actuales y no podrás usar la huella para desbloquear la tablet ni verificar tu identidad hasta que vuelvas a configurar el Desbloqueo con huellas dactilares.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Ahora puedes usar tu huella dactilar para desbloquear el teléfono o verificar tu identidad. Agrega otra huella para mayor comodidad.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Ahora puedes usar tu huella dactilar para desbloquear la tablet o verificar tu identidad. Agrega otra huella para mayor comodidad.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">Puedes borrar el modelo de rostro o desactivar la función Desbloqueo facial en cualquier momento en Configuración. Los modelos se almacenarán en el teléfono hasta que los borres.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">Puedes borrar el modelo de rostro o desactivar la función Desbloqueo facial en cualquier momento en Configuración. Los modelos se almacenarán en la tablet hasta que los borres.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Usa tu rostro para desbloquear el teléfono o verificar tu identidad en apps</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Usa tu rostro para desbloquear la tablet o verificar tu identidad en apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Usa tus huellas dactilares para desbloquear el teléfono o verificar tu identidad en apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Usa tus huellas dactilares para desbloquear la tablet o verificar tu identidad en apps</string>
+</resources>

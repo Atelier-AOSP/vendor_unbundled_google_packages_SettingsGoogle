@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">افزودن حساب</string>
+    <string name="onboarding_add_location">افزودن مکان</string>
+    <string name="onboarding_address_confirm_introduction">تأیید کنید که نشانی‌های شما، ازجمله نشانی‌هایی که قبلاً ذخیره شده است، جدید و دقیق باشند. این مورد برای ارائه به‌روزرسانی‌های حمل‌ونقل عمومی لازم است.</string>
+    <string name="onboarding_address_error_dialog_message">این کار به شما امکان می‌دهد وقتی هنوز در خانه یا محل کار هستید، برای سفر حومه‌ای خود، به‌روزرسانی‌هایی درباره حمل‌ونقل عمومی دریافت کنید</string>
+    <string name="onboarding_address_error_dialog_title">برای ادامه دادن، مکان خانه و محل کار را تنظیم کنید</string>
+    <string name="onboarding_address_introduction">این به شما امکان می‌دهد وقتی هنوز در خانه یا محل کار هستید، به‌روزرسانی‌های حمل‌ونقل عمومی را درباره رفت‌وآمد خود دریافت کنید.</string>
+    <string name="onboarding_address_introduction_link">درباره آدرس خانه و محل کار خود بیشتر بیاموزید</string>
+    <string name="onboarding_allset_introduction">اعلان‌های صفحه قفل با یادگیری سفر حومه‌ای شما مفیدتر خواهند شد.</string>
+    <string name="onboarding_allset_title">همه چیز آماده است!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">درباره اجازه‌های مکان بیشتر بدانید</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">‏برای دریافت به‌روزرسانی‌های سفر حومه‌ای برای حمل‌ونقل عمومی در دستگاهتان، تنظیمات مکان پس‌زمینه‌ای Google Maps را به‌روز کنید و روی «همیشه اجازه داشتن» و «استفاده از مکان دقیق» تنظیم کنید.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">نه متشکرم</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">تنظیمات</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">دسترسی به مکان لازم است</string>
+    <string name="onboarding_background_location_button">تنظیمات</string>
+    <string name="onboarding_background_location_dialog_message">"‏در صفحه بعدی، برای تغییر نحوه دسترسی Maps به موقعیت مکانی شما، «همیشه اجازه داشتن» را لغو انتخاب کنید.
+
+تغییر این تنظیم ممکن است سایر ویژگی‌های Maps را تحت تأثیر قرار دهد."</string>
+    <string name="onboarding_background_location_dialog_positive">رفتن به «تنظیمات»</string>
+    <string name="onboarding_background_location_dialog_title">‏به تنظیمات مکان Google Maps می‌روید؟</string>
+    <string name="onboarding_background_location_negative_content">‏این را روشن نگه دارید تا وقتی در خانه یا محل کار هستید، Google بتواند به‌موقع اطلاعات حمل‌ونقل عمومی را ارسال کند.</string>
+    <string name="onboarding_background_location_negative_title">مکان پس‌زمینه‌ای روشن است</string>
+    <string name="onboarding_background_location_positive_content">‏در «تنظیمات» آن را روشن کنید تا به Google اجازه دهید وقتی در خانه یا محل کار هستید، اطلاعات حمل‌ونقل عمومی را به‌موقع ارسال کند.</string>
+    <string name="onboarding_background_location_positive_title">«مکان پس‌زمینه‌ای» خاموش است</string>
+    <string name="onboarding_button_close">بستن</string>
+    <string name="onboarding_button_done">تمام</string>
+    <string name="onboarding_button_next">بعدی</string>
+    <string name="onboarding_button_settings">تنظیمات سفر حومه‌ای</string>
+    <string name="onboarding_button_skip">رد شدن</string>
+    <string name="onboarding_button_to_google_wallet">‏به کیف پول Google بروید.</string>
+    <string name="onboarding_choose_account">حسابی را انتخاب کنید</string>
+    <string name="onboarding_confirm_location">مکان‌های خانه و محل کار را تأیید کنید</string>
+    <string name="onboarding_confirm_permissions">تنظیمات مکان را تأیید کنید</string>
+    <string name="onboarding_enable_location_dialog_message">‏مکان دستگاهتان خاموش است. آن را روشن کنید تا Google بتواند به جزئیات سفر حومه‌ای شما دسترسی داشته باشد.</string>
+    <string name="onboarding_enable_location_dialog_positive">ادامه</string>
+    <string name="onboarding_enable_location_dialog_title">مکان دستگاه روشن شود؟</string>
+    <string name="onboarding_exit_confirmation_dialog_message">‏هرزمان بخواهید می‌توانید این جریان را ازطریق باز کردن برنامه «Pixel من» و رفتن به «ابزارهای روزانه» بازراه‌اندازی کنید</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">خارج شدن</string>
+    <string name="onboarding_exit_confirmation_dialog_title">اکنون خارج می‌شوید؟</string>
+    <string name="onboarding_finish_introduction">‏همه چیز آماده است. چند هفته طول می‌کشد تا Google برنامه زمانی شما را یاد بگیرد و به‌روزرسانی‌های حمل‌ونقل عمومی با سفر حومه‌ای شما هماهنگ خواهند شد.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">‏همچنین می‌توانید کارت‌های بلیت را در «کیف پول Google» اضافه کنید یا مدیریت کنید.</string>
+    <string name="onboarding_finish_title">درحال ایجاد کردن نمایه</string>
+    <string name="onboarding_get_started">شروع کنید</string>
+    <string name="onboarding_home_address">نشانی خانه</string>
+    <string name="onboarding_introduction_alternative_sentence_content">مکان‌های خانه و محل کارتان را تنظیم کنید تا به‌روزرسانی‌های حمل‌ونقل عمومی به‌موقع درباره سفر حومه‌ای خود دریافت کنید</string>
+    <string name="onboarding_introduction_first_sentence_content">تجربه حمل‌ونقل عمومی شما با به‌روزرسانی‌های هم‌زمان در صفحه اصلی و صفحه قفل بهینه‌سازی می‌شود</string>
+    <string name="onboarding_introduction_first_sentence_title">سریع و یکپارچه</string>
+    <string name="onboarding_introduction_second_sentence_content">‏تنظیمات مکان را درحین راه‌اندازی تأیید کنید تا Google بتواند به‌روزرسانی‌های پیش‌نگرانه درباره زمان خروج، تأخیرها، و مسیرهای جایگزین ارسال کند</string>
+    <string name="onboarding_introduction_second_sentence_title">کاملاً سفارشی‌سازی‌شده</string>
+    <string name="onboarding_introduction_third_sentence_content">حالت «حمل‌ونقل عمومی» را راه‌اندازی کنید تا تنظیمات تلفنتان هنگام سفر حومه‌ای شما به‌طور خودکار تنظیم شود</string>
+    <string name="onboarding_introduction_third_sentence_title">همگام‌سازی‌شده با سفر شما</string>
+    <string name="onboarding_introduction_title">سفر حومه‌ای‌تان را آسان کنید</string>
+    <string name="onboarding_maps_timeline_button">تنظیمات «خط زمان»</string>
+    <string name="onboarding_maps_timeline_dialog_message">برای خاموش کردن «خط زمان»، تنظیمات را در صفحه بعدی تغییر دهید.</string>
+    <string name="onboarding_maps_timeline_dialog_title">‏به کنترل‌های فعالیت‌های «حساب Google» می‌روید؟</string>
+    <string name="onboarding_maps_timeline_negative_content">‏این را روشن نگه دارید تا Google بتواند براساس سابقه سفر حومه‌ای شما در زمان مناسب به‌روزرسانی‌ها را ارسال کند.</string>
+    <string name="onboarding_maps_timeline_negative_title">«خط زمان» روشن است</string>
+    <string name="onboarding_maps_timeline_positive_content">‏آن را در تنظیمات «حساب Google» خود فعال کنید تا براساس سابقه سفر حومه‌ای‌تان، به‌روزرسانی‌ها در زمان مناسب ارسال شوند.</string>
+    <string name="onboarding_maps_timeline_positive_title">«خط زمان» خاموش است</string>
+    <string name="onboarding_no_data_network_dialog_message">"‏به شبکه متصل نیستید.
+این مشکل احتمالاً موقتی است. دوباره امتحان کنید یا به شبکه Wi-Fi دیگری متصل شوید."</string>
+    <string name="onboarding_no_data_network_dialog_positive">بستن</string>
+    <string name="onboarding_no_data_network_dialog_title">مشکلی پیش آمد</string>
+    <string name="onboarding_permission_dialog_negative">لغو</string>
+    <string name="onboarding_permission_dialog_positive">تنظیمات «خط زمان»</string>
+    <string name="onboarding_permissions_error_dialog_message">‏برای ادامه دادن، هر دو تنظیم باید روشن باشند. این دو تنظیم به Google Maps اجازه می‌دهند به جزئیات سفر حومه‌ای شما دسترسی داشته باشد تا بتوانید حمل‌ونقل عمومی‌تان را بهینه‌سازی کنید.</string>
+    <string name="onboarding_permissions_error_dialog_title">هر دو تنظیم مکان را تأیید کنید</string>
+    <string name="onboarding_permissions_introduction">‏به Google Maps اجازه دهید به جزئیات سفر حومه‌ای شما دسترسی داشته باشد تا بتوانید حمل‌ونقل عمومی‌تان را بهینه کنید. برای ادامه دادن، هر دو تنظیم باید روشن باشند.</string>
+    <string name="onboarding_set_location">تنظیم کردن مکان خانه و محل کار</string>
+    <string name="onboarding_setup_transit_mode">راه‌اندازی «حالت حمل‌ونقل عمومی»</string>
+    <string name="onboarding_transit_mode_bluetooth_text">همیشه روشن بگذارید تا بتوانید از هدفون استفاده کنید</string>
+    <string name="onboarding_transit_mode_bluetooth_title">استفاده کردن از بلوتوث درطول سفر حومه‌ای</string>
+    <string name="onboarding_transit_mode_introduction">برای روشن کردن «حالت حمل‌ونقل عمومی» و دسترسی به تنظیمات آن، روی کاشی «حالت‌ها» در «تنظیمات سریع» تک‌ضرب بزنید.</string>
+    <string name="onboarding_transit_mode_introduction_link">درباره حالت‌ها بیشتر بدانید</string>
+    <string name="onboarding_transit_mode_main_footer_title">بااستفاده از «حالت حمل‌ونقل عمومی»</string>
+    <string name="onboarding_transit_mode_setting_category">میزان صدای دستگاه و اتصال‌پذیری</string>
+    <string name="onboarding_transit_mode_settings_introduction">درحین سفر حومه‌ای، میزان صدا را تنظیم کنید و بلوتوث را روشن کنید</string>
+    <string name="onboarding_transit_mode_silent">بی‌صدا</string>
+    <string name="onboarding_transit_mode_sound_on">صدا روشن</string>
+    <string name="onboarding_transit_mode_vibrate_only">فقط لرزش</string>
+    <string name="onboarding_transit_mode_volume_introduction">وقتی در حمل‌ونقل عمومی هستید، تنظیمات صدا را تنظیم کنید</string>
+    <string name="onboarding_work_address">نشانی محل کار</string>
+    <string name="transit_mode_connectivity_settings_category">اتصال‌پذیری درحین سفر با حمل‌ونقل عمومی</string>
+    <string name="transit_mode_footer_introduction">با دریافت به‌روزرسانی‌های هم‌زمان درباره زمان خروج، تأخیرها، و مسیرهای جایگزین، کنترل سفر حومه‌ای خود را دردست بگیرید.</string>
+    <string name="transit_mode_footer_learn_more_text">راه‌اندازی کردن اعلان‌های سفر حومه‌ای</string>
+    <string name="transit_mode_settings_introduction">زمان‌هایی را برای روشن شدن خودکار و مجدد «حالت حمل‌ونقل عمومی» تعیین کنید، و اولویت‌هایی را برای بلوتوث و میزان صدای دستگاه تنظیم کنید.</string>
+    <string name="transit_mode_settings_title">تنظیمات حالت</string>
+    <string name="transit_mode_subtext">تنظیم میزان صدا، بلوتوث، و غیره</string>
+    <string name="transit_mode_title">حمل‌ونقل عمومی</string>
+    <string name="transit_mode_volume_settings_category">تنظیمات صدا درحین سفر با حمل‌ونقل عمومی</string>
+</resources>

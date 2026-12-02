@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">Agora non</string>
+    <string name="delete_all_fps_dialog_delete_button">Configurar agora</string>
+    <string name="delete_all_fps_dialog_title">Queres configurar o desbloqueo dactilar?</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">Engadir outra impresión dixital</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Canto máis uses o desbloqueo dactilar, mellor funcionará. Ademais, podes engadir máis impresións dixitais.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Canto máis uses o desbloqueo dactilar, mellor funcionará. Ademais, podes engadir máis impresións dixitais para maior comodidade.</string>
+    <string name="fingerprint_enroll_finish_title">Parece que todo está ben</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Engadiuse unha impresión dixital</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">O sensor de impresión dixital aparecerá na próxima pantalla. Para maior flexibilidade, configura como mínimo un dedo de cada man.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Limpa a pantalla para quitar as raias, os borróns ou as manchas. Ao facelo, axudas a capturar unha imaxe máis nítida da impresión dixital.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Limpa a pantalla antes de continuar</string>
+    <string name="frr_notification_button_got_it">Entendido</string>
+    <string name="frr_notification_description">Para gozar do mellor rendemento, sigue estes consellos:</string>
+    <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Máis información&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">Utiliza un protector de pantalla que conte coa certificación Made for Google. Os demais protectores de pantalla poden interferir no correcto funcionamento do sensor.</string>
+    <string name="frr_notification_non_mfg_sp_title">Usa un protector de pantalla con certificación</string>
+    <string name="frr_notification_reset_fingerprint_button">Eliminar e configurar desbloqueo dactilar</string>
+    <string name="frr_notification_reset_fingerprint_description">Con esta opción ás veces soluciónanse os problemas, sobre todo se hai pouco engadiches ou quitaches un protector de pantalla</string>
+    <string name="frr_notification_reset_fingerprint_title">Configura de novo o desbloqueo dactilar</string>
+    <string name="frr_notification_screen_protector_description">Pode afectar ao recoñecemento das impresións dixitais. Utiliza un protector de pantalla que conte coa certificación Made for Google. Os demais protectores de pantalla poden interferir no correcto funcionamento do sensor.</string>
+    <string name="frr_notification_screen_protector_title">Se usas un protector de pantalla...</string>
+    <string name="frr_notification_set_face_unlock_description">Usa o desbloqueo facial cando non se dea recoñecido a túa impresión dixital (por exemplo, cando teñas os dedos húmidos)</string>
+    <string name="frr_notification_set_face_unlock_title">Configura o desbloqueo facial</string>
+    <string name="frr_notification_title">Tes problemas co desbloqueo dactilar?</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">Tes máis información en &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">A túa cara só se almacena no dispositivo, non se envía nunca a Google.</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Para gozar da mellor experiencia, configura o desbloqueo facial canda o desbloqueo dactilar.</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Función segura e útil</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Se tes un protector de pantalla, colócao antes de configurar a impresión dixital para que o rendemento sexa óptimo.\n\nPara obter os mellores resultados, utiliza un protector de pantalla que conte coa certificación Made for Google. Se utilizas outros protectores, pode que non se detecte a túa impresión dixital.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">As túas impresións dixitais só se almacenan no dispositivo; non se envían nunca a Google.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Para gozar da mellor experiencia, engade dúas ou máis impresións dixitais e configura o desbloqueo facial.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Tes máis información en &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Barra de progreso. Toca dúas veces para %2$s.</string>
+    <string name="security_settings_udfps_enroll_start_message_new">Mantén todo o dedo sobre o sensor ata que notes unha vibración. Configura un dedo de cada vez.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">Mantén o dedo sobre o sensor ata que a barra de progreso se complete. Configura un dedo de cada vez.</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">スマートフォンが静止して画面が上に向いている間は、バイブレーションを弱くします</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">タブレットが静止して画面が上に向いている間は、バイブレーションを弱くします</string>
+    <string name="adaptive_charging_footer" product="default">バッテリーの劣化を防ぐために、スマートフォンは充電の習慣を学習し、フル充電が必要になるまで待機します。</string>
+    <string name="adaptive_charging_footer" product="tablet">バッテリーの劣化を防ぐために、タブレットは充電の習慣を学習し、フル充電が必要になるまで待機します。</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">バッテリーの劣化を防ぐために、スマートフォンをホルダーに装着している間は充電を 90% で一時停止します</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">バッテリーの劣化を防ぐために、タブレットをホルダーに装着している間は充電を 90% で一時停止します</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">バッテリーの劣化を防ぐために、スマートフォンをホルダーに装着している間は充電が 90% で一時停止されるようになります</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">バッテリーの劣化を防ぐために、タブレットをホルダーに装着している間は充電が 90% で一時停止されるようになります</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">次回スマートフォンをホルダーに装着した際、バッテリーを保護するために充電が 90% で一時停止されるようになります</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">次回タブレットをホルダーに装着した際、バッテリーを保護するために充電が 90% で一時停止されるようになります</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">バッテリーを保護するため、スマートフォンをホルダーに装着している間は充電を %1$s で一時停止します</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">バッテリーを保護するため、タブレットをホルダーに装着している間は充電を %1$s で一時停止します</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">スマートフォンを持ち上げるか画面をタップしたときに、顔認証を使用してロック解除できるようになりました。</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">タブレットを持ち上げるか画面をタップしたときに、顔認証を使用してロック解除できるようになりました。</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">スマートフォンを充電器に接続した際に、自動的に短時間 ON にします</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">タブレットを充電器に接続した際に、自動的に短時間 ON にします</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">顔認証を使用して、スマートフォンのロック解除や本人確認（アプリへのログインや購入の承認など）を行えるようになりました</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">顔認証を使用して、タブレットのロック解除や本人確認（アプリへのログインや購入の承認など）を行えるようになりました</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"顔認証を使用して、スマートフォンのロック解除や本人確認（アプリへのログインや購入の承認など）を行えるようになりました。
+
+顔認証は、十分に明るい環境で、マスクやサングラスを着けていない場合に最適に動作します。"</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"顔認証を使用して、タブレットのロック解除や本人確認（アプリへのログインや購入の承認など）を行えるようになりました。
+
+顔認証は、十分に明るい環境で、マスクやサングラスを着けていない場合に最適に動作します。"</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">スマートフォンを持ち上げるか画面をタップしたときに、顔認証を使用してロック解除できるようになりました。\n\n顔が十分に照らされていて、マスクやサングラスを着けていない場合は、顔認証が特に便利です。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">タブレットを持ち上げるか画面をタップしたときに、顔認証を使用してロック解除できるようになりました。\n\n顔が十分に照らされていて、マスクやサングラスを着けていない場合は、顔認証が特に便利です。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">スマートフォンを持ち上げるか画面をタップしたときに、顔認証を使用してロック解除できるようになりました。顔認証を使用するには、スマートフォンを折りたたむ必要があります。\n\n顔認証は、十分に明るい環境で、マスクやサングラスを着けていない場合に最適に動作します。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">タブレットを持ち上げるか画面をタップしたときに、顔認証を使用してロック解除できるようになりました。顔認証を使用するには、タブレットを折りたたむ必要があります。\n\n顔認証は、十分に明るい環境で、マスクやサングラスを着けていない場合に最適に動作します。</string>
+    <string name="suw_warranty_description" product="default">限定保証を確認するには、このデバイスを購入した国を選択してください。&lt;br />&lt;br />また、&lt;b>[設定] > [デバイス情報] > [限定保証]&lt;/b> に移動するか、g.co/devicewarranty にアクセスして確認することもできます。</string>
+    <string name="suw_warranty_description" product="tablet">限定保証を確認するには、このデバイスを購入した国を選択してください。&lt;br />&lt;br />また、&lt;b>[設定] > [タブレット情報] > [限定保証]&lt;/b> に移動するか、g.co/devicewarranty にアクセスして確認することもできます。</string>
+    <string name="suw_warranty_description_content" product="default">限定保証を確認するには、このデバイスを購入した国を選択してください。また、[設定] > [デバイス情報] > [限定保証] に移動するか、g.co/devicewarranty にアクセスして確認することもできます。</string>
+    <string name="suw_warranty_description_content" product="tablet">限定保証を確認するには、このデバイスを購入した国を選択してください。また、[設定] > [タブレット情報] > [限定保証] に移動するか、g.co/devicewarranty にアクセスして確認することもできます。</string>
+    <string name="unified_battery_saver_page_intro" product="default">次の充電までスマートフォンのバッテリーが切れないよう、電力を節約します</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">次の充電までタブレットのバッテリーが切れないよう、電力を節約します</string>
+</resources>

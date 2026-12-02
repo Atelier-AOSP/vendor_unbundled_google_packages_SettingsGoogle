@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Zvogëlon forcën e dridhjeve kur telefoni është i palëvizur dhe ekrani është i kthyer lart</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Zvogëlon forcën e dridhjeve kur tableti është i palëvizur dhe ekrani është i kthyer lart</string>
+    <string name="adaptive_charging_footer" product="default">Për të ndihmuar në zgjatjen e jetëgjatësisë së baterisë, telefoni yt mëson rutinën tënde të karikimit dhe pret derisa të kesh nevojë për të që të karikohet plotësisht.</string>
+    <string name="adaptive_charging_footer" product="tablet">Për të ndihmuar në zgjatjen e jetëgjatësisë së baterisë, tableti yt mëson rutinën tënde të karikimit dhe pret derisa të kesh nevojë për të që të karikohet plotësisht.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Për të ndihmuar në zgjatjen e jetëgjatësisë së baterisë, karikimi është vendosur në pritje në 90% ndërsa telefoni është i lidhur me stacionin</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Për të ndihmuar në zgjatjen e jetëgjatësisë së baterisë, karikimi është vendosur në pritje në 90% ndërsa tableti është i lidhur me stacionin</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Për të ndihmuar në zgjatjen e jetëgjatësisë së baterisë, karikimi do të vendoset në pritje në 90% ndërsa telefoni është i lidhur me stacionin</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Për të ndihmuar në zgjatjen e jetëgjatësisë së baterisë, karikimi do të vendoset në pritje në 90% ndërsa tableti është i lidhur me stacionin</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Herën tjetër që telefoni yt do të jetë i lidhur me stacionin, karikimi do të vendoset në pritje në 90% për të mbrojtur baterinë</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Herën tjetër që tableti yt do të jetë i lidhur me stacionin, karikimi do të vendoset në pritje në 90% për të mbrojtur baterinë</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Për të mbrojtur baterinë tënde, karikimi vendoset në pauzë në %1$s kur telefoni yt është i lidhur me stacionin</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Për të mbrojtur baterinë tënde, karikimi vendoset në pauzë në %1$s kur tableti yt është i lidhur me stacionin</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Tani kur ngre telefonin ose troket në ekran, mund të përdorësh fytyrën tënde për ta shkyçur.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Tani kur ngre tabletin ose troket në ekran, mund të përdorësh fytyrën tënde për ta shkyçur.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Do të aktivizohet automatikisht për një periudhë të shkurtër kur telefoni yt të jetë i lidhur me një karikues</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Do të aktivizohet automatikisht për një periudhë të shkurtër kur tableti yt të jetë i lidhur me një karikues</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Tani mund të përdorësh fytyrën tënde për të shkyçur telefonin ose për të verifikuar që je ti, p.sh. kur identifikohesh në aplikacione ose kur miraton një blerje</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Tani mund të përdorësh fytyrën tënde për të shkyçur tabletin ose për të verifikuar që je ti, p.sh. kur identifikohesh në aplikacione ose kur miraton një blerje</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Tani mund të përdorësh fytyrën për të shkyçur telefonin ose për të verifikuar që je ti, si p.sh. kur identifikohesh në aplikacione ose kur miraton një blerje.
+
+\"Shkyçja me fytyrë\" funksionon më mirë kur ka ndriçim të mjaftueshëm dhe nuk ke vënë një maskë ose syze të errëta."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Tani mund të përdorësh fytyrën për të shkyçur tabletin ose për të verifikuar që je ti, si p.sh. kur identifikohesh në aplikacione ose kur miraton një blerje.
+
+\"Shkyçja me fytyrë\" funksionon më mirë kur ka ndriçim të mjaftueshëm dhe nuk ke vënë një maskë ose syze të errëta."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Tani kur ngre telefonin ose troket ekranin, mund të përdorësh fytyrën tënde për ta shkyçur.\n\n\"Shkyçja me fytyrë\" funksionon më mirë kur ka mjaftueshëm ndriçim dhe nuk ke vënë një maskë ose syze të errëta.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Tani kur ngre tabletin ose troket ekranin, mund të përdorësh fytyrën tënde për ta shkyçur.\n\n\"Shkyçja me fytyrë\" funksionon më mirë kur ka mjaftueshëm ndriçim dhe nuk ke vënë një maskë ose syze të errëta.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Tani kur ngre telefonin ose troket në ekran, mund të përdorësh fytyrën tënde për ta shkyçur. Telefoni yt duhet të jetë i palosur për të përdorur \"Shkyçjen me fytyrë\".\n\n\"Shkyçja me fytyrë\" funksionon më mirë kur ka ndriçim të mjaftueshëm dhe nuk ke vënë një maskë ose syze të errëta.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Tani kur ngre tabletin ose troket në ekran, mund të përdorësh fytyrën tënde për ta shkyçur. Tableti yt duhet të jetë i palosur për të përdorur \"Shkyçjen me fytyrë\".\n\n\"Shkyçja me fytyrë\" funksionon më mirë kur ka ndriçim të mjaftueshëm dhe nuk ke vënë një maskë ose syze të errëta.</string>
+    <string name="suw_warranty_description" product="default">Për të parë garancinë e kufizuar, zgjidh shtetin ku e ke blerë këtë pajisje.&lt;br />&lt;br />Garancia ofrohet gjithashtu te &lt;b>Cilësimet > Rreth telefonit > Garancia e kufizuar&lt;/b> dhe g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Për të parë garancinë e kufizuar, zgjidh shtetin ku e ke blerë këtë pajisje.&lt;br />&lt;br />Garancia ofrohet gjithashtu te &lt;b>Cilësimet > Rreth tabletit > Garancia e kufizuar&lt;/b> dhe g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Për të parë garancinë e kufizuar, zgjidh shtetin ku e ke blerë këtë pajisje. Garancia ofrohet gjithashtu te \"Cilësimet\", më pas te \"Rreth telefonit\" dhe më pas te \"Garancia e kufizuar\" dhe g.co/devicewarranty</string>
+    <string name="suw_warranty_description_content" product="tablet">Për të parë garancinë e kufizuar, zgjidh shtetin ku e ke blerë këtë pajisje. Garancia ofrohet gjithashtu te \"Cilësimet\", më pas te \"Rreth tabletit dhe më pas te \"Garancia e kufizuar\" dhe g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Kurse energjinë për të ndihmuar që bateria e telefonit të zgjasë më shumë midis karikimeve</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Kurse energjinë për të ndihmuar që bateria e tabletit të zgjasë më shumë midis karikimeve</string>
+</resources>

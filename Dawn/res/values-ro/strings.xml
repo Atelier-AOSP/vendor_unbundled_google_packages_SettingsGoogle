@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">Adaugă un cont</string>
+    <string name="onboarding_add_location">Adaugă o locație</string>
+    <string name="onboarding_address_confirm_introduction">Confirmă că adresele sunt actuale și exacte, inclusiv cele salvate anterior. Acțiunea este necesară pentru a-ți trimite actualizări privind transportul public.</string>
+    <string name="onboarding_address_error_dialog_message">Astfel, vei primi actualizări în timp util despre transportul public pentru navetă când ești încă acasă sau la serviciu</string>
+    <string name="onboarding_address_error_dialog_title">Setează locațiile de acasă și de serviciu pentru a continua</string>
+    <string name="onboarding_address_introduction">Astfel, vei primi actualizări în timp util despre transportul public pentru navetă când ești încă acasă sau la serviciu.</string>
+    <string name="onboarding_address_introduction_link">Află mai multe despre adresele de acasă și de serviciu</string>
+    <string name="onboarding_allset_introduction">Notificările de pe ecranul de blocare vor deveni mai utile pe măsură ce învață detalii despre naveta ta.</string>
+    <string name="onboarding_allset_title">Gata!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Află mai multe despre permisiunile pentru locație</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Pentru a primi actualizări privind naveta cu transportul public pe dispozitiv, actualizează setările de accesare a locației în fundal pentru Google Maps la Permite întotdeauna și Folosește locația exactă.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">Nu, mulțumesc</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">Setări</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">Este necesar accesul la locație</string>
+    <string name="onboarding_background_location_button">Setări</string>
+    <string name="onboarding_background_location_dialog_message">"Pe ecranul următor, debifează Permite întotdeauna pentru a schimba modul în care Maps îți poate accesa locația.
+
+Modificarea acestei setări poate afecta alte funcții Maps."</string>
+    <string name="onboarding_background_location_dialog_positive">Accesează Setările</string>
+    <string name="onboarding_background_location_dialog_title">Accesezi setările privind locația Google Maps?</string>
+    <string name="onboarding_background_location_negative_content">Menține opțiunea activată ca Google să-ți poată trimite la timp informații privind transportul public când ești acasă sau la serviciu.</string>
+    <string name="onboarding_background_location_negative_title">Accesarea locației în fundal este activată</string>
+    <string name="onboarding_background_location_positive_content">Activează în Setări pentru a permite ca Google să-ți trimită la timp informații privind transportul public când ești acasă sau la serviciu.</string>
+    <string name="onboarding_background_location_positive_title">Accesarea locației în fundal: dezactivată</string>
+    <string name="onboarding_button_close">Închide</string>
+    <string name="onboarding_button_done">Gata</string>
+    <string name="onboarding_button_next">Înainte</string>
+    <string name="onboarding_button_settings">Setări pentru navetă</string>
+    <string name="onboarding_button_skip">Omite</string>
+    <string name="onboarding_button_to_google_wallet">Accesează Portofelul Google</string>
+    <string name="onboarding_choose_account">Alege un cont</string>
+    <string name="onboarding_confirm_location">Confirmă locațiile de acasă și de la serviciu</string>
+    <string name="onboarding_confirm_permissions">Confirmă setările privind locația</string>
+    <string name="onboarding_enable_location_dialog_message">Locația dispozitivului este dezactivată. Activeaz-o pentru ca Google să-ți poată accesa detaliile navetei.</string>
+    <string name="onboarding_enable_location_dialog_positive">Continuă</string>
+    <string name="onboarding_enable_location_dialog_title">Activezi localizarea dispozitivului?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Poți oricând să repornești fluxul deschizând aplicația Dispozitivul meu Pixel și navigând la Instrumente zilnice</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">Ieși</string>
+    <string name="onboarding_exit_confirmation_dialog_title">Ieși acum?</string>
+    <string name="onboarding_finish_introduction">Ești gata. Actualizările despre transportul public se vor adapta la naveta ta. Google are nevoie de câteva săptămâni pentru a-ți învăța programul.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Poți să adaugi sau să gestionezi bilete pentru transportul public în Portofelul Google.</string>
+    <string name="onboarding_finish_title">Se creează profilul</string>
+    <string name="onboarding_get_started">Începe</string>
+    <string name="onboarding_home_address">Adresa de acasă</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Setează locațiile de acasă și de serviciu pentru a primi actualizări în timp util despre transportul public pentru navetă</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimizează-ți experiența cu transportul public cu actualizări în timp real pe ecranul de pornire și de blocare</string>
+    <string name="onboarding_introduction_first_sentence_title">Rapid și fără probleme</string>
+    <string name="onboarding_introduction_second_sentence_content">Confirmă setările privind locația în timpul configurării pentru ca Google să poată trimite actualizări proactive despre orele de plecare, întârzieri și traseele alternative</string>
+    <string name="onboarding_introduction_second_sentence_title">Personalizat perfect</string>
+    <string name="onboarding_introduction_third_sentence_content">Configurează modul Transport în comun pentru a ajusta automat setările telefonului când călătorești</string>
+    <string name="onboarding_introduction_third_sentence_title">Sincronizat cu călătoriile tale</string>
+    <string name="onboarding_introduction_title">Simplifică naveta</string>
+    <string name="onboarding_maps_timeline_button">Setări pentru cronologie</string>
+    <string name="onboarding_maps_timeline_dialog_message">Pentru a dezactiva Cronologia, modifică setările în ecranul următor.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Accesezi Opțiunile privind activitatea Contului Google?</string>
+    <string name="onboarding_maps_timeline_negative_content">Activează această opțiune pentru ca Google să poată trimite actualizări la momentul potrivit, pe baza istoricului tău de navetă.</string>
+    <string name="onboarding_maps_timeline_negative_title">Cronologia este activată</string>
+    <string name="onboarding_maps_timeline_positive_content">Activează în setările Contului Google pentru a trimite actualizări la momentul potrivit, pe baza istoricului tău de navetă.</string>
+    <string name="onboarding_maps_timeline_positive_title">Cronologia e dezactivată</string>
+    <string name="onboarding_no_data_network_dialog_message">"Nu ai conexiune la rețea.
+Poate fi o problemă temporară. Încearcă din nou sau conectează-te la altă rețea Wi-Fi."</string>
+    <string name="onboarding_no_data_network_dialog_positive">Închide</string>
+    <string name="onboarding_no_data_network_dialog_title">A apărut o eroare</string>
+    <string name="onboarding_permission_dialog_negative">Anulează</string>
+    <string name="onboarding_permission_dialog_positive">Setări pentru cronologie</string>
+    <string name="onboarding_permissions_error_dialog_message">Ambele setări trebuie să fie activate pentru a continua. Astfel, Google Maps poate să-ți acceseze detaliile navetei, astfel încât să-ți poți optimiza transportul.</string>
+    <string name="onboarding_permissions_error_dialog_title">Confirmă ambele setări privind locația</string>
+    <string name="onboarding_permissions_introduction">Permite ca Google Maps să-ți acceseze detaliile navetei, astfel încât să-ți poți optimiza transportul. Ambele setări trebuie să fie activate pentru a continua.</string>
+    <string name="onboarding_set_location">Setează adresele de acasă și de la serviciu</string>
+    <string name="onboarding_setup_transit_mode">Configurează modul Transport în comun</string>
+    <string name="onboarding_transit_mode_bluetooth_text">Activează întotdeauna ca să poți folosi căștile</string>
+    <string name="onboarding_transit_mode_bluetooth_title">Folosește Bluetooth în timpul navetei</string>
+    <string name="onboarding_transit_mode_introduction">Atinge cardul Moduri din Setări rapide pentru a activa modul Transport în comun și a accesa setările acestuia.</string>
+    <string name="onboarding_transit_mode_introduction_link">Află mai multe despre moduri</string>
+    <string name="onboarding_transit_mode_main_footer_title">Folosirea modului Transport în comun</string>
+    <string name="onboarding_transit_mode_setting_category">Volumul și conectivitatea dispozitivului</string>
+    <string name="onboarding_transit_mode_settings_introduction">Ajustează volumul și activează Bluetooth în timpul călătoriei</string>
+    <string name="onboarding_transit_mode_silent">Silențios</string>
+    <string name="onboarding_transit_mode_sound_on">Sunet activat</string>
+    <string name="onboarding_transit_mode_vibrate_only">Doar vibrații</string>
+    <string name="onboarding_transit_mode_volume_introduction">Ajustează setările de volum când ești în transport public</string>
+    <string name="onboarding_work_address">Adresa de serviciu</string>
+    <string name="transit_mode_connectivity_settings_category">Conectivitatea în timpul transportului public</string>
+    <string name="transit_mode_footer_introduction">Fii la curent cu naveta cu actualizări în timp real despre orele de plecare, întârzieri și traseele alternative.</string>
+    <string name="transit_mode_footer_learn_more_text">Configurează notificările privind naveta</string>
+    <string name="transit_mode_settings_introduction">Programează ore pentru ca modul Transport în comun să se activeze automat și setează preferințele pentru volumul dispozitivului și Bluetooth.</string>
+    <string name="transit_mode_settings_title">Setările modului</string>
+    <string name="transit_mode_subtext">Setează volumul, Bluetooth și altele</string>
+    <string name="transit_mode_title">Transport în comun</string>
+    <string name="transit_mode_volume_settings_category">Setări de volum în timpul transportului public</string>
+</resources>

@@ -1,0 +1,17 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Only SettingsGoogle-GeneralAccess uses this library; it has no resources.
+android_library {
+    name: "SettingsGoogle-HardwareInfo",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+    ],
+    use_resource_processor: true,
+    static_libs: [
+        "Settings-core",
+    ],
+    manifest: "AndroidManifest.xml",
+}

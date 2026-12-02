@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">Riprova</string>
+    <string name="face_enroll_partial_dialog_message">"È tutto pronto, ma alcune angolazioni del tuo volto non sono state acquisite.
+
+Puoi riprovare a configurare lo Sblocco con il Volto in un secondo momento nelle Impostazioni."</string>
+    <string name="face_enroll_partial_dialog_title">Sblocco con il Volto configurato</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">Timeout configurazione dello Sblocco con il Volto</string>
+    <string name="face_enroll_timeout_dialog_title">Serve aiuto?</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantieni il volto al centro del cerchio e guarda direttamente il tuo smartphone inclinando la testa.
+
+Se hai difficoltà a muovere la testa, prova la configurazione rapida. La configurazione rapida richiede meno movimenti, ma inizialmente il riconoscimento del volto potrebbe essere meno preciso."</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">Riprova ora o configura lo Sblocco con il Volto in un secondo momento nelle Impostazioni</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">Prova configurazione rapida</string>
+    <string name="face_enrolling_cancel">Annulla</string>
+    <string name="face_enrolling_center_head_circle">"Centra la testa all'interno del cerchio"</string>
+    <string name="face_enrolling_do_it_later">Più tardi</string>
+    <string name="face_enrolling_error_dialog_message">Si è verificato un problema. Riprova più tardi.</string>
+    <string name="face_enrolling_error_dialog_ok">OK</string>
+    <string name="face_enrolling_error_dialog_title">Registrazione non completata</string>
+    <string name="face_enrolling_low_quality_dialog_message">I dettagli del volto non erano chiari. Evita la luce fioca, le ombre o la forte retroilluminazione.</string>
+    <string name="face_enrolling_low_quality_dialog_title">"Regola l'illuminazione e non ti muovere"</string>
+    <string name="face_enrolling_multiple_faces_subtitle">È possibile configurare un solo volto alla volta</string>
+    <string name="face_enrolling_multiple_faces_title">È stato rilevato un altro volto</string>
+    <string name="face_enrolling_poor_gaze">Guarda dritto nel telefono</string>
+    <string name="face_enrolling_posture_changed_message">Lo smartphone deve rimanere piegato o non piegato per configurare Sblocco con il Volto</string>
+    <string name="face_enrolling_sensor_dirty">Pulisci la parte superiore dello schermo, inclusa la barra nera.</string>
+    <string name="face_enrolling_stay_still">Resta immobile per qualche secondo</string>
+    <string name="face_enrolling_tilt_head_down">Abbassa la testa</string>
+    <string name="face_enrolling_tilt_head_to_arrow">Inclina la testa verso la freccia</string>
+    <string name="face_enrolling_tilt_head_up">Solleva la testa</string>
+    <string name="face_enrolling_title_accessibility">Tieni lo smartphone davanti al volto</string>
+    <string name="face_enrolling_title_accessibility_progress">Continua a guardare direttamente verso lo smartphone</string>
+    <string name="face_enrolling_too_close">Allontana il telefono</string>
+    <string name="face_enrolling_too_dark">Il volto non è visibile. Prova con più luce.</string>
+    <string name="face_enrolling_too_far">Avvicina lo smartphone</string>
+    <string name="face_enrolling_too_high">Sposta lo smartphone più in basso</string>
+    <string name="face_enrolling_too_left">Sposta lo smartphone verso destra</string>
+    <string name="face_enrolling_too_low">Sposta lo smartphone più in alto</string>
+    <string name="face_enrolling_too_right">Sposta lo smartphone verso sinistra</string>
+</resources>

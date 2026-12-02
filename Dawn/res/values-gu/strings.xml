@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">એકાઉન્ટ ઉમેરો</string>
+    <string name="onboarding_add_location">કોઈ લોકેશન ઉમેરો</string>
+    <string name="onboarding_address_confirm_introduction">કન્ફર્મ કરો કે તમે અગાઉ સાચવ્યા હોય તે સહિતના તમારા સરનામા વર્તમાન અને ચોક્કસ છે. આ તમને પરિવહનની અપડેટ આપવા માટે જરૂરી છે.</string>
+    <string name="onboarding_address_error_dialog_message">આ તમને તમે તમારા ઘર કે ઑફિસમાં હો ત્યારે પણ તમારી મુસાફરી વિશે પરિવહનની અપડેટ સમયસર મેળવવા દેશે</string>
+    <string name="onboarding_address_error_dialog_title">ચાલુ રાખવા માટે ઘર અને ઑફિસના લોકેશન સેટ કરો</string>
+    <string name="onboarding_address_introduction">આ તમને તમે ઘર કે ઑફિસમાં હો ત્યારે પણ તમારી મુસાફરી વિશે પરિવહનની અપડેટ સમયસર મેળવવા દેશે.</string>
+    <string name="onboarding_address_introduction_link">તમારા ઘર અને ઑફિસના સરનામા વિશે વધુ જાણો</string>
+    <string name="onboarding_allset_introduction">લૉકસ્ક્રીન પરના નોટિફિકેશન જેમ જેમ તમારી મુસાફરી વિશે જાણશે, તેમ તેમ તે વધુ મદદરૂપ બનતા જશે.</string>
+    <string name="onboarding_allset_title">તમે તૈયાર છો!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">લોકેશનની પરવાનગીઓ વિશે વધુ જાણો</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">તમારા ડિવાઇસ પર પરિવહન વિશેની અપડેટ મેળવવા માટે, તમારા Google Mapsના, બૅકગ્રાઉન્ડમાં લોકેશનના ઍક્સેસ સંબંધિત સેટિંગને \"હંમેશાં મંજૂરી આપો\" અને \"સચોટ લોકેશનનો ઉપયોગ કરો\" પર અપડેટ કરો.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">ના, આભાર</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">સેટિંગ</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">લોકેશનનો ઍક્સેસ જરૂરી છે</string>
+    <string name="onboarding_background_location_button">સેટિંગ</string>
+    <string name="onboarding_background_location_dialog_message">"આગલી સ્ક્રીન પર, Mapsની તમારું લોકેશન ઍક્સેસ કરવાની રીત બદલવા માટે \"હંમેશાં મંજૂરી આપો\" નાપસંદ કરો.
+
+આ સેટિંગ બદલવાથી Mapsની અન્ય સુવિધાઓ પર કદાચ અસર પડી શકે છે."</string>
+    <string name="onboarding_background_location_dialog_positive">સેટિંગ પર જાઓ</string>
+    <string name="onboarding_background_location_dialog_title">Google Mapsના લોકેશન સેટિંગ પર જઈએ?</string>
+    <string name="onboarding_background_location_negative_content">આને ચાલુ રાખો, જેથી જ્યારે તમે ઘરે કે ઑફિસમાં હો, ત્યારે Google તમને સમયસર પરિવહનની માહિતી મોકલી શકે.</string>
+    <string name="onboarding_background_location_negative_title">બૅકગ્રાઉન્ડમાં લોકેશનનો ઍક્સેસ ચાલુ છે</string>
+    <string name="onboarding_background_location_positive_content">જ્યારે તમે ઘરે કે ઑફિસમાં હો, ત્યારે Googleને તમને સમયસર પરિવહનની માહિતી મોકલવાની મંજૂરી આપવા માટે સેટિંગમાં ચાલુ કરો.</string>
+    <string name="onboarding_background_location_positive_title">બૅકગ્રાઉન્ડમાં લોકેશનનો ઍક્સેસ બંધ છે</string>
+    <string name="onboarding_button_close">બંધ કરો</string>
+    <string name="onboarding_button_done">થઈ ગયું</string>
+    <string name="onboarding_button_next">આગળ</string>
+    <string name="onboarding_button_settings">મુસાફરી સંબંધિત સેટિંગ</string>
+    <string name="onboarding_button_skip">છોડો</string>
+    <string name="onboarding_button_to_google_wallet">Google Wallet પર જાઓ</string>
+    <string name="onboarding_choose_account">કોઈ એકાઉન્ટ પસંદ કરો</string>
+    <string name="onboarding_confirm_location">ઘર અને નોકરીનું લોકેશન કન્ફર્મ કરો</string>
+    <string name="onboarding_confirm_permissions">લોકેશન સેટિંગ કન્ફર્મ કરો</string>
+    <string name="onboarding_enable_location_dialog_message">તમારા ડિવાઇસનું લોકેશન બંધ છે. તેને ચાલુ કરો, જેથી કરીને Google તમારી મુસાફરીની વિગતો ઍક્સેસ કરી શકે.</string>
+    <string name="onboarding_enable_location_dialog_positive">ચાલુ રાખો</string>
+    <string name="onboarding_enable_location_dialog_title">ડિવાઇસનું લોકેશન ચાલુ કરીએ?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">તમે કોઈપણ સમયે તમારી My Pixel ઍપ ખોલીને અને \"દરરોજના ટૂલ\" પર નૅવિગેટ કરીને ફ્લો ફરી શરૂ કરી શકો છો</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">બહાર નીકળો</string>
+    <string name="onboarding_exit_confirmation_dialog_title">હમણાં બહાર નીકળીએ?</string>
+    <string name="onboarding_finish_introduction">તમે તૈયાર છો અને તમારા પરિવહનની અપડેટ તમારી મુસાફરીને અનુરૂપ બનશે, કારણ કે Googleને તમારું શેડ્યૂલ જાણવામાં થોડા અઠવાડિયા લાગે છે.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">તમે Google Walletમાં પરિવહન પાસ ઉમેરી શકો છો અથવા તેમને મેનેજ પણ કરી શકો છો.</string>
+    <string name="onboarding_finish_title">પ્રોફાઇલ બનાવી રહ્યાં છીએ</string>
+    <string name="onboarding_get_started">શરૂ કરો</string>
+    <string name="onboarding_home_address">ઘરનું સરનામું</string>
+    <string name="onboarding_introduction_alternative_sentence_content">તમારી મુસાફરી વિશે સમયસર પરિવહન સંબંધિત અપડેટ મેળવવા માટે તમારા ઘર અને નોકરીના લોકેશન સેટ કરો</string>
+    <string name="onboarding_introduction_first_sentence_content">તમારી હોમ અને લૉક સ્ક્રીન પર રિઅલ-ટાઇમ અપડેટ સાથે તમારા પરિવહનના અનુભવને ઑપ્ટિમાઇઝ કરો</string>
+    <string name="onboarding_introduction_first_sentence_title">ઝડપી અને વિક્ષેપરહિત</string>
+    <string name="onboarding_introduction_second_sentence_content">સેટઅપ દરમિયાન લોકેશનના સેટિંગ કન્ફર્મ કરો, જેથી Google ઉપડવાના સમય, વિલંબ અને વૈકલ્પિક રસ્તા વિશે સક્રિય અપડેટ મોકલી શકે</string>
+    <string name="onboarding_introduction_second_sentence_title">ચોક્કસ રીતે કસ્ટમાઇઝ કરેલી</string>
+    <string name="onboarding_introduction_third_sentence_content">તમે મુસાફરી કરી રહ્યાં હો ત્યારે તમારા ફોનના સેટિંગની ઑટોમૅટિક રીતે ગોઠવણ કરવા માટે પરિવહન મોડનું સેટઅપ કરો</string>
+    <string name="onboarding_introduction_third_sentence_title">તમારી મુસાફરી સાથે સિંક થતી સુવિધા</string>
+    <string name="onboarding_introduction_title">તમારી મુસાફરી સરળ બનાવો</string>
+    <string name="onboarding_maps_timeline_button">ટાઇમલાઇન સેટિંગ</string>
+    <string name="onboarding_maps_timeline_dialog_message">ટાઇમલાઇન બંધ કરવા માટે, આગલી સ્ક્રીન પર તમારા સેટિંગ બદલો.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google એકાઉન્ટ ઍક્ટિવિટી કન્ટ્રોલ પર જઈએ?</string>
+    <string name="onboarding_maps_timeline_negative_content">આને ચાલુ રાખો, જેથી તમારી મુસાફરીના ઇતિહાસના આધારે યોગ્ય સમયે Google તમને અપડેટ મોકલી શકે.</string>
+    <string name="onboarding_maps_timeline_negative_title">ટાઇમલાઇન ચાલુ છે</string>
+    <string name="onboarding_maps_timeline_positive_content">તમારી મુસાફરીના ઇતિહાસના આધારે યોગ્ય સમયે અપડેટ મોકલવા માટે તમારા Google એકાઉન્ટના સેટિંગમાં ચાલુ કરો.</string>
+    <string name="onboarding_maps_timeline_positive_title">ટાઇમલાઇન બંધ છે</string>
+    <string name="onboarding_no_data_network_dialog_message">"તમારી પાસે નેટવર્ક કનેક્શન નથી.
+આ એક અસ્થાયી સમસ્યા હોઈ શકે છે. ફરીથી પ્રયાસ કરો અથવા બીજા વાઇ-ફાઇ નેટવર્ક સાથે કનેક્ટ કરો."</string>
+    <string name="onboarding_no_data_network_dialog_positive">બંધ કરો</string>
+    <string name="onboarding_no_data_network_dialog_title">કંઈક ખોટું થયું</string>
+    <string name="onboarding_permission_dialog_negative">રદ કરો</string>
+    <string name="onboarding_permission_dialog_positive">ટાઇમલાઇન સેટિંગ</string>
+    <string name="onboarding_permissions_error_dialog_message">ચાલુ રાખવા માટે બન્ને સેટિંગ ચાલુ કરેલા હોવા જરૂરી છે. આનાથી Google Maps તમારી મુસાફરીની વિગતો ઍક્સેસ કરી શકે છે, જેથી તમે તમારા પરિવહનને ઑપ્ટિમાઇઝ કરી શકો.</string>
+    <string name="onboarding_permissions_error_dialog_title">બન્ને લોકેશન સેટિંગ કન્ફર્મ કરો</string>
+    <string name="onboarding_permissions_introduction">Google Mapsને તમારી મુસાફરીની વિગતો ઍક્સેસ કરવાની મંજૂરી આપો જેથી કરીને તમે તમારા પરિવહનને ઑપ્ટિમાઇઝ કરી શકો. ચાલુ રાખવા માટે બન્ને સેટિંગ ચાલુ કરેલા હોવા જરૂરી છે.</string>
+    <string name="onboarding_set_location">ઘર અને નોકરીનું લોકેશન સેટ કરો</string>
+    <string name="onboarding_setup_transit_mode">પરિવહન મોડનું સેટઅપ કરો</string>
+    <string name="onboarding_transit_mode_bluetooth_text">હંમેશાં ચાલુ રાખો, જેથી તમે તમારા હૅડફોનનો ઉપયોગ કરી શકો</string>
+    <string name="onboarding_transit_mode_bluetooth_title">મુસાફરી કરતી વખતે બ્લૂટૂથનો ઉપયોગ કરો</string>
+    <string name="onboarding_transit_mode_introduction">પરિવહન મોડ ચાલુ કરવા માટે ઝડપી સેટિંગમાં \"મોડ\" ટાઇલ પર ટૅપ કરો અને તેના સેટિંગ ઍક્સેસ કરો.</string>
+    <string name="onboarding_transit_mode_introduction_link">મોડ વિશે વધુ જાણો</string>
+    <string name="onboarding_transit_mode_main_footer_title">પરિવહન મોડનો ઉપયોગ કરવો</string>
+    <string name="onboarding_transit_mode_setting_category">ડિવાઇસનું વૉલ્યૂમ અને કનેક્ટિવિટી</string>
+    <string name="onboarding_transit_mode_settings_introduction">તમારું વૉલ્યૂમ ગોઠવો અને તમે મુસાફરી કરી રહ્યાં હો ત્યારે બ્લૂટૂથ ચાલુ કરો</string>
+    <string name="onboarding_transit_mode_silent">સાઇલન્ટ</string>
+    <string name="onboarding_transit_mode_sound_on">સાઉન્ડ ચાલુ કરો</string>
+    <string name="onboarding_transit_mode_vibrate_only">માત્ર વાઇબ્રેટ કરો</string>
+    <string name="onboarding_transit_mode_volume_introduction">તમે સાર્વજનિકમાં મુસાફરી કરી રહ્યાં હો ત્યારે વૉલ્યૂમના સેટિંગ ગોઠવો</string>
+    <string name="onboarding_work_address">ઑફિસનું સરનામું</string>
+    <string name="transit_mode_connectivity_settings_category">પરિવહન દરમિયાન કનેક્ટિવિટી</string>
+    <string name="transit_mode_footer_introduction">ઉપડવાના સમય, વિલંબ અને વૈકલ્પિક રસ્તા વિશે રિઅલ ટાઇમ અપડેટ વડે, તમારી મુસાફરી વિશે પહેલેથી માહિતગાર રહો.</string>
+    <string name="transit_mode_footer_learn_more_text">મુસાફરી માટેના નોટિફિકેશનનું સેટઅપ કરો</string>
+    <string name="transit_mode_settings_introduction">પરિવહન મોડ ઑટોમૅટિક રીતે ચાલુ થાય તે માટે, સમય શેડ્યૂલ કરો અને તમારા ડિવાઇસના વૉલ્યૂમ અને બ્લૂટૂથ માટે પસંદગીઓ સેટ કરો.</string>
+    <string name="transit_mode_settings_title">મોડના સેટિંગ</string>
+    <string name="transit_mode_subtext">વૉલ્યૂમ, બ્લૂટૂથ અને બીજું ઘણું સેટ કરો</string>
+    <string name="transit_mode_title">પરિવહન</string>
+    <string name="transit_mode_volume_settings_category">પરિવહન દરમિયાન વૉલ્યૂમના સેટિંગ</string>
+</resources>

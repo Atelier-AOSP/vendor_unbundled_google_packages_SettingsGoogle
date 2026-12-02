@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">ลองอีกครั้ง</string>
+    <string name="face_enroll_partial_dialog_message">"เรียบร้อยแล้ว แต่ระบบยังไม่ได้จับภาพใบหน้าของคุณบางมุม
+
+ลองตั้งค่าการปลดล็อกด้วยใบหน้าอีกครั้งภายหลังได้ในการตั้งค่า"</string>
+    <string name="face_enroll_partial_dialog_title">ตั้งค่าการปลดล็อกด้วยใบหน้าแล้ว</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">การตั้งค่าการปลดล็อกด้วยใบหน้าหมดเวลา</string>
+    <string name="face_enroll_timeout_dialog_title">หากพบปัญหา</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"ให้ใบหน้าอยู่ตรงกลางวงกลมแล้วมองตรงไปที่โทรศัพท์ขณะเอียงศีรษะ
+
+หากคุณมีปัญหาในการขยับศีรษะ ให้ลองใช้ \"การตั้งค่าด่วน\" \"การตั้งค่าด่วน\" ใช้การขยับศีรษะน้อยลง แต่อาจส่งผลให้การจดจำใบหน้าเบื้องต้นมีความแม่นยำน้อยลง"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ลองอีกครั้งตอนนี้หรือตั้งค่าการปลดล็อกด้วยใบหน้าภายหลังในการตั้งค่า</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">ลองใช้การตั้งค่าด่วน</string>
+    <string name="face_enrolling_cancel">ยกเลิก</string>
+    <string name="face_enrolling_center_head_circle">จัดศีรษะให้อยู่กลางวงกลม</string>
+    <string name="face_enrolling_do_it_later">ข้ามไปก่อน</string>
+    <string name="face_enrolling_error_dialog_message">เกิดข้อผิดพลาด โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="face_enrolling_error_dialog_ok">ตกลง</string>
+    <string name="face_enrolling_error_dialog_title">การลงทะเบียนยังไม่เสร็จสมบูรณ์</string>
+    <string name="face_enrolling_low_quality_dialog_message">รายละเอียดใบหน้าไม่ชัดเจน หลีกเลี่ยงแสงสลัว เงา หรือแสงย้อนที่สว่างมาก</string>
+    <string name="face_enrolling_low_quality_dialog_title">ปรับแสงและถือให้นิ่ง</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ตั้งค่าได้เพียงครั้งละ 1 ใบหน้า</string>
+    <string name="face_enrolling_multiple_faces_title">ตรวจพบใบหน้าอื่น</string>
+    <string name="face_enrolling_poor_gaze">มองตรงมาที่โทรศัพท์</string>
+    <string name="face_enrolling_posture_changed_message">โทรศัพท์ต้องพับหรือกางออกเพื่อตั้งค่าการปลดล็อกด้วยใบหน้า</string>
+    <string name="face_enrolling_sensor_dirty">ทำความสะอาดด้านบนของหน้าจอ รวมถึงแถบสีดำ</string>
+    <string name="face_enrolling_stay_still">ทำหน้านิ่งๆ เป็นเวลา 2-3 วินาที</string>
+    <string name="face_enrolling_tilt_head_down">ปรับมุมศีรษะลง</string>
+    <string name="face_enrolling_tilt_head_to_arrow">ปรับมุมศีรษะไปทางลูกศร</string>
+    <string name="face_enrolling_tilt_head_up">ปรับมุมศีรษะขึ้น</string>
+    <string name="face_enrolling_title_accessibility">ถือโทรศัพท์ไว้ตรงหน้าคุณ</string>
+    <string name="face_enrolling_title_accessibility_progress">มองตรงไปที่โทรศัพท์ค้างไว้</string>
+    <string name="face_enrolling_too_close">ขยับโทรศัพท์ให้ห่างกว่านี้</string>
+    <string name="face_enrolling_too_dark">ไม่เห็นหน้า ลองหาตำแหน่งที่สว่างขึ้น</string>
+    <string name="face_enrolling_too_far">ขยับโทรศัพท์ให้อยู่ใกล้ขึ้น</string>
+    <string name="face_enrolling_too_high">ถือโทรศัพท์ให้ต่ำลง</string>
+    <string name="face_enrolling_too_left">เลื่อนโทรศัพท์ไปทางขวา</string>
+    <string name="face_enrolling_too_low">ยกโทรศัพท์ให้สูงขึ้น</string>
+    <string name="face_enrolling_too_right">เลื่อนโทรศัพท์ไปทางซ้าย</string>
+</resources>

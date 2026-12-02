@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_enroll_dialog_try_again">دوبارہ کوشش کریں</string>
+    <string name="face_enroll_partial_dialog_message">"آپ پوری طرح سے تیار ہیں لیکن آپ کے چہرے کے کچھ زاویے کیپچر نہیں ہوئے۔
+
+آپ بعد میں ترتیبات میں دوبارہ فیس اَنلاک کو سیٹ اپ کرنے کی کوشش کر سکتے ہیں۔"</string>
+    <string name="face_enroll_partial_dialog_title">فیس اَنلاک سیٹ اپ ہے</string>
+    <string name="face_enroll_timeout_dialog_accessibility_title">فیس اَنلاک کے سیٹ اپ کا وقت ختم ہو گیا</string>
+    <string name="face_enroll_timeout_dialog_title">دشواری پیش آ رہی ہے؟</string>
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"اپنے چہرے کو دائرے کے بیچ میں رکھیں اور اپنے سر کو جھکاتے ہوئے براہ راست اپنے فون کی طرف دیکھیں۔
+
+اگر آپ کو اپنا سر ہلانے میں دشواری ہو رہی ہے تو تیز سیٹ اپ آزمائیں۔ تیز سیٹ اپ کے لیے سر کو کم حرکت کی ضرورت ہوتی ہے لیکن اس کے نتیجے میں چہرے کی ابتدائی شناخت کم درست ہو سکتی ہے۔"</string>
+    <string name="face_enroll_timeout_dialog_try_again_message">ابھی دوبارہ کوشش کریں یا بعد میں ترتیبات میں فیس اَنلاک کو سیٹ اپ کریں</string>
+    <string name="face_enroll_timeout_dialog_try_fast_setup">تیز سیٹ اپ آزمائیں</string>
+    <string name="face_enrolling_cancel">منسوخ کریں</string>
+    <string name="face_enrolling_center_head_circle">اپنا سر دائرے کے مرکز میں رکھیں</string>
+    <string name="face_enrolling_do_it_later">اسے بعد میں کریں</string>
+    <string name="face_enrolling_error_dialog_message">کچھ غلط ہو گیا۔ براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
+    <string name="face_enrolling_error_dialog_ok">ٹھیک ہے</string>
+    <string name="face_enrolling_error_dialog_title">اندراج مکمل نہیں ہوا</string>
+    <string name="face_enrolling_low_quality_dialog_message">چہرے کی تفصیلات غیر واضح تھیں۔ مدھم روشنی، پرچھائیوں یا مضبوط بیک لائٹنگ سے بچیں۔</string>
+    <string name="face_enrolling_low_quality_dialog_title">لائٹنگ کو ایڈجسٹ کریں اور مضبوطی سے پکڑیں</string>
+    <string name="face_enrolling_multiple_faces_subtitle">ایک وقت میں صرف ایک ہی چہرہ سیٹ اپ کیا جا سکتا ہے</string>
+    <string name="face_enrolling_multiple_faces_title">ایک اور چہرے کا پتہ چلا ہے</string>
+    <string name="face_enrolling_poor_gaze">اپنے فون کی طرف چہرے کو بالکل سیدھا رکھیں</string>
+    <string name="face_enrolling_posture_changed_message">فیس اَنلاک سیٹ اپ کرنے کے لیے فون کو فولڈ کردہ یا اَن فولڈ کردہ رہنا چاہیے</string>
+    <string name="face_enrolling_sensor_dirty">سیاہ بار سمیت، اپنی اسکرین کے اوپری حصے کو صاف کریں۔</string>
+    <string name="face_enrolling_stay_still">کچھ سیکنڈز کے لیے ساکن رہیں</string>
+    <string name="face_enrolling_tilt_head_down">اپنے سر کو نیچے جھکائیں</string>
+    <string name="face_enrolling_tilt_head_to_arrow">اپنے سر کو تیر کے نشان کی طرف جھکائیں</string>
+    <string name="face_enrolling_tilt_head_up">اپنے سر کو اوپر اٹھائیں</string>
+    <string name="face_enrolling_title_accessibility">اپنے فون کو اپنے چہرے کے سامنے رکھیں</string>
+    <string name="face_enrolling_title_accessibility_progress">اپنے فون کی طرف براہ راست دیکھتے رہیں</string>
+    <string name="face_enrolling_too_close">اپنے فون کو زیادہ دور لے جائیں</string>
+    <string name="face_enrolling_too_dark">آپ کا چہرہ دکھائی نہیں دے رہا۔ بہتر روشنی آزمائیں۔</string>
+    <string name="face_enrolling_too_far">اپنے فون کو قریب لے جائیں</string>
+    <string name="face_enrolling_too_high">اپنے فون کو نیچے لے جائیں</string>
+    <string name="face_enrolling_too_left">اپنے فون کو دائیں طرف لے جائیں</string>
+    <string name="face_enrolling_too_low">اپنے فون کو اوپر لے جائیں</string>
+    <string name="face_enrolling_too_right">اپنے فون کو بائیں طرف لے جائیں</string>
+</resources>

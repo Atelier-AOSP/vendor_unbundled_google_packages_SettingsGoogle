@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Sumažina vibracijos stiprį, kai telefonas nejuda ir yra nukreiptas ekranu į viršų</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Sumažina vibracijos stiprį, kai planšetinis kompiuteris nejuda ir yra nukreiptas ekranu į viršų</string>
+    <string name="adaptive_charging_footer" product="default">Kad akumuliatorius veiktų ilgiau, telefonas išmoksta jūsų įkrovimo veiksmų seką ir laukia, kol reikės jį visiškai įkrauti.</string>
+    <string name="adaptive_charging_footer" product="tablet">Kad akumuliatorius veiktų ilgiau, planšetinis kompiuteris išmoksta jūsų įkrovimo veiksmų seką ir laukia, kol reikės jį visiškai įkrauti.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">Kad akumuliatorius veiktų ilgiau, įkrovimas sulaikomas pasiekus 90 proc., kai telefonas prijungtas prie doko</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">Kad akumuliatorius veiktų ilgiau, įkrovimas sulaikomas pasiekus 90 proc., kai planšetinis kompiuteris prijungtas prie doko</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">Kad akumuliatorius veiktų ilgiau, įkrovimas bus sulaikytas pasiekus 90 proc., kai telefonas prijungtas prie doko</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">Kad akumuliatorius veiktų ilgiau, įkrovimas bus sulaikytas pasiekus 90 proc., kai planšetinis kompiuteris prijungtas prie doko</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Kai kitą kartą telefonas bus prijungtas prie doko, įkrovimas bus sulaikytas pasiekus 90 proc., siekiant apsaugoti akumuliatorių</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Kai kitą kartą planšetinis kompiuteris bus prijungtas prie doko, įkrovimas bus sulaikytas pasiekus 90 proc., siekiant apsaugoti akumuliatorių</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">Siekiant apsaugoti akumuliatorių, įkrovimas pristabdytas pasiekus %1$s, kol telefonas prijungtas prie doko</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">Siekiant apsaugoti akumuliatorių, įkrovimas pristabdytas pasiekus %1$s, kol planšetinis kompiuteris prijungtas prie doko</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Dabar paėmę telefoną ar palietę ekraną galite jį atrakinti pagal veidą.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Dabar paėmę planšetinį kompiuterį ar palietę ekraną galite jį atrakinti pagal veidą.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Trumpą laiką bus įjungta automatiškai, kai telefonas bus prijungtas prie kroviklio</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Trumpą laiką bus įjungta automatiškai, kai planšetinis kompiuteris bus prijungtas prie kroviklio</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Dabar galite naudoti veidą, kad atrakintumėte telefoną ar patvirtintumėte savo tapatybę, pvz., kai prisijungiate prie programų ar patvirtinate pirkinį</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Dabar galite naudoti veidą, kad atrakintumėte planšetinį kompiuterį ar patvirtintumėte savo tapatybę, pvz., kai prisijungiate prie programų ar patvirtinate pirkinį</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Dabar galite naudoti atpažinimo pagal veidą funkciją, kad atrakintumėte telefoną ar patvirtintumėte savo tapatybę, pvz., kai prisijungiate prie programų ar patvirtinate pirkinį.
+
+Atrakinimas pagal veidą geriausiai veikia, kai yra tinkamas apšvietimas ir nedėvite kaukės ar tamsių akinių."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Dabar galite naudoti atpažinimo pagal veidą funkciją, kad atrakintumėte planšetinį kompiuterį ar patvirtintumėte savo tapatybę, pvz., kai prisijungiate prie programų ar patvirtinate pirkinį.
+
+Atrakinimas pagal veidą geriausiai veikia, kai yra tinkamas apšvietimas ir nedėvite kaukės ar tamsių akinių."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Dabar paėmę telefoną ar palietę ekraną galite jį atrakinti pagal veidą.\n\nAtrakinimas pagal veidą geriausiai veikia, kai yra tinkamas apšvietimas ir nedėvite kaukės ar tamsių akinių.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Dabar paėmę planšetinį kompiuterį ar palietę ekraną galite jį atrakinti pagal veidą.\n\nAtrakinimas pagal veidą geriausiai veikia, kai yra tinkamas apšvietimas ir nedėvite kaukės ar tamsių akinių.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Dabar paėmę telefoną ar palietę ekraną galite jį atrakinti pagal veidą. Telefonas turi būti sulenktas, kad galėtumėte naudoti atrakinimo pagal veidą funkciją.\n\nAtrakinimas pagal veidą geriausiai veikia, kai yra tinkamas apšvietimas ir nedėvite kaukės ar tamsių akinių.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Dabar paėmę planšetinį kompiuterį ar palietę ekraną galite jį atrakinti pagal veidą. Planšetinis kompiuteris turi būti sulenktas, kad galėtumėte naudoti atrakinimo pagal veidą funkciją.\n\nAtrakinimas pagal veidą geriausiai veikia, kai yra tinkamas apšvietimas ir nedėvite kaukės ar tamsių akinių.</string>
+    <string name="suw_warranty_description" product="default">Jei norite peržiūrėti ribotą garantiją, pasirinkite šalį, kurioje įsigijote šį įrenginį.&lt;br />&lt;br />Garantija taip pat pasiekiama skiltyje &lt;b>„Nustatymai“ > „Apie telefoną“ > „Ribota garantija“&lt;/b> ir adresu g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Jei norite peržiūrėti ribotą garantiją, pasirinkite šalį, kurioje įsigijote šį įrenginį.&lt;br />&lt;br />Garantija taip pat pasiekiama skiltyje &lt;b>„Nustatymai“ > „Apie planšetinį kompiuterį“ > „Ribota garantija“&lt;/b> ir adresu g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Jei norite peržiūrėti ribotą garantiją, pasirinkite šalį, kurioje įsigijote šį įrenginį. Garantija taip pat pasiekiama skiltyje „Nustatymai“ > „Apie telefoną“ > „Ribota garantija“ ir adresu g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Jei norite peržiūrėti ribotą garantiją, pasirinkite šalį, kurioje įsigijote šį įrenginį. Garantija taip pat pasiekiama skiltyje „Nustatymai“ > „Apie planšetinį kompiuterį“ > „Ribota garantija“ ir adresu g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Taupoma energija, kad jūsų telefono akumuliatorius veiktų ilgiau tarp įkrovimų</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Taupoma energija, kad jūsų planšetinio kompiuterio akumuliatorius veiktų ilgiau tarp įkrovimų</string>
+</resources>

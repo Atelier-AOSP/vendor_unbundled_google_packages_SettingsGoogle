@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2022 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/accessibility_vibration_settings_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="vibrate_on"
+        android:title="@string/accessibility_vibration_primary_switch_title"
+        app:keywords="@string/keywords_accessibility_vibration_primary_switch"
+        app:controller="com.android.settings.accessibility.VibrationMainSwitchPreferenceController"/>
+
+    <PreferenceCategory
+        android:key="vibration_category_call"
+        android:title="@string/accessibility_call_vibration_category_title">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="ring_vibration_intensity"
+            android:title="@string/accessibility_ring_vibration_title"
+            app:keywords="@string/keywords_ring_vibration"
+            app:controller="com.android.settings.accessibility.RingVibrationIntensityPreferenceController"/>
+
+        <SwitchPreferenceCompat
+            android:key="apply_ramping_ringer"
+            android:title="@string/vibrate_when_ringing_option_ramping_ringer"
+            app:keywords="@string/keywords_ramping_ringer_vibration"
+            app:controller="com.android.settings.accessibility.VibrationRampingRingerTogglePreferenceController"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="vibration_category_notification_alarm"
+        android:title="@string/accessibility_notification_alarm_vibration_category_title">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="notification_vibration_intensity"
+            android:title="@string/accessibility_notification_vibration_title"
+            app:keywords="@string/keywords_notification_vibration"
+            app:controller="com.android.settings.accessibility.NotificationVibrationIntensityPreferenceController"/>
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="alarm_vibration_intensity"
+            android:title="@string/accessibility_alarm_vibration_title"
+            app:keywords="@string/keywords_alarm_vibration"
+            app:controller="com.android.settings.accessibility.AlarmVibrationIntensityPreferenceController"/>
+
+        <SwitchPreferenceCompat
+            android:key="vibration_intensity_preference_adaptive_alert"
+            android:title="@string/adaptive_alert_vibration_title"
+            android:summary="@string/adaptive_alert_vibration_summary"
+            app:keywords="@string/keywords_adaptive_alert_vibration"
+            app:controller="com.google.android.settings.accessibility.AdaptiveHapticsTogglePreferenceController"/>
+
+        <Preference
+            android:key="adaptive_vibration_settings"
+            android:title="@string/adaptive_vibration_title"
+            android:fragment="com.google.android.settings.accessibility.AdaptiveVibrationSettings"
+            app:keywords="@string/keywords_adaptive_alert_vibration"
+            app:controller="com.google.android.settings.accessibility.AdaptiveVibrationPreferenceController"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="vibration_category_haptics"
+        android:title="@string/accessibility_interactive_haptics_category_title">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptic_feedback_intensity"
+            android:title="@string/accessibility_touch_vibration_title"
+            app:keywords="@string/keywords_touch_vibration"
+            app:controller="com.android.settings.accessibility.HapticFeedbackIntensityPreferenceController"/>
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="media_vibration_intensity"
+            android:title="@string/accessibility_media_vibration_title"
+            app:keywords="@string/keywords_media_vibration"
+            app:controller="com.android.settings.accessibility.MediaVibrationIntensityPreferenceController"/>
+
+        <SwitchPreferenceCompat
+            android:key="keyboard_vibration_enabled"
+            android:title="@string/accessibility_keyboard_vibration_title"
+            app:keywords="@string/keywords_keyboard_vibration"
+            app:controller="com.android.settings.accessibility.KeyboardVibrationTogglePreferenceController"/>
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="keyboard_vibration_intensity"
+            android:title="@string/accessibility_keyboard_vibration_title"
+            app:keywords="@string/keywords_keyboard_vibration"
+            app:controller="com.android.settings.accessibility.KeyboardVibrationIntensitySliderPreferenceController"/>
+    </PreferenceCategory>
+</PreferenceScreen>

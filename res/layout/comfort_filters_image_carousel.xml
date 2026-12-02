@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/comfort_filters_carousel_image_slider"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/comfort_filters_image_carousel_height"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="@dimen/comfort_filters_arrows_and_dots_padding_vertical"
+        android:paddingBottom="@dimen/comfort_filters_arrows_and_dots_padding_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/comfort_filters_left_arrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_comfort_filters_arrow_left"
+            android:contentDescription="@string/previous_page_content_description"
+            android:paddingStart="@dimen/comfort_filters_dot_vector_padding_horizontal"/>
+        <LinearLayout
+            android:id="@+id/comfort_filters_image_indicators"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/comfort_filters_right_arrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_comfort_filters_arrow_right"
+            android:contentDescription="@string/next_page_content_description"
+            android:paddingEnd="@dimen/comfort_filters_dot_vector_padding_horizontal"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">アカウントを追加</string>
+    <string name="onboarding_add_location">場所を追加します</string>
+    <string name="onboarding_address_confirm_introduction">最新の交通情報を受け取れるよう、保存済みの住所も含めて、住所が最新かつ正確であることを確認してください。</string>
+    <string name="onboarding_address_error_dialog_message">自宅や職場にいるときでも、通勤に関する最新の交通情報をタイムリーに受け取ることができます</string>
+    <string name="onboarding_address_error_dialog_title">続行するには、自宅と勤務先の住所を設定してください</string>
+    <string name="onboarding_address_introduction">自宅や職場にいるときでも、通勤に関する最新の交通情報をタイムリーに受け取ることができます。</string>
+    <string name="onboarding_address_introduction_link">自宅と勤務先の住所について</string>
+    <string name="onboarding_allset_introduction">あなたの通勤・通学の規則性を通知機能が学習することで、より関連性の高い通知がロック画面に表示されるようになります。</string>
+    <string name="onboarding_allset_title">設定完了</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">位置情報の利用許可の詳細</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">通勤に関する最新の交通情報をデバイスで受け取るには、Google マップのバックグラウンドでの位置情報の設定を [常に許可] および [正確な位置情報を使用] に変更してください。</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">許可しない</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">設定</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">位置情報へのアクセス権が必要です</string>
+    <string name="onboarding_background_location_button">設定</string>
+    <string name="onboarding_background_location_dialog_message">"次の画面で [常に許可] の選択を解除することにより、位置情報に対する Google マップのアクセス設定を変更できます。
+
+この設定を変更すると、マップの他の機能に影響する可能性があります。"</string>
+    <string name="onboarding_background_location_dialog_positive">設定に移動</string>
+    <string name="onboarding_background_location_dialog_title">Google マップの位置情報の設定に移動しますか？</string>
+    <string name="onboarding_background_location_negative_content">ON にしておくと、自宅や職場にいるときに交通情報をタイムリーに受け取れます。</string>
+    <string name="onboarding_background_location_negative_title">バックグラウンドでの位置情報が ON です</string>
+    <string name="onboarding_background_location_positive_content">[設定] で ON にすると、自宅や職場にいるときに交通情報をタイムリーに受け取れます。</string>
+    <string name="onboarding_background_location_positive_title">バックグラウンドでの位置情報が OFF です</string>
+    <string name="onboarding_button_close">閉じる</string>
+    <string name="onboarding_button_done">完了</string>
+    <string name="onboarding_button_next">次へ</string>
+    <string name="onboarding_button_settings">通勤設定</string>
+    <string name="onboarding_button_skip">スキップ</string>
+    <string name="onboarding_button_to_google_wallet">Google ウォレットを開く</string>
+    <string name="onboarding_choose_account">アカウントを選択</string>
+    <string name="onboarding_confirm_location">自宅と勤務先の場所の確認</string>
+    <string name="onboarding_confirm_permissions">位置情報の設定の確認</string>
+    <string name="onboarding_enable_location_dialog_message">デバイスの位置情報が OFF になっています。Google が通勤情報にアクセスできるように、位置情報を ON にしてください。</string>
+    <string name="onboarding_enable_location_dialog_positive">続行</string>
+    <string name="onboarding_enable_location_dialog_title">デバイスの位置情報を ON にしますか？</string>
+    <string name="onboarding_exit_confirmation_dialog_message">フローはいつでも再開できます。My Pixel アプリを開いて、[毎日役立つツール] に移動してください。</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">終了</string>
+    <string name="onboarding_exit_confirmation_dialog_title">今すぐ終了しますか？</string>
+    <string name="onboarding_finish_introduction">設定は完了です。Google があなたのスケジュールを数週間かけて学習し、通勤に合わせて表示される交通情報が最適化されていきます。</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Google ウォレットで交通機関のパスを追加、管理することもできます。</string>
+    <string name="onboarding_finish_title">プロフィールを作成中</string>
+    <string name="onboarding_get_started">始める</string>
+    <string name="onboarding_home_address">自宅の住所</string>
+    <string name="onboarding_introduction_alternative_sentence_content">自宅と勤務先の場所を設定しておくと、通勤に関する最新の交通情報をタイムリーに受け取れます</string>
+    <string name="onboarding_introduction_first_sentence_content">ホーム画面とロック画面で最新情報をリアルタイムに確認することで、最適な交通機関を選択できます</string>
+    <string name="onboarding_introduction_first_sentence_title">高速でシームレス</string>
+    <string name="onboarding_introduction_second_sentence_content">セットアップ時に位置情報の設定を確認することで、出発時刻、遅延、他の経路に関する最新情報を事前に受け取れます</string>
+    <string name="onboarding_introduction_second_sentence_title">詳細なカスタマイズ</string>
+    <string name="onboarding_introduction_third_sentence_content">車内モードをセットアップすることで、通勤時にスマートフォンの設定を自動的に調整できます</string>
+    <string name="onboarding_introduction_third_sentence_title">移動に合わせて同期</string>
+    <string name="onboarding_introduction_title">通勤をシンプルに</string>
+    <string name="onboarding_maps_timeline_button">タイムラインの設定</string>
+    <string name="onboarding_maps_timeline_dialog_message">タイムラインを OFF にするには、次の画面で設定を変更してください。</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google アカウントのアクティビティ管理に移動しますか？</string>
+    <string name="onboarding_maps_timeline_negative_content">ON にしておくと、通勤履歴に基づいて適切なタイミングで最新情報を受け取れます。</string>
+    <string name="onboarding_maps_timeline_negative_title">タイムラインが ON です</string>
+    <string name="onboarding_maps_timeline_positive_content">Google アカウントの設定で ON にすると、通勤履歴に基づいて適切なタイミングで最新情報を受け取れます。</string>
+    <string name="onboarding_maps_timeline_positive_title">タイムラインが OFF です</string>
+    <string name="onboarding_no_data_network_dialog_message">"ネットワークに接続していません。
+一時的な問題の可能性があります。もう一度お試しになるか、別の Wi-Fi ネットワークに接続してください。"</string>
+    <string name="onboarding_no_data_network_dialog_positive">閉じる</string>
+    <string name="onboarding_no_data_network_dialog_title">エラーが発生しました</string>
+    <string name="onboarding_permission_dialog_negative">キャンセル</string>
+    <string name="onboarding_permission_dialog_positive">タイムラインの設定</string>
+    <string name="onboarding_permissions_error_dialog_message">続行するには、両方の設定を ON にする必要があります。これにより、通勤情報へのアクセスを Google マップに許可することになり、最適な交通機関を選択できます。</string>
+    <string name="onboarding_permissions_error_dialog_title">両方の位置情報の設定を確認してください</string>
+    <string name="onboarding_permissions_introduction">通勤情報へのアクセスを Google マップに許可することで、最適な交通機関を選択できます。続行するには、両方の設定を ON にする必要があります。</string>
+    <string name="onboarding_set_location">自宅と勤務先の住所を設定</string>
+    <string name="onboarding_setup_transit_mode">車内モードのセットアップ</string>
+    <string name="onboarding_transit_mode_bluetooth_text">ヘッドフォンを使用できるよう、常に ON にます</string>
+    <string name="onboarding_transit_mode_bluetooth_title">通勤中に Bluetooth を使用する</string>
+    <string name="onboarding_transit_mode_introduction">クイック設定で [モード] タイルをタップすると、[車内モード] を ON にしてその設定にアクセスできます。</string>
+    <string name="onboarding_transit_mode_introduction_link">モードの詳細</string>
+    <string name="onboarding_transit_mode_main_footer_title">車内モードの使用</string>
+    <string name="onboarding_transit_mode_setting_category">デバイスの音量と接続</string>
+    <string name="onboarding_transit_mode_settings_introduction">通勤中に音量を調整したり Bluetooth を ON にしたりできます</string>
+    <string name="onboarding_transit_mode_silent">マナー</string>
+    <string name="onboarding_transit_mode_sound_on">サウンド ON</string>
+    <string name="onboarding_transit_mode_vibrate_only">バイブレーションのみ</string>
+    <string name="onboarding_transit_mode_volume_introduction">公共交通機関利用時の音量設定を調整します</string>
+    <string name="onboarding_work_address">勤務先の住所</string>
+    <string name="transit_mode_connectivity_settings_category">車内での接続性</string>
+    <string name="transit_mode_footer_introduction">出発時刻、遅延情報、他の経路に関するリアルタイムの最新情報で、通勤をスムーズに。</string>
+    <string name="transit_mode_footer_learn_more_text">通勤に関する通知のセットアップ</string>
+    <string name="transit_mode_settings_introduction">[車内モード] が自動的に ON に戻る時間帯を設定し、そのときのデバイスの音量や Bluetooth 接続を設定します。</string>
+    <string name="transit_mode_settings_title">モードの設定</string>
+    <string name="transit_mode_subtext">音量、Bluetooth などを設定できます</string>
+    <string name="transit_mode_title">車内モード</string>
+    <string name="transit_mode_volume_settings_category">車内での音量の設定</string>
+</resources>

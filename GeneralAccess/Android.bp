@@ -1,0 +1,13 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "SettingsGoogle-GeneralAccess",
+    srcs: ["src/**/*.kt"],
+    static_libs: [
+        "SettingsGoogle-HardwareInfo",
+        "SettingsGoogle-core",
+    ],
+    manifest: "AndroidManifest.xml",
+}

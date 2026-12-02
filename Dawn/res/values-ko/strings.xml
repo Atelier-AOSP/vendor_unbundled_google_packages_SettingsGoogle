@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">계정 추가</string>
+    <string name="onboarding_add_location">위치 추가</string>
+    <string name="onboarding_address_confirm_introduction">이전에 저장된 주소를 비롯하여 설정된 주소가 정확한 현재 주소인지 확인하세요. 대중교통 관련 최신 정보를 받으려면 이 정보가 필요합니다.</string>
+    <string name="onboarding_address_error_dialog_message">이렇게 하면 집이나 직장에 있을 때도 통근 관련 대중교통 정보를 적시에 확인할 수 있습니다.</string>
+    <string name="onboarding_address_error_dialog_title">계속하려면 집과 직장 위치를 설정하세요</string>
+    <string name="onboarding_address_introduction">위치를 설정하면 집이나 직장에 있을 때 통근 관련 대중교통 정보를 적시에 확인할 수 있습니다.</string>
+    <string name="onboarding_address_introduction_link">집 및 직장 주소에 대해 자세히 알아보기</string>
+    <string name="onboarding_allset_introduction">잠금 화면 알림에서 사용자의 통근 정보를 학습하도록 하여 더욱 유용하게 활용할 수 있습니다.</string>
+    <string name="onboarding_allset_title">설정 완료</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">위치 정보 액세스 권한 자세히 알아보기</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">"기기에서 대중교통 통근 관련 최신 정보를 받으려면 Google 지도의 백그라운드 위치 정보 액세스 설정을 '항상 허용' 및 '정확한 위치 사용'으로 업데이트하세요."</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">아니요</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">설정</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">위치 정보 액세스 권한 필요</string>
+    <string name="onboarding_background_location_button">설정</string>
+    <string name="onboarding_background_location_dialog_message">"다음 화면에서 '항상 허용'을 선택 해제하여 Google 지도에서 내 위치에 액세스하는 방식을 변경하세요.
+
+이 설정을 변경하면 Google 지도의 다른 기능에 영향을 미칠 수도 있습니다."</string>
+    <string name="onboarding_background_location_dialog_positive">설정으로 이동</string>
+    <string name="onboarding_background_location_dialog_title">Google 지도의 위치 설정으로 이동하시겠습니까?</string>
+    <string name="onboarding_background_location_negative_content">집이나 직장에 있을 때 Google에서 적시에 대중교통 정보를 보낼 수 있도록 이 기능을 계속 켜 두세요.</string>
+    <string name="onboarding_background_location_negative_title">백그라운드 위치 정보 사용 중</string>
+    <string name="onboarding_background_location_positive_content">집이나 직장에 있을 때 Google에서 적시에 대중교통 정보를 보낼 수 있도록 설정에서 이 기능을 켜세요.</string>
+    <string name="onboarding_background_location_positive_title">백그라운드 위치 정보 사용 중지됨</string>
+    <string name="onboarding_button_close">닫기</string>
+    <string name="onboarding_button_done">완료</string>
+    <string name="onboarding_button_next">다음</string>
+    <string name="onboarding_button_settings">통근 설정</string>
+    <string name="onboarding_button_skip">건너뛰기</string>
+    <string name="onboarding_button_to_google_wallet">Google 월렛으로 이동</string>
+    <string name="onboarding_choose_account">계정 선택</string>
+    <string name="onboarding_confirm_location">집 및 직장 위치 확인</string>
+    <string name="onboarding_confirm_permissions">위치 설정 확인</string>
+    <string name="onboarding_enable_location_dialog_message">기기의 위치가 꺼져 있습니다. Google에서 통근 세부정보에 액세스할 수 있도록 위치를 사용 설정하세요.</string>
+    <string name="onboarding_enable_location_dialog_positive">계속</string>
+    <string name="onboarding_enable_location_dialog_title">기기 위치를 사용 설정하시겠습니까?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">"내 Pixel 앱을 열고 '일상 도구'로 이동하여 언제든지 흐름을 다시 시작할 수 있습니다."</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">종료</string>
+    <string name="onboarding_exit_confirmation_dialog_title">지금 종료하시겠습니까?</string>
+    <string name="onboarding_finish_introduction">모든 설정이 완료되었으며, Google에서 몇 주간 내 일정을 학습해 나감에 따라 출퇴근길의 대중교통 정보가 그에 맞춰 조정됩니다.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Google 월렛에서 대중교통 이용권을 추가하거나 관리할 수도 있습니다.</string>
+    <string name="onboarding_finish_title">프로필 만드는 중</string>
+    <string name="onboarding_get_started">시작하기</string>
+    <string name="onboarding_home_address">집 주소</string>
+    <string name="onboarding_introduction_alternative_sentence_content">집 및 직장 위치를 설정하여 통근 관련 대중교통 정보를 적시에 확인하세요.</string>
+    <string name="onboarding_introduction_first_sentence_content">홈 화면과 잠금 화면에서 실시간 업데이트를 통해 대중교통 이용 경험을 최적화하세요.</string>
+    <string name="onboarding_introduction_first_sentence_title">빠르고 원활함</string>
+    <string name="onboarding_introduction_second_sentence_content">Google에서 출발 시간, 지연, 대체 경로에 대한 사전 업데이트를 전송할 수 있도록 설정 중에 위치 설정을 확인하세요.</string>
+    <string name="onboarding_introduction_second_sentence_title">완벽한 맞춤설정</string>
+    <string name="onboarding_introduction_third_sentence_content">대중교통 모드를 설정하여 통근 시 휴대전화 설정을 자동 조정하세요.</string>
+    <string name="onboarding_introduction_third_sentence_title">이동에 따라 동기화</string>
+    <string name="onboarding_introduction_title">간편하게 통근하세요</string>
+    <string name="onboarding_maps_timeline_button">타임라인 설정</string>
+    <string name="onboarding_maps_timeline_dialog_message">타임라인을 사용 중지하려면 다음 화면에서 설정을 변경하세요.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google 계정 활동 제어로 이동하시겠습니까?</string>
+    <string name="onboarding_maps_timeline_negative_content">Google에서 통근 기록을 기반으로 적시에 업데이트를 전송할 수 있도록 이 기능을 계속 켜 두세요.</string>
+    <string name="onboarding_maps_timeline_negative_title">타임라인 사용 중</string>
+    <string name="onboarding_maps_timeline_positive_content">Google에서 통근 기록을 기반으로 적시에 업데이트를 전송할 수 있도록 Google 계정 설정에서 이 기능을 켜세요.</string>
+    <string name="onboarding_maps_timeline_positive_title">타임라인 사용 중지됨</string>
+    <string name="onboarding_no_data_network_dialog_message">"네트워크에 연결되어 있지 않습니다.
+일시적인 문제일 수 있습니다. 다시 시도하거나 다른 Wi-Fi 네트워크에 연결해 보세요."</string>
+    <string name="onboarding_no_data_network_dialog_positive">닫기</string>
+    <string name="onboarding_no_data_network_dialog_title">문제가 발생했습니다</string>
+    <string name="onboarding_permission_dialog_negative">취소</string>
+    <string name="onboarding_permission_dialog_positive">타임라인 설정</string>
+    <string name="onboarding_permissions_error_dialog_message">계속하려면 두 설정을 모두 사용해야 합니다. 최적의 대중교통 경로를 선택하려면 Google 지도가 통근 세부정보에 액세스하도록 허용하세요.</string>
+    <string name="onboarding_permissions_error_dialog_title">위치 설정을 모두 확인하세요</string>
+    <string name="onboarding_permissions_introduction">최적의 대중교통 경로를 선택하려면 Google 지도가 통근 세부정보에 액세스하도록 허용하세요. 계속하려면 두 설정을 모두 사용해야 합니다.</string>
+    <string name="onboarding_set_location">집 및 직장 위치 설정</string>
+    <string name="onboarding_setup_transit_mode">대중교통 모드 설정</string>
+    <string name="onboarding_transit_mode_bluetooth_text">헤드폰을 사용할 수 있도록 항상 사용 설정</string>
+    <string name="onboarding_transit_mode_bluetooth_title">통근길에 블루투스 사용</string>
+    <string name="onboarding_transit_mode_introduction">"빠른 설정에서 '모드' 타일을 탭하여 대중교통 모드를 사용 설정하고 설정에 액세스하세요."</string>
+    <string name="onboarding_transit_mode_introduction_link">모드 자세히 알아보기</string>
+    <string name="onboarding_transit_mode_main_footer_title">대중교통 모드 사용하기</string>
+    <string name="onboarding_transit_mode_setting_category">기기 볼륨 및 연결</string>
+    <string name="onboarding_transit_mode_settings_introduction">출퇴근길에 볼륨을 조절하고 블루투스를 켜세요.</string>
+    <string name="onboarding_transit_mode_silent">무음</string>
+    <string name="onboarding_transit_mode_sound_on">사운드 켜기</string>
+    <string name="onboarding_transit_mode_vibrate_only">진동만</string>
+    <string name="onboarding_transit_mode_volume_introduction">대중교통 이용 시 볼륨 설정을 조정하세요.</string>
+    <string name="onboarding_work_address">직장 주소</string>
+    <string name="transit_mode_connectivity_settings_category">대중교통 모드 사용 중 연결</string>
+    <string name="transit_mode_footer_introduction">출발 시간, 지연, 대체 경로에 대한 실시간 업데이트를 통해 출퇴근길을 미리 계획하세요.</string>
+    <string name="transit_mode_footer_learn_more_text">통근 알림 설정</string>
+    <string name="transit_mode_settings_introduction">대중교통 모드가 자동으로 다시 활성화되는 시간을 예약하고, 기기 볼륨 및 블루투스에 대한 환경설정을 지정하세요.</string>
+    <string name="transit_mode_settings_title">모드 설정</string>
+    <string name="transit_mode_subtext">볼륨, 블루투스 등 설정</string>
+    <string name="transit_mode_title">대중교통</string>
+    <string name="transit_mode_volume_settings_category">대중교통 모드 사용 중 볼륨 설정</string>
+</resources>

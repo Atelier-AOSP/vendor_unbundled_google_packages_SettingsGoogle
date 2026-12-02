@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Reduces vibration strength while your phone is still and the screen is facing up</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Reduces vibration strength while your tablet is still and the screen is facing up</string>
+    <string name="adaptive_charging_footer" product="default">To help extend battery lifespan, your phone learns your charging routine and waits until you need it to fully charge.</string>
+    <string name="adaptive_charging_footer" product="tablet">To help extend battery lifespan, your tablet learns your charging routine and waits until you need it to fully charge.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">To help extend battery lifespan, charging is on hold at 90% while your phone is docked</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">To help extend battery lifespan, charging is on hold at 90% while your tablet is docked</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">To help extend battery lifespan, charging will be put on hold at 90% while your phone is docked</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">To help extend battery lifespan, charging will be put on hold at 90% while your tablet is docked</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">The next time your phone is docked, charging will be put on hold at 90% to protect the battery</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">The next time your tablet is docked, charging will be put on hold at 90% to protect the battery</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">To protect your battery, charging is paused at %1$s while your phone is docked</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">To protect your battery, charging is paused at %1$s while your tablet is docked</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Now when you pick up your phone or tap the screen, you can use your face to unlock.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Now when you pick up your tablet or tap the screen, you can use your face to unlock.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Will turn on automatically for a short period when your phone is plugged into a charger</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Will turn on automatically for a short period when your tablet is plugged into a charger</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Now you can use your face to unlock your phone or verify it’s you, like when you sign in to apps or approve a purchase</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Now you can use your face to unlock your tablet or verify it’s you, like when you sign in to apps or approve a purchase</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Now you can use your face to unlock your phone or verify it’s you, like when you sign in to apps or approve a purchase.
+
+Face Unlock works best when there’s enough light and you’re not wearing a mask or dark glasses."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Now you can use your face to unlock your tablet or verify it’s you, like when you sign in to apps or approve a purchase.
+
+Face Unlock works best when there’s enough light and you’re not wearing a mask or dark glasses."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Now when you pick up your phone or tap the screen, you can use your face to unlock.\n\nFace Unlock works best when there’s enough light and you’re not wearing a mask or dark glasses.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Now when you pick up your tablet or tap the screen, you can use your face to unlock.\n\nFace Unlock works best when there’s enough light and you’re not wearing a mask or dark glasses.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Now when you pick up your phone or tap the screen, you can use your face to unlock. Your phone must be folded to use Face Unlock.\n\nFace Unlock works best when there’s enough light and you’re not wearing a mask or dark glasses.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Now when you pick up your tablet or tap the screen, you can use your face to unlock. Your tablet must be folded to use Face Unlock.\n\nFace Unlock works best when there’s enough light and you’re not wearing a mask or dark glasses.</string>
+    <string name="suw_warranty_description" product="default">To view your limited warranty, select the country where you bought this device.&lt;br />&lt;br />The warranty is also available at &lt;b>Settings > About phone > Limited warranty&lt;/b> and g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">To view your limited warranty, select the country where you bought this device.&lt;br />&lt;br />The warranty is also available at &lt;b>Settings > About tablet > Limited warranty&lt;/b> and g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">To view your limited warranty, select the country where you bought this device. The warranty is also available at Settings then about phone then Limited warranty and g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">To view your limited warranty, select the country where you bought this device. The warranty is also available at Settings then about tablet then Limited warranty and g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Save power to help your phone battery last longer between charges</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Save power to help your tablet battery last longer between charges</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">當手機處於靜止狀態且正面朝上時降低震動強度</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">當平板電腦處於靜止狀態且正面朝上時降低震動強度</string>
+    <string name="adaptive_charging_footer" product="default">為延長電池壽命，手機會記住你的日常充電習慣，等到你需要時再充飽電。</string>
+    <string name="adaptive_charging_footer" product="tablet">為延長電池壽命，平板電腦會記住你的日常充電習慣，等到你需要時再充飽電。</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">手機在座架充電時，電量到 90% 就會暫停充電，以延長電池壽命</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">平板電腦在座架充電時，電量到 90% 就會暫停充電，以延長電池壽命</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">手機在座架充電時，電量到 90% 就會暫停充電，以延長電池壽命</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">平板電腦在座架充電時，電量到 90% 就會暫停充電，以延長電池壽命</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">下次手機在座架充電時，電量到 90% 就會暫停充電，以保護電池</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">下次平板電腦在座架充電時，電量到 90% 就會暫停充電，以保護電池</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">為保護電池，手機在座架充電時，電量到 %1$s 就會暫停充電</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">為保護電池，平板電腦在座架充電時，電量到 %1$s 就會暫停充電</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">現在拿起手機或輕觸螢幕就能使用臉孔解鎖。</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">現在拿起平板電腦或輕觸螢幕就能使用臉孔解鎖。</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">手機開始充電後，此功能會自動開啟一小段時間</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">平板電腦充電時會自動開啟一小段時間</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">現在只要使用自己的臉孔就能解鎖手機或驗證身分，方便你登入應用程式、核准購物交易或其他用途。</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">現在只要使用自己的臉孔就能解鎖平板電腦或驗證身分，以便執行某些特定操作，例如登入應用程式或核准購買交易</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"你現在可以使用自己的臉解鎖手機或驗證身分，以便執行某些特定操作，例如登入應用程式或核准購買交易。
+
+建議在光線充足的環境使用「人臉解鎖」功能，而且不要戴口罩或深色鏡片的眼鏡。"</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"你現在可以使用自己的臉解鎖平板電腦或驗證身分，以便執行某些特定操作，例如登入應用程式或核准購買交易。
+
+建議在光線充足的環境使用「人臉解鎖」功能，而且不要戴口罩或深色鏡片的眼鏡。"</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">現在只要拿起手機或輕觸螢幕就能夠使用臉孔解鎖裝置。\n\n建議在光線充足的環境使用人臉解鎖功能，而且不要戴口罩或深色鏡片的眼鏡。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">現在只要拿起平板電腦或輕觸螢幕就能夠使用臉孔解鎖裝置。\n\n使用「人臉解鎖」功能時，建議不要戴口罩或深色鏡片的眼鏡。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">現在拿起手機或輕觸螢幕就能使用臉孔解鎖。手機必須處於摺疊狀態，才能使用「人臉解鎖」功能。\n\n建議在光線充足的環境使用「人臉解鎖」功能，而且不要戴口罩或深色鏡片的眼鏡。</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">現在拿起平板電腦或輕觸螢幕就能使用臉孔解鎖。平板電腦必須處於摺疊狀態，才能使用「人臉解鎖」功能。\n\n建議在光線充足的環境使用「人臉解鎖」功能，而且不要戴口罩或深色鏡片的眼鏡。</string>
+    <string name="suw_warranty_description" product="default">如要查看有限保固資訊，請選取你購買這部裝置的國家/地區。&lt;br />&lt;br />在裝置上依序點選「設定」>「關於手機」>「有限保固」&lt;b>&lt;/b>及前往 g.co/devicewarranty 也可以查看這類資訊。</string>
+    <string name="suw_warranty_description" product="tablet">如要查看有限保固資訊，請選取你購買這部裝置的國家/地區。&lt;br />&lt;br />在裝置上依序點選「設定」>「關於平板電腦」>「有限保固」&lt;b>&lt;/b>及前往 g.co/devicewarranty 也可以查看這類資訊。</string>
+    <string name="suw_warranty_description_content" product="default">如要查看有限保固資訊，請選取你購買這部裝置的國家/地區。在裝置上依序點選「設定」、「關於手機」、「有限保固」及前往 g.co/devicewarranty 也可以查看這類資訊。</string>
+    <string name="suw_warranty_description_content" product="tablet">如要查看有限保固資訊，請選取你購買這部裝置的國家/地區。在裝置上依序點選「設定」、「關於平板電腦」、「有限保固」及前往 g.co/devicewarranty 也可以查看這類資訊。</string>
+    <string name="unified_battery_saver_page_intro" product="default">節省電量，延長手機充電後的續航力</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">節省電量，延長平板電腦充電後的續航力</string>
+</resources>

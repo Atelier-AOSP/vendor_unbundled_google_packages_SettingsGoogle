@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="adaptive_alert_vibration_summary" product="default">Minskar vibrationens styrka när telefonen ligger still med skärmen uppåt</string>
+    <string name="adaptive_alert_vibration_summary" product="tablet">Minskar vibrationens styrka när surfplattan ligger still med skärmen uppåt</string>
+    <string name="adaptive_charging_footer" product="default">Telefonen lär sig när du brukar ladda batteriet och väntar tills du behöver full laddning.</string>
+    <string name="adaptive_charging_footer" product="tablet">Surfplattan lär sig när du brukar ladda batteriet och väntar tills du behöver full laddning.</string>
+    <string name="battery_tip_dock_defender_active_summary" product="default">För att förlänga batteriets livslängd har laddningen pausats vid 90 % medan telefonen är dockad</string>
+    <string name="battery_tip_dock_defender_active_summary" product="tablet">För att förlänga batteriets livslängd har laddningen pausats vid 90 % medan surfplattan är dockad</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="default">För att förlänga batteriets livslängd kommer laddningen att pausas vid 90 % medan telefonen är dockad</string>
+    <string name="battery_tip_dock_defender_future_bypass_summary" product="tablet">För att förlänga batteriets livslängd kommer laddningen att pausas vid 90 % medan surfplattan är dockad</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="default">Nästa gång telefonen är dockad kommer laddningen att pausas vid 90 % för att skydda batteriet</string>
+    <string name="battery_tip_dock_defender_temporarily_bypass_summary" product="tablet">Nästa gång surfplattan är dockad kommer laddningen att pausas vid 90 % för att skydda batteriet</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="default">För att skydda batteriet pausas laddningen vid %1$s medan telefonen är dockad</string>
+    <string name="battery_tip_limited_temporarily_extra_summary" product="tablet">För att skydda batteriet pausas laddningen vid %1$s medan surfplattan är dockad</string>
+    <string name="face_confirmation_hide_illustration_description" product="default">Nu kan du låsa upp telefonen med ditt ansikte när du tar upp den eller trycker på skärmen.</string>
+    <string name="face_confirmation_hide_illustration_description" product="tablet">Nu kan du låsa upp surfplattan med ditt ansikte när du tar upp den eller trycker på skärmen.</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="default">Aktiveras automatiskt under en kort tid när telefonen ansluts till en laddare</string>
+    <string name="reverse_charging_auto_turn_on_subtitle" product="tablet">Aktiveras automatiskt under en kort tid när surfplattan ansluts till en laddare</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="default">Nu kan du låsa upp telefonen eller verifiera din identitet med ditt ansikte, till exempel när du loggar in i appar eller godkänner ett köp</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp" product="tablet">Nu kan du låsa upp surfplattan eller verifiera din identitet med ditt ansikte, till exempel när du loggar in i appar eller godkänner ett köp</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="default">"Lås upp telefonen eller verifiera din identitet med ditt ansikte, till exempel när du loggar in i appar eller godkänner ett köp.
+
+Ansiktslås fungerar bäst när det finns tillräckligt med ljus och du inte har munskydd eller mörka glasögon på dig."</string>
+    <string name="security_settings_face_enroll_finish_description_with_bp_full" product="tablet">"Lås upp surfplattan eller verifiera din identitet med ditt ansikte, till exempel när du loggar in i appar eller godkänner ett köp.
+
+Ansiktslås fungerar bäst när det finns tillräckligt med ljus och du inte har munskydd eller mörka glasögon på dig."</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="default">Nu kan du låsa upp telefonen med ditt ansikte när du tar upp den eller trycker på skärmen.\n\nAnsiktslås fungerar bäst när det finns tillräckligt med ljus och du inte har munskydd eller mörka glasögon på dig.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp" product="tablet">Nu kan du låsa upp surfplattan med ditt ansikte när du tar upp den eller trycker på skärmen.\n\nAnsiktslås fungerar bäst när det finns tillräckligt med ljus och du inte har munskydd eller mörka glasögon på dig.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="default">Nu kan du låsa upp telefonen med ditt ansikte när du tar upp den eller trycker på skärmen. Telefonen måste vara ihopvikt om du vill använda ansiktslås.\n\nAnsiktslås fungerar bäst när det finns tillräckligt med ljus och du inte har munskydd eller mörka glasögon på dig.</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp_folded" product="tablet">Nu kan du låsa upp surfplattan med ditt ansikte när du tar upp den eller trycker på skärmen. Surfplattan måste vara ihopvikt om du vill använda ansiktslås.\n\nAnsiktslås fungerar bäst när det finns tillräckligt med ljus och du inte har munskydd eller mörka glasögon på dig.</string>
+    <string name="suw_warranty_description" product="default">Välj landet där du köpte enheten om du vill se din begränsade garanti.&lt;br />&lt;br />Garantin finns även under &lt;b>Inställningar > Om telefonen > Begränsad garanti&lt;/b> och på g.co/devicewarranty.</string>
+    <string name="suw_warranty_description" product="tablet">Välj landet där du köpte enheten om du vill se din begränsade garanti.&lt;br />&lt;br />Garantin finns även under &lt;b>Inställningar > Om surfplattan > Begränsad garanti&lt;/b> och på g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="default">Välj landet där du köpte telefonen om du vill se din begränsade garanti. Garantin finns även under Inställningar, sedan Om telefonen följt av Begränsad garanti och på g.co/devicewarranty.</string>
+    <string name="suw_warranty_description_content" product="tablet">Välj landet där du köpte surfplattan om du vill se din begränsade garanti. Garantin finns även under Inställningar, sedan Om surfplattan följt av Begränsad garanti och på g.co/devicewarranty.</string>
+    <string name="unified_battery_saver_page_intro" product="default">Använd mindre ström så att telefonens batteri räcker längre</string>
+    <string name="unified_battery_saver_page_intro" product="tablet">Använd mindre ström så att surfplattans batteri räcker längre</string>
+</resources>

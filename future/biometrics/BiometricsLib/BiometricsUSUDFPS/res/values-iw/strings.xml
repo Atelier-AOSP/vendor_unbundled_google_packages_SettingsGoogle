@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">עכשיו אפשר להשתמש בטביעת האצבע כדי לפתוח את נעילת הטלפון או לאמת את הזהות. כדי שתהיה לך יותר גמישות, כדאי להוסיף עוד טביעת אצבע.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">צריך לגעת כאן בקצה האצבע</string>
+    <string name="enroll_usudfps_left_edge_title_simple">צריך לגעת כאן עם הקצה השמאלי של האצבע</string>
+    <string name="enroll_usudfps_right_edge_title_simple">צריך לגעת כאן עם הקצה הימני של האצבע</string>
+    <string name="find_usudfps_subtitle_simple">חיישן טביעות האצבע יופיע במסך הבא</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">הגדרה עם מגן מסך</string>
+    <string name="fingerprint_acquired_immobile_simple">צריך להזיז קצת את האצבע בכל נגיעה</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">‏קוד QR תקין</string>
+    <string name="fingerprint_sp_qr_code_error">‏קוד ה-QR הזה לא משויך למגן מסך שאושר</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">יש לך מגן מסך מסוג %s.\nצריך להדביק אותו על המסך ורק אחר כך להגדיר פתיחה בטביעת אצבע.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"יש לך מגן מסך מסוג %2$s של %1$s.
+ צריך להדביק אותו על המסך ורק אחר כך להגדיר פתיחה בטביעת אצבע."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">צריך למקם את הקוד שמופיע על האריזה של מגן המסך בתוך המסגרת</string>
+    <string name="fingerprint_sp_title_got_it">הקוד נקלט</string>
+    <string name="fingerprint_sp_title_scan_qr_code">‏סריקת קוד ה-QR</string>
+    <string name="protector_edu_subtitle">מגן מסך יכול להקשות על הזיהוי של טביעת האצבע. סקירת הקוד תשפר את התכונה \"פתיחה בטביעת אצבע\".</string>
+    <string name="screen_protector_edu_apply_instruction">‏אם אפשר, כדאי לשים את מגן המסך ולהוציא את הבועות לפני שמגדירים את התכונה \"פתיחה בטביעת אצבע\". אם צריך לשים את המגן רק אחרי ההגדרה, אפשר לסרוק את קוד ה-QR אחר כך במצלמה.</string>
+    <string name="screen_protector_edu_learn_more">‏&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;מידע נוסף זמין בכתובת g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">‏חשוב להשתמש במגן מסך שקיבל אישור Made for Google</string>
+    <string name="screen_protector_edu_no_qr_code">‏אין קוד QR</string>
+    <string name="screen_protector_edu_scan_it_later">אסרוק אחר כך</string>
+    <string name="screen_protector_edu_scan_qr_code">‏סריקת קוד QR</string>
+    <string name="screen_protector_edu_title">‏מומלץ לסרוק את קוד ה-QR שעל האריזה של מגן המסך</string>
+    <string name="screen_protector_no_qr_code_msg">‏על האריזה של מגיני מסך שקיבלו אישור Made for Google מופיע קוד QR. מגיני מסך אחרים עלולים להפריע לחיישן ולשבש את הפעילות שלו.\n\nמידע נוסף זמין בכתובת g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">הבנתי</string>
+    <string name="screen_protector_no_qr_code_title">‏לא ראית קוד QR?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">אישור</string>
+    <string name="security_settings_udfps_screen_protector_description_none">בלי מגן מסך</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s⁠</string>
+    <string name="security_settings_udfps_screen_protector_keywords">מגן מסך</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">הפעולה הזו תשבית את האופטימיזציה למגן מסך. אם לא הורדת את מגן המסך, חשוב להוריד אותו כדי לשפר את זיהוי טביעת האצבע</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">הסרת מגן המסך</string>
+    <string name="security_settings_udfps_screen_protector_title">אופטימיזציה למגן מסך</string>
+    <string name="sp_apply_dialog_button_got_it">הבנתי</string>
+    <string name="sp_apply_dialog_msg_incompatible">‏יכול להיות שמגן המסך לא תואם לטלפון. כדי לוודא, צריך לעדכן את הטלפון לגרסה האחרונה של Android ולנסות שוב.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">‏קוד ה-QR לא תקין</string>
+    <string name="sp_apply_dialog_msg_main_user_only">רק לבעלים של המכשיר יש אפשרות לבצע את הפעולה הזו</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">כן</string>
+</resources>

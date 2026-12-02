@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="confirm_usudfps_subtitle_more_flexibility">Barmaq izi ilə telefonu kiliddən çıxara və ya kimliyinizi doğrulaya bilərsiniz. Daha çox rahatlıq üçün başqa barmaq izi əlavə edin.</string>
+    <string name="enroll_usudfps_fingertip_title_simple">Barmağınızın ucu ilə toxunun</string>
+    <string name="enroll_usudfps_left_edge_title_simple">Sol kənar ilə toxunun</string>
+    <string name="enroll_usudfps_right_edge_title_simple">Sağ kənar ilə toxunun</string>
+    <string name="find_usudfps_subtitle_simple">Barmaq izi sensoru növbəti ekranda olacaq</string>
+    <string name="find_usudfps_with_sp_setup_sp_button">Ekran qoruyucusu ilə ayarlayın</string>
+    <string name="fingerprint_acquired_immobile_simple">Hər dəfə bir az tənzimləyin</string>
+    <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Düzgün QR kod</string>
+    <string name="fingerprint_sp_qr_code_error">Bu QR kod sertifikatlı ekran qoruyucusu üçün deyil</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_combined">%s ekran qoruyucusuna sahibsiniz.\nBarmaqla Kiliddən Açmanı ayarlamazdan əvvəl onu tətbiq edin.</string>
+    <string name="fingerprint_sp_subtitle_apply_sp_separated">"%1$s %2$s ekran qoruyucusuna maliksiniz.
+ Barmaqla Kiliddən Açmanı ayarlamazdan əvvəl onu tətbiq edin."</string>
+    <string name="fingerprint_sp_subtitle_position_code_in_camera">Kodu ekran qoruyucu qablaşdırmasının üzərindəki çərçivəyə yerləşdirin</string>
+    <string name="fingerprint_sp_title_got_it">Anladım!</string>
+    <string name="fingerprint_sp_title_scan_qr_code">QR kodu skan edin</string>
+    <string name="protector_edu_subtitle">Ekran qoruyucusu barmaq izinin tanınmasına təsir edə bilər. Ekran qoruyucusu ilə ən yaxşı Barmaqla Kiliddən Açma performansı üçün:</string>
+    <string name="screen_protector_edu_apply_instruction">Mümkün olduqda Barmaqla Kiliddən Açma ayarlamazdan əvvəl ekran qoruyucusu taxın və qabarcıqları aradan qaldırın. Ayarlamadan sonra taxmalısınızsa, daha sonra kamera ilə QR kodu skanlayın.</string>
+    <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Ətraflı məlumat g.co/pixel/screenprotector&lt;/a&gt;</string>
+    <string name="screen_protector_edu_mfg_recommendation">\"Google üçün hazırlanıb\" sertifikatlı ekran qoruyucusundan istifadə edin</string>
+    <string name="screen_protector_edu_no_qr_code">QR kod yoxdur</string>
+    <string name="screen_protector_edu_scan_it_later">Sonra skan edin</string>
+    <string name="screen_protector_edu_scan_qr_code">QR kodu skan edin</string>
+    <string name="screen_protector_edu_title">Ekran qoruyucusunun qablaşdırmasındakı QR kodu skan edin</string>
+    <string name="screen_protector_no_qr_code_msg">\"Google üçün hazırlanıb\" sertifikatlı ekran qoruyucusunun qablaşdırmasında QR kod var. Digər ekran qoruyucuları sensora müdaxilə edə və onun düzgün işləməsinə mane ola bilər.\n\nƏtraflı məlumat: g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_ok">Anladım</string>
+    <string name="screen_protector_no_qr_code_title">QR kodu görmədiniz?</string>
+    <string name="security_settings_udfps_screen_protector_confirm_button">Təsdiq edin</string>
+    <string name="security_settings_udfps_screen_protector_description_none">Ekran qoruyucusu yoxdur</string>
+    <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s%2$s</string>
+    <string name="security_settings_udfps_screen_protector_keywords">Ekran qoruyucusu</string>
+    <string name="security_settings_udfps_screen_protector_remove_description">Barmaq izinin tanınmasını təkmilləşdirmək üçün ekran qoruyucusu optimallaşdırmasını söndürməzdən əvvəl ekran qoruyucusunu çıxarın</string>
+    <string name="security_settings_udfps_screen_protector_remove_title">Ekran qoruyucusunu çıxarın</string>
+    <string name="security_settings_udfps_screen_protector_title">Ekran qoruyucusu üçün optimallaşdırın</string>
+    <string name="sp_apply_dialog_button_got_it">Anladım</string>
+    <string name="sp_apply_dialog_msg_incompatible">Ekran qoruyucunuz telefonunuz ilə uyğun olmaya bilər. Əmin olmaq üçün telefonunuzu Android-in ən son versiyasına güncəlləyin və yenidən cəhd edin.</string>
+    <string name="sp_apply_dialog_msg_invalid_qr_code">Yanlış QR kod</string>
+    <string name="sp_apply_dialog_msg_main_user_only">Bu əməliyyatı yalnız cihaz sahibi edə bilər</string>
+    <string name="sp_apply_title_product_combined">%s?</string>
+    <string name="sp_apply_title_product_separated">%1$s %2$s?</string>
+    <string name="sp_apply_yes_button">Bəli</string>
+</resources>

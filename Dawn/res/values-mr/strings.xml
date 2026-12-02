@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="onboarding_add_account">खाते जोडा</string>
+    <string name="onboarding_add_location">स्थान जोडा</string>
+    <string name="onboarding_address_confirm_introduction">तुमचा पत्ता सद्य आणि अचूक असल्याचे कन्फर्म करा, यामध्ये पूर्वी सेव्ह केलेले पत्ते समाविष्ट आहेत. हे तुम्हाला परिवहनाशी संबंधित अपडेट देण्यासाठी आवश्यक आहे.</string>
+    <string name="onboarding_address_error_dialog_message">हे तुम्ही घरी असताना किंवा कामावर असताना, तुम्हाला तुमच्या प्रवासाविषयी वेळोवेळी परिवहनाशी संबंधित अपडेट मिळवण्याची अनुमती देईल</string>
+    <string name="onboarding_address_error_dialog_title">पुढे सुरू ठेवण्यासाठी घर आणि कामाची स्थाने सेट करा</string>
+    <string name="onboarding_address_introduction">हे तुम्ही घरी असताना किंवा कामावर असताना, तुम्हाला तुमच्या प्रवासाबद्दल वेळेवर परिवहनाशी संबंधित अपडेट मिळवण्याची अनुमती देईल.</string>
+    <string name="onboarding_address_introduction_link">तुमच्या घराबद्दल आणि ऑफिसच्या पत्त्याबद्दल अधिक जाणून घ्या</string>
+    <string name="onboarding_allset_introduction">तुमच्या प्रवासाविषयी जाणून घेतल्यावर लॉकस्क्रीनसंबंधित नोटिफिकेशन आणखी उपयुक्त ठरतील.</string>
+    <string name="onboarding_allset_title">तुम्ही पूर्णपणे तयार आहात!</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">स्थान परवानग्यांबद्दल अधिक जाणून घ्या</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">तुमच्या डिव्हाइसवर परिवहनाशी संबंधित प्रवासाचे अपडेट मिळवण्यासाठी, तुमच्या Google Maps च्या बॅकग्राउंड स्थान सेटिंग्ज \"नेहमी अनुमती द्या\" आणि \"अचूक स्थान वापरा\" वर अपडेट करा.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_negative">नाही, नको</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_positive">सेटिंग्ज</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_title">स्थान अ‍ॅक्सेस आवश्यक आहे</string>
+    <string name="onboarding_background_location_button">सेटिंग्ज</string>
+    <string name="onboarding_background_location_dialog_message">"पुढील स्क्रीनवर, Maps तुमचे स्थान कसे अ‍ॅक्सेस करू शकते हे बदलण्यासाठी \"नेहमी अनुमती द्या\" ची निवड रद्द करा.
+
+हे सेटिंग बदलल्यामुळे Maps च्या इतर वैशिष्ट्यांवर परिणाम होऊ शकतो."</string>
+    <string name="onboarding_background_location_dialog_positive">सेटिंग्ज वर जा</string>
+    <string name="onboarding_background_location_dialog_title">Google Maps स्थान सेटिंग्जवर जायचे आहे का?</string>
+    <string name="onboarding_background_location_negative_content">हे सुरू ठेवा जेणेकरून तुम्ही घरी किंवा कामावर असताना Google वेळेवर परिवहनाशी संबंधित माहिती पाठवू शकेल.</string>
+    <string name="onboarding_background_location_negative_title">बॅकग्राउंड स्थान सुरू आहे</string>
+    <string name="onboarding_background_location_positive_content">तुम्ही घरी किंवा कामावर असताना Google ला वेळेवर परिवहनाशी संबंधित माहिती पाठवण्याची अनुमती देण्यासाठी सेटिंग्जमध्ये सुरू करा.</string>
+    <string name="onboarding_background_location_positive_title">बॅकग्राउंड स्थान बंद आहे</string>
+    <string name="onboarding_button_close">बंद करा</string>
+    <string name="onboarding_button_done">पूर्ण झाले</string>
+    <string name="onboarding_button_next">पुढील</string>
+    <string name="onboarding_button_settings">प्रवासाची सेटिंग्‍ज</string>
+    <string name="onboarding_button_skip">वगळा</string>
+    <string name="onboarding_button_to_google_wallet">Google Wallet वर जा</string>
+    <string name="onboarding_choose_account">खाते निवडा</string>
+    <string name="onboarding_confirm_location">घर आणि कामाचे स्थान कन्फर्म करा</string>
+    <string name="onboarding_confirm_permissions">स्थान सेटिंग्ज कन्फर्म करा</string>
+    <string name="onboarding_enable_location_dialog_message">तुमच्या डिव्हाइसचे स्थान बंद केलेले आहे. ते सुरू करा, जेणेकरून Google तुमच्या प्रवासाचे तपशील अ‍ॅक्सेस करू शकेल.</string>
+    <string name="onboarding_enable_location_dialog_positive">पुढे सुरू ठेवा</string>
+    <string name="onboarding_enable_location_dialog_title">डिव्हाइसचे स्थान सुरू करायचे आहे का?</string>
+    <string name="onboarding_exit_confirmation_dialog_message">तुम्ही तुमचे माझा Pixel अ‍ॅप उघडून आणि \"नेहमीची टूल\" वर नेव्हिगेट करून फ्लो कधीही पुन्हा सुरू करू शकता</string>
+    <string name="onboarding_exit_confirmation_dialog_positive">बाहेर पडा</string>
+    <string name="onboarding_exit_confirmation_dialog_title">आता बाहेर पडायचे का?</string>
+    <string name="onboarding_finish_introduction">तुम्ही पूर्णपणे तयार आहात आणि तुमचे शेड्यूल जाणून घेण्यासाठी Google ला काही आठवडे लागत असल्याने, तुमचे परिवहनाशी संबंधित अपडेट तुमच्या प्रवासाशी जुळवून घेतील.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">तुम्ही Google Wallet मध्ये प्रवासी पासदेखील जोडू किंवा व्यवस्थापित करू शकता.</string>
+    <string name="onboarding_finish_title">प्रोफाइल तयार करत आहे</string>
+    <string name="onboarding_get_started">सुरुवात करा</string>
+    <string name="onboarding_home_address">घराचा पत्ता</string>
+    <string name="onboarding_introduction_alternative_sentence_content">तुमच्या प्रवासाविषयी वेळोवेळी परिवहन अपडेट मिळवण्यासाठी घर आणि कामाची स्थाने सेट करा</string>
+    <string name="onboarding_introduction_first_sentence_content">तुमच्या होम आणि लॉक स्क्रीनवरील रीअल-टाइम अपडेटसह तुमचा परिवहनाचा अनुभव ऑप्टिमाइझ करा</string>
+    <string name="onboarding_introduction_first_sentence_title">जलद आणि अखंड</string>
+    <string name="onboarding_introduction_second_sentence_content">सेटअपदरम्यान स्थान सेटिंग्ज कन्फर्म करा, जेणेकरून Google प्रस्थानाच्या वेळा, विलंब आणि पर्यायी मार्गांबद्दल प्रोअ‍ॅक्टिव्हपणे अपडेट पाठवू शकेल</string>
+    <string name="onboarding_introduction_second_sentence_title">उत्तम प्रकारे कस्टमाइझ केलेले</string>
+    <string name="onboarding_introduction_third_sentence_content">तुम्ही प्रवास करत असताना तुमची फोन सेटिंग्ज आपोआप अ‍ॅडजस्ट करण्यासाठी प्रवासी मोड सेट करा</string>
+    <string name="onboarding_introduction_third_sentence_title">तुमच्या प्रवासाशी सिंक केले आहे</string>
+    <string name="onboarding_introduction_title">तुमचा प्रवास सुलभ करा</string>
+    <string name="onboarding_maps_timeline_button">टाइमलाइन सेटिंग्ज</string>
+    <string name="onboarding_maps_timeline_dialog_message">टाइमलाइन बंद करण्यासाठी, पुढील स्क्रीनवर तुमची सेटिंग्ज बदला.</string>
+    <string name="onboarding_maps_timeline_dialog_title">Google खाते अ‍ॅक्टिव्हिटी नियंत्रणांवर जायचे आहे का?</string>
+    <string name="onboarding_maps_timeline_negative_content">हे सुरू ठेवा जेणेकरून Google तुमच्या प्रवासाच्या इतिहासावर आधारित अपडेट योग्य वेळी पाठवू शकेल.</string>
+    <string name="onboarding_maps_timeline_negative_title">टाइमलाइन सुरू आहे</string>
+    <string name="onboarding_maps_timeline_positive_content">तुमच्या प्रवासाच्या इतिहासावर आधारित अपडेट योग्य वेळी पाठवण्यासाठी तुमच्या Google खाते सेटिंग्जमध्ये हे सुरू करा.</string>
+    <string name="onboarding_maps_timeline_positive_title">टाइमलाइन बंद आहे</string>
+    <string name="onboarding_no_data_network_dialog_message">"तुमच्याकडे नेटवर्क कनेक्शन नाही.
+ही तात्पुरती समस्या असू शकते. पुन्हा प्रयत्न करा किंवा दुसऱ्या वाय-फाय नेटवर्कशी कनेक्ट करा."</string>
+    <string name="onboarding_no_data_network_dialog_positive">बंद करा</string>
+    <string name="onboarding_no_data_network_dialog_title">काहीतरी चुकले</string>
+    <string name="onboarding_permission_dialog_negative">रद्द करा</string>
+    <string name="onboarding_permission_dialog_positive">टाइमलाइन सेटिंग्ज</string>
+    <string name="onboarding_permissions_error_dialog_message">पुढे सुरू ठेवण्यासाठी दोन्ही सेटिंग्ज सुरू असणे आवश्यक आहे. तुमचे परिवहन ऑप्टिमाइझ करण्यासाठी हे Google Maps ला तुमच्या प्रवासाचे तपशील अ‍ॅक्सेस करण्याची अनुमती देते.</string>
+    <string name="onboarding_permissions_error_dialog_title">दोन्ही स्थान सेटिंग्ज कन्फर्म करणे</string>
+    <string name="onboarding_permissions_introduction">तुमचे परिवहन ऑप्टिमाइझ करण्यासाठी Google Maps ला तुमच्या प्रवासाचे तपशील अ‍ॅक्सेस करण्याची परवानगी द्या. सुरू ठेवण्यासाठी दोन्ही सेटिंग्ज सुरू असणे आवश्यक आहे.</string>
+    <string name="onboarding_set_location">घराचे आणि ऑफिसची स्थाने सेट करा</string>
+    <string name="onboarding_setup_transit_mode">प्रवासी मोड सेट करा</string>
+    <string name="onboarding_transit_mode_bluetooth_text">हेडफोन वापरण्यासाठी नेहमी सुरू ठेवा</string>
+    <string name="onboarding_transit_mode_bluetooth_title">प्रवास करताना ब्लूटूथ वापरणे</string>
+    <string name="onboarding_transit_mode_introduction">प्रवासी मोड सुरू करण्यासाठी आणि त्याच्या सेटिंग्ज अ‍ॅक्सेस करण्यासाठी क्विक सेटिंग्जमधील \"मोड\" टाइलवर टॅप करा.</string>
+    <string name="onboarding_transit_mode_introduction_link">मोडबद्दल अधिक जाणून घ्या</string>
+    <string name="onboarding_transit_mode_main_footer_title">प्रवासी मोड वापरत आहे</string>
+    <string name="onboarding_transit_mode_setting_category">डिव्हाइसचा व्हॉल्यूम आणि कनेक्टिव्हिटी</string>
+    <string name="onboarding_transit_mode_settings_introduction">प्रवास करताना तुमचा व्हॉल्यूम अ‍ॅडजस्ट करा आणि ब्लूटूथ सुरू करा</string>
+    <string name="onboarding_transit_mode_silent">सायलंट</string>
+    <string name="onboarding_transit_mode_sound_on">आवाज सुरू आहे</string>
+    <string name="onboarding_transit_mode_vibrate_only">फक्त व्हायब्रेशन</string>
+    <string name="onboarding_transit_mode_volume_introduction">सार्वजनिक वाहतुकीमध्ये असताना व्हॉल्यूम सेटिंग्ज अ‍ॅडजस्ट करा</string>
+    <string name="onboarding_work_address">ऑफिसचा पत्ता</string>
+    <string name="transit_mode_connectivity_settings_category">परिवहनादरम्यान कनेक्टिव्हिटी</string>
+    <string name="transit_mode_footer_introduction">प्रस्थानाची वेळ, विलंब आणि पर्यायी मार्गांशी संबंधित रीअल-टाइम अपडेटसह तुमच्या प्रवासाची पूर्वतयारी करा.</string>
+    <string name="transit_mode_footer_learn_more_text">प्रवासाशी संबंधित नोटिफिकेशन सेट करा</string>
+    <string name="transit_mode_settings_introduction">परिवहन मोड पुन्हा आपोआप सुरू करण्यासाठी कालावधी शेड्यूल करा आणि तुमच्या डिव्हाइसचा आवाज आणि ब्लूटूथ यांच्यासाठी प्राधान्ये सेट करा.</string>
+    <string name="transit_mode_settings_title">मोड सेटिंग्ज</string>
+    <string name="transit_mode_subtext">व्हॉल्यूम, ब्लूटूथ आणि आणखी बरेच काही सेट करा</string>
+    <string name="transit_mode_title">प्रवासी</string>
+    <string name="transit_mode_volume_settings_category">परिवहनादरम्यान आवाजाची सेटिंग्ज</string>
+</resources>

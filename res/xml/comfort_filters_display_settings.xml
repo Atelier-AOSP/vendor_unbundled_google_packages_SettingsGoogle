@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/comfort_filters_settings_page_main_title"
+    settings:keywords="@string/keywords_comfort_filters">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="comfort_filters_details"
+        android:title="@string/comfort_filters_settings_page_main_summary"
+        settings:controller="com.google.android.settings.display.comfortfilters.ui.ComfortViewDetailsController"/>
+
+    <com.google.android.settings.display.comfortfilters.ui.ComfortFiltersImageCarouselPreference
+        android:key="comfort_filters_image_carousel_preference"
+        android:layout="@layout/comfort_filters_image_carousel"/>
+
+    <SwitchPreferenceCompat
+        android:key="comfort_view_main_switch"
+        android:icon="@drawable/ic_comfort_view_main_switcher"
+        android:title="@string/comfort_view_main_switch_title"
+        settings:controller="com.google.android.settings.display.comfortfilters.ui.ComfortViewMainSwitchController"/>
+
+    <CheckBoxPreference
+        android:key="comfort_view_ambient_adaptive_switch"
+        android:title="@string/comfort_view_ambient_adaptive_switch_title"
+        android:summary="@string/comfort_view_ambient_adaptive_switch_summary"
+        settings:controller="com.google.android.settings.display.comfortfilters.ui.ComfortViewAmbientAdaptiveSwitchController"/>
+
+    <com.google.android.settings.display.comfortfilters.ui.ComfortFiltersSliderPreference
+        android:key="comfort_view_intensity"
+        android:title="@string/comfort_view_intensity_title"
+        settings:controller="com.google.android.settings.display.comfortfilters.ui.ComfortViewIntensityController"/>
+
+    <PreferenceCategory android:key="category_comfort_filters_night_light_settings">
+
+        <SwitchPreferenceCompat
+            android:key="night_light_switch"
+            android:icon="@drawable/ic_night_light_switcher"
+            android:title="@string/night_light_switch_title"
+            settings:controller="com.google.android.settings.display.comfortfilters.ui.NightLightSwitchController"/>
+
+        <com.google.android.settings.display.comfortfilters.ui.NightLightSchedulePreference
+            android:key="night_light_schedule"
+            android:title="@string/night_light_shedule_title"
+            settings:controller="com.google.android.settings.display.comfortfilters.ui.NightLightScheduleController"/>
+
+        <com.google.android.settings.display.comfortfilters.ui.ComfortFiltersSliderPreference
+            android:key="night_light_intensity"
+            android:title="@string/night_light_intensity_title"
+            settings:controller="com.google.android.settings.display.comfortfilters.ui.NightLightIntensityController"/>
+    </PreferenceCategory>
+</PreferenceScreen>
