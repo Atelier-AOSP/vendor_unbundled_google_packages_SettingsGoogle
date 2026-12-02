@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">現在の指紋がすべて削除されます。指紋認証をもう一度設定するまで、指紋を使用してスマートフォンのロックを解除したり、本人確認を行ったりすることはできません。</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">現在の指紋がすべて削除されます。指紋認証をもう一度設定するまで、指紋を使用してタブレットのロックを解除したり、本人確認を行ったりすることはできません。</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">指紋認証でスマートフォンのロック解除や本人確認を行えるようになりました。別の指紋を追加して、さらに使いやすくすることもできます。</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">指紋認証でタブレットのロック解除や本人確認を行えるようになりました。別の指紋を追加して、さらに使いやすくすることもできます。</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">いつでも [設定] で顔モデルを削除したり、顔認証を OFF にしたりできます。顔モデルは、削除するまでスマートフォンに保存されたままになります。</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">いつでも [設定] で顔モデルを削除したり、顔認証を OFF にしたりできます。顔モデルは、削除するまでタブレットに保存されたままになります。</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">顔を使って、スマートフォンのロック解除やアプリでの本人確認を行います</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">顔を使って、タブレットのロック解除やアプリでの本人確認を行います</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">指紋を使って、スマートフォンのロック解除やアプリでの本人確認を行います</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">指紋認証でタブレットのロック解除やアプリでの本人確認を行います</string>
+</resources>

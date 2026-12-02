@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
+    <string name="owner_info_settings_edit_text_hint">उदा. जो चा Pixel</string>
+
+    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
+    <string name="security_settings_face_preference_summary_none">चेहरा सेट करण्यासाठी टॅप करा</string>
+
+    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_education_message">स्क्रीन पुढे, तुमच्या चेहऱ्यावरील सर्व कोन कॅप्चर करण्यासाठी तुमचे डोके फिरवा</string>
+
+    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
+    <string name="security_settings_face_enroll_introduction_accessibility">मर्यादित दृष्टी किंवा डोक्याच्या हालचालीचे सेटअप</string>
+
+    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">सावध राहण्याची आवश्यकता आहे</string>
+
+    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_info_title">लक्षात ठेवा</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_glasses">चष्मा किंवा हलक्या रंगाचा सनग्लास ठीक आहे.</string>
+
+    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">तुमचे लहान मूल नेहमी चष्मा वापरत असल्यास, ते सेटअपदरम्यान तो घालू शकतात.</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
+    <string name="security_settings_face_enroll_introduction_how_title">हे कसे काम करते</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_title">तुम्ही नियंत्रक आहात</string>
+
+    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_control_consent_title">तुम्ही आणि तुमच्या लहान मुलाकडे नियंत्रण आहे</string>
+
+    <!-- Dialog message for dialog which shows when face cannot be enrolled due to being idle too long. -->
+    <string name="security_settings_face_enroll_error_timeout_dialog_message">फेस एनरोलमेंट वेळ मर्यादा गाठली. पुन्हा प्रयत्न करा.</string>
+
+    <!-- Dialog message for dialog which shows when face cannot be enrolled due to an internal error or face can't be read. -->
+    <string name="security_settings_face_enroll_error_generic_dialog_message">फेस एनरोलमेंटचा उपयोग झाला नाही.</string>
+
+    <!-- Message shown in face enrollment dialog once enrollment is completed -->
+    <string name="security_settings_face_enroll_finish_title">कोणत्याही समस्या नाहीत!</string>
+
+    <!-- Description shown on face settings page. -->
+    <string name="security_settings_face_description">अधिक सोयीसाठी, मास्क घातलेला असताना किंवा अंधार असलेल्या भागात असताना बॅकअप म्हणून फिंगरप्रिंट अनलॉक सेट करा.\n\nतुमचा चेहरा फक्त डिव्हाइसवर स्टोअर केला जातो आणि Google ला कधीही पाठवला जात नाही.</string>
+
+    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
+    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
+
+    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
+    <string name="security_settings_work_fingerprint_preference_title">ऑफिससाठी Pixel Imprint</string>
+
+    <!-- message shown in summary field when no fingerprints are registered -->
+    <string name="security_settings_fingerprint_preference_summary_none">फिंगरप्रिंट सेट करण्यासाठी टॅप करा</string>
+
+    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
+    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">Nexus Imprintने अनलॉक करा</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">ते तुम्हीच आहात याची पडताळणी करण्यासाठी Pixel Imprint तुमच्या फिंगरप्रिंटचे युनिक मॉडेल तयार करते. सेटअपदरम्यान हे फिंगरप्रिंट मॉडेल तयार करण्यासाठी, तुम्ही तुमच्या फिंगरप्रिंटच्या वेगवेगळ्या स्थितीमधील इमेज घ्याल.</string>
+
+    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">Pixel Imprint हे तुमच्या लहान मुलाची, ते तेच आहेत याची पडताळणी करण्यासाठी तुमच्या लहान मुलाच्या फिंगरप्रिंटचे युनिक मॉडेल तयार करते. सेटअपदरम्यान हे फिंगरप्रिंट मॉडेल तयार करण्यासाठी, ते त्यांच्या फिंगरप्रिंटच्या वेगवेगळ्या स्थितीमधील इमेज घेतील.</string>
+
+    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">Pixel फिंगरप्रिंट अनलॉकबद्दल &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt; येथे अधिक जाणून घ्या.</string>
+
+    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
+    <string name="security_settings_biometric_preference_summary_none_enrolled">सेट करण्यासाठी टॅप करा</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">तो तुमच्या फोनच्या मागील भागावर आहे. तुमची तर्जनी वापरा.</string>
+
+    <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
+    <string name="private_space_retry_summary">तुमच्या खाजगी स्पेससह वापरण्यासाठी Google खाते मध्ये साइन इन करा</string>
+
+    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
+    <string name="suggested_fingerprint_lock_settings_title">Pixel Imprint वापरा</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + पॅटर्न</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_pin">Nexus Imprint + पिन</string>
+
+    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
+    <string name="fingerprint_unlock_set_unlock_password">Nexus Imprint + पासवर्ड</string>
+
+    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
+    <string name="fingerprint_unlock_skip_fingerprint">Nexus Imprint शिवाय सुरू ठेवा</string>
+
+    <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
+    <string name="wifi_subscription_summary">OpenRoaming सदस्यत्व पहा किंवा बदला</string>
+
+    <!-- Dark theme screen, description of Dark theme feature. [CHAR LIMIT=NONE] -->
+    <string name="dark_ui_text_force_invert">बॅटरी वापर कमी करण्यासाठी आणि तुमची स्क्रीन पाहण्याकरिता अधिक सोयीस्कर होण्यासाठी गडद बॅकग्राउंड वापरा. तुम्ही शेड्यूल केलेले असल्यास, स्क्रीन बंद असताना तुमची थीम बदलेल.</string>
+
+    <!-- Summary for the top level wallpapers settings [CHAR LIMIT=NONE]-->
+    <string name="wallpaper_dashboard_summary">रंग, थीम असलेले आयकन, अ‍ॅप ग्रिड</string>
+
+    <!-- Title of the communal settings under Settings > Communal [CHAR LIMIT=30] -->
+    <string name="communal_settings_title">हब मोड</string>
+
+    <!-- Summary of the communal settings under Settings > Communal [CHAR LIMIT=50] -->
+    <string name="communal_settings_summary">डॉक आणि लॉक स्‍क्रीन पर्याय</string>
+
+    <!-- Radio button text for 'launch assistant' action. This is one of multiple actions the user can select from the three finger tap customization radio group. The action if selected will launch the Assistant when a three-finger tap is performed on a touchpad. [CHAR LIMIT=35] -->
+    <string name="three_finger_tap_launch_gemini">Gemini लाँच करा</string>
+
+    <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
+    <string name="accessibility_disability_support_title">Google ची भिन्नक्षमतेशी संबंधित सपोर्ट टीम याच्याशी संपर्क साधा</string>
+
+    <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
+    <string name="hac_disclaimer_message">टेलिकॉइलसह कंपॅटिबिलिटीमध्ये सुधारणा करण्यासाठी आणि नकोसा आवाज कमी करण्यासाठी ऑडिओ व्हॉल्यूम वाढवू शकते</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_talkback">स्क्रीन रीडर, व्हॉइस ओव्हर, व्हॉइसओव्हर, व्हॉइस असिस्ट, अंध, कमी दृश्यमानता, TTS, टेक्‍स्‍ट टू स्‍पीच, वाचिक फीडबॅक</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Live Caption”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_live_caption">कॅप्शन, सबटायटल, Live Transcribe, श्रवणदोष, ऐकू येण्याची क्षमता गमवणे, CART, स्पीच टू टेक्स्ट</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_live_transcribe">कॅप्शन, सबटायटल, सबटायटल, लाइव्ह कॅप्शन, कमी ऐकू येणे, ऐकू न येणे, CART, स्‍पीच टू टेक्‍स्‍ट, सबटायटल</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Sound Notifications”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_sound_notifications">सूचना, कमी ऐकू येणे, ऐकू न येणे, सूचित करा</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Sound Amplifier”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_sound_amplifier">PSAP, अँप्लिफाय करा, साउंड अँप्लिफिकेशन, कमी ऐकू येणे, ऐकू न येणे, अँप्लिफिकेशन</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Select to Speak”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_select_to_speak">मजकूर ऐका, मोठ्याने वाचा, स्क्रीन वाचा, स्क्रीन रीडर, डिस्लेक्सिया, बोलण्यासाठी निवडा</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Accessibility Menu”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_accessibility_menu">मोटर, क्विक मेनू, साहाय्यकारी मेनू, स्पर्श, कौशल्य, संधिवात, rsi, स्ट्रोक, कंपन, मल्टीपल स्क्लेरोसिस, सेरेब्रल पाल्सी, बटण, हार्डवेअर, प्रेस करा, रिपेटेटिव्ह स्ट्रेन इंज्युरी, हात, दुखणे, अ‍ॅक्सेस करण्यायोग्य, मदत</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Switch Access”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_switch_access">मोटर, स्विच, हात, AT, साहाय्यकारी तंत्रज्ञान, अर्धांगवायु, ALS, स्कॅन करणे, पायऱ्या स्कॅन करणे</string>
+
+    <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
+    <string name="keywords_voice_access">व्हॉइस, व्हॉइस नियंत्रण, मोटर, हात, माइक, मायक्रोफोन, डिक्टेशन, बोलणे, नियंत्रण</string>
+
+    <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
+    <string name="battery_tip_smart_battery_summary">ॲडॅप्टिव्ह बॅटरी सुरू करा</string>
+
+    <!-- Title for the smart battery manager preference [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_manager_title">अडॅप्टिव्ह प्राधान्ये</string>
+
+    <!-- Title for the smart battery toggle [CHAR LIMIT=NONE] -->
+    <string name="smart_battery_title">अडॅप्टिव्ह बॅटरी</string>
+
+    <!-- Footer for the aosp smart battery page -->
+    <string name="smart_battery_footer">बॅटरी लाइफ वाढवण्यासाठी अडॅप्टिव्ह बॅटरी परफॉर्मन्स आणि बॅकग्राउंड अ‍ॅक्टिव्हिटी कमी करू शकते. काही सूचना उशिराने मिळू शकतात.</string>
+
+    <!-- Summary for battery manager when it is on -->
+    <string name="battery_manager_summary">बॅटरी लाइफ वाढवते आणि चार्जिंग ऑप्टिमाइझ करते</string>
+
+    <!-- Summary for battery manager when it is on. [CHAR LIMIT=NONE] -->
+    <string name="battery_manager_summary_unsupported">बॅटरी लाइफ वाढवा</string>
+
+    <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
+    <string name="battery_missing_link_message">अधिक जाणून घ्या</string>
+
+    <!-- Dialog title for confirmation to erase full backup data from server -->
+    <string name="fullbackup_erase_dialog_message">डिव्हाइस डेटाचा (वाय-फाय पासवर्ड आणि कॉल इतिहास यासारख्या) आणि (अ‍ॅप्सद्वारे स्टोअर केलेल्या सेटिंग्ज आणि फाइल यासारख्या) अ‍ॅप डेटाचा बॅकअप घेणे थांबवून, Google ड्राइव्हवरील सर्व प्रती मिटवायच्या?</string>
+
+    <!-- Summary for explanation of what full app data backup means. Manufacturers may wish to overlay this resource with their own text  -->
+    <string name="fullbackup_data_summary">Google ड्राइव्हवर (वाय-फाय पासवर्ड आणि कॉल इतिहास यासारख्या) डिव्हाइस डेटाचा आणि (अ‍ॅप्सद्वारे स्टोअर केलेल्या सेटिंग्ज आणि फाइल यासारख्या) अ‍ॅप डेटाचा आपोआप बॅक अप घ्या.\n\nतुम्ही स्वयंचलित बॅकअप सुरू करता तेव्हा, Google ड्राइव्हमधील एका खाजगी फोल्डरमध्ये डिव्हाइस आणि अ‍ॅप डेटा अधूनमधून सेव्ह केला जातो. अ‍ॅप डेटा हे अ‍ॅप ने सेव्ह केलेला (डेव्हलपर सेटिंग्जवर आधारित), संपर्क, मेसेज आणि फोटो यासारख्या संभाव्य संवेदनशील डेटासह, कोणताही डेटा असू शकतो.\n\nबॅकअप डेटाची तुमच्या ड्राइव्ह स्टोरेज कोट्यासाठी गणना केली जाणार नाही. मोठ्या फाइल किंवा डेव्हलपरनी सेवेतून वगळण्यासाठी निवडलेल्या फाईलचा बॅकअप घेतला जाणार नाही.</string>
+
+    <!-- Summary for Apps & Notification settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="app_and_notification_dashboard_summary">Assistant, अलीकडील अ‍ॅप्स, डीफॉल्ट अ‍ॅप्स</string>
+
+    <string name="keywords_gesture">जेश्चर, हालचाली</string>
+
+    <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="sound_dashboard_summary">व्हॉल्यूम आणि हॅप्टिक</string>
+
+    <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
+    <string name="permissions_usage_summary">ॲप आणि AI असिस्टंट ॲक्टिव्हिटी</string>
+
+    <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
+         select what the USB connection for this device should be used for. This choice
+         is for transferring files via MTP. -->
+    <string name="usb_use_file_transfers">फाइल ट्रान्सफर / Android Auto</string>
+
+    <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
+    <string name="display_dashboard_summary">गडद थीम, फॉंटचा आकार, स्पर्श</string>
+
+    <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
+    <string name="automatic_storage_manager_settings">स्‍मार्ट स्‍टोरेज</string>
+
+    <!-- Used as wall of text to describe the feature. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_text">स्टोरेज भरायला येते तेव्हा बॅकअप घेतलेले फोटो आणि व्हिडिओ काढून टाका. स्टोरेजमधून काढले तरी तुम्ही ते Google Photos मध्ये पाहू शकता.</string>
+
+    <!-- Dropdown preference title for dropdown describing how many days of data to retain.-->
+    <string name="automatic_storage_manager_days_title">बॅकअप घेतलेेले फोटो आणि व्हिडिओ काढले</string>
+
+    <!-- Preference title for the automatic storage manager toggle. [CHAR LIMIT=60]-->
+    <string name="automatic_storage_manager_preference_title">स्मार्ट स्टोरेज</string>
+
+    <!-- Used in the storage manager settings screen to control turning on/off the feature entirely [CHAR LIMIT=60] -->
+    <string name="automatic_storage_manager_primary_switch_title">स्मार्ट स्टोरेज वापरा</string>
+
+    <!-- Summary text for double twist for camera mode  [CHAR LIMIT=160]-->
+    <string name="double_twist_for_camera_mode_summary">Pixel कॅमेरा मध्ये सेल्फी मोडमध्ये स्विच करण्यासाठी आणि बाहेर पडण्यासाठी, तुम्ही अ‍ॅपमध्ये असताना दोनदा फिरवा.</string>
+
+    <!-- Warning when activating the automatic storage manager on legacy devices. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_activation_warning">कनेक्ट केल्यावरही तुम्ही बॅकअपसाठी निवडलेल्या गुणवत्तेचे फोटो आणि व्हिडिओ अ‍ॅक्सेस करू शकता</string>
+
+    <!-- Warning for when the automatic storage manager is turned off. [CHAR LIMIT=NONE] -->
+    <string name="automatic_storage_manager_deactivation_warning">स्मार्ट स्टोरेज बंद करायचा? \n\nतुमचा स्टोरेज जवळजवळ भरलेला असताना स्मार्ट स्टोरेज जागा मोकळी करणार नाही.</string>
+
+    <!-- Title for preference showing the primary account on the device [CHAR LIMIT=60]-->
+    <string name="my_device_info_account_preference_title">Google खाते</string>
+
+    <!-- Title of the 'Content Capture' feature toggle in the Settings -> Privacy screen [CHAR LIMIT=none]-->
+    <string name="content_capture">अ‍ॅप डेटा वापरून पर्सनलाइझ करा</string>
+
+    <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_title">रीअल-टाइम टेक्‍स्‍ट (RTT)</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_no_visible">दृश्यमान नसलेले</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_visible_during_call">कॉलदरम्यान दृश्यमान असलेले</string>
+
+    <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
+    <string name="rtt_settings_always_visible">नेहमी दृश्‍यमान</string>
+
+    <!-- Default summary of the subpage of content protection settings. Will be overlaid by OEM. -->
+    <string name="content_protection_preference_subpage_summary">स्कॅनिंग थेट तुमच्या डिव्हाइसवर खाजगीरीत्या रन होते, जे फिशिंग किंवा इतर फसवे वर्तन यासाठी अ‍ॅप अ‍ॅक्टिव्हिटी तपासत आहे. हे डिटेक्ट केल्यास, धोका असल्याचे कन्फर्म करण्यासाठी आणि अ‍ॅप वापरकर्त्यांना चेतावणी देण्याकरिता अ‍ॅपसंबंधित काही माहिती Google Play Protect ला पाठवली जाते.</string>
+
+    <!-- Default information at the bottom of the subpage of content protection settings. Will be overlaid by OEM. -->
+    <string name="content_protection_preference_subpage_info">हे संरक्षित केलेले सुरक्षा वैशिष्ट्य आहे. Google सह कोणतीही डिव्हाइस किंवा वैयक्तिक माहिती शेअर केली जात नाही. \n\nसाइन-इन क्रेडेंशियल किंवा इतर वैयक्तिक माहिती चोरण्यासाठीचा प्रयत्न म्हणजे फिशिंग.</string>
+
+    <!--Text for Stylus Pointer Icon preference -->
+    <string name="show_stylus_pointer_icon">कर्सर फिरवत असताना ॲप्सना पॉइंटर दाखवण्याची अनुमती द्या</string>
+
+    <!-- Title on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_issue_card_title">ओळख तपासणी आणि Pixel Watch</string>
+
+    <!-- Summary on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_issue_card_summary">कनेक्ट केलेल्या Pixel Watch सह, ओळख तपासणी अ‍ॅप्सचा नको असलेला अ‍ॅक्सेस प्रतिबंधित करण्यासाठी हे तुम्हीच आहात याची पडताळणी करण्याचे आणखी मार्ग जोडते</string>
+
+    <!-- Title for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_watch_promo_card_title">ओळख तपासणी आणि Pixel Watch</string>
+
+    <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
+    <string name="identity_check_promo_card_watch_summary">अपडेट: &lt;ul&gt;&lt;li&gt;Pixel Watch 3 किंवा त्यापुढील आवृत्ती कनेक्ट करून, तुम्ही विश्वसनीय ठिकाणी नसताना अ‍ॅप्स अ‍ॅक्सेस करण्यासाठी बायोमेट्रिक किंवा तुमचा पिन वापरू शकता. &lt;/li&gt;&lt;li&gt;कालांतराने, हे तुम्हीच असल्याची पडताळणी करण्यासाठी आणि तुमच्या डिव्हाइसवरील ॲप्स सुरक्षित करण्यासाठी ओळख तपासणी मध्ये आणखी मार्ग जोडले जाऊ शकतात. &lt;a href=https://support.google.com/android?p=identity_check&gt;तुम्हाला कधी आणि कुठे संरक्षण दिले जाते याबद्दल अधिक जाणून घ्या&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+
+    <!-- Title for promo notification for Identity Check integration with watch ranging -->
+    <string name="identity_check_watch_notification_title">ओळख तपासणी आणि तुमचे Pixel Watch</string>
+
+    <!-- Summary for promo notification for Identity Check integration with watch ranging -->
+    <string name="identity_check_watch_notification_summary">कनेक्ट केलेल्या Pixel Watch सह, ओळख तपासणी अ‍ॅप्सचा नको असलेला अ‍ॅक्सेस प्रतिबंधित करण्यासाठी हे तुम्हीच आहात याची पडताळणी करण्याचे आणखी मार्ग जोडते</string>
+
+    <!-- Safety Center app security subpage summary [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_summary">Google Play Protect स्कॅनिंग सुरू आहे</string>
+
+    <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_footer">Google Play Protect तुमची अ‍ॅप्स आणि डिव्हाइस हानिकारक वर्तन करत आहेत का याची नियमितपणे तपासणी करते. कोणतेही सुरक्षा धोके आढळल्यास तुम्हाला सूचित केले जाईल.</string>
+
+    <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_app_security_search_terms">अ‍ॅप सुरक्षा, Google Play Protect, Google Play Protect, अ‍ॅप सुरक्षितता</string>
+
+    <!-- Safety Center account security subpage summary [CHAR LIMIT=NONE] -->
+    <string name="safety_center_account_security_summary">Google खाते संरक्षित आहे</string>
+
+    <!-- Safety Center account security source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_account_security_search_terms">Google सुरक्षा तपासणी, Google सुरक्षा, सुरक्षा तपासणी, खाते सुरक्षा, Google खाते सुरक्षा, Google खाते</string>
+
+    <!-- Safety Center device finder source search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_device_finder_search_terms">Find Hub, डिव्हाइस शोधत आहे, Find My Device, हरवलेले डिव्हाइस</string>
+
+    <!-- Safety Center system component update search terms [CHAR LIMIT=NONE] -->
+    <string name="safety_center_system_component_update_search_terms">अपडेट, अपडेट, सिस्टीम अपडेट, सिस्टीम अपडेट, Google Play सिस्टीम अपडेट, Google Play सिस्टीम अपडेट</string>
+</resources>

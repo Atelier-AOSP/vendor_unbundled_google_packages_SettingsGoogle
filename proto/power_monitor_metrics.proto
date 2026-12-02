@@ -1,0 +1,60 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+// Reconstructed from the generated lite classes in stock SettingsGoogle. The
+// file and proto package names are not recoverable; message, enum and field
+// names, numbers and types are.
+syntax = "proto2";
+
+package com.google.android.settings.fuelgauge.powermonitor;
+
+option java_package = "com.google.android.settings.fuelgauge.powermonitor";
+option java_multiple_files = true;
+
+// Snapshot written by PowerMonitorBroadcastReceiver on userdebug builds.
+message PowerMonitorMetrics {
+  optional int64 timestamp_ms = 1;
+  optional int64 data_load_duration_ms = 2;
+  optional DeviceBatteryState device_battery_state = 10;
+  repeated PowerRail power_rails = 11;
+  repeated BatteryConsumer battery_consumers = 12;
+  optional int32 thermal_status = 30;
+}
+
+message DeviceBatteryState {
+  optional int32 coulomb_counter = 1;
+  optional int32 battery_level = 2;
+  optional int32 battery_status = 3;
+  optional int32 battery_health = 4;
+  optional bool is_battery_saver_enabled = 5;
+}
+
+message PowerRail {
+  optional string name = 1;
+  optional int32 type = 2;
+  optional int64 energy_uws = 3;
+  optional int64 timestamp_ms = 4;
+}
+
+enum BatteryConsumerType {
+  BATTERY_CONSUMER_TYPE_UNKNOWN = 0;
+  BATTERY_CONSUMER_TYPE_APP = 1;
+  BATTERY_CONSUMER_TYPE_SYSTEM = 2;
+}
+
+message BatteryConsumer {
+  optional int64 uid = 1;
+  optional int64 user_id = 2;
+  optional string app_label = 3;
+  optional string package_name = 4;
+  optional int32 power_component_id = 5;
+  optional BatteryConsumerType consumer_type = 6;
+  optional double consumed_power = 10;
+  optional double consumed_power_foreground = 11;
+  optional double consumed_power_foreground_service = 12;
+  optional double consumed_power_background = 13;
+  optional double consumed_power_cached = 14;
+  optional int64 usage_time_foreground_ms = 20;
+  optional int64 usage_time_background_ms = 21;
+}

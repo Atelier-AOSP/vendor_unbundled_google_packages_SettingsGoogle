@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/limited_warranty_title"
+    android:key="warranty_screen">
+    <com.android.settingslib.widget.TopIntroPreference
+        android:title="@string/limited_warranty_introduction"
+        android:key="warranty_intro"
+        android:order="-100"
+        settings:searchable="false"/>
+</PreferenceScreen>

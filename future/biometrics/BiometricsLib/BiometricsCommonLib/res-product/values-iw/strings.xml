@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">הפעולה הזאת תמחק את כל טביעות האצבע שלך ששמורות כרגע, ולא תהיה לך אפשרות להשתמש בטביעת האצבע כדי לפתוח את הנעילה של הטלפון או לאמת את הזהות שלך עד להגדרה מחדש של התכונה \"פתיחה בטביעת אצבע\".</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">הפעולה הזאת תמחק את כל טביעות האצבע שלך ששמורות כרגע, ולא תהיה לך אפשרות להשתמש בטביעת האצבע כדי לפתוח את הטאבלט או לאמת את הזהות שלך עד שהתכונה \"פתיחה בטביעת אצבע\" תוגדר מחדש.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">עכשיו אפשר להשתמש בטביעת האצבע כדי לפתוח את נעילת הטלפון או לאמת את הזהות. רוצה שהתהליך יהיה אפילו יותר נוח? אפשר להוסיף עוד טביעת אצבע.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">עכשיו אפשר להשתמש בטביעת האצבע כדי לפתוח את הטאבלט או לאמת את הזהות. כדי שיהיה לך נוח יותר, אפשר להוסיף עוד טביעת אצבע.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">בכל שלב אפשר להיכנס להגדרות ולמחוק את התבנית לזיהוי הפנים, או להשבית את התכונה הזו. התבניות מאוחסנות בטלפון עד שמוחקים אותן.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">בכל שלב אפשר להיכנס להגדרות ולמחוק את התבנית לזיהוי הפנים, או להשבית את התכונה \"פתיחה בזיהוי פנים\". התבניות לזיהוי הפנים מאוחסנות בטאבלט עד שמוחקים אותן.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">אפשר להראות את הפנים כדי לפתוח את הנעילה של הטלפון או לאמת את הזהות באפליקציות</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">אפשר להשתמש בזיהוי פנים כדי לפתוח את הטאבלט או לאמת את הזהות באפליקציות</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">באמצעות טביעת אצבע אפשר לפתוח את הטלפון או לאמת את הזהות באפליקציות</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">אפשר להשתמש בטביעות האצבע כדי לפתוח את הטאבלט או לאמת את הזהות באפליקציות</string>
+</resources>

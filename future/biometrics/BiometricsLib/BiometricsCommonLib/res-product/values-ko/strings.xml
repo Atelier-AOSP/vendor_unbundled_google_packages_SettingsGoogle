@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">이렇게 하면 현재의 모든 지문이 삭제되며, 지문 잠금 해제를 다시 설정할 때까지 지문을 사용하여 휴대전화를 잠금 해제하거나 본인 인증을 할 수 없습니다.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">이렇게 하면 현재의 모든 지문이 삭제되며, 지문 잠금 해제를 다시 설정할 때까지 지문을 사용하여 태블릿을 잠금 해제하거나 본인 인증을 할 수 없습니다.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">이제 지문을 사용하여 휴대전화를 잠금 해제하거나 본인 인증을 진행할 수 있습니다. 편의를 위해 다른 지문을 추가할 수 있습니다.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">이제 지문을 사용하여 태블릿을 잠금 해제하거나 본인 인증을 진행할 수 있습니다. 편의를 위해 다른 지문을 추가할 수 있습니다</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">언제든지 설정에서 얼굴 모델을 삭제하거나 얼굴 인식 잠금 해제를 사용 중지할 수 있습니다. 얼굴 모델은 삭제하기 전까지 휴대전화에 저장됩니다.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">언제든지 설정에서 얼굴 모델을 삭제하거나 얼굴 인식 잠금 해제를 사용 중지할 수 있습니다. 얼굴 모델은 삭제하기 전까지 태블릿에 저장됩니다.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">얼굴 인식을 사용하여 휴대전화를 잠금 해제하거나 앱에서 본인 인증을 진행하세요.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">얼굴 인식을 사용하여 태블릿을 잠금 해제하거나 앱에서 본인 인증을 진행하세요</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">지문을 사용하여 휴대전화를 잠금 해제하거나 앱에서 본인 인증을 진행하세요.</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">지문을 사용하여 태블릿을 잠금 해제하거나 앱에서 본인 인증을 진행하세요.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_cancel_button">حالا نه</string>
+    <string name="delete_all_fps_dialog_delete_button">اکنون راه‌اندازی شود</string>
+    <string name="delete_all_fps_dialog_title">«قفل‌گشایی با اثر انگشت» راه‌اندازی شود؟</string>
+    <string name="fingerprint_enroll_finish_footer_button_add">افزودن اثر انگشت دیگری</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">هرچه بیشتر از «قفل‌گشایی با اثر انگشت» استفاده کنید، عملکرد آن بهتر می‌شود. و می‌توانید اثر انگشت‌های بیشتری اضافه کنید.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">هرچه بیشتر از «قفل‌گشایی با اثر انگشت» استفاده کنید، عملکرد آن بهتر می‌شود. و می‌توانید برای راحتی بیشتر، اثر انگشت‌های بیشتری اضافه کنید.</string>
+    <string name="fingerprint_enroll_finish_title">خوب است!</string>
+    <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">‫۱ اثر انگشت اضافه شد</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">حسگر اثر انگشت در صفحه بعد خواهد بود. برای بیشترین انعطاف‌پذیری، حداقل ۱ اثر انگشت از هر دست را راه‌اندازی کنید.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">صفحه‌نمایش را با دستمال پاک کنید تا هرگونه خط، لکه، یا آلودگی برطرف شود. این کار کمک می‌کند تصاویر واضح‌تری از اثر انگشت ثبت شود.</string>
+    <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">قبل‌از ادامه دادن، صفحه‌نمایش را تمیز کنید</string>
+    <string name="frr_notification_button_got_it">متوجهم</string>
+    <string name="frr_notification_description">برای داشتن بهترین عملکرد، این نکته‌ها را دنبال کنید:</string>
+    <string name="frr_notification_learn_more">‏&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;بشتر بدانیدmore&lt;/a&gt;</string>
+    <string name="frr_notification_non_mfg_sp_description">‏از محافظ صفحه‌نمایشی استفاده کنید که گواهی Made for Google داشته باشد. انواع دیگر محافظ صفحه‌نمایش می‌تواند با حسگر تداخل داشته باشد و مانع عملکرد صحیح آن شود.</string>
+    <string name="frr_notification_non_mfg_sp_title">از محافظ صفحه‌نمایش گواهی‌شده استفاده کنید</string>
+    <string name="frr_notification_reset_fingerprint_button">حذف و راه‌اندازی «قفل‌گشایی با اثر انگشت»</string>
+    <string name="frr_notification_reset_fingerprint_description">این کار گاهی اوقات می‌تواند مشکلات را حل کند، به‌خصوص اگر اخیراً محافظ صفحه‌نمایش نصب یا جدا کرده باشید</string>
+    <string name="frr_notification_reset_fingerprint_title">راه‌اندازی مجدد «قفل‌گشایی با اثر انگشت»</string>
+    <string name="frr_notification_screen_protector_description">‏این کار می‌توانید بر تشخیص اثر انگشت تأثیر بگذارد. از محافظ صفحه‌نمایشی استفاده کنید که گواهی Made for Google داشته باشد. انواع دیگر محافظ صفحه‌نمایش می‌تواند با حسگر تداخل داشته باشد و مانع عملکرد صحیح آن شود.</string>
+    <string name="frr_notification_screen_protector_title">اگر از محافظ صفحه‌نمایش استفاده می‌کنید…</string>
+    <string name="frr_notification_set_face_unlock_description">وقتی اثر انگشتتان تشخیص داده نمی‌شود، مثلاً زمانی که انگشتانتان خیس است، از «قفل‌گشایی با چهره» استفاده کنید</string>
+    <string name="frr_notification_set_face_unlock_title">راه‌اندازی «قفل‌گشایی با چهره»</string>
+    <string name="frr_notification_title">برای «قفل‌گشایی با اثر انگشت» با مشکل روبرو هستید؟</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">‏بیشتر بدانید: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">‏چهره شما فقط در دستگاه ذخیره می‌شود و هرگز به Google ارسال نمی‌شود</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">برای داشتن بهترین تجربه، «قفل‌گشایی با چهره» را به‌همراه «قفل‌گشایی با اثر انگشت» راه‌اندازی کنید</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">ایمن و مفید</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">‏اگر محافظ صفحه‌نمایش دارید، برای بهره‌مندی از بهترین عملکرد، محافظ صفحه‌نمایش را قبل‌از راه‌اندازی اثر انگشت نصب کنید.\n\nبرای داشتن بهترین نتیجه، از محافظ صفحه‌نمایشی استفاده کنید که گواهی Made for Google داشته باشد. درصورت استفاده از دیگر محافظ‌های صفحه‌نمایش، ممکن است اثر انگشتتان کار نکند.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">‏اثر انگشت‌های شما فقط در دستگاه ذخیره می‌شود و هرگز به Google ارسال نمی‌شود</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">برای داشتن بهترین تجربه، حداقل ۲ اثر انگشت اضافه کنید و «قفل‌گشایی با چهره» را راه‌اندازی کنید</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">‏بیشتر بدانید: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. نوار پیشرفت. برای %2$s، دو تک‌ضرب بزنید.</string>
+    <string name="security_settings_udfps_enroll_start_message_new">انگشت خود را صاف روی حسگر نگه دارید تا لرزش را احساس کنید. فقط یک انگشت را در هر بار راه‌اندازی کنید.</string>
+    <string name="security_settings_udfps_enroll_start_message_without_haptic">انگشت خود را روی حسگر صاف نگه دارید تا زمانی که نوار پیشرفت پر شود. هربار فقط یک انگشت را ثبت کنید.</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="blue_500">#4285f4</color>
+    <color name="columbus_highlight">#82b1ff</color>
+    <color name="dream_card_preview_bg_color">@android:color/system_surface_container_light</color>
+    <color name="dream_no_screensaver_icon_color">@android:color/system_on_surface_variant_light</color>
+    <color name="face_enroll_cell_enrolled">#14ffffff</color>
+    <color name="face_enroll_cell_no_activity_end">#ffd2e3fc</color>
+    <color name="face_enroll_cell_no_activity_start">#00d2e3fc</color>
+    <color name="face_enroll_cell_not_enrolled">#4285f4</color>
+    <color name="face_enroll_cell_not_enrolled_primary">#b24285f4</color>
+    <color name="face_enroll_cell_not_enrolled_secondary">#00ffffff</color>
+    <color name="face_enroll_cursor_acquired">#ffffffff</color>
+    <color name="face_enroll_cursor_gone">#00ffffff</color>
+    <color name="face_enroll_cursor_shadow">#ff979797</color>
+    <color name="face_enroll_grid">#e0dadec0</color>
+    <color name="face_enroll_indicator">#ff1a73e8</color>
+    <color name="face_enroll_no_activity_gone">#00000000</color>
+    <color name="face_enroll_no_activity_showing">#6637474f</color>
+    <color name="face_enroll_pulse_circle_gone">#00ffffff</color>
+    <color name="face_enroll_pulse_circle_showing">#ffffffff</color>
+    <color name="face_enroll_single_capture_rotating_1">#ff1a73e8</color>
+    <color name="face_enroll_single_capture_rotating_2">#ff669df6</color>
+    <color name="face_enroll_single_capture_rotating_3">#ffaecbfa</color>
+    <color name="face_enroll_single_capture_rotating_4">#ffe8f0fe</color>
+    <color name="face_pill_idle">#dadce0</color>
+    <color name="face_pill_pulsing">#bdc1c6</color>
+    <color name="face_pill_shrinked">#4285f4</color>
+    <color name="face_progress_bar_complete">#1a73e8</color>
+    <color name="security_green">#1e8e3e</color>
+    <color name="security_red">#d93025</color>
+    <color name="security_status_unfilled_wedge">#dadce0</color>
+    <color name="security_yellow">#f9ab00</color>
+    <color name="sfps_enroll_grey300_light">#bdc1c6</color>
+    <color name="sfps_enroll_immobile_continue_btn_bg_color">#5a631e</color>
+    <color name="sfps_enroll_immobile_continue_btn_text_color">#ffffff</color>
+    <color name="sfps_enroll_immobile_subtitle_text_color">#47483b</color>
+    <color name="sfps_enroll_immobile_title_text_color">#1b1c14</color>
+    <color name="wifi_qr_accent_foreground">@android:color/system_tertiary_light</color>
+    <color name="wifi_qr_background_surface">@android:color/system_surface_container_highest_light</color>
+    <color name="wifi_qr_primary_background">@android:color/system_primary_light</color>
+    <color name="wifi_qr_primary_foreground">@android:color/system_primary_light</color>
+    <color name="wifi_qr_secondary_background">@android:color/system_on_surface_light</color>
+    <color name="wifi_qr_secondary_foreground">@android:color/system_secondary_light</color>
+    <color name="wifi_qr_tertiary_background">@android:color/system_tertiary_container_light</color>
+</resources>

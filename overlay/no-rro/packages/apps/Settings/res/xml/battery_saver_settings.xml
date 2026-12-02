@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/battery_saver"
+    android:key="battery_saver_screen"
+    settings:keywords="@string/keywords_battery_saver">
+    <com.android.settingslib.widget.TopIntroPreference
+        android:title="@string/unified_battery_saver_page_intro"
+        android:key="battery_saver_top_intro"
+        android:order="-100"
+        settings:searchable="false"/>
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:title="@string/battery_saver_master_switch_title"
+        android:key="battery_saver"
+        android:order="10"
+        settings:controller="com.android.settings.fuelgauge.batterysaver.BatterySaverButtonPreferenceController"/>
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="battery_saver_group"
+        android:order="30"
+        settings:controller="com.google.android.settings.fuelgauge.batterysaver.BatterySaverModePreferenceController">
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:title="@string/basic_battery_saver_title"
+            android:key="basic_battery_saver"
+            android:summary="@string/basic_battery_saver_summary"/>
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:title="@string/extreme_battery_saver_title"
+            android:key="extreme_battery_saver"
+            android:summary="@string/extreme_battery_saver_summary"/>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="battery_saver_schedule_category"
+        android:order="50">
+        <Preference
+            android:title="@string/battery_schedule_title"
+            android:key="battery_saver_schedule"
+            android:summary="@string/battery_schedule_summary"
+            android:fragment="com.google.android.settings.fuelgauge.batterysaver.BatterySaverScheduleAndRemindersSettings"
+            settings:keywords="@string/keywords_battery_saver_schedule"/>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="adaptive_battery_category"
+        android:order="70">
+        <Preference
+            android:title="@string/smart_battery_title"
+            android:key="adaptive_battery_entry"
+            android:fragment="com.android.settingslib.preference.PreferenceFragment">
+            <extra
+                android:name="settingslib:binding_screen_key"
+                android:value="adaptive_battery_entry"/>
+        </Preference>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+    <com.android.settingslib.widget.FooterPreference
+        android:key="battery_saver_footer_preference"
+        android:order="150"
+        settings:controller="com.google.android.settings.fuelgauge.batterysaver.BatterySaverFooterPreferenceController"
+        settings:searchable="false"/>
+</PreferenceScreen>

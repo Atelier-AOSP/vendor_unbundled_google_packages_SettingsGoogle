@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">Spowoduje to usunięcie wszystkich obecnie zapisanych odcisków palców. Nie będzie można odblokowywać telefonu ani potwierdzać tożsamości odciskiem palca, dopóki nie skonfigurujesz ponownie tej funkcji.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">Spowoduje to usunięcie wszystkich obecnie zapisanych odcisków palców. Nie będzie można odblokowywać tabletu ani potwierdzać tożsamości odciskiem palca, dopóki nie skonfigurujesz ponownie tej funkcji.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Teraz możesz odblokowywać telefon i potwierdzać tożsamość odciskiem palca. Dla większej wygody możesz również dodać kolejny odcisk palca.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Możesz teraz używać odcisku palca do odblokowywania tabletu oraz weryfikowania tożsamości. Dla większej wygody możesz również dodać kolejny odcisk palca.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">W dowolnej chwili możesz usunąć model twarzy i wyłączyć rozpoznawanie twarzy w Ustawieniach. Modele twarzy są przechowywane na telefonie, dopóki ich nie usuniesz.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">W dowolnej chwili możesz usunąć model twarzy i wyłączyć rozpoznawanie twarzy w Ustawieniach. Modele twarzy są przechowywane na tablecie, dopóki ich nie usuniesz.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Używaj rozpoznawania twarzy do odblokowywania telefonu i potwierdzania tożsamości w aplikacjach</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Używaj rozpoznawania twarzy do odblokowywania tabletu i potwierdzania tożsamości w aplikacjach</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Używaj odcisków palców do odblokowywania telefonu i potwierdzania tożsamości w aplikacjach</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Używaj odcisków palców do odblokowywania tabletu i potwierdzania tożsamości w aplikacjach</string>
+</resources>

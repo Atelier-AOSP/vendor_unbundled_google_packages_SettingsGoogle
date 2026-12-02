@@ -1,0 +1,17 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "BiometricsCommonLib",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: [
+        "res",
+        "res-product",
+    ],
+    use_resource_processor: true,
+    static_libs: [
+        "Settings-core",
+        "com.google.hardware.biometrics.fingerprint.fingerprint-ext-V3-java",
+    ],
+}

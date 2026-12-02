@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">這會刪除你目前的所有指紋。除非你重新設定「指紋解鎖」，否則你無法使用指紋解鎖手機或驗證身分。</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">這會刪除你目前的所有指紋。除非你重新設定「指紋解鎖」，否則你無法使用指紋解鎖平板電腦或驗證身分。</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">你現可使用指紋解鎖手機或驗證身分。你亦可新增其他指紋，解鎖更方便。</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">你現可使用指紋解鎖平板電腦或驗證身分。你亦可新增其他指紋，解鎖更方便。</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">你隨時可以前往「設定」刪除面部模型或停用「面孔解鎖」。面部模型會儲存在手機上，直到你刪除為止。</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">你隨時可以前往「設定」刪除面部模型或停用「面孔解鎖」。面部模型會儲存在平板電腦上，直到你刪除為止。</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">使用面孔解鎖手機或在應用程式中驗證你的身分</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">使用面孔解鎖平板電腦或在應用程式中驗證你的身分</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">使用指紋解鎖手機或在應用程式中驗證你的身分</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">使用指紋解鎖平板電腦或在應用程式中驗證你的身分</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">This will delete all your current fingerprints and you won’t be able to use your fingerprint to unlock your phone or verify your identity until Fingerprint Unlock is set up again.</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">This will delete all your current fingerprints and you won’t be able to use your fingerprint to unlock your tablet or verify your identity until Fingerprint Unlock is set up again.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">Now you can use your fingerprint to unlock your phone or verify it’s you. You can add another fingerprint for extra convenience.</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">Now you can use your fingerprint to unlock your tablet or verify it’s you. You can add another fingerprint for extra convenience.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">You can delete your face model or turn off Face Unlock at any time in Settings. Face models are stored on the phone until you delete them.</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">You can delete your face model or turn off Face Unlock at any time in Settings. Face models are stored on the tablet until you delete them.</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">Use your face to unlock your phone or verify it’s you in apps</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">Use your face to unlock your tablet or verify it’s you in apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">Use your fingerprints to unlock your phone or verify it’s you in apps</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">Use your fingerprints to unlock your tablet or verify it’s you in apps</string>
+</resources>

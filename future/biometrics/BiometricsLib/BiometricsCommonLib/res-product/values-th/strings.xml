@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="delete_all_fps_dialog_msg" product="default">การดำเนินการนี้จะลบลายนิ้วมือปัจจุบันทั้งหมดของคุณ และคุณจะไม่สามารถใช้ลายนิ้วมือเพื่อปลดล็อกโทรศัพท์หรือยืนยันตัวตนได้จนกว่าจะตั้งค่าการปลดล็อกด้วยลายนิ้วมืออีกครั้ง</string>
+    <string name="delete_all_fps_dialog_msg" product="tablet">การดำเนินการนี้จะลบลายนิ้วมือปัจจุบันทั้งหมดของคุณ และคุณจะไม่สามารถใช้ลายนิ้วมือเพื่อปลดล็อกแท็บเล็ตหรือยืนยันตัวตนได้จนกว่าจะตั้งค่าการปลดล็อกด้วยลายนิ้วมืออีกครั้ง</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="default">ตอนนี้คุณสามารถใช้ลายนิ้วมือเพื่อปลดล็อกโทรศัพท์หรือยืนยันว่าเป็นคุณ คุณสามารถเพิ่มลายนิ้วมือได้อีกเพื่อให้สะดวกมากขึ้น</string>
+    <string name="fingerprint_enroll_finish_subtitle_one_fingerprint_enrolled" product="tablet">ตอนนี้คุณสามารถใช้ลายนิ้วมือเพื่อปลดล็อกแท็บเล็ตหรือยืนยันตัวตน คุณสามารถเพิ่มลายนิ้วมือได้อีกเพื่อให้สะดวกมากขึ้น</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="default">คุณลบรูปแบบใบหน้าหรือปิดการปลดล็อกด้วยใบหน้าได้ทุกเมื่อในการตั้งค่า ระบบจะเก็บรูปแบบใบหน้าไว้ในโทรศัพท์จนกว่าคุณจะลบออก</string>
+    <string name="security_settings_face_enroll_introduction_control_message_2" product="tablet">คุณลบรูปแบบใบหน้าหรือปิดการปลดล็อกด้วยใบหน้าได้ทุกเมื่อในการตั้งค่า ระบบจะเก็บรูปแบบใบหน้าไว้ในแท็บเล็ตจนกว่าคุณจะลบออก</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="default">ใช้ใบหน้าเพื่อปลดล็อกโทรศัพท์หรือยืนยันตัวตนในแอป</string>
+    <string name="security_settings_face_enroll_introduction_message_class3_2" product="tablet">ใช้ใบหน้าเพื่อปลดล็อกแท็บเล็ตหรือยืนยันตัวตนในแอป</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="default">ใช้ลายนิ้วมือเพื่อปลดล็อกโทรศัพท์หรือยืนยันตัวตนในแอป</string>
+    <string name="security_settings_fingerprint_enroll_introduction_v3_message_2" product="tablet">ใช้ลายนิ้วมือเพื่อปลดล็อกแท็บเล็ตหรือยืนยันตัวตนในแอป</string>
+</resources>
