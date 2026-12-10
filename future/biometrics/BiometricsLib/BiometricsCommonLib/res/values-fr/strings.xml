@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">Utilisez le déverrouillage par reconnaissance faciale lorsque votre empreinte digitale n\'est pas reconnue, par exemple lorsque vos doigts sont mouillés</string>
     <string name="frr_notification_set_face_unlock_title">Configurer le déverrouillage par reconnaissance faciale</string>
     <string name="frr_notification_title">Vous rencontrez des problèmes avec le déverrouillage par empreinte digitale ?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Revenez une fois que vous aurez terminé de configurer le déverrouillage par empreinte digitale</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">En savoir plus : &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
-    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Votre visage n\'est stocké que sur l\'appareil et n\'est jamais envoyé à Google</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">"Votre visage n'est stocké que sur l'appareil et n'est jamais envoyé à Google."</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Pour une expérience optimale, configurez le déverrouillage par reconnaissance faciale et le déverrouillage par empreinte digitale.</string>
-    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Une méthode pratique et sécurisée</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Pratique et sécurisé</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Si vous disposez d\'une protection d\'écran, installez-la avant de configurer votre empreinte digitale afin d\'obtenir de meilleures performances.\n\nVous obtiendrez de meilleurs résultats avec une protection d\'écran certifiée Made for Google. Il se peut que votre empreinte digitale ne soit pas reconnue si vous utilisez un autre type de protection d\'écran.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Vos empreintes digitales ne sont stockées que sur l\'appareil et ne sont jamais envoyées à Google.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Pour une expérience optimale, ajoutez au moins deux empreintes digitales et configurez le déverrouillage par reconnaissance faciale.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">En savoir plus : &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Pour une expérience optimale, ajoutez au moins deux empreintes digitales</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Barre de progression. Appuyez deux fois pour %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Maintenez votre doigt posé à plat sur le lecteur jusqu\'à ce que vous sentiez une vibration. Ne configurez qu\'un seul doigt à la fois.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Maintenez votre doigt posé à plat sur le capteur jusqu\'à ce que la barre de progression soit remplie. Ne configurez qu\'un seul doigt à la fois.</string>

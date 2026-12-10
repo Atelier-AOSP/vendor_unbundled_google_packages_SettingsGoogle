@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Pridať účet</string>
     <string name="onboarding_add_location">Pridať miesto</string>
+    <string name="onboarding_add_specific_address_v2">Pridanie konkrétnej adresy</string>
     <string name="onboarding_address_confirm_introduction">Potvrďte, že vaše adresy (vrátane tých, ktoré ste si uložili v minulosti) sú aktuálne a presné. Je to potrebné, aby sme vám mohli poskytovať aktuality o verejnej doprave.</string>
     <string name="onboarding_address_error_dialog_message">Budete dostávať včasné aktuality o verejnej doprave pri dochádzaní do práce či domov ešte predtým, než vyrazíte</string>
     <string name="onboarding_address_error_dialog_title">Pokračujte nastavením adresy domova a práce</string>
-    <string name="onboarding_address_introduction">Budete môcť dostávať včasné aktuality o verejnej doprave pri dochádzaní, keď budete ešte doma alebo v práci.</string>
+    <string name="onboarding_address_introduction">Budete dostávať včasné aktuality o verejnej doprave pri dochádzaní do práce či domov ešte predtým, než vyrazíte.</string>
     <string name="onboarding_address_introduction_link">Ďalšie informácie o adresách domova a práce</string>
+    <string name="onboarding_address_introduction_v2">Použite rovnaký účet Google ako v Mapách a konkrétnu adresu, aby ste dostávali v pravý čas aktuality o verejnej doprave, keď ste doma alebo v práci.</string>
     <string name="onboarding_allset_introduction">Upozornenia na uzamknutej obrazovke budú užitočnejšie, keď sa naučia vašu trasu dochádzania.</string>
+    <string name="onboarding_allset_introduction_detailed">Upozornenia na uzamknutej obrazovke budú užitočnejšie, keď sa naučia vašu trasu dochádzania. Tieto nastavenia môžete kedykoľvek upraviť v sekcii Nastavenia > Režimy > Režim v doprave.</string>
     <string name="onboarding_allset_title">Hotovo!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Ďalšie informácie o povolení prístupu k polohe</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Ak chcete vo svojom zariadení dostávať aktuality o dochádzaní verejnou dopravou, aktualizujte v Mapách Google nastavenia určovania polohy na pozadí na Povoliť vždy a Používať presnú polohu.</string>
@@ -23,10 +26,11 @@
 Zmena tohto nastavenia môže ovplyvniť ďalšie funkcie Máp."</string>
     <string name="onboarding_background_location_dialog_positive">Prejsť do nastavení</string>
     <string name="onboarding_background_location_dialog_title">Chcete prejsť do nastavení polohy Máp Google?</string>
-    <string name="onboarding_background_location_negative_content">Nechajte túto možnosť zapnutú, aby vám Google mohol posielať včasné informácie o verejnej doprave, keď budete doma alebo v práci.</string>
+    <string name="onboarding_background_location_negative_content">Toto nastavenie nechajte zapnuté, aby vám Google mohol v pravý čas posielať informácie o verejnej doprave, keď ste doma alebo v práci.</string>
     <string name="onboarding_background_location_negative_title">Určovanie polohy na pozadí je zapnuté</string>
-    <string name="onboarding_background_location_positive_content">Túto možnosť zapnite v Nastaveniach, ak chcete Googlu povoliť posielať vám včasné informácie o verejnej doprave, keď ste doma alebo v práci.</string>
+    <string name="onboarding_background_location_positive_content">Túto možnosť zapnite v Nastaveniach, aby vám Google mohol posielať v pravý čas informácie o verejnej doprave, keď ste doma alebo v práci.</string>
     <string name="onboarding_background_location_positive_title">Určovanie polohy na pozadí je vypnuté</string>
+    <string name="onboarding_button_adjust_settings">Upraviť nastavenia</string>
     <string name="onboarding_button_close">Zavrieť</string>
     <string name="onboarding_button_done">Hotovo</string>
     <string name="onboarding_button_next">Ďalej</string>
@@ -34,6 +38,7 @@ Zmena tohto nastavenia môže ovplyvniť ďalšie funkcie Máp."</string>
     <string name="onboarding_button_skip">Preskočiť</string>
     <string name="onboarding_button_to_google_wallet">Prejsť do Peňaženky Google</string>
     <string name="onboarding_choose_account">Vyberte účet</string>
+    <string name="onboarding_choose_account_v2">Vyberte účet</string>
     <string name="onboarding_confirm_location">Potvrdenie adries domova a práce</string>
     <string name="onboarding_confirm_permissions">Potvrdenie nastavení polohy</string>
     <string name="onboarding_enable_location_dialog_message">Určovanie polohy zariadenia je vypnuté. Zapnite ho, aby mal Google prístup k informáciám o vašom dochádzaní.</string>
@@ -47,20 +52,21 @@ Zmena tohto nastavenia môže ovplyvniť ďalšie funkcie Máp."</string>
     <string name="onboarding_finish_title">Prebieha vytváranie profilu</string>
     <string name="onboarding_get_started">Začíname</string>
     <string name="onboarding_home_address">Adresa domova</string>
-    <string name="onboarding_introduction_alternative_sentence_content">Nastavte si adresu domova a práce, aby ste mohli dostávať včasné aktuality o verejnej doprave pri dochádzaní</string>
+    <string name="onboarding_home_location_v2">Miesto domova</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Nastavte si adresu domova a práce, aby ste dostávali v pravý čas aktuality o dochádzaní verejnou dopravou</string>
     <string name="onboarding_introduction_first_sentence_content">Optimalizujte si dochádzanie verejnou dopravou na základe aktualít v reálnom čase na ploche a uzamknutej obrazovke</string>
     <string name="onboarding_introduction_first_sentence_title">Rýchle a bezproblémové</string>
     <string name="onboarding_introduction_second_sentence_content">Potvrďte počas konfigurácie nastavenia polohy, aby vám mohol Google posielať proaktívne aktuality o časoch odchodov, meškaniach a alternatívnych trasách</string>
     <string name="onboarding_introduction_second_sentence_title">Dokonale prispôsobené</string>
-    <string name="onboarding_introduction_third_sentence_content">Nastavte si režim v doprave, aby sa nastavenia telefónu automaticky upravovali počas dochádzania</string>
+    <string name="onboarding_introduction_third_sentence_content">Nastavte si režim v doprave, aby sa počas dochádzania automaticky upravili nastavenia telefónu</string>
     <string name="onboarding_introduction_third_sentence_title">Synchronizované s vaším cestovaním</string>
     <string name="onboarding_introduction_title">Zjednodušte si dochádzanie</string>
     <string name="onboarding_maps_timeline_button">Nastavenia časovej osi</string>
     <string name="onboarding_maps_timeline_dialog_message">Ak chcete vypnúť časovú os, zmeňte nastavenia na ďalšej obrazovke.</string>
     <string name="onboarding_maps_timeline_dialog_title">Chcete prejsť do sekcie Riadenie aktivity účtu Google?</string>
-    <string name="onboarding_maps_timeline_negative_content">Ponechajte túto možnosť zapnutú, aby vám Google mohol odosielať aktuality v správnom čase na základe histórie vášho dochádzania.</string>
+    <string name="onboarding_maps_timeline_negative_content">Toto nastavenie nechajte zapnuté, aby vám Google mohol v pravý čas posielať aktuality na základe histórie vášho dochádzania.</string>
     <string name="onboarding_maps_timeline_negative_title">Časová os je zapnutá</string>
-    <string name="onboarding_maps_timeline_positive_content">Túto možnosť zapnite v nastaveniach účtu Google, ak chcete dostávať aktuality v správnom čase na základe histórie dochádzania.</string>
+    <string name="onboarding_maps_timeline_positive_content">Túto možnosť zapnite v nastaveniach účtu Google, aby ste mohli dostávať v pravý čas aktuality na základe svojej histórie dochádzania.</string>
     <string name="onboarding_maps_timeline_positive_title">Časová os je vypnutá</string>
     <string name="onboarding_no_data_network_dialog_message">"Nemáte pripojenie k sieti. 
 Môže ísť o dočasný problém. Skúste to znova alebo sa pripojte k inej sieti Wi‑Fi."</string>
@@ -85,6 +91,7 @@ Môže ísť o dočasný problém. Skúste to znova alebo sa pripojte k inej s
     <string name="onboarding_transit_mode_vibrate_only">Iba vibrácie</string>
     <string name="onboarding_transit_mode_volume_introduction">Upravte nastavenia hlasitosti pre čas, keď ste vo verejnej doprave</string>
     <string name="onboarding_work_address">Adresa práce</string>
+    <string name="onboarding_work_location_v2">Miesto práce</string>
     <string name="transit_mode_connectivity_settings_category">Pripojenie vo verejnej doprave</string>
     <string name="transit_mode_footer_introduction">Majte vždy aktuálne informácie o časoch odchodov, meškaniach a alternatívnych trasách, vďaka ktorým vás pri dochádzaní nič nezaskočí.</string>
     <string name="transit_mode_footer_learn_more_text">Nastaviť upozornenia na dochádzanie</string>

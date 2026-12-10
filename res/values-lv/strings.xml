@@ -35,6 +35,39 @@ Ja tiks piešķirta piekļuve, šī lietotne varēs "<b>automātiski vākt un au
 Ja piekļuve tiks atsaukta, lietotne lūgs jūsu atļauju vākt un augšupielādēt kļūdas pārskatu katram atsevišķam ziņojumam par problēmu."</string>
     <string name="basic_battery_saver_summary">Tiek ierobežoti vizuālie efekti un fonā izpildāmas darbības. Ja vēl nav ieslēgts tumšais motīvs, tas tiek ieslēgts.</string>
     <string name="basic_battery_saver_title">Akumulatora enerģijas standarta taupīšanas režīms</string>
+    <string name="battery_advance_info_battery_usage_data_error">Kopsavilkums nav pieejams, jo radās problēma ar jūsu nesenajiem akumulatora datiem. Tālāk ir sniegts vispārīgs jūsu lietojuma kopsavilkums.</string>
+    <string name="battery_advance_info_description">Skatiet lietotņu un akumulatora lietojuma kopsavilkumu, lai uzlabotu akumulatora darbības ilgumu. Jūsu dati paliek konfidenciāli un tiek glabāti tikai jūsu ierīcē.</string>
+    <string name="battery_advance_info_disabled_error">Lai skatītu kopsavilkumu, iespējojiet lietotni %1$s</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Izmantot akumulatora lietojuma kopsavilkumus</string>
+    <string name="battery_advance_info_enabled_switch_title">Akumulatora lietojuma kopsavilkumi</string>
+    <string name="battery_advance_info_error_action">Iespējot iestatījumos</string>
+    <string name="battery_advance_info_error_unavailable">Kopsavilkums nav pieejams. Pārbaudiet vēlāk.</string>
+    <string name="battery_advance_info_feedback_done">Paldies par atsauksmi!</string>
+    <string name="battery_advance_info_feedback_hint">Sniedziet mums atsauksmes</string>
+    <string name="battery_advance_info_feedback_submit">Iesniegt</string>
+    <string name="battery_advance_info_feedback_title">Kāpēc izvēlējāties šo vērtējumu?</string>
+    <string name="battery_advance_info_feedback_type_other">Cits</string>
+    <string name="battery_advance_info_learn_more_description">Uzzināt vairāk par MI ģenerētu saturu</string>
+    <string name="battery_advance_info_model_download_content">"Notiek Gemini Nano atjaunināšana…
+Apkopojums būs pieejams pēc dažām minūtēm."</string>
+    <string name="battery_advance_info_negative_feedback_description">Negatīva atsauksme</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Neprecīza informācija</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Nenoderīga informācija</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Grūti saprotama informācija</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Nenoderīgas darbības</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Nepilnīga informācija</string>
+    <string name="battery_advance_info_no_response_error">%1$s nereaģē. Vēlāk pārbaudiet vēlreiz.</string>
+    <string name="battery_advance_info_positive_feedback_description">Pozitīva atsauksme</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Precīza informācija</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Noderīga informācija</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Viegli saprotama informācija</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Noderīgas darbības</string>
+    <string name="battery_advance_info_settings_footer">"Parastais akumulatora darbības ilgums tiek aprēķināts, pamatojoties uz jūsu darbībām pēdējo 14 dienu laikā.
+Sistēmas lietotnes ir būtiska programmatūra jūsu Pixel tālruņa darbībai, un tās nevar izslēgt. Īsumā — kopsavilkumos tiek iekļautas tikai tās lietotnes, kuras aktīvi izmantojat."</string>
+    <string name="battery_advance_info_since_last_full_charge">Kopsavilkums kopš pēdējās pilnās uzlādes</string>
+    <string name="battery_advance_info_update_action">Atjaunināt Google Play veikalā</string>
+    <string name="battery_advance_info_version_error">Lai skatītu kopsavilkumu, atjauniniet lietotni %1$s</string>
+    <string name="battery_advance_info_wifi_error">Lai atjauninātu Gemini Nano un skatītu kopsavilkumu, izveidojiet savienojumu ar Wi-Fi</string>
     <string name="battery_saver_reminder_category">Atgādinājumi</string>
     <string name="battery_saver_reminder_switch_summary">Saņemsiet atgādinājumus, ja akumulatora uzlādes līmenis būs zems.</string>
     <string name="battery_saver_reminder_switch_title">Akumulatora enerģijas taupīšanas režīma atgādinājumi</string>
@@ -70,6 +103,8 @@ Ja piekļuve tiks atsaukta, lietotne lūgs jūsu atļauju vākt un augšupielād
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Lai atbloķēšana būtu ērtāka, izmantojiet autorizāciju ar pirksta nospiedumu kopā ar autorizāciju pēc sejas.</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Iestatiet autorizāciju ar pirksta nospiedumu</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Autorizācijas ar pirksta nospiedumu iestatīšana darba profilam</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Lai atbloķēšana būtu ērtāka, iestatiet autorizāciju pēc sejas.</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Lai atbloķēšana būtu ērtāka, iestatiet autorizāciju ar pirksta nospiedumu.</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Atcelt</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Ierīces iestatījumi</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Palaist diagnostiku</string>
@@ -88,6 +123,10 @@ Ja piekļuve tiks atsaukta, lietotne lūgs jūsu atļauju vākt un augšupielād
     <string name="charging_optimization_remaining_time_label">Uzlāde tiks pabeigta līdz plkst. %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Bezvadu uzlāde pabeigta •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Bezvadu uzlāde tiks pabeigta līdz plkst. %1$s •</string>
+    <string name="charging_string_battery_charging">Ekstrēmā uzlāde</string>
+    <string name="charging_string_battery_charging_summary">%1$s — ekstrēmā uzlāde</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s — Ekstrēmā uzlāde — Tiks pabeigta līdz plkst. %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Ekstrēmā uzlāde • Tiks pabeigta līdz plkst. %1$s</string>
     <string name="clear_calling_footer">"Lai aizsargātu jūsu konfidencialitāti, funkcija Skaidri zvani nesūta audio vai sarunas uzņēmumam Google.
 
 Funkcija Skaidri zvani darbojas Wi-Fi zvanos un vairumā tīklu, taču nav pieejama 3G tīklos."</string>
@@ -177,6 +216,16 @@ Funkcija Skaidri zvani darbojas Wi-Fi zvanos un vairumā tīklu, taču nav piee
     <string name="connectivity_helper_d2d_summary">Paziņojiet otram dalībniekam, ja jūsu tālrunim ir savienojuma problēmas zvanu laikā.</string>
     <string name="connectivity_helper_d2d_title">Savienojuma informācijas kopīgošana</string>
     <string name="connectivity_helper_footnote">Varat kopīgot savienojuma informāciju, ja otrs zvanītājs izmanto atbalstītu ierīci un tīklu.</string>
+    <string name="contextual_cursor_dashboard_summary">Norādiet uz objektiem ekrānā un atlasiet tos, lai uzdotu jautājumus, salīdzinātu vai izveidotu saturu, izmantojot Gemini</string>
+    <string name="contextual_cursor_footer_text">Lai izmantotu funkciju “Maģiskais rādītājs”, iestatiet Google lietotni kā <annotation key="url">noklusējuma palīga lietotni</annotation>.</string>
+    <string name="contextual_cursor_footer_u13_text">Funkcija “Maģiskais rādītājs” nav pieejama kontiem, kuru īpašnieki ir jaunāki par 13 gadiem. <annotation key="url">Uzzināt vairāk par funkciju “Maģiskais rādītājs”</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Pakustināt kursoru, lai aktivizētu funkciju “Maģiskais rādītājs”</string>
+    <string name="contextual_cursor_preferences_category">Preferences</string>
+    <string name="contextual_cursor_shortcut_title">Īsinājumtaustiņi</string>
+    <string name="contextual_cursor_speed_summary">Pielāgojiet, cik viegli kursors jāpakustina, lai aktivizētu funkciju “Maģiskais rādītājs”</string>
+    <string name="contextual_cursor_speed_title">Kursora kustināšanas jutīgums</string>
+    <string name="contextual_cursor_summary">Norādiet uz objektiem ekrānā un atlasiet tos, lai uzdotu jautājumus, salīdzinātu vai izveidotu saturu, izmantojot Gemini. LINK_BEGINUzzināt vairāk par funkcijas “Maģiskais rādītājs” darbības principiemLINK_END</string>
+    <string name="contextual_cursor_title">Maģiskais rādītājs</string>
     <string name="contextual_timeout_description">Ekrāns tiek automātiski izslēgts, ja neizmantojat ierīci</string>
     <string name="contextual_timeout_title">Adaptīvā noildze</string>
     <string name="debugging_data_title">Atkļūdošanas dati</string>
@@ -184,13 +233,12 @@ Funkcija Skaidri zvani darbojas Wi-Fi zvanos un vairumā tīklu, taču nav piee
  "<li>Izveidojiet savienojumu ar Wi-Fi tīklu.</li>"
  "<li>Atkal ieslēdziet Wi-Fi zvanus.</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Vēlāk jūsu tālrunis automātiski mēģinās vēlreiz.</string>
-    <string name="device_hub_summary">Nodrošiniet ierīces optimālu darbību</string>
+    <string name="desktop_os_version_title">Datora versija</string>
+    <string name="device_hub_summary">Nodrošiniet optimālu ierīces darbību</string>
     <string name="device_hub_title">Ierīces stāvoklis un atbalsts</string>
     <string name="discover_tips_button">Skatīt padomus</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Tālruņa uzlādēšana</string>
-    <string name="double_tap_screen_to_sleep_summary">Lai izslēgtu ekrānu, veiciet dubultskārienu tukšā laukumā bloķēšanas ekrānā.</string>
-    <string name="double_tap_screen_to_sleep_title">Veiciet dubultskārienu, lai izslēgtu ekrānu</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Funkcija Skaidri zvani darbojas Wi-Fi zvanos un vairumā tīklu, taču nav piee
     <string name="keywords_battery_share_settings">akumulatora dalīšana, apgrieztā bezvadu uzlāde</string>
     <string name="keywords_comfort_filters">Komforta filtri, ērti acīm, komforta skats, nakts režīms</string>
     <string name="keywords_contextual_screen_timeout">ekrāns, noildze, adaptīvā, kontekstuālā</string>
-    <string name="keywords_double_tap_screen_to_sleep">veikt dubultskārienu, lai ieslēgtu miega režīmu, bloķētu ekrānu</string>
     <string name="keywords_hearing_devices">vājdzirdība, nedzirdība, personīgie skaņas pastiprināšanas produkti</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, gaisma, efekti, starojums, paziņojumi, zvani, brīdinājumi, izlases kontaktpersonas</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, gaisma, efekti, starojums, asistents</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, gaisma, efekti, starojums, paziņojumi, zvani, brīdinājumi</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, gaisma, efekti, starojums</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, gaisma, efekti, starojums, paziņojumi, zvani, brīdinājumi, izlases kontaktpersonas</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, gaismas josla, Glow bar, Light bar, Lightbar, gaisma, efekti, starojums, paziņojumi, ziņojumi, sarunas, brīdinājumi, izlases kontaktpersonas</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, gaisma, efekti, starojums, asistents</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, gaisma, efekti, starojums, paziņojumi, zvani, brīdinājumi</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, gaisma, efekti, starojums</string>
     <string name="keywords_limited_warranty">garantija, garantijas, ierobežotā garantija, solījums, remonts, RMA, aizvietošana</string>
     <string name="keywords_magnifier">Tālummaiņa, palielinājums, vājredzība, palielināt, padarīt lielāku</string>
     <string name="keywords_notification_sound">skaņa, haptiskā tehnoloģija, vibrēt, vibrācija, paziņojums, signāls</string>
@@ -258,22 +306,49 @@ Funkcija Skaidri zvani darbojas Wi-Fi zvanos un vairumā tīklu, taču nav piee
     <string name="keywords_satellite_sos">satelīta SOS, SOS</string>
     <string name="keywords_touch_sensitivity">skāriens, jutīgums, jutīgs, ekrāna aizsargplēve, filma, adaptīvs, reaģētspēja</string>
     <string name="keywords_touch_sensitivity_settings">skāriens, adaptīvs, jutīgums, jutīgs, ekrāna aizsargplēve, filma, adaptīva, reaģētspēja</string>
+    <string name="keywords_unlock_with_google_account">atiestatīt, atkopšana, atbloķēt ar google kontu, lskf atkopšana, lskf atiestatīšana</string>
     <string name="language_picker_page">Valodas atlasītāja lapa</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Uzzināt vairāk</a></string>
     <string name="led_preference_title">LED indikatoru signāli</string>
     <string name="legal_source_code_description">Pixel palīdzības centrā varat skatīt informāciju par to komponentu pirmkodu, kuri ir pieejami kā atklātais pirmkods.</string>
     <string name="legal_source_code_title">Pirmkods</string>
+    <string name="light_animations_aria_color_blue">Zila</string>
+    <string name="light_animations_aria_color_cyan">Ciānzila</string>
+    <string name="light_animations_aria_color_green">Zaļa</string>
+    <string name="light_animations_aria_color_orange">Oranža</string>
+    <string name="light_animations_aria_color_pink">Rozā</string>
+    <string name="light_animations_aria_color_purple">Violeta</string>
+    <string name="light_animations_aria_color_red">Sarkana</string>
+    <string name="light_animations_aria_color_soft_red">Maigi sarkana</string>
+    <string name="light_animations_aria_color_teal">Zilganzaļa</string>
+    <string name="light_animations_aria_color_white">Balta</string>
+    <string name="light_animations_aria_color_yellow">Dzeltena</string>
+    <string name="light_animations_aria_none">Gaisma nedeg</string>
+    <string name="light_animations_btn_done">Gatavs</string>
+    <string name="light_animations_btn_preview">Priekšskatīt</string>
+    <string name="light_animations_calls_only">Tikai zvani</string>
+    <string name="light_animations_calls_title">Tālruņa zvani</string>
     <string name="light_animations_category_when_to_use">Lietošanas iespēju pārvaldība</string>
-    <string name="light_animations_description">Izbaudiet mirkli, nezaudējot saikni. [Pixel Glow] izmanto neuzkrītošu gaismu un krāsu ierīces aizmugurē, lai informētu jūs par svarīgām darbībām, kad ierīce ir novietota ar ekrānu uz leju.</string>
-    <string name="light_animations_favorite_calls_summary">Neuzkrītoša gaisma, kad jums zvana jūsu izlases kontaktpersonas</string>
+    <string name="light_animations_description">Izbaudiet mirkli, nezaudējot saikni. HiLight izmanto neuzkrītošu gaismu un krāsu ierīces aizmugurē, lai informētu jūs par svarīgām darbībām, kad ierīce ir novietota ar ekrānu uz leju.</string>
+    <string name="light_animations_favorite_calls_summary">Mirgo, kad jums zvana jūsu izlases kontaktpersonas</string>
     <string name="light_animations_favorite_calls_title">Zvani no izlases kontaktpersonām</string>
+    <string name="light_animations_favorite_message_summary">Mirgo, kad jūsu izlases kontaktpersonas jums sūta ziņojumus</string>
+    <string name="light_animations_favorite_message_title">Ziņojumi no izlases</string>
     <string name="light_animations_feedback_summary">Mijiedarbība brīvroku režīmā, izmantojot vizuālu reakciju</string>
     <string name="light_animations_feedback_title">Runāšana ar Gemini</string>
-    <string name="light_animations_footer_note">Ja jums ir liela jutība pret gaismu, izmantojiet funkciju Pixel Glow apdomīgi. Ja ir ieslēgti zibpaziņojumi, ienākošajiem zvaniem nebūs pieejama funkcija Pixel Glow.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow priekšskatījuma animācija</string>
+    <string name="light_animations_footer_note">Ja jums ir liela jutība pret gaismu, izmantojiet funkciju HiLight apdomīgi. Ja ir ieslēgti zibpaziņojumi, ienākošajiem zvaniem nebūs pieejama funkcija HiLight.</string>
+    <string name="light_animations_illustration_content_description">HiLight priekšskatījuma animācija</string>
+    <string name="light_animations_messages_title">Ziņojumi</string>
+    <string name="light_animations_picker_subtitle">Atlasiet krāsu: %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Atlasīt krāsu</string>
+    <string name="light_animations_picker_title">HiLight izlasei</string>
+    <string name="light_animations_picker_title_contact">HiLight: %1$s</string>
+    <string name="light_animations_preview_enabled">Priekšskatījums ir iespējots</string>
     <string name="light_animations_summary">Izmantojiet neuzkrītošu gaismu un krāsu, kas informēs jūs, kad ierīce būs novietota ar ekrānu uz leju.</string>
-    <string name="light_animations_switch_title">Izmantot Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Izmantot HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Ieslēgt</string>
+    <string name="light_animations_turn_on_in_settings">Vispirms ieslēdziet šo funkciju HiLight iestatījumos</string>
     <string name="limited_warranty_introduction">Pieskarieties iegādes valstij, lai skatītu šai ierīcei pieejamo garantiju. Garantija ir atrodama arī vietnē g.co/devicewarranty.</string>
     <string name="limited_warranty_title">Ierobežotā garantija</string>
     <string name="night_light_intensity_title">Intensitāte</string>
@@ -302,11 +377,14 @@ Funkcija Skaidri zvani darbojas Wi-Fi zvanos un vairumā tīklu, taču nav piee
     <string name="phone_ringtone_title">Zvana signāls</string>
     <string name="play_application_detail_indication_summary">Pārbaudiet, vai ir pieejami atjauninājumi.</string>
     <string name="play_application_update_entry_title">Lietotņu atjauninājumi</string>
+    <string name="power_usage_battery_category">Akumulators</string>
+    <string name="power_usage_charging_category">Uzlāde</string>
     <string name="repair_mode_active_summary">Remonta režīmā</string>
     <string name="repair_mode_summary">Droša vide ierīces remontēšanai</string>
     <string name="repair_mode_title">Remonta režīms</string>
     <string name="request_google_account_summary">Pievienojiet Google kontu</string>
     <string name="reset_emoney_title">Dzēst Osaifu-Keitai pakalpojumu datus</string>
+    <string name="retail_demo_title">Demonstrācijas versija veikaliem</string>
     <string name="reverse_charging_auto_turn_on_title">Ieslēgt automātiski</string>
     <string name="reverse_charging_charging_wirelessly_message">Nav pieejama, jo notiek tālruņa bezvadu uzlāde</string>
     <string name="reverse_charging_detail_charging_overheat_message">Nav pieejama nepiemērotas temperatūras dēļ. Uzgaidiet, līdz tālrunis būs atdzisis, un mēģiniet vēlreiz.</string>
@@ -358,6 +436,7 @@ Apvērsiet tālruni otrādi, lai to izmēģinātu."</string>
     <string name="security_settings_face_enroll_too_hot_message">Autorizācijas pēc sejas iestatīšanu nevar pabeigt, jo tālrunis ir pārāk karsts. Kad tālrunis atdzisīs, mēģiniet vēlreiz.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Izlaist autorizāciju pēc sejas</string>
     <string name="security_settings_face_enroll_too_hot_title">Tālrunis ir pārāk karsts</string>
+    <string name="security_settings_fingerprint_description_no_face">Jūsu pirkstu nospiedumi tiek glabāti tikai ierīcē un nekad netiek nosūtīti uzņēmumam Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Atļaujiet bērnam izmantot pirksta nospiedumu, lai atbloķētu tālruni vai apstiprinātu savu identitāti lietotnēs.</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Bērna pirkstu nospiedumi tiek glabāti tikai ierīcē un nekad netiek nosūtīti uzņēmumam Google.</string>
     <string name="setup_suggestion_summary">Vēl tikai dažas darbības</string>
@@ -390,6 +469,7 @@ Apvērsiet tālruni otrādi, lai to izmēģinātu."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Sūtiet īsziņas ārkārtas palīdzības dienestiem, kad nevar izveidot savienojumu ar mobilo vai Wi‑Fi tīklu</string>
+    <string name="supervision_twa_warning">Tiek uzskaitīts kā pārlūkā Chrome pavadītais laiks</string>
     <string name="suw_limited_warranty_title">Ierobežotā garantija</string>
     <string name="suw_warranty_next_button_text">Tālāk</string>
     <string name="suw_warranty_ok_button_text">Labi</string>
@@ -407,6 +487,17 @@ Apvērsiet tālruni otrādi, lai to izmēģinātu."</string>
     <string name="touch_sensitivity_title">Ekrāna aizsargplēves režīms</string>
     <string name="touch_sensitivity_title_v2">Paaugstināta jutība</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Turiet tālruni sejas priekšā</string>
+    <string name="unlock_with_account_toggle_summary">Ja aizmirsīsiet PIN vai paroli, varēsiet atbloķēt ierīci, izmantojot piesaistīto Google kontu.</string>
+    <string name="unlock_with_account_toggle_title">Atslēgšana, izmantojot Google kontu</string>
+    <string name="unsupported_language_both_message">Funkcijas TalkBack un “Atlasīt, lai izrunātu” nav pieejamas šādā valodā: %1$s. Ja atlasīsiet šo valodu, tās tiks izslēgtas.</string>
+    <string name="unsupported_language_both_title">Vai izslēgt ekrāna lasītāju?</string>
+    <string name="unsupported_language_dialog_cancel">Atcelt</string>
+    <string name="unsupported_language_dialog_turn_off">Izslēgt</string>
+    <string name="unsupported_language_select_to_speak_message">Funkcija “Atlasīt, lai izrunātu” nav pieejama šajā valodā: %1$s. Ja atlasīsiet šo valodu, funkcija “Atlasīt, lai izrunātu” tiks izslēgta.</string>
+    <string name="unsupported_language_select_to_speak_title">Vai izslēgt funkciju “Atlasīt, lai izrunātu”?</string>
+    <string name="unsupported_language_talkback_message">Funkcija TalkBack nav pieejama šajā valodā: %1$s. Ja atlasīsiet šo valodu, funkcija TalkBack tiks izslēgta.</string>
+    <string name="unsupported_language_talkback_title">Vai izslēgt funkciju TalkBack?</string>
+    <string name="use_contextual_cursor_title">Izmantot funkciju “Maģiskais rādītājs”</string>
     <string name="vpn_app_bypass">Izslēgt atlasītajās lietotnēs</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Pašreizējās mobilo sakaru operatora lietotnes</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Vai izslēgt %1$d mobilo sakaru operatora lietotnes no VPN tīkla?</string>

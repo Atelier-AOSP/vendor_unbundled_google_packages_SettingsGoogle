@@ -19,7 +19,7 @@
     <string name="security_settings_face_enroll_introduction_message" product="tablet">您可以用脸部解锁平板电脑或在需要时验证自己的身份，例如在登录应用或批准购买交易时。</string>
 
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_looking" product="default">目视手机可能会让手机在您并未要求的情况下解锁。长相与您非常相似的人（例如您的同卵兄弟姐妹）可能也能解锁您的手机。此外，如果有人将手机对准您的脸，手机也可能会解锁。</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">目视手机可能造成意外解锁。长相与您高度相似的人（例如您的同卵兄弟姐妹）可能也能解锁您的手机。此外，如果有人将手机对准您的脸，手机也可能会解锁。</string>
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">目视平板电脑可能会让平板电脑在您并未要求的情况下解锁。长相与您非常相似的人（例如您的同卵兄弟姐妹）可能也能解锁您的平板电脑。此外，如果有人将平板电脑对准您的脸，平板电脑也可能会解锁。</string>
 
@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">如果使用人脸解锁功能，系统可能会要求您的孩子睁着眼睛以便解锁平板电脑或验证身份。您和孩子可以随时在“设置”中开启此选项。</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">人脸解锁功能会创建一个独一无二的脸部模型，用于验证您的身份。在设置过程中，为了创建脸部模型，您需要拍摄不同角度的脸部图像。\n\n使用人脸解锁功能时产生的图像会用于更新您的脸部模型。系统绝不会存储创建脸部模型时所用的图像，但会将您的脸部模型安全地存储在您的手机上，绝不会外泄。整个处理过程都在您的手机上完成，安全有保证。</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"人脸解锁功能会为您创建专属脸部模型，以便验证身份。在设置过程中，系统需采集不同角度的脸部图像，才能创建脸部模型。
+
+使用人脸解锁功能时产生的图像会用于更新您的脸部模型。系统绝不会存储创建脸部模型时所用的图像，但会将您的脸部模型安全地存储在您的手机上，绝不会外泄。整个处理过程都在手机上完成，安全有保证。"</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">人脸解锁功能会为您创建一个独一无二的脸部模型，用于验证您的身份。在设置过程中，为了创建脸部模型，您需要拍摄不同角度的脸部图像。\n\n您使用人脸解锁功能时产生的图像会用于更新您的脸部模型。系统绝不会存储创建脸部模型时所用的图像，但会将您的脸部模型安全地存储在您的平板电脑上，绝不会外泄。整个处理过程都在您的平板电脑上完成，安全有保证。</string>
 
@@ -69,7 +71,15 @@
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">您和孩子可以随时在“设置”部分删除自己的脸部模型或关闭人脸解锁功能。脸部模型会存储在平板电脑上，直到被删除为止。&lt;br&gt;&lt;br&gt;如需了解详情，请访问 &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;。</string>
 
     <!-- Footer description shown on face settings page. -->
-    <string name="security_settings_face_footer_description_class3" product="default">您可以通过刷脸来解锁手机或验证身份，以便登录应用或批准购买交易等。\n\n注意：\n同一时间只能设置有 1 张面孔。如需添加其他面孔，请先删除当前的面孔。\n\n目视手机可能会让手机在您并未要求的情况下解锁。\n\n长相与您非常相似的人（例如您的同卵兄弟姐妹）可能也能解锁您的手机。\n</string>
+    <string name="security_settings_face_footer_description_class3" product="default">"您可以通过刷脸来解锁手机或验证身份，以便登录应用或批准购买交易等。
+
+注意：
+同一时间只能设置有 1 张面孔。如需添加其他面孔，请先删除当前的面孔。
+
+目视手机可能导致意外解锁手机。
+
+长相与您非常相似的人（例如您的同卵兄弟姐妹）可能也能解锁您的手机。
+"</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="tablet">在您使用 Pixel Imprint 时，系统会使用图像来更新您的指纹模型。系统绝不会存储您用来创建指纹模型的图像，只会将指纹模型安全地存储在您的平板电脑上，并且绝不会外泄。整个处理过程都是在您的平板电脑上安全进行。</string>

@@ -35,6 +35,39 @@ Genom att ge åtkomst tillåter du att den här appen "<b>automatiskt samlar in 
 Om du återkallar åtkomsten måste appen begära tillstånd att samla in och ladda upp en felrapport för varje enskild problemrapport."</string>
     <string name="basic_battery_saver_summary">Begränsar visuella effekter och aktivitet i bakgrunden. Mörkt tema aktiveras om det inte redan är på.</string>
     <string name="basic_battery_saver_title">Standardbatterisparläge</string>
+    <string name="battery_advance_info_battery_usage_data_error">Sammanfattningen är inte tillgänglig på grund av ett problem med din senaste batteridata. Nedan finns en allmän översikt över din användning.</string>
+    <string name="battery_advance_info_description">Se en sammanfattning av din app- och batteriförbrukning för att förbättra batteritiden. Din data förblir privat och lämnar aldrig enheten.</string>
+    <string name="battery_advance_info_disabled_error">Aktivera %1$s-appen för att se en sammanfattning</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Använd sammanfattningar av batteriförbrukning</string>
+    <string name="battery_advance_info_enabled_switch_title">Sammanfattningar av batteriförbrukningen</string>
+    <string name="battery_advance_info_error_action">Aktivera i inställningarna</string>
+    <string name="battery_advance_info_error_unavailable">Sammanfattningen är inte tillgänglig. Kontrollera senare.</string>
+    <string name="battery_advance_info_feedback_done">Tack för din feedback</string>
+    <string name="battery_advance_info_feedback_hint">Dela feedback med oss</string>
+    <string name="battery_advance_info_feedback_submit">Skicka</string>
+    <string name="battery_advance_info_feedback_title">Varför valde du det här betyget?</string>
+    <string name="battery_advance_info_feedback_type_other">Annat</string>
+    <string name="battery_advance_info_learn_more_description">Läs mer om AI-genererat innehåll</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano uppdateras …
+Sammanfattningen blir tillgänglig om några minuter"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negativ feedback</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Felaktigt</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Inte insiktsfullt</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Svårt att förstå</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Dåliga åtgärder</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Information saknas</string>
+    <string name="battery_advance_info_no_response_error">%1$s svarar inte. Kom tillbaka senare.</string>
+    <string name="battery_advance_info_positive_feedback_description">Positiv feedback</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Korrekt</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Insiktsfullt</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Lätt att förstå</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Användbara åtgärder</string>
+    <string name="battery_advance_info_settings_footer">"Den vanliga batteritiden beräknas utifrån din aktivitet under de senaste 14 dagarna.
+Systemappar är viktig mjukvara på Pixel och går inte att inaktivera. För enkelhetens skull omfattar sammanfattningarna bara de appar du aktivt använder."</string>
+    <string name="battery_advance_info_since_last_full_charge">Sammanfattning sedan den senaste fulladdningen</string>
+    <string name="battery_advance_info_update_action">Uppdatera i Google Play Butik</string>
+    <string name="battery_advance_info_version_error">Uppdatera %1$s-appen för att se en sammanfattning</string>
+    <string name="battery_advance_info_wifi_error">Anslut till wifi för att uppdatera Gemini Nano och se en sammanfattning</string>
     <string name="battery_saver_reminder_category">Påminnelser</string>
     <string name="battery_saver_reminder_switch_summary">Få påminnelser när batterinivån är låg</string>
     <string name="battery_saver_reminder_switch_title">Påminnelser om batterisparläget</string>
@@ -70,6 +103,8 @@ Om du återkallar åtkomsten måste appen begära tillstånd att samla in och la
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Använd fingeravtryckslås tillsammans med ansiktslås för en smidigare upplåsning</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Konfigurera fingeravtryckslås</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Ställ in fingeravtryckslås för jobbet</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Konfigurera ansiktslås för en smidigare upplåsning</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Konfigurera fingeravtryckslås för en smidigare upplåsning</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Avbryt</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Enhetsinställningar</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Kör diagnostik</string>
@@ -88,6 +123,10 @@ Om du återkallar åtkomsten måste appen begära tillstånd att samla in och la
     <string name="charging_optimization_remaining_time_label">Har laddat klart kl. %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Laddas färdigt trådlöst •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Laddas färdigt trådlöst %1$s •</string>
+    <string name="charging_string_battery_charging">Extrem laddning</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Extrem laddning</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Extrem laddning – Fulladdat kl. %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Extrem laddning • Fulladdat kl. %1$s</string>
     <string name="clear_calling_footer">"Klart samtalsljud skickar inte ljud eller konversationer till Google, för att skydda din integritet.
 
 Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det är inte tillgängligt för 3G-nätverk."</string>
@@ -177,6 +216,16 @@ Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det ä
     <string name="connectivity_helper_d2d_summary">Skicka personen du pratar med en avisering om din telefon har anslutningsproblem under samtal</string>
     <string name="connectivity_helper_d2d_title">Dela information om anslutning</string>
     <string name="connectivity_helper_footnote">Du kan dela information om anslutning när personen du pratar med använder en enhet och ett nätverk som stöds</string>
+    <string name="contextual_cursor_dashboard_summary">Markera och välj objekt på skärmen för att fråga, jämföra eller skapa med Gemini</string>
+    <string name="contextual_cursor_footer_text">Om du vill använda Magisk markör anger du Google-appen som <annotation key="url">standardinställning för assistentapp</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Magisk markör erbjuds inte för konton som tillhör användare under 13 år. <annotation key="url">Läs mer om Magisk markör</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Vicka på markören för att starta Magisk markör</string>
+    <string name="contextual_cursor_preferences_category">Inställningar</string>
+    <string name="contextual_cursor_shortcut_title">Kortkommando</string>
+    <string name="contextual_cursor_speed_summary">Justera hur lätt markören vickar för att starta Magisk markör</string>
+    <string name="contextual_cursor_speed_title">Känslighet för markörvickning</string>
+    <string name="contextual_cursor_summary">Markera och välj objekt på skärmen för att fråga, jämföra eller skapa med Gemini. LINK_BEGINLäs mer om hur Magisk markör fungerarLINK_END</string>
+    <string name="contextual_cursor_title">Magisk markör</string>
     <string name="contextual_timeout_description">Stänger automatiskt av skärmen om du inte använder enheten</string>
     <string name="contextual_timeout_title">Självjusterande tidsgräns</string>
     <string name="debugging_data_title">Felsökningsdata</string>
@@ -184,13 +233,12 @@ Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det ä
  "<li>Anslut till wifi</li>"
  "<li>Aktivera wifi-samtal igen</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefonen försöker automatiskt igen senare.</string>
+    <string name="desktop_os_version_title">Datorversion</string>
     <string name="device_hub_summary">Se till att enheten fungerar så bra som möjligt</string>
     <string name="device_hub_title">Enhetsstatus och support</string>
     <string name="discover_tips_button">Upptäck tips</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Ladda mobilen</string>
-    <string name="double_tap_screen_to_sleep_summary">Dubbeltryck på en tom plats på låsskärmen för att stänga av skärmen.</string>
-    <string name="double_tap_screen_to_sleep_title">Dubbeltryck för att stänga av skärmen</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det ä
     <string name="keywords_battery_share_settings">batteridelning, omvänd trådlös laddning</string>
     <string name="keywords_comfort_filters">Komfortfilter, Lättnad för ögonen, Komfortvy, Nattljus</string>
     <string name="keywords_contextual_screen_timeout">skärm, tidsgräns, självjusterande, sammanhangsbaserad</string>
-    <string name="keywords_double_tap_screen_to_sleep">dubbeltryck för att sätta skärmen i viloläge, lås skärmen</string>
     <string name="keywords_hearing_devices">hörselskada, hörselnedsättning, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, ljus, effekter, glow, aviseringar, samtal, varningar, favoritkontakter</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, ljus, effekter, glow, assistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ljus, effekter, glow, aviseringar, samtal, varningar</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, ljus, effekter, glow</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, indikatorlampor, indikatorlampa, ljus, effekter, glow, aviseringar, samtal, varningar, favoritkontakter</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, indikatorlampor, indikatorlampa, ljus, effekter, sken, aviseringar, meddelanden, konversationer, varningar, favoritkontakter</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, indikatorlampor, indikatorlampa, Gemini, ljus, effekter, glow, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, indikatorlampor, indikatorlampa, Gemini, ljus, effekter, glow, aviseringar, samtal, varningar</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, indikatorlampor, indikatorlampa, ljus, effekter, glow</string>
     <string name="keywords_limited_warranty">garanti, begränsad garanti, löfte, reparation, rma, retur av felaktig vara, ersättningsenhet</string>
     <string name="keywords_magnifier">Zoom, Förstoring, Nedsatt syn, Förstora, göra större</string>
     <string name="keywords_notification_sound">ljud, haptik, vibrera, vibration, avisering, varning</string>
@@ -258,22 +306,49 @@ Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det ä
     <string name="keywords_satellite_sos">sos-larm via satellit, sos</string>
     <string name="keywords_touch_sensitivity">tryck, känslighet, känslig, skärmskydd, film, tryckkänslig, tryckkänslighet</string>
     <string name="keywords_touch_sensitivity_settings">tryck, anpassning, känslighet, känslig, skärmskydd, film, tryckkänslig, tryckkänslighet</string>
+    <string name="keywords_unlock_with_google_account">återställ, återställning, lås upp med Google-kontot, återställning av lfsk, återställ lfsk</string>
     <string name="language_picker_page">Språkväljarsida</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Läs mer</a></string>
     <string name="led_preference_title">LED-indikatormönster</string>
     <string name="legal_source_code_description">Uppgifter om källkod för komponenter som är tillgängliga som öppen källkod hittar du i hjälpcentret för Pixel.</string>
     <string name="legal_source_code_title">Källkod</string>
+    <string name="light_animations_aria_color_blue">Blått</string>
+    <string name="light_animations_aria_color_cyan">Cyan</string>
+    <string name="light_animations_aria_color_green">Grönt</string>
+    <string name="light_animations_aria_color_orange">Orange</string>
+    <string name="light_animations_aria_color_pink">Rosa</string>
+    <string name="light_animations_aria_color_purple">Lila</string>
+    <string name="light_animations_aria_color_red">Röd</string>
+    <string name="light_animations_aria_color_soft_red">Mjukt rött</string>
+    <string name="light_animations_aria_color_teal">Blågrön</string>
+    <string name="light_animations_aria_color_white">Vitt</string>
+    <string name="light_animations_aria_color_yellow">Gult</string>
+    <string name="light_animations_aria_none">Inget ljus</string>
+    <string name="light_animations_btn_done">Klar</string>
+    <string name="light_animations_btn_preview">Förhandsgranska</string>
+    <string name="light_animations_calls_only">Endast samtal</string>
+    <string name="light_animations_calls_title">Telefonsamtal</string>
     <string name="light_animations_category_when_to_use">Hantera upplevelser</string>
-    <string name="light_animations_description">Håll koll samtidigt som du är med i nuet. [Pixel Glow] använder subtilt ljus och färg på enhetens baksida för att informera dig om viktig aktivitet när den ligger med framsidan nedåt.</string>
-    <string name="light_animations_favorite_calls_summary">Diskret ljus när dina favoritkontakter ringer dig</string>
+    <string name="light_animations_description">Håll koll samtidigt som du är med i nuet. HiLight använder subtilt ljus och färg på enhetens baksida för att informera dig om viktig aktivitet när den ligger med framsidan nedåt.</string>
+    <string name="light_animations_favorite_calls_summary">Lyser när dina favoritkontakter ringer dig</string>
     <string name="light_animations_favorite_calls_title">Samtal från favoriter</string>
+    <string name="light_animations_favorite_message_summary">Lyser när dina favoritkontakter skickar meddelanden till dig</string>
+    <string name="light_animations_favorite_message_title">Meddelanden från favoriter</string>
     <string name="light_animations_feedback_summary">Röststyrda interaktioner med visuell feedback</string>
-    <string name="light_animations_feedback_title">Pratar med Gemini</string>
-    <string name="light_animations_footer_note">Använd Pixel Glow försiktigt om du är ljuskänslig. Om du har aktiverat blinkande aviseringar visas inte Pixel Glow för inkommande samtal.</string>
-    <string name="light_animations_illustration_content_description">Förhandsgranskning av animation för Pixel Glow</string>
+    <string name="light_animations_feedback_title">Prata med Gemini</string>
+    <string name="light_animations_footer_note">Använd HiLight försiktigt om du är ljuskänslig. Om du har aktiverat blinkande aviseringar visas inte HiLight för inkommande samtal.</string>
+    <string name="light_animations_illustration_content_description">Animerad förhandsgranskning av HiLight</string>
+    <string name="light_animations_messages_title">Meddelanden</string>
+    <string name="light_animations_picker_subtitle">Välj en färg för %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Välj en färg</string>
+    <string name="light_animations_picker_title">HiLight för favoriter</string>
+    <string name="light_animations_picker_title_contact">HiLight för %1$s</string>
+    <string name="light_animations_preview_enabled">Förhandsgranskning är aktiverat</string>
     <string name="light_animations_summary">Använd diskret ljus och färg för att hålla koll när enheten ligger med skärmen nedåt</string>
-    <string name="light_animations_switch_title">Använd Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Använd HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aktivera</string>
+    <string name="light_animations_turn_on_in_settings">Aktivera först i HiLight-inställningarna</string>
     <string name="limited_warranty_introduction">Tryck på landet där du köpte enheten för att se din garanti. Garantin finns även på g.co/devicewarranty</string>
     <string name="limited_warranty_title">Begränsad garanti</string>
     <string name="night_light_intensity_title">Intensitet</string>
@@ -289,7 +364,7 @@ Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det ä
     <string name="night_light_shedule_summary_custom">Anpassat</string>
     <string name="night_light_shedule_summary_none">Inget</string>
     <string name="night_light_shedule_summary_sunset_to_sunrise">Solnedgång till soluppgång</string>
-    <string name="night_light_shedule_title">Schema</string>
+    <string name="night_light_shedule_title">Schemalägg</string>
     <string name="night_light_switch_title">Nattljus</string>
     <string name="notification_dismissal_sync_summary">Aviseringar som du stänger på Pixel-telefonen eller surfplattan visas inte längre på båda</string>
     <string name="notification_dismissal_sync_title">Synkronisering av stängda aviseringar</string>
@@ -302,11 +377,14 @@ Klart samtalsljud fungerar med wifi-samtal och nästan alla nätverk, men det ä
     <string name="phone_ringtone_title">Ringsignal</string>
     <string name="play_application_detail_indication_summary">Sök efter uppdateringar</string>
     <string name="play_application_update_entry_title">Appuppdateringar</string>
+    <string name="power_usage_battery_category">Batteri</string>
+    <string name="power_usage_charging_category">Laddning</string>
     <string name="repair_mode_active_summary">I reparationsläge</string>
     <string name="repair_mode_summary">Säker miljö för enhetsreparation</string>
     <string name="repair_mode_title">Reparationsläge</string>
     <string name="request_google_account_summary">Lägg till ett Google-konto</string>
     <string name="reset_emoney_title">Radera data för Osaifu-keitai-tjänster</string>
+    <string name="retail_demo_title">Demo för återförsäljare</string>
     <string name="reverse_charging_auto_turn_on_title">Aktivera automatiskt</string>
     <string name="reverse_charging_charging_wirelessly_message">Inte tillgängligt eftersom telefonen laddas trådlöst</string>
     <string name="reverse_charging_detail_charging_overheat_message">Inte tillgänglig på grund av temperaturen. Låt telefonen svalna och försök sedan igen</string>
@@ -358,6 +436,7 @@ Vänd på telefonen om du vill testa."</string>
     <string name="security_settings_face_enroll_too_hot_message">Det går inte att slutföra konfigureringen av ansiktslås eftersom telefonen är för varm. Försök igen senare när telefonen har svalnat.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Hoppa över ansiktslås</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefonen är för varm</string>
+    <string name="security_settings_fingerprint_description_no_face">Fingeravtrycken lagras endast på enheten och skickas aldrig till Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Lås upp telefonen eller verifiera barnets identitet i appar med barnets fingeravtryck</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Barnets fingeravtryck lagras endast på enheten och skickas aldrig till Google</string>
     <string name="setup_suggestion_summary">Bara några steg till</string>
@@ -390,6 +469,7 @@ Vänd på telefonen om du vill testa."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Sms:a räddningstjänsten när du inte kan ansluta till ett mobilt nätverk eller wifi-nätverk</string>
+    <string name="supervision_twa_warning">Räknas som tid i Chrome</string>
     <string name="suw_limited_warranty_title">Begränsad garanti</string>
     <string name="suw_warranty_next_button_text">Nästa</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Vänd på telefonen om du vill testa."</string>
     <string name="touch_sensitivity_title">Skärmskyddsläge</string>
     <string name="touch_sensitivity_title_v2">Ökad känslighet</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Håll upp telefonen framför ansiktet</string>
+    <string name="unlock_with_account_toggle_summary">Om du glömmer pinkoden eller lösenordet kan du låsa upp enheten med ditt länkade Google-konto.</string>
+    <string name="unlock_with_account_toggle_title">Lås upp med Google-kontot</string>
+    <string name="unsupported_language_both_message">TalkBack och Textuppläsning är inte tillgängliga på %1$s. Om du väljer det här språket inaktiveras de.</string>
+    <string name="unsupported_language_both_title">Vill du inaktivera skärmläsaren?</string>
+    <string name="unsupported_language_dialog_cancel">Avbryt</string>
+    <string name="unsupported_language_dialog_turn_off">Stäng av</string>
+    <string name="unsupported_language_select_to_speak_message">Textuppläsning är inte tillgängligt på %1$s. Om du väljer det här språket inaktiveras textuppläsning.</string>
+    <string name="unsupported_language_select_to_speak_title">Vill du inaktivera Textuppläsning?</string>
+    <string name="unsupported_language_talkback_message">TalkBack är inte tillgängligt på %1$s. Om du väljer det här språket inaktiveras TalkBack.</string>
+    <string name="unsupported_language_talkback_title">Vill du inaktivera TalkBack?</string>
+    <string name="use_contextual_cursor_title">Använd Magisk markör</string>
     <string name="vpn_app_bypass">Uteslut markerade appar</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Nuvarande operatörsappar</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Vill du utesluta %1$d operatörsappar från VPN?</string>
@@ -429,7 +520,7 @@ Vänd på telefonen om du vill testa."</string>
     <string name="vpn_preference_group_title">Andra</string>
     <string name="warranty_country_information">%1$s (%2$s)</string>
     <string name="wifi_qr_code_animation_control">pausa animationen</string>
-    <string name="wireless_charging_learn_more"><annotation id="url">Läs mer</annotation></string>
+    <string name="wireless_charging_learn_more"><annotation id="url"> Läs mer</annotation></string>
     <string name="wireless_charging_learn_more_description">Läs mer om trådlös laddning</string>
     <string name="wireless_charging_state">Laddas trådlöst •</string>
     <string name="wireless_charging_state_and_duration">Laddas trådlöst • %1$s •</string>

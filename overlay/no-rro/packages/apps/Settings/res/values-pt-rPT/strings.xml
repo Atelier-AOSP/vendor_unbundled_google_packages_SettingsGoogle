@@ -7,7 +7,7 @@
     <string name="owner_info_settings_edit_text_hint">Por exemplo, Pixel do João.</string>
 
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
-    <string name="security_settings_face_preference_summary_none">Toque para configurar o rosto</string>
+    <string name="security_settings_face_preference_summary_none">Toque para configurar a cara</string>
 
     <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_education_message">No ecrã seguinte, rode a cabeça para capturar todos os ângulos do seu rosto.</string>
@@ -43,7 +43,9 @@
     <string name="security_settings_face_enroll_done">Concluir</string>
 
     <!-- Description shown on face settings page. -->
-    <string name="security_settings_face_description">Para maior comodidade, configure o Desbloqueio por impressão digital como alternativa para quando estiver a usar uma máscara ou estiver numa área escura.\n\nO seu rosto só é armazenado no dispositivo e nunca é enviado para a Google.</string>
+    <string name="security_settings_face_description">"Para maior comodidade, configure o Desbloqueio por impressão digital como alternativa para quando estiver a usar uma máscara ou estiver numa área escura.
+
+A sua cara só é armazenado no dispositivo e nunca é enviado para a Google."</string>
 
     <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
     <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
@@ -137,6 +139,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voz, controlo por voz, incapacidade motora, mão, micro, microfone, ditado, falar, controlar</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Bateria e carregamento</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Resumo</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Resumo de %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Conteúdo gerado pela IA</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Resumos da utilização da bateria</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"A utilização da bateria e o tempo ao ecrã não são medidos enquanto o telemóvel está a carregar.
+A autonomia da bateria habitual é calculada com base na sua atividade dos últimos 14 dias.
+As apps do sistema são software essencial para o seu Pixel e não podem ser desativadas. Para simplificar, os resumos incluem apenas as apps que usa ativamente."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Ative a funcionalidade Bateria adaptável.</string>
@@ -239,7 +258,7 @@
     <string name="show_stylus_pointer_icon">Permitir que as apps mostrem o ponteiro ao passar o cursor do rato</string>
 
     <!-- Title on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_watch_issue_card_title">A Verificação de identidade e o Pixel Watch</string>
+    <string name="identity_check_watch_issue_card_title">Verificação de identidade e Pixel Watch</string>
 
     <!-- Summary on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
     <string name="identity_check_watch_issue_card_summary">Com um Pixel Watch associado, a Verificação de identidade adiciona mais formas de validar a sua identidade para impedir o acesso indesejado às apps</string>

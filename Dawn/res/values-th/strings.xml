@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">เพิ่มบัญชี</string>
     <string name="onboarding_add_location">เพิ่มสถานที่ตั้ง</string>
+    <string name="onboarding_add_specific_address_v2">เพิ่มที่อยู่ที่เฉพาะเจาะจง</string>
     <string name="onboarding_address_confirm_introduction">ยืนยันว่าที่อยู่ของคุณเป็นปัจจุบันและถูกต้อง รวมถึงที่อยู่ที่เคยบันทึกไว้ ข้อมูลนี้จำเป็นสำหรับการอัปเดตเกี่ยวกับขนส่งสาธารณะ</string>
     <string name="onboarding_address_error_dialog_message">การตั้งค่านี้จะช่วยให้คุณได้รับข้อมูลอัปเดตเกี่ยวกับขนส่งสาธารณะได้อย่างทันท่วงทีเมื่อยังอยู่ที่บ้านหรือที่ทำงาน</string>
     <string name="onboarding_address_error_dialog_title">ตั้งค่าตำแหน่งบ้านและสถานที่ทำงานเพื่อดำเนินการต่อ</string>
     <string name="onboarding_address_introduction">การตั้งค่านี้จะช่วยให้คุณได้รับข้อมูลอัปเดตเกี่ยวกับขนส่งสาธารณะได้อย่างทันท่วงทีเมื่อยังอยู่ที่บ้านหรือที่ทำงาน</string>
     <string name="onboarding_address_introduction_link">ดูข้อมูลเพิ่มเติมเกี่ยวกับที่อยู่บ้านและที่ทำงาน</string>
+    <string name="onboarding_address_introduction_v2">ใช้บัญชี Google เดียวกับ Maps และที่อยู่ที่เฉพาะเจาะจงเพื่อรับข้อมูลอัปเดตขนส่งสาธารณะได้อย่างทันท่วงทีเมื่ออยู่ที่บ้านหรือที่ทำงาน</string>
     <string name="onboarding_allset_introduction">การแจ้งเตือนบนหน้าจอล็อกจะมีประโยชน์มากขึ้นเมื่อเรียนรู้การเดินทางของคุณ</string>
+    <string name="onboarding_allset_introduction_detailed">การแจ้งเตือนบนหน้าจอล็อกจะมีประโยชน์มากขึ้นเมื่อเรียนรู้การเดินทางของคุณ คุณสามารถปรับการตั้งค่าเหล่านี้ได้ทุกเมื่อในการตั้งค่า > โหมด > โหมดโดยสาร</string>
     <string name="onboarding_allset_title">ตั้งค่าเรียบร้อยแล้ว</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ดูข้อมูลเพิ่มเติมเกี่ยวกับสิทธิ์เข้าถึงตำแหน่ง</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">หากต้องการรับข้อมูลอัปเดตการเดินทางโดยขนส่งสาธารณะบนอุปกรณ์ ให้อัปเดตการตั้งค่าตำแหน่งในเบื้องหลังของ Google Maps เป็น \"อนุญาตตลอดเวลา\" และ \"ใช้ตำแหน่งที่แน่นอน\"</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">ตำแหน่งในเบื้องหลังเปิดอยู่</string>
     <string name="onboarding_background_location_positive_content">เปิดในการตั้งค่าเพื่อให้ Google ส่งข้อมูลขนส่งสาธารณะให้คุณได้อย่างทันท่วงทีเมื่ออยู่ที่บ้านหรือที่ทำงาน</string>
     <string name="onboarding_background_location_positive_title">ตำแหน่งในเบื้องหลังปิดอยู่</string>
+    <string name="onboarding_button_adjust_settings">ปรับการตั้งค่า</string>
     <string name="onboarding_button_close">ปิด</string>
     <string name="onboarding_button_done">เสร็จสิ้น</string>
     <string name="onboarding_button_next">ถัดไป</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">ข้าม</string>
     <string name="onboarding_button_to_google_wallet">ไปที่ Google Wallet</string>
     <string name="onboarding_choose_account">เลือกบัญชี</string>
+    <string name="onboarding_choose_account_v2">เลือกบัญชี</string>
     <string name="onboarding_confirm_location">ยืนยันสถานที่ตั้งของบ้านและที่ทำงาน</string>
     <string name="onboarding_confirm_permissions">ยืนยันการตั้งค่าตำแหน่ง</string>
     <string name="onboarding_enable_location_dialog_message">ตำแหน่งของอุปกรณ์ปิดอยู่ โปรดเปิดเพื่อให้ Google เข้าถึงรายละเอียดการเดินทางของคุณได้</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">การสร้างโปรไฟล์</string>
     <string name="onboarding_get_started">เริ่มต้นใช้งาน</string>
     <string name="onboarding_home_address">ที่อยู่บ้าน</string>
+    <string name="onboarding_home_location_v2">ตำแหน่งของบ้าน</string>
     <string name="onboarding_introduction_alternative_sentence_content">ตั้งค่าตำแหน่งบ้านและที่ทำงานเพื่อรับข้อมูลอัปเดตเกี่ยวกับขนส่งสาธารณะได้อย่างทันท่วงทีเมื่อคุณเดินทาง</string>
     <string name="onboarding_introduction_first_sentence_content">เดินทางโดยขนส่งสาธารณะได้อย่างมีประสิทธิภาพด้วยข้อมูลอัปเดตแบบเรียลไทม์บนหน้าจอหลักและหน้าจอล็อก</string>
     <string name="onboarding_introduction_first_sentence_title">รวดเร็วและราบรื่น</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">สั่นเท่านั้น</string>
     <string name="onboarding_transit_mode_volume_introduction">ปรับการตั้งค่าระดับเสียงขณะใช้ขนส่งสาธารณะ</string>
     <string name="onboarding_work_address">ที่อยู่ที่ทำงาน</string>
+    <string name="onboarding_work_location_v2">ตำแหน่งที่ทำงาน</string>
     <string name="transit_mode_connectivity_settings_category">การเชื่อมต่อระหว่างการเดินทาง</string>
     <string name="transit_mode_footer_introduction">เตรียมพร้อมก่อนเดินทางด้วยข้อมูลอัปเดตแบบเรียลไทม์เกี่ยวกับเวลาออกเดินทาง ความล่าช้า และเส้นทางทางเลือก</string>
     <string name="transit_mode_footer_learn_more_text">ตั้งค่าการแจ้งเตือนการเดินทาง</string>

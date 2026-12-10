@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">குரல், குரல் கட்டுப்பாடு, உடல் இயக்கத் திறன், கை, மைக், மைக்ரோஃபோன், சொல்வதை எழுதும் வசதி, பேசு, கட்டுப்பாடு</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">பேட்டரி &amp; சார்ஜிங்</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">சுருக்க விவரம்</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">சுருக்க விவரம்: %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI ஜெனரேட்டட் உள்ளடக்கம்</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">பேட்டரி உபயோகச் சுருக்க விவரங்கள்</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"மொபைல் சார்ஜாகும்போது பேட்டரி உபயோகமும் திரை நேரமும் அளவிடப்படாது.
+கடந்த 14 நாட்களில் உங்கள் செயல்பாடுகளின் அடிப்படையில் வழக்கமான பேட்டரி ஆயுள் கணக்கிடப்படும்.
+சிஸ்டம் ஆப்ஸ் உங்கள் Pixel சாதனத்திற்கு அத்தியாவசியமான மென்பொருட்கள் ஆகும், அவற்றை ஆஃப் செய்ய முடியாது. எளிமையாக்க, சுருக்க விவரங்களில் நீங்கள் தொடர்ந்து பயன்படுத்தும் ஆப்ஸ் மட்டுமே சேர்க்கப்படும்."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">அடாப்டிவ் பேட்டரியை ஆன் செய்க</string>
 
@@ -166,10 +183,14 @@
     <string name="backup_data_summary">ஆப்ஸ் டேட்டா, வைஃபை கடவுச்சொற்கள் மற்றும் பிற அமைப்புகளை Google சேவையகங்களில் காப்புப் பிரதியெடுக்கும்</string>
 
     <!-- Dialog title for confirmation to erase full backup data from server -->
-    <string name="fullbackup_erase_dialog_message">சாதனத் தரவையும் (வைஃபை கடவுச்சொற்கள், அழைப்புப் பதிவு போன்றவை) ஆப்ஸ் டேட்டாவையும் (பயன்பாடுகளில் சேமிக்கப்பட்டிருக்கும் அமைப்புகள், ஃபைல்கள்  போன்றவை) காப்புப் பிரதி எடுப்பதை நிறுத்தி, Google இயக்ககத்தில் உள்ள எல்லா நகல்களையும் அழிக்கவா?</string>
+    <string name="fullbackup_erase_dialog_message">"சாதனத் தரவையும் (வைஃபை கடவுச்சொற்கள், அழைப்புப் பதிவு போன்றவை) ஆப்ஸ் டேட்டாவையும் (பயன்பாடுகளில் சேமிக்கப்பட்டிருக்கும் அமைப்புகள், ஃபைல்கள்  போன்றவை) காப்புப் பிரதி எடுப்பதை நிறுத்தி, Google இயக்ககத்தில் உள்ள எல்லா நகல்களையும் அழிக்கவா?"</string>
 
     <!-- Summary for explanation of what full app data backup means. Manufacturers may wish to overlay this resource with their own text  -->
-    <string name="fullbackup_data_summary">Google இயக்ககத்தில் சாதனத் தரவையும் (வைஃபை கடவுச்சொற்கள், அழைப்பு விவரங்கள் போன்றவை) ஆப்ஸ் டேட்டாவையும் (ஆப்ஸ்களில் சேமிக்கப்பட்டிருக்கும் அமைப்புகள், ஃபைல்கள்  போன்றவை) சேமிக்கும்.\n\nதானியங்கு காப்புப் பிரதியை இயக்கும் போது, சாதனம் மற்றும் ஆப்ஸ் டேட்டாவானது குறிப்பிட்ட கால இடைவெளியில் Google இயக்ககத்தில் உள்ள தனிப்பட்ட ஃபோல்டரில் சேமிக்கப்படும். ஆப்ஸ் டேட்டா என்பது தொடர்புகள், செய்திகள், படங்கள் போன்ற மிக பாதுகாக்கப்பட வேண்டிய தனிப்பட்ட தரவு உட்பட, ஆப்ஸ் சேமித்த (டெவெலப்பர் அமைப்புகளைப் பொருத்து) எந்தத் தரவாகவும் இருக்கலாம்.\n\nகாப்புப் பிரதித் தரவானது, உங்கள் இயக்ககச் சேமிப்பக அளவில் எந்தப் பாதிப்பையும் ஏற்படுத்தாது. பெரிய ஃபைல்கள்  அல்லது சேவையிலிருந்து டெவெலப்பர்கள் விலக்கிய ஃபைல்கள்  காப்புப் பிரதி எடுக்கப்படாது.</string>
+    <string name="fullbackup_data_summary">"Google இயக்ககத்தில் சாதனத் தரவையும் (வைஃபை கடவுச்சொற்கள், அழைப்பு விவரங்கள் போன்றவை) ஆப்ஸ் டேட்டாவையும் (ஆப்ஸ்களில் சேமிக்கப்பட்டிருக்கும் அமைப்புகள், ஃபைல்கள்  போன்றவை) சேமிக்கும்.
+
+தானியங்கு காப்புப் பிரதியை இயக்கும் போது, சாதனம் மற்றும் ஆப்ஸ் டேட்டாவானது குறிப்பிட்ட கால இடைவெளியில் Google இயக்ககத்தில் உள்ள தனிப்பட்ட ஃபோல்டரில் சேமிக்கப்படும். ஆப்ஸ் டேட்டா என்பது தொடர்புகள், செய்திகள், படங்கள் போன்ற மிக பாதுகாக்கப்பட வேண்டிய தனிப்பட்ட தரவு உட்பட, ஆப்ஸ் சேமித்த (டெவெலப்பர் அமைப்புகளைப் பொருத்து) எந்தத் தரவாகவும் இருக்கலாம்.
+
+காப்புப் பிரதித் தரவானது, உங்கள் இயக்ககச் சேமிப்பக அளவில் எந்தப் பாதிப்பையும் ஏற்படுத்தாது. பெரிய ஃபைல்கள்  அல்லது சேவையிலிருந்து டெவெலப்பர்கள் விலக்கிய ஃபைல்கள்  காப்புப் பிரதி எடுக்கப்படாது."</string>
 
     <!-- Summary for Apps & Notification settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="app_and_notification_dashboard_summary">Assistant, சமீபத்திய ஆப்ஸ், இயல்பான ஆப்ஸ்</string>

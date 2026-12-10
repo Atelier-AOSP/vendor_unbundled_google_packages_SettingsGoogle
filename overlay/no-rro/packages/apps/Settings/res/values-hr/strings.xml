@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">glas, glasovno upravljanje, motorika, ruka, mikrofon, diktiranje, govoriti, upravljati</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Baterija i punjenje</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Sažetak</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Sažetak za %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Sadržaj koji je generirao AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Sažeci potrošnje baterije</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Potrošnja baterije i vrijeme upotrebe ne mjere se tijekom punjenja telefona.
+Uobičajeno trajanje baterije izračunava se na temelju vaše aktivnosti tijekom posljednjih 14 dana.
+Aplikacije sustava neophodne su za vaš Pixel i ne mogu se isključiti. Ukratko, sažeci uključuju samo aplikacije koje aktivno upotrebljavate."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Uključite adaptivnu bateriju</string>
 

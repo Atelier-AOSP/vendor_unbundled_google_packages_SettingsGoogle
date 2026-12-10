@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Voeg rekening by</string>
     <string name="onboarding_add_location">Voeg ’n ligging by</string>
+    <string name="onboarding_add_specific_address_v2">Voeg ’n spesifieke adres by</string>
     <string name="onboarding_address_confirm_introduction">Bevestig dat jou adresse huidig en akkuraat is, insluitend voorheen gestoorde adresse. Dit is nodig om vir jou opdaterings oor publieke vervoer te gee.</string>
     <string name="onboarding_address_error_dialog_message">Jy sal sodoende tydige opdaterings oor publieke vervoer vir jou pendel kry terwyl jy nog by die huis of werk is</string>
     <string name="onboarding_address_error_dialog_title">Stel huis- en werksliggings om voort te gaan</string>
     <string name="onboarding_address_introduction">Jy sal sodoende tydige opdaterings oor publieke vervoer vir jou pendel kry terwyl jy nog by die huis of werk is.</string>
     <string name="onboarding_address_introduction_link">Kry meer inligting oor jou woon- en werkadres</string>
+    <string name="onboarding_address_introduction_v2">Gebruik dieselfde Google-rekening as Maps en ’n spesifieke adres om tydige opdaterings oor publieke vervoer te kry wanneer jy by die huis of werk is.</string>
     <string name="onboarding_allset_introduction">Sluitskermkennisgewings sal nuttiger word soos hulle jou pendel leer.</string>
+    <string name="onboarding_allset_introduction_detailed">Sluitskermkennisgewings sal nuttiger word soos hulle jou pendel leer. Jy kan hierdie instellings enige tyd in Instellings > Modusse > Pendelmodus aanpas.</string>
     <string name="onboarding_allset_title">Jy is gereed!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Kry meer inligting oor liggingtoestemmings</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Om pendelopdaterings oor publieke vervoer op jou toestel te kry, moet jy jou Google Maps-agtergrondligginginstellings opdateer na “Laat heeltyd toe” en “Gebruik presiese ligging”.</string>
@@ -27,6 +30,7 @@ Verandering van hierdie instelling kan ander Maps-kenmerke affekteer."</string>
     <string name="onboarding_background_location_negative_title">Agtergrondligging is aan</string>
     <string name="onboarding_background_location_positive_content">Skakel dit in Instellings aan om Google toe te laat om betyds pendelinligting te stuur wanneer jy tuis of by die werk is.</string>
     <string name="onboarding_background_location_positive_title">Agtergrondligging is af</string>
+    <string name="onboarding_button_adjust_settings">Verstel instellings</string>
     <string name="onboarding_button_close">Maak toe</string>
     <string name="onboarding_button_done">Klaar</string>
     <string name="onboarding_button_next">Volgende</string>
@@ -34,6 +38,7 @@ Verandering van hierdie instelling kan ander Maps-kenmerke affekteer."</string>
     <string name="onboarding_button_skip">Slaan oor</string>
     <string name="onboarding_button_to_google_wallet">Gaan na Google Wallet</string>
     <string name="onboarding_choose_account">Kies ’n rekening</string>
+    <string name="onboarding_choose_account_v2">Kies rekening</string>
     <string name="onboarding_confirm_location">Bevestig huis- en werkligging</string>
     <string name="onboarding_confirm_permissions">Bevestig ligginginstellings</string>
     <string name="onboarding_enable_location_dialog_message">Jou toestel se ligging is afgeskakel. Skakel dit aan sodat Google toegang tot jou pendelbesonderhede kan kry.</string>
@@ -47,6 +52,7 @@ Verandering van hierdie instelling kan ander Maps-kenmerke affekteer."</string>
     <string name="onboarding_finish_title">Skep tans profiel</string>
     <string name="onboarding_get_started">Begin hier</string>
     <string name="onboarding_home_address">Huisadres</string>
+    <string name="onboarding_home_location_v2">Huisligging</string>
     <string name="onboarding_introduction_alternative_sentence_content">Stel huis- en werkliggings om tydige publiekevervoerkennisgewings oor jou pendel te ontvang</string>
     <string name="onboarding_introduction_first_sentence_content">Optimeer jou ervaring op publieke vervoer met intydse opdatering op jou tuis- en sluitskerm</string>
     <string name="onboarding_introduction_first_sentence_title">Vinnig en moeiteloos</string>
@@ -85,6 +91,7 @@ Dit kan ’n tydelike probleem wees. Probeer weer of koppel aan ’n ander Wi-Fi
     <string name="onboarding_transit_mode_vibrate_only">Net vibreer</string>
     <string name="onboarding_transit_mode_volume_introduction">Verstel volume-instellings terwyl jy op publieke vervoer is</string>
     <string name="onboarding_work_address">Werkadres</string>
+    <string name="onboarding_work_location_v2">Werksligging</string>
     <string name="transit_mode_connectivity_settings_category">Konnektiwiteit tydens publieke vervoer</string>
     <string name="transit_mode_footer_introduction">Bly op hoogte van jou pendel met intydse opdaterings oor vertrektye, vertragings en alternatiewe roetes.</string>
     <string name="transit_mode_footer_learn_more_text">Stel pendelkennisgewings op</string>

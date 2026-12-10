@@ -114,6 +114,7 @@
             android:visibility="gone"/>
 
         <View
+            android:id="@+id/candidate_apps_divider"
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:background="?android:attr/listDivider"/>

@@ -16,7 +16,7 @@
     <string name="security_settings_face_enroll_education_message">Sa susunod na screen, i-rotate ang iyong ulo para ma-capture ang lahat ng angle ng mukha mo</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Kung may problema sa mata/galaw ng ulo</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">Kung limited vision/head motion</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">Kailangang nakadilat ang mga mata</string>
@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">boses, pagkontrol gamit ang boses, motor, kamay, mic, mikropono, dictation, pagsasalita, kontrol</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Baterya at pag-charge</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Buod</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Buod para sa %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Content na binuo ng AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Mga buod ng paggamit ng baterya</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Hindi sinusukat ang paggamit ng baterya at tagal ng paggamit habang nagcha-charge ang telepono.
+Kinakalkula ang karaniwang tagal ng baterya batay sa iyong aktibidad sa nakalipas na 14 na araw.
+Mahalagang software ang mga app ng system para sa iyong Pixel at hindi puwedeng i-off ang mga ito. Para pasimplehin, kasama lang sa mga buod ang mga app na aktibo mong ginagamit."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">I-on ang Adaptive Battery</string>
 
@@ -188,7 +205,7 @@
     <string name="usb_use_file_transfers">Paglilipat ng file / Android Auto</string>
 
     <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="display_dashboard_summary">Madilim na tema, laki ng font, touch</string>
+    <string name="display_dashboard_summary">Dark theme, laki ng font, pagpindot</string>
 
     <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
     <string name="automatic_storage_manager_settings">Smart Storage</string>

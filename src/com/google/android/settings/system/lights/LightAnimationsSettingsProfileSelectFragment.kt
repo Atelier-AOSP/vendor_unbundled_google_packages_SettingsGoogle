@@ -16,21 +16,24 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import com.android.settings.R as AR
 import com.android.settings.dashboard.profileselector.ProfileSelectFragment
+import com.android.settings.privatespace.PrivateSpaceMaintainer
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 import com.google.android.settings.R
 
 /** Light animations settings with a tab per profile. */
 @SearchIndexable
-class LightAnimationsSettingsProfileSelectFragment : ProfileSelectFragment() {
+open class LightAnimationsSettingsProfileSelectFragment : ProfileSelectFragment() {
 
     override fun getMetricsCategory() = SettingsEnums.LIGHT_ANIMATIONS_FRAGMENT
 
     override fun getFragments(): Array<Fragment> {
-        val userManager =
-            requireContext().getSystemService(UserManager::class.java) ?: return emptyArray()
-        return userManager
-            .getProfiles(UserHandle.myUserId())
+        val context = requireContext()
+        val userManager = context.getSystemService(UserManager::class.java) ?: return emptyArray()
+        val profiles = userManager.getProfiles(UserHandle.myUserId())
+        val isPrivateSpaceLocked = PrivateSpaceMaintainer.getInstance(context).isPrivateSpaceLocked
+        return profiles
+            .filter { !it.isPrivateProfile || !isPrivateSpaceLocked }
             .mapNotNull { buildFragment(it) }
             .toTypedArray()
     }

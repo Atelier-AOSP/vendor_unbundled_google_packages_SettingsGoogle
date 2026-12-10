@@ -9,7 +9,7 @@ import com.android.settings.R as AR
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.TopIntroPreference
 import com.google.android.settings.R
@@ -32,8 +32,7 @@ class AdaptiveBatteryTopIntroPreference :
     override val availabilityDescription: String
         get() = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability(): Stability = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun tags(context: Context): Array<String> = arrayOf(UI_ONLY_PREFERENCE)
 

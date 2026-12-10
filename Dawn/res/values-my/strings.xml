@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">အကောင့်ထည့်ရန်</string>
     <string name="onboarding_add_location">တည်နေရာထည့်ရန်</string>
+    <string name="onboarding_add_specific_address_v2">လိပ်စာအတိအကျ ထည့်ရန်</string>
     <string name="onboarding_address_confirm_introduction">ယခင်သိမ်းထားသည်များ အပါအဝင် သင်၏လိပ်စာများသည် လက်ရှိလိပ်စာဖြစ်ပြီး မှန်ကန်တိကျမှုရှိကြောင်း အတည်ပြုပါ။ အများသုံးယာဉ်ဆိုင်ရာ အပ်ဒိတ်များ ပေးရန် ၎င်းကိုလိုအပ်သည်။</string>
     <string name="onboarding_address_error_dialog_message">အိမ် (သို့) အလုပ်၌ ရှိနေချိန်တွင် သင့်ပုံမှန်သွား/ပြန်ခရီးအကြောင်း အချိန်အလိုက် အများသုံးယာဉ်ဆိုင်ရာ အပ်ဒိတ်များ ရယူနိုင်မည်</string>
     <string name="onboarding_address_error_dialog_title">ရှေ့ဆက်ရန်အတွက် အိမ်နှင့် အလုပ်နေရာများကို သတ်မှတ်ပါ</string>
     <string name="onboarding_address_introduction">အိမ် (သို့) အလုပ်၌ ရှိနေချိန်တွင် သင့်ပုံမှန်သွား/ပြန်ခရီးအကြောင်း အချိန်အလိုက် အများသုံးယာဉ်ဆိုင်ရာ အပ်ဒိတ်များ ရယူနိုင်မည်။</string>
     <string name="onboarding_address_introduction_link">သင့်အိမ်နှင့် အလုပ်လိပ်စာအကြောင်း ပိုလေ့လာရန်</string>
-    <string name="onboarding_allset_introduction">လော့ခ်မျက်နှာပြင် အကြောင်းကြားချက်များသည် သင်၏ နေ့စဉ်သွားလာမှုကို လေ့လာသည့်အခါ ပိုမိုအသုံးဝင်လာပါမည်။</string>
+    <string name="onboarding_address_introduction_v2">အိမ် (သို့) အလုပ်၌ ရှိနေချိန်တွင် အများသုံးယာဉ်ဆိုင်ရာ အပ်ဒိတ်များကို အချိန်မီ ရယူရန် Maps တွင် အသုံးပြုထားသည့် တူညီသော Google Account နှင့် သီးခြားလိပ်စာကို အသုံးပြုပါ။</string>
+    <string name="onboarding_allset_introduction">သင်၏ နေ့စဉ်သွားလာမှုကို လေ့လာသိရှိလာသည်နှင့်အမျှ လော့ခ်စခရင် အကြောင်းကြားချက်များသည် ပိုမိုအသုံးဝင်လာပါမည်။</string>
+    <string name="onboarding_allset_introduction_detailed">သင်၏ နေ့စဉ်သွားလာမှုကို လေ့လာသိရှိလာသည်နှင့်အမျှ လော့ခ်စခရင် အကြောင်းကြားချက်များသည် ပိုမိုအသုံးဝင်လာပါမည်။ ဤဆက်တင်များကို ဆက်တင်များ > မုဒ်များ > အများသုံးယာဉ်မုဒ်တွင် အချိန်မရွေး ချိန်ညှိနိုင်သည်။</string>
     <string name="onboarding_allset_title">အားလုံးအဆင်သင့်ပါ။</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">တည်နေရာ ခွင့်ပြုချက်များအကြောင်း ပိုလေ့လာရန်</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">သင်၏စက်ပစ္စည်းတွင် အများသုံးယာဉ် ပုံမှန်သွား/ပြန်ခရီးအပ်ဒိတ်များ ရရှိရန်အတွက် Google Maps ၏ ‘နောက်ခံတွင် တည်နေရာသုံးခွင့်ဆက်တင်များ’ ကို “အမြဲခွင့်ပြုရန်” နှင့် “နေရာအတိအကျ သုံးရန်” သို့ အပ်ဒိတ်လုပ်ပါ။</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">နောက်ခံတွင် တည်နေရာသုံးခွင့် ဖွင့်ထားသည်</string>
     <string name="onboarding_background_location_positive_content">ဆက်တင်များတွင် ဖွင့်ပြီး အိမ်/အလုပ်၌ သင်ရှိနေစဉ် Google က အများသုံးယာဉ် အချက်အလက်ကို အချိန်မီပို့နိုင်ရန် ခွင့်ပြုပါ။</string>
     <string name="onboarding_background_location_positive_title">‘နောက်ခံတွင် တည်နေရာသုံးခွင့်’ ပိတ်ထားသည်</string>
+    <string name="onboarding_button_adjust_settings">ဆက်တင်များ ချိန်ညှိရန်</string>
     <string name="onboarding_button_close">ပိတ်ရန်</string>
     <string name="onboarding_button_done">ပြီးပြီ</string>
     <string name="onboarding_button_next">ရှေ့သို့</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">ကျော်ရန်</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet သို့ သွားရန်</string>
     <string name="onboarding_choose_account">အကောင့်ရွေးပါ</string>
+    <string name="onboarding_choose_account_v2">အကောင့်ရွေးပါ</string>
     <string name="onboarding_confirm_location">အိမ်နှင့်အလုပ် တည်နေရာများ အတည်ပြုခြင်း</string>
     <string name="onboarding_confirm_permissions">တည်နေရာပြ ဆက်တင်များကို အတည်ပြုခြင်း</string>
     <string name="onboarding_enable_location_dialog_message">သင့်စက်ပစ္စည်းတည်နေရာကို ပိတ်ထားသည်။ သင်၏ ပုံမှန်သွား/ပြန်ခရီးအသေးစိတ်ကို Google က သုံးနိုင်ရန် ၎င်းကို ဖွင့်ပါ။</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">ပရိုဖိုင်ပြုလုပ်ခြင်း</string>
     <string name="onboarding_get_started">စတင်ရန်</string>
     <string name="onboarding_home_address">အိမ်လိပ်စာ</string>
+    <string name="onboarding_home_location_v2">အိမ်တည်နေရာ</string>
     <string name="onboarding_introduction_alternative_sentence_content">သင့်ပုံမှန်သွား/ပြန်ခရီးအကြောင်း အချိန်အလိုက် အများသုံးယာဉ် အပ်ဒိတ်များ ရယူရန် အိမ်နှင့်အလုပ် တည်နေရာများ သတ်မှတ်နိုင်သည်</string>
     <string name="onboarding_introduction_first_sentence_content">သင့်အိမ်နှင့် လော့ခ်မျက်နှာပြင်တွင် အချိန်နှင့်တစ်ပြေးညီ အပ်ဒိတ်များဖြင့် အများသုံးယာဉ်ကို အကောင်းဆုံးသုံးနိုင်သည်</string>
     <string name="onboarding_introduction_first_sentence_title">မြန်ဆန်ချောမွေ့အောင်လုပ်ခြင်း</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">တုန်ခါရုံသာ</string>
     <string name="onboarding_transit_mode_volume_introduction">အများသုံးယာဉ်ပေါ်တွင် သင်ရှိနေစဉ် အသံအတိုးအကျယ် ဆက်တင်များကို ချိန်ညှိခြင်း</string>
     <string name="onboarding_work_address">အလုပ်လိပ်စာ</string>
+    <string name="onboarding_work_location_v2">အလုပ်တည်နေရာ</string>
     <string name="transit_mode_connectivity_settings_category">အများသုံးယာဉ်စီးနေစဉ် ချိတ်ဆက်နိုင်မှု</string>
     <string name="transit_mode_footer_introduction">ထွက်ခွာချိန်၊ နှောင့်နှေးမှုနှင့် အခြားလမ်းကြောင်းများအတွက် အချိန်နှင့်တစ်ပြေးညီ အပ်ဒိတ်များဖြင့် သင့်ပုံမှန်သွား/ပြန်ခရီးကို ကြိုသိအောင်လုပ်ပါ။</string>
     <string name="transit_mode_footer_learn_more_text">ပုံမှန်သွား/ပြန်ခရီး အကြောင်းကြားချက်များ စီစဉ်သတ်မှတ်ရန်</string>

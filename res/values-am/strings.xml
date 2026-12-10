@@ -35,6 +35,39 @@
 መዳረሻን መሻር መተግበሪያው ለእያንዳንዱ የችግር ሪፖርት የሳንካ ሪፖርት ለመሰብሰብ እና ለመስቀል የእርስዎን ፈቃድ እንዲጠይቅ ያደርጋል።"</string>
     <string name="basic_battery_saver_summary">የሚታዩ ነገሮች ተጽዕኖዎች እና የዳራ እንቅስቃሴን ይገድባል። ጠቆር ያለ ገጽታ ቀድሞውኑ ካልበራ ያበራዋል።</string>
     <string name="basic_battery_saver_title">መደበኛ የባትሪ ኃይል ቆጣቢ</string>
+    <string name="battery_advance_info_battery_usage_data_error">በቅርብ ጊዜ የባትሪ ውሂብዎ ላይ ባለ ችግር ምክንያት ማጠቃለያ አይገኝም። የአጠቃቀምዎን አጠቃላይ ዕይታ ለማግኘት ከታች ይመልከቱ።</string>
+    <string name="battery_advance_info_description">የባትሪዎን ዕድሜ ለማሻሻል እንዲያግዝዎ የመተግበሪያዎን እና የባትሪ አጠቃቀምዎን ማጠቃለያ ይመልከቱ። ውሂብዎ የግል ሆኖ ይቆያል እና በጭራሽ ከመሣሪያዎ አይወጣም።</string>
+    <string name="battery_advance_info_disabled_error">ማጠቃለያ ለማየት የ%1$s መተግበሪያን ያንቁ</string>
+    <string name="battery_advance_info_enabled_main_switch_title">የባትሪ አጠቃቀም ማጠቃለያዎችን ይጠቀሙ</string>
+    <string name="battery_advance_info_enabled_switch_title">የባትሪ አጠቃቀም ማጠቃለያዎች</string>
+    <string name="battery_advance_info_error_action">በቅንብሮች ውስጥ ያንቁ</string>
+    <string name="battery_advance_info_error_unavailable">ማጠቃለያ አይገኝም። በኋላ ላይ ይፈትሹ።</string>
+    <string name="battery_advance_info_feedback_done">ለግብረመልሱ እናመሰግናለን</string>
+    <string name="battery_advance_info_feedback_hint">ግብረመልስዎን ከእኛ ጋር ያጋሩ</string>
+    <string name="battery_advance_info_feedback_submit">አስገባ</string>
+    <string name="battery_advance_info_feedback_title">ይህን የደረጃ ድልድል ለምን መረጡ?</string>
+    <string name="battery_advance_info_feedback_type_other">ሌላ</string>
+    <string name="battery_advance_info_learn_more_description">ስለ በሰው ሠራሽ አስተውሎት የመነጨ ይዘት የበለጠ ለመረዳት</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano በማዘመን ላይ...
+ማጠቃለያ በጥቂት ደቂቃዎች ውስጥ ይገኛል"</string>
+    <string name="battery_advance_info_negative_feedback_description">አሉታዊ ግብረመልስ</string>
+    <string name="battery_advance_info_negative_feedback_type_1">ትክክለኛ ያልሆነ</string>
+    <string name="battery_advance_info_negative_feedback_type_2">ጥልቅ ግንዛቤ የለውም</string>
+    <string name="battery_advance_info_negative_feedback_type_3">ለመረዳት ይከብዳል</string>
+    <string name="battery_advance_info_negative_feedback_type_4">ደካማ እርምጃዎች</string>
+    <string name="battery_advance_info_negative_feedback_type_5">የጎደለ መረጃ</string>
+    <string name="battery_advance_info_no_response_error">%1$s ምላሽ እየሰጠ አይደለም። በኋላ ላይ ተመልሰው ይመልከቱ።</string>
+    <string name="battery_advance_info_positive_feedback_description">አዎንታዊ ግብረመልስ</string>
+    <string name="battery_advance_info_positive_feedback_type_1">ትክክለኛ</string>
+    <string name="battery_advance_info_positive_feedback_type_2">ግንዛቤ ሰጪ</string>
+    <string name="battery_advance_info_positive_feedback_type_3">ለመረዳት ቀላል</string>
+    <string name="battery_advance_info_positive_feedback_type_4">ጠቃሚ እርምጃዎች</string>
+    <string name="battery_advance_info_settings_footer">"የተለመደው የባትሪ ዕድሜ የሚሰላው ባለፉት 14 ቀናት እንቅስቃሴዎ ላይ በመመሥረት ነው።
+የሥርዓት መተግበሪያዎች ለPixelዎ አስፈላጊ ሶፍትዌር ናቸው እና ሊጠፉ አይችሉም። ለማቃለል ማጠቃለያዎች እርስዎ በንቃት የሚጠቀሙባቸውን መተግበሪያዎች ብቻ ያካትታሉ።"</string>
+    <string name="battery_advance_info_since_last_full_charge">ከመጨረሻው ሙሉ ኃይል ሙሌት በኋላ ያለው ማጠቃለያ</string>
+    <string name="battery_advance_info_update_action">Google Play መደብር ውስጥ ያዘምኑ</string>
+    <string name="battery_advance_info_version_error">ማጠቃለያን ለማየት %1$s መተግበሪያን ያዘምኑ</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nanoን ለማዘመን እና ማጠቃለያን ለማየት ከWi-Fi ጋር ይገናኙ</string>
     <string name="battery_saver_reminder_category">አስታዋሾች</string>
     <string name="battery_saver_reminder_switch_summary">ባትሪ አነስተኛ ሲሆን አስታዋሾችን ያግኙ</string>
     <string name="battery_saver_reminder_switch_title">የባትሪ ኃይል ቆጣቢ አስታዋሾች</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">መክፈትን የበለጠ ምቹ ለማድረግ፣ በጣት አሻራ መክፈቻን ከመልክ መክፈት ጋር ይጠቀሙ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">በጣት አሻራ መክፈቻን ያዋቅሩ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">ለሥራ የጣት አሻራ መክፈቻን ያዋቅሩ</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">መክፈትን የበለጠ ምቹ ለማድረግ፣ በመልክ መክፈትን ያዋቅሩ</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">መክፈትን የበለጠ ምቹ ለማድረግ፣ በጣት አሻራ መክፈቻን ያዋቅሩ</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">ይቅር</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">የመሣሪያ ቅንብሮች</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">ምርመራዎችን አሂድ</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$s ላይ ኃይል መሙላት ተጠናቅቋል</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">በሽቦ አልባ ኃይል መሙላት ተጠናቅቋል •</string>
     <string name="charging_optimization_wireless_remaining_time_label">በሽቦ አልባ ኃይል መሙላት %1$s ላይ ተጠናቅቋል •</string>
+    <string name="charging_string_battery_charging">ከፍተኛ ኃይል መሙላት</string>
+    <string name="charging_string_battery_charging_summary">%1$s - ከፍተኛ ኃይል መሙላት</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - ከፍተኛ ኃይል መሙላት - እስከ %2$s ድረስ ይሞላል</string>
+    <string name="charging_string_battery_charging_with_time">ከፍተኛ ኃይል መሙላት • እስከ %1$s ድረስ ይሞላል</string>
     <string name="clear_calling_footer">"ግላዊነትዎን ለመጠበቅ ግልፅ ጥሪ ለGoogle ኦዲዮ ወይም ውይይቶችን አይልክም።
 
 ግልፅ ጥሪ የWi-Fi ጥሪ ማድረጊያ እና በአብዛኛዎቹ አውታረ መረቦች ላይ ይሠራል፣ ለ3ጂ አውታረ መረቦች አይገኝም።"</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">ፈጣን መታ ማድረግን ይሞክሩ</string>
     <string name="columbus_gesture_training_finished_text">ፈጣን መታ ማድረግን ለመጠቀም የሚያስፈልገውን መታ የማድረግ ጥንካሬ ለመቀየር ወደ ቅንብሮች ይሂዱ።</string>
     <string name="columbus_gesture_training_finished_title">ፈጣን መታ ማድረግን አቀናብረዋል</string>
-    <string name="columbus_gesture_training_intro_text_accidental">በመሣሪያዎ ጀርባ ላይ ልክ አሁን ሁለት ጊዜ መታ አድርገዋል፣ ይህም ረዳትዎን በጉዞ ላይ እንዲጠቀሙ ያስችልዎታል። ይህን የእጅ ምልክት በቅንብሮች ውስጥ ማበጀት ይችላሉ።</string>
+    <string name="columbus_gesture_training_intro_text_accidental">በመሣሪያዎ ጀርባ ላይ አሁን ሁለት ጊዜ መታ አድርገዋል፣ ይህም ረዳትዎን በጉዞ ላይ እንዲጠቀሙ ያስችልዎታል። ይህን የእጅ ምልክት በቅንብሮች ውስጥ ማበጀት ይችላሉ።</string>
     <string name="columbus_gesture_training_intro_text_suw">ሁለቴ መታ በማድረግ ቅጽበታዊ ገፅ እይታን ያንሱ፣ ማሳወቂያዎችን ያሳዩ ወይም ሌላ እርምጃ ይጀምሩ።</string>
     <string name="columbus_gesture_training_intro_title">ፈጣን መታ ማድረግ ለፈጣን እርምጃዎች</string>
     <string name="columbus_gesture_training_launch_no_selection_error">እባክዎ አንድ የሚከፍቱትን መተግበሪያ ይምረጡ</string>
@@ -177,6 +216,16 @@
     <string name="connectivity_helper_d2d_summary">በጥሪዎች ጊዜ ስልክዎ የግንኙነት ችግሮች ሲኖሩት ለሌላው ሰው ያሳውቁ</string>
     <string name="connectivity_helper_d2d_title">የግንኙነት መረጃን ያጋሩ</string>
     <string name="connectivity_helper_footnote">ሌላኛው ደዋይ የሚደገፍ መሣሪያ እና አውታረ መረብ ሲጠቀም የግንኙነት መረጃን ማጋራት ይችላሉ</string>
+    <string name="contextual_cursor_dashboard_summary">በGemini ለመጠየቅ፣ ለማነጻጸር ወይም ለመፍጠር በማያ ገጽዎ ላይ ያሉትን ነገሮች ይጠቁሙ እና ይምረጡ</string>
+    <string name="contextual_cursor_footer_text">አስማታዊ ጠቋሚን ለመጠቀም የGoogle መተግበሪያን እንደ <annotation key="url">ነባሪ የረዳት መተግበሪያ</annotation> ያዋቅሩ</string>
+    <string name="contextual_cursor_footer_u13_text">አስማታዊ ጠቋሚ ከ13 ዓመት በታች ለሆኑ መለያዎች አይገኝም። <annotation key="url">ስለ አስማታዊ ጠቋሚ የበለጠ ይወቁ</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">አስማታዊ ጠቋሚን ለመጀመር ጠቋሚዎን ያንቀጥቅጡ</string>
+    <string name="contextual_cursor_preferences_category">ምርጫዎች</string>
+    <string name="contextual_cursor_shortcut_title">የቁልፍ ሰሌዳ አቋራጭ</string>
+    <string name="contextual_cursor_speed_summary">አስማታዊ ጠቋሚን ለመጀመር ጠቋሚዎ ምን ያህል በቀላሉ እንደሚንቀጠቀጥ ያስተካክሉ</string>
+    <string name="contextual_cursor_speed_title">የጠቋሚ መንቀጥቀጥ ስሜታዊነት</string>
+    <string name="contextual_cursor_summary">በGemini ለመጠየቅ፣ ለማነጻጸር ወይም ለመፍጠር በማያ ገጽዎ ላይ ያሉትን ነገሮች ይጠቁሙ እና ይምረጡ። LINK_BEGINአስማታዊ ጠቋሚ እንዴት እንደሚሠራ የበለጠ ይወቁLINK_END</string>
+    <string name="contextual_cursor_title">አስማታዊ ጠቋሚ</string>
     <string name="contextual_timeout_description">መሣሪያዎን የማይጠቀሙ ከሆነ በራስ-ሰር ማያ ገጹን ያጠፋል</string>
     <string name="contextual_timeout_title">የሚለምድ የእረፍት ጊዜ</string>
     <string name="debugging_data_title">የውሂብ ስህተትን በማረም ላይ</string>
@@ -184,13 +233,12 @@
  "<li>ከWi‑Fi ጋር ይገናኙ</li>"
  "<li>የWi-Fi ጥሪ ማድረጊያን እንደገና ያብሩ</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">ስልክዎ በኋላ ላይ በራስ-ሰር ይሞክረዋል።</string>
+    <string name="desktop_os_version_title">የዴስክቶፕ ስሪት</string>
     <string name="device_hub_summary">መሣሪያዎ በጥሩ ሁኔታ እያሄደ መሆኑን ያረጋግጡ</string>
     <string name="device_hub_title">የመሣሪያ ጤና እና ድጋፍ</string>
     <string name="discover_tips_button">ጠቃሚ ምክሮችን ያግኙ</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">ኃይል የሚሞላ ስልክ</string>
-    <string name="double_tap_screen_to_sleep_summary">ማያ ገፁን ለማጥፋት ማያ ገፅ ቁልፍ ላይ የሚገኝ ባዶ ክፍተት ላይ ሁለቴ መታ ያድርጉ።</string>
-    <string name="double_tap_screen_to_sleep_title">ማያ ገፁን ለማጥፋት ሁለቴ መታ ያድርጉ</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -229,7 +277,7 @@
     <string name="fast_pair_device_not_found_other_device_description">ይህን መሣሪያ ወደ Pixel ስልክዎ ያስጠጉ እና እንደገና ይሞክሩ።</string>
     <string name="fast_pair_device_not_found_tws_headphone_description">የጆሮ ማዳመጫዎች መያዣውን ይክፈቱ እና ወደ Pixel ስልክዎ ያስጠጉት፣ ከዚያም እንደገና ይሞክሩ።</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">የጣት አሻራ ያዋቅሩ</string>
-    <string name="firmware_update_accessory_version_number_title">መለዋወጫ ፊርምዌር</string>
+    <string name="firmware_update_accessory_version_number_title">የመለዋወጫ ፊርምዌር</string>
     <string name="firmware_update_status_category">የመሣሪያ ፊርምዌር ሁኔታ</string>
     <string name="firmware_update_status_title">የፊርምዌር ዝማኔ ይገኛል</string>
     <string name="firmware_update_version_number_category">የመሣሪያ ፊርምዌር ስሪት</string>
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">ባትሪን ማጋራት፣ በተገላቢጦሽ ገመድ-አልባ ኃይል መሙላት</string>
     <string name="keywords_comfort_filters">የምቾት ማጣሪያዎች፣ የዓይን ምቾት፣ የምቾት ዕይታ፣ የምሽት ብርሃን</string>
     <string name="keywords_contextual_screen_timeout">ማያ ገጽ፣ የእረፍት ጊዜ፣ የሚለምድ፣ አውድ</string>
-    <string name="keywords_double_tap_screen_to_sleep">ለአንቀላፋ የማያ ገፅ ቁልፉን ሁለቴ መታ ያድርጉ</string>
     <string name="keywords_hearing_devices">የመስማት ችግር፣ መስማት አለመቻል፣ ፒኤስኤፒ</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow፣ መብራቶች፣ ተጽዕኖዎች፣ ብርሃን፣ ማሳወቂያዎች፣ ጥሪዎች፣ ማንቂያዎች፣ ተወዳጅ ዕውቂያዎች</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow፣ Gemini፣ መብራቶች፣ ተጽዕኖዎች፣ አድማቂ፣ ረዳት</string>
-    <string name="keywords_light_animations_settings">Pixel Glow፣ Gemini፣ መብራቶች፣ ተጽዕኖዎች፣ ብርሃን፣ ማሳወቂያዎች፣ ጥሪዎች፣ ማንቂያዎች</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow፣ መብራቶች፣ ተጽዕኖዎች፣ ብርሃን</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ማሳወቂያዎች፣ ጥሪዎች፣ ማንቂያዎች፣ ተወዳጅ ዕውቂያዎች</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ማሳወቂያዎች፣ መልዕክቶች፣ ውይይቶች፣ ማንቂያዎች፣ ተወዳጅ ዕውቂያዎች</string>
+    <string name="keywords_light_animations_feedback">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ Gemini፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ረዳት</string>
+    <string name="keywords_light_animations_settings">HiLight፣ Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ Gemini፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ማሳወቂያዎች፣ ጥሪዎች፣ ማንቂያዎች</string>
+    <string name="keywords_light_animations_toggle">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት</string>
     <string name="keywords_limited_warranty">የዋስትና ማረጋገጫ፣ ዋስትና፣ የተወሰነ የዋስትና ማረጋገጫ፣ የተገባ ቃል፣ ጥገና፣ አርኤምኤ፣ ምትክ</string>
     <string name="keywords_magnifier">ኣጕላ፣ ማጉላት፣ ዝቅተኛ-ዕይታ፣ ማተለቅ፣ ያተልቁ</string>
     <string name="keywords_notification_sound">ድምፅ፣ ረቂቅ ንዝረት፣ መንዘር፣ ንዝረት፣ ማሳወቂያ፣ ማንቂያ</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">ሳተላይት ኤስኦኤስ፣ ኤስኦኤስ</string>
     <string name="keywords_touch_sensitivity">ንኪ፣ አደጋ ላይ መጣል የሚችልበት ሁኔታ፣ አደጋ ላይ ሊጥል የሚችል፣ የማያ ገፅ ጠባቂ፣ ፊልም፣ ምላሽ ሰጪ፣ ምላሽ ሰጪነት</string>
     <string name="keywords_touch_sensitivity_settings">ንኪ፣ ተስማሚ፣ ትብነት፣ አደጋ፣ የማያ ገጽ መከላከያ፣ ፊልም፣ ምላሽ ሰጪ፣ ምላሽ ሰጪነት</string>
+    <string name="keywords_unlock_with_google_account">ዳግም አስጀምር፣ መልሰህ አግኝ፣ በGoogle መለያ ክፈት፣ lskf መልሰህ አግኝ፣ lskf ዳግም አስጀምር</string>
     <string name="language_picker_page">የቋንቋ መራጭ ገፅ</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">የበለጠ ለመረዳት</a></string>
     <string name="led_preference_title">የኤልኢዲ አመልካች ሥርዓተ ጥለት</string>
     <string name="legal_source_code_description">እንደ ክፍት ምንጭ ለተገኙ ክፍለ አካላት የምንጭ ኮድ ዝርዝሮች የPixel የእገዛ ማዕከል ላይ መገኘት ይችላሉ።</string>
     <string name="legal_source_code_title">የምንጭ ኮድ</string>
+    <string name="light_animations_aria_color_blue">ሰማያዊ</string>
+    <string name="light_animations_aria_color_cyan">ሳያን</string>
+    <string name="light_animations_aria_color_green">አረንጓዴ</string>
+    <string name="light_animations_aria_color_orange">ብርቱካንማ</string>
+    <string name="light_animations_aria_color_pink">ሮዝ</string>
+    <string name="light_animations_aria_color_purple">ወይን ጠጅ</string>
+    <string name="light_animations_aria_color_red">ቀይ</string>
+    <string name="light_animations_aria_color_soft_red">ለስላሳ ቀይ</string>
+    <string name="light_animations_aria_color_teal">መካከለኛ አረንጓዴ</string>
+    <string name="light_animations_aria_color_white">ነጭ</string>
+    <string name="light_animations_aria_color_yellow">ቢጫ</string>
+    <string name="light_animations_aria_none">ምንም ብርሃን የለም</string>
+    <string name="light_animations_btn_done">ተከናውኗል</string>
+    <string name="light_animations_btn_preview">ቅድመ-ዕይታ</string>
+    <string name="light_animations_calls_only">ጥሪዎች ብቻ</string>
+    <string name="light_animations_calls_title">የስልክ ጥሪዎች</string>
     <string name="light_animations_category_when_to_use">ተሞክሮዎችን ያስተዳድሩ</string>
-    <string name="light_animations_description">ግንኙነት ሳይቋረጥ በአፍታው ውስጥ ይቆዩ። [Pixel Glow] መሣሪያዎ ፊቱ ወደታች ሲሆን አስፈላጊ እንቅስቃሴን ለእርስዎ ለማሳወቅ በመሣሪያዎ ጀርባ ላይ ረቂቅ ብርሃን እና ቀለም ይጠቀማል።</string>
-    <string name="light_animations_favorite_calls_summary">የእርስዎ ተወዳጅ ዕውቂያዎች ሲደውሉልዎት ረቂቅ መብራቶች</string>
+    <string name="light_animations_description">ግንኙነት ሳይቋረጥ በአፍታው ውስጥ ይቆዩ። HiLight መሣሪያህ ፊቱ ወደታች ሲሆን አስፈላጊ እንቅስቃሴን ለእርስዎ ለማሳወቅ በመሣሪያዎ ጀርባ ላይ ረቂቅ ብርሃን እና ቀለም ይጠቀማል።</string>
+    <string name="light_animations_favorite_calls_summary">የእርስዎ ተወዳጅ ዕውቂያዎች ሲደውሉልዎት ይፈካል</string>
     <string name="light_animations_favorite_calls_title">ጥሪዎች ከተወዳጆች</string>
+    <string name="light_animations_favorite_message_summary">የእርስዎ ተወዳጅ ዕውቂያዎች መልዕክቶችን ሲልኩልዎት ይፈካል</string>
+    <string name="light_animations_favorite_message_title">መልዕክቶች ከተወዳጆች</string>
     <string name="light_animations_feedback_summary">የምስላዊ ግብረመልስን በመጠቀም ከእጅ ነፃ መስተጋብሮች</string>
     <string name="light_animations_feedback_title">ከGemini ጋር መነጋገር</string>
-    <string name="light_animations_footer_note">ለብርሃን ልዩ ጥንቃቄ የሚያስፈልግዎት ከሆኑ Pixel Glowን በጥንቃቄ ይጠቀሙ። ብልጭታ ማሳወቂያዎችን ካበሩ ለገቢ ጥሪዎች Pixel Glowን አያዩም።</string>
-    <string name="light_animations_illustration_content_description">የPixel Glow ቅድመ ዕይታ እነማ</string>
+    <string name="light_animations_footer_note">ለብርሃን ልዩ ጥንቃቄ የሚያስፈልግዎት ከሆኑ HiLightን በጥንቃቄ ይጠቀሙ። ብልጭታ ማሳወቂያዎችን ካበሩ፣ ለገቢ ጥሪዎች HiLightን አያዩም።</string>
+    <string name="light_animations_illustration_content_description">የHiLight ቅድመ ዕይታ እነማ</string>
+    <string name="light_animations_messages_title">መልዕክቶች</string>
+    <string name="light_animations_picker_subtitle">ለ%1$s ቀለም ይምረጡ</string>
+    <string name="light_animations_picker_subtitle_no_contact">ቀለም ይምረጡ</string>
+    <string name="light_animations_picker_title">ለተወዳጆች HiLight</string>
+    <string name="light_animations_picker_title_contact">HiLight ለ%1$s</string>
+    <string name="light_animations_preview_enabled">ቅድመ ዕይታ ነቅቷል</string>
     <string name="light_animations_summary">መሣሪያዎ ፊቱን ወደታች አድርጎ በሚሆንበት ጊዜ መረጃ እያለዎት ለመቆየት ረቂቅ ብርሃን እና ቀለም ይጠቀሙ</string>
-    <string name="light_animations_switch_title">የPixel ብርሃንን ይጠቀሙ</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight ይጠቀሙ</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">ያብሩ</string>
+    <string name="light_animations_turn_on_in_settings">መጀመሪያ በHiLight ቅንብሮች ውስጥ ያብሩ</string>
     <string name="limited_warranty_introduction">የዚህን መሣሪያ የዋስትና ማረጋገጫ ለማየት ግዢ የተፈፀመበትን አገር መታ ያድርጉ። ዋስትናው እንዲሁም g.co/devicewarranty ላይ ይገኛል</string>
     <string name="limited_warranty_title">የተወሰነ የዋስትና ማረጋገጫ</string>
     <string name="night_light_intensity_title">ክብደት</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">የጥሪ ቅላጼ</string>
     <string name="play_application_detail_indication_summary">ዝማኔዎች ካሉ ይፈትሹ</string>
     <string name="play_application_update_entry_title">የመተግበሪያ ዝማኔዎች</string>
+    <string name="power_usage_battery_category">ባትሪ</string>
+    <string name="power_usage_charging_category">ኃይል በመሙላት ላይ</string>
     <string name="repair_mode_active_summary">በመጠገን ሁነታ ውስጥ</string>
     <string name="repair_mode_summary">ለመሣሪያ ጥገና ደህንነቱ የተጠበቀ አካባቢ</string>
     <string name="repair_mode_title">የጥገና ሁነታ</string>
     <string name="request_google_account_summary">የGoogle መለያ ያክሉ</string>
     <string name="reset_emoney_title">ለOsaifu-keitai አገልግሎቶች ውሂብ ይደምስሱ</string>
+    <string name="retail_demo_title">የችርቻሮ ማሳያ</string>
     <string name="reverse_charging_auto_turn_on_title">በራስ-ሰር አብራ</string>
     <string name="reverse_charging_charging_wirelessly_message">ስልኩ ያለገመድ ኃይል እየሞላ ስለሆነ አይገኝም</string>
     <string name="reverse_charging_detail_charging_overheat_message">በሙቀት ምክንያት አይገኝም። ስልኩ እስኪቀዘቅዝ ደረስ ይጠብቁ እና እንደገና ይሞክሩ</string>
@@ -333,7 +411,7 @@
     <string name="reverse_charging_sharing_level_message">ባትሪ ከማጋሪያ ደረጃው በታች ስለሆነ አይገኝም</string>
     <string name="reverse_charging_switch_title">ሌሎች መሣሪያዎችን በእርስዎ Pixel ጀርባ ላይ በማስቀመጥ ኃይላቸውን ይሙሉ</string>
     <string name="reverse_charging_title">ባትሪ አጋራ</string>
-    <string name="reverse_charging_unplug_usb_cable_message">የUSB-Cሲ መሣሪያ ስለተሰካ አይገኝም</string>
+    <string name="reverse_charging_unplug_usb_cable_message">የUSB-C መሣሪያ ስለተሰካ አይገኝም</string>
     <string name="reverse_charging_warning_summary">ባትሪ ከ%1$s በታች ስለሆነ አይገኝም</string>
     <string name="reverse_charging_warning_title">ባትሪ ከ%1$s በታች ስለሆነ ባትሪ አጋራ አይገኝም</string>
     <string name="robust_open_close_detection_description">የእርስዎ Pixel Fold ክፍት ወይም ዝግ እንደሆነ ይበልጥ በትክክል ለማወቅ ያግዝዎታል። የባትሪ አጠቃቀምን ይጨምራል።</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">ስልኩ በጣም ስለጋለ በመልክ መክፈት ውቅረት ሊጠናቀቅ አይችልም። በኋላ ስልኩ ሲቀዘቅዝ እንደገና ይሞክሩ።</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">በመልክ መክፈትን ዝለል</string>
     <string name="security_settings_face_enroll_too_hot_title">ስልኩ በጣም ግሏል</string>
+    <string name="security_settings_fingerprint_description_no_face">የጣት አሻራዎችዎ በመሣሪያ ላይ ብቻ ይከማቻሉ እና ወደ Google በፍፁም አይላኩም</string>
     <string name="security_settings_fingerprint_enroll_consent_message">የልጅዎን ስልክ ለመክፈት ወይም በመተግበሪያዎች ውስጥ እነሱ መሆናቸውን ለማረጋገጥ የጣት አሻራቸውን ይጠቀሙ</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">የልጅዎ የጣት አሻራ በመሣሪያ ላይ ብቻ ይከማቻሉ እና በጭራሽ ወደ Google አይላኩም</string>
     <string name="setup_suggestion_summary">ጥቂት ተጨማሪ እርምጃዎች ብቻ</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">የስፔክትረም ፍጥነት መጨመር</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">ከሞባይል ወይም የWi-Fi አውታረ መረብ ጋር መገናኘት በማይችሉበት ጊዜ ከድንገተኛ አደጋ አገልግሎቶች ጋር መልዕክት ይላላኩ</string>
+    <string name="supervision_twa_warning">Chrome ላይ እንደ ጊዜ ይቆጠራል</string>
     <string name="suw_limited_warranty_title">የተወሰነ የዋስትና ማረጋገጫ</string>
     <string name="suw_warranty_next_button_text">ቀጣይ</string>
     <string name="suw_warranty_ok_button_text">እሺ</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">የማያ ገፅ መከላከያ ሁነታ</string>
     <string name="touch_sensitivity_title_v2">ከፍ ያለ ስሜታዊነት</string>
     <string name="traffic_light_face_enrolling_title_accessibility">ስልክን ከፊትዎ ፊት ለፊት ይያዙ</string>
+    <string name="unlock_with_account_toggle_summary">ፒንዎን ወይም የይለፍ ቃልዎን ከረሱ የተገናኘውን የGoogle መለያዎን በመጠቀም መሣሪያዎን ይክፈቱ።</string>
+    <string name="unlock_with_account_toggle_title">በGoogle መለያ ይክፈቱ</string>
+    <string name="unsupported_language_both_message">TalkBack እና ለመናገር ምረጥ %1$s ውስጥ አይገኙም። እርስዎ ይህን ቋንቋ ከመረጡ እነሱ ይጠፋሉ።</string>
+    <string name="unsupported_language_both_title">ማያ ገጽ አንባቢ ይጥፋ?</string>
+    <string name="unsupported_language_dialog_cancel">ይቅር</string>
+    <string name="unsupported_language_dialog_turn_off">አጥፋ</string>
+    <string name="unsupported_language_select_to_speak_message">ለመናገር ምረጥ %1$s ውስጥ አይገኝም። እርስዎ ይህን ቋንቋ ከመረጡ ለመናገር ምረጥ ይጠፋል።</string>
+    <string name="unsupported_language_select_to_speak_title">ለመናገር ምረጥ ይጥፋ?</string>
+    <string name="unsupported_language_talkback_message">TalkBack %1$s ውስጥ አይገኝም። እርስዎ ይህን ቋንቋ ከመረጡ TalkBack ይጠፋል።</string>
+    <string name="unsupported_language_talkback_title">TalkBack ይጥፋ?</string>
+    <string name="use_contextual_cursor_title">አስማታዊ ጠቋሚን ይጠቀሙ</string>
     <string name="vpn_app_bypass">የተመረጡትን መተግበሪያዎች አግልል</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">የአሁን የአገልግሎት አቅራቢ መተግበሪያዎች</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">%1$d የአገልግሎት አቅራቢ መተግበሪያዎች ከVPN ይገለሉ?</string>

@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">голас, галасавое кіраванне, маторыка, рука, мікрафон, мікрафон, дыктаванне, маўленне, кіраванне</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Акумулятар і зарадка</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Зводка</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Зводка (%s)</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Змесціва, згенерыраванае штучным інтэлектам</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Зводкі па выкарыстанні зараду</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Падчас зарадкі тэлефона даныя пра выкарыстанне зараду і час карыстання прыладай не збіраюцца.
+Звычайны час працы ад акумулятара разлічваецца на падставе вашых дзеянняў за апошнія 14 дзён.
+Сістэмныя праграмы з’яўляюцца абавязковымі для прылады Pixel, таму іх немагчыма выключыць. Для сцісласці ў зводках паказваюцца толькі тыя праграмы, якімі вы актыўна карыстаецеся."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Уключыць адаптацыю акумулятара</string>
 

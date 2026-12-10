@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Tilføj konto</string>
     <string name="onboarding_add_location">Tilføj en lokation</string>
+    <string name="onboarding_add_specific_address_v2">Tilføj en bestemt adresse</string>
     <string name="onboarding_address_confirm_introduction">Bekræft, at dine adresser er aktuelle og nøjagtige, herunder tidligere gemte adresser. Dette er nødvendigt for at give dig opdateringer om offentlig transport.</string>
     <string name="onboarding_address_error_dialog_message">Dette giver dig mulighed for at få rettidige opdateringer om din pendling, når du stadig er hjemme eller på arbejde</string>
     <string name="onboarding_address_error_dialog_title">Angiv din hjemme- og arbejdsadresse for at fortsætte</string>
     <string name="onboarding_address_introduction">Dette giver dig mulighed for at få rettidige opdateringer om offentlig transport, når du stadig er hjemme eller på arbejde.</string>
     <string name="onboarding_address_introduction_link">Få flere oplysninger om dine hjemme- og arbejdsadresser</string>
+    <string name="onboarding_address_introduction_v2">Brug den samme Google-konto som i Maps og en bestemt adresse for at få rettidige opdateringer om offentlig transport, når du er hjemme eller på arbejde.</string>
     <string name="onboarding_allset_introduction">Notifikationer på låseskærmen bliver mere nyttige, efterhånden som de lærer din pendling at kende.</string>
+    <string name="onboarding_allset_introduction_detailed">Notifikationer på låseskærmen bliver mere nyttige, efterhånden som funktionen lærer din pendling at kende. Du kan til enhver tid justere disse indstillinger under Indstillinger > Tilstande > Tilstanden Offentlig transport.</string>
     <string name="onboarding_allset_title">Så er du klar!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Få flere oplysninger om lokationstilladelser</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Hvis du vil have opdateringer om pendling med offentlig transport på din enhed, skal du opdatere dine indstillinger for lokation i baggrunden for Google Maps til \"Tillad altid\" og \"Brug præcis lokation\".</string>
@@ -27,6 +30,7 @@ Når du ændrer denne indstilling, kan det påvirke andre Maps-funktioner."</str
     <string name="onboarding_background_location_negative_title">Lokation i baggrunden er aktiveret</string>
     <string name="onboarding_background_location_positive_content">Aktivér dette under Indstillinger for at give Google tilladelse til at sende dig rettidige oplysninger om offentlig transport, når du er hjemme eller på arbejde.</string>
     <string name="onboarding_background_location_positive_title">Lokation i baggrunden er deaktiveret</string>
+    <string name="onboarding_button_adjust_settings">Juster indstillingerne</string>
     <string name="onboarding_button_close">Luk</string>
     <string name="onboarding_button_done">Udfør</string>
     <string name="onboarding_button_next">Næste</string>
@@ -34,6 +38,7 @@ Når du ændrer denne indstilling, kan det påvirke andre Maps-funktioner."</str
     <string name="onboarding_button_skip">Spring over</string>
     <string name="onboarding_button_to_google_wallet">Gå til Google Wallet</string>
     <string name="onboarding_choose_account">Vælg en konto</string>
+    <string name="onboarding_choose_account_v2">Vælg konto</string>
     <string name="onboarding_confirm_location">Bekræft hjemme- og arbejdslokationer</string>
     <string name="onboarding_confirm_permissions">Bekræft lokationsindstillingerne</string>
     <string name="onboarding_enable_location_dialog_message">Din enheds lokation er deaktiveret. Aktivér den, så Google kan få adgang til dine pendleroplysninger.</string>
@@ -47,6 +52,7 @@ Når du ændrer denne indstilling, kan det påvirke andre Maps-funktioner."</str
     <string name="onboarding_finish_title">Profil oprettes</string>
     <string name="onboarding_get_started">Kom godt i gang</string>
     <string name="onboarding_home_address">Hjemmeadresse</string>
+    <string name="onboarding_home_location_v2">Hjemmeadresse</string>
     <string name="onboarding_introduction_alternative_sentence_content">Angiv din hjemme- og arbejdsadresse for at få rettidige opdateringer om offentlig transport, når du pendler</string>
     <string name="onboarding_introduction_first_sentence_content">Optimer din rejseoplevelse med opdateringer i realtid på din startskærm og låseskærm</string>
     <string name="onboarding_introduction_first_sentence_title">Hurtig og problemfri</string>
@@ -85,6 +91,7 @@ Dette kan være et midlertidigt problem. Prøv igen, eller opret forbindelse til
     <string name="onboarding_transit_mode_vibrate_only">Vibrer kun</string>
     <string name="onboarding_transit_mode_volume_introduction">Juster lydstyrkeindstillinger, når du rejser med offentlig transport</string>
     <string name="onboarding_work_address">Arbejdsadresse</string>
+    <string name="onboarding_work_location_v2">Arbejdslokation</string>
     <string name="transit_mode_connectivity_settings_category">Forbindelse under transport</string>
     <string name="transit_mode_footer_introduction">Hold styr på din pendling med opdateringer i realtid om afgangstider, forsinkelser og alternative ruter.</string>
     <string name="transit_mode_footer_learn_more_text">Konfigurer notifikationer om pendling</string>

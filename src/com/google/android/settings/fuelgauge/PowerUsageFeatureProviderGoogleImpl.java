@@ -4,6 +4,8 @@
 
 package com.google.android.settings.fuelgauge;
 
+import android.app.settings.SettingsEnums;
+import android.content.ContentProviderClient;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
@@ -11,6 +13,7 @@ import android.database.Cursor;
 import android.net.Uri;
 import android.os.BatteryManager;
 import android.os.IBinder;
+import android.os.PowerManager;
 import android.os.UserManager;
 import android.provider.Settings;
 import android.text.TextUtils;
@@ -22,10 +25,10 @@ import android.util.Pair;
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.core.InstrumentedPreferenceFragment;
+import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.fuelgauge.BatteryInfo;
 import com.android.settings.fuelgauge.PowerUsageFeatureProviderImpl;
 import com.android.settings.fuelgauge.batteryusage.BatteryAdvanceInfoController;
-import com.android.settings.fuelgauge.batteryusage.BatteryAdvanceInfoDialog;
 import com.android.settings.fuelgauge.batteryusage.BatteryDiffData;
 import com.android.settings.fuelgauge.batteryusage.BatteryEvent;
 import com.android.settings.fuelgauge.batteryusage.DetectRequestSourceType;
@@ -38,6 +41,8 @@ import com.android.settingslib.utils.PowerUtil;
 import com.google.android.settings.R;
 import com.google.android.settings.experiments.PhenotypeProxy;
 import com.google.android.settings.fuelgauge.adaptivecharging.AdaptiveChargingUtils;
+import com.google.android.settings.fuelgauge.batteryadvanceinfo.BatteryAdvanceInfoGoogleController;
+import com.google.android.settings.fuelgauge.batteryadvanceinfo.BatteryAdvanceInfoSettings;
 import com.google.android.systemui.googlebattery.AdaptiveChargingManager;
 import com.google.android.systemui.googlebattery.GoogleBatteryManager;
 
@@ -46,6 +51,7 @@ import vendor.google.google_battery.Feature;
 import vendor.google.google_battery.IGoogleBattery;
 
 import java.time.Duration;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -58,6 +64,9 @@ public class PowerUsageFeatureProviderGoogleImpl extends PowerUsageFeatureProvid
     private static final String TURBO_ESTIMATED_TIME_REMAINING_AUTHORITY =
             "com.google.android.apps.turbo.estimated_time_remaining";
     private static final String TURBO_TIME_REMAINING_PATH = "time_remaining";
+    private static final String AICORE_PACKAGE_NAME = "com.google.android.aicore";
+    private static final String BATTERY_ADVANCED_INFO_CONDITIONS =
+            "battery_advanced_info_conditions";
     private static final String KEY_DEFAULT_DEFEND_MODE = "default_defend_mode";
     private static final String KEY_DEVICE_BUILD_METADATA_1 = "device_build_metadata_1";
     private static final String KEY_DEVICE_BUILD_METADATA_2 = "device_build_metadata_2";
@@ -89,8 +98,8 @@ public class PowerUsageFeatureProviderGoogleImpl extends PowerUsageFeatureProvid
     private Optional<Boolean> mAppOptimizationModeLogged = Optional.empty();
     private Optional<Boolean> mAppWakeLockDataCollectionEnabled = Optional.empty();
     private Optional<Boolean> mBatteryUsageReattributeEnabled = Optional.empty();
+    private Optional<Boolean> mAccumulatedBatteryUsageStatsDumpEnabled = Optional.empty();
     private Optional<Boolean> mForceHideBatteryReattributeItem = Optional.empty();
-    private Optional<Boolean> mBatteryAdvanceInfoEnabled = Optional.empty();
     private Optional<List<String>> mSystemAppsAllowlist = Optional.empty();
     private Optional<Double> mBatteryUsageListScreenOnTimeThresholdMs = Optional.empty();
     private Optional<Double> mBatteryUsageListConsumePowerThreshold = Optional.empty();
@@ -107,6 +116,10 @@ public class PowerUsageFeatureProviderGoogleImpl extends PowerUsageFeatureProvid
     private Set<String> mHideApplicationSet;
     private Set<String> mHideBackgroundUsageTimeSet;
     private Set<String> mIgnoreScreenOnTimeTaskRootSet;
+
+    private static boolean enablePowerManagerBatteryEstimates() {
+        return true;
+    }
 
     public PowerUsageFeatureProviderGoogleImpl(Context context) {
         super(context);
@@ -310,38 +323,84 @@ public class PowerUsageFeatureProviderGoogleImpl extends PowerUsageFeatureProvid
 
     @Override
     public Estimate getEnhancedBatteryPrediction(Context context) {
-        try (Cursor cursor =
-                context.getContentResolver()
-                        .query(getEnhancedBatteryPredictionUri(), null, null, null, null)) {
-            if (cursor == null || !cursor.moveToFirst()) {
+        if (isEnhancedBatteryPredictionBackedByTurbo(context)) {
+            return getTurboBatteryPrediction(context);
+        }
+        if (enablePowerManagerBatteryEstimates()) {
+            return getPowerManagerBatteryPrediction(context);
+        }
+        return null;
+    }
+
+    private Estimate getTurboBatteryPrediction(Context context) {
+        Uri uri = getEnhancedBatteryPredictionUri();
+        try (ContentProviderClient client =
+                context.getContentResolver().acquireUnstableContentProviderClient(uri)) {
+            if (client == null) {
                 return null;
             }
-            int basedOnUsageIndex = cursor.getColumnIndex(BATTERY_ESTIMATE_BASED_ON_USAGE_COL);
-            boolean isBasedOnUsage =
-                    basedOnUsageIndex == -1 || cursor.getInt(basedOnUsageIndex) == 1;
-            int averageBatteryLifeIndex = cursor.getColumnIndex(AVERAGE_BATTERY_LIFE_COL);
-            long averageBatteryLife = EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN;
-            if (averageBatteryLifeIndex != -1) {
-                long averageBatteryLifeMs = cursor.getLong(averageBatteryLifeIndex);
-                if (averageBatteryLifeMs != EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN) {
-                    long threshold = Duration.ofMinutes(15).toMillis();
-                    if (Duration.ofMillis(averageBatteryLifeMs).compareTo(Duration.ofDays(1))
-                            >= 0) {
-                        threshold = Duration.ofHours(1).toMillis();
-                    }
-                    averageBatteryLife =
-                            PowerUtil.roundTimeToNearestThreshold(averageBatteryLifeMs, threshold);
+            try (Cursor cursor = client.query(uri, null, null, null, null)) {
+                if (cursor == null || !cursor.moveToFirst()) {
+                    return null;
                 }
+                int basedOnUsageIndex = cursor.getColumnIndex(BATTERY_ESTIMATE_BASED_ON_USAGE_COL);
+                boolean isBasedOnUsage =
+                        basedOnUsageIndex == -1 || cursor.getInt(basedOnUsageIndex) == 1;
+                int averageBatteryLifeIndex = cursor.getColumnIndex(AVERAGE_BATTERY_LIFE_COL);
+                long averageBatteryLife = EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN;
+                if (averageBatteryLifeIndex != -1) {
+                    long averageBatteryLifeMs = cursor.getLong(averageBatteryLifeIndex);
+                    if (averageBatteryLifeMs != EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN) {
+                        long threshold = Duration.ofMinutes(15).toMillis();
+                        if (Duration.ofMillis(averageBatteryLifeMs).compareTo(Duration.ofDays(1))
+                                >= 0) {
+                            threshold = Duration.ofHours(1).toMillis();
+                        }
+                        averageBatteryLife =
+                                PowerUtil.roundTimeToNearestThreshold(
+                                        averageBatteryLifeMs, threshold);
+                    }
+                }
+                return new Estimate(
+                        cursor.getLong(cursor.getColumnIndex(BATTERY_ESTIMATE_COL)),
+                        isBasedOnUsage,
+                        averageBatteryLife);
             }
-            return new Estimate(
-                    cursor.getLong(cursor.getColumnIndex(BATTERY_ESTIMATE_COL)),
-                    isBasedOnUsage,
-                    averageBatteryLife);
+        } catch (Exception e) {
+            Log.e(TAG, "Failed to query battery prediction", e);
         }
+        return null;
+    }
+
+    private Estimate getPowerManagerBatteryPrediction(Context context) {
+        PowerManager powerManager = context.getSystemService(PowerManager.class);
+        if (powerManager == null) {
+            return null;
+        }
+        Duration prediction = powerManager.getBatteryDischargePrediction();
+        if (prediction == null) {
+            return null;
+        }
+        return new Estimate(
+                prediction.toMillis(),
+                powerManager.isBatteryDischargePredictionPersonalized(),
+                EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN);
     }
 
     @Override
     public boolean isEnhancedBatteryPredictionEnabled(Context context) {
+        if (isEnhancedBatteryPredictionBackedByTurbo(context)) {
+            return true;
+        }
+        if (!enablePowerManagerBatteryEstimates()) {
+            return false;
+        }
+        PowerManager powerManager = context.getSystemService(PowerManager.class);
+        return powerManager != null && powerManager.getBatteryDischargePrediction() != null;
+    }
+
+    @VisibleForTesting
+    boolean isEnhancedBatteryPredictionBackedByTurbo(Context context) {
         if (!isTurboEnabled(context)) {
             return false;
         }
@@ -416,13 +475,14 @@ public class PowerUsageFeatureProviderGoogleImpl extends PowerUsageFeatureProvid
     }
 
     @Override
-    public BatteryAdvanceInfoDialog getBatteryAdvanceInfoDialog() {
-        return null;
-    }
-
-    @Override
     public BatteryAdvanceInfoController getBatteryAdvanceInfoController(
-            Context context, Lifecycle lifecycle, InstrumentedPreferenceFragment fragment) {
+            Context context,
+            Lifecycle lifecycle,
+            InstrumentedPreferenceFragment fragment,
+            BatteryAdvanceInfoController.BatteryAdvanceInfoCallback callback) {
+        if (isBatteryAdvanceInfoEnabled()) {
+            return new BatteryAdvanceInfoGoogleController(context, lifecycle, fragment, callback);
+        }
         return null;
     }
 
@@ -587,18 +647,75 @@ public class PowerUsageFeatureProviderGoogleImpl extends PowerUsageFeatureProvid
     }
 
     @Override
-    public boolean isBatteryAdvanceInfoEnabled() {
-        if (mBatteryAdvanceInfoEnabled.isEmpty()) {
-            mBatteryAdvanceInfoEnabled =
+    public boolean isAccumulatedBatteryUsageStatsDumpEnabled() {
+        if (mAccumulatedBatteryUsageStatsDumpEnabled.isEmpty()) {
+            mAccumulatedBatteryUsageStatsDumpEnabled =
                     Optional.of(
-                            PhenotypeProxy.getBooleanFlagByPackageAndKey(
-                                    mContext,
-                                    TURBO_PACKAGE_NAME,
-                                    "BatteryAdvancedInfo__battery_advanced_info_enabled",
-                                    false));
-            Log.d(TAG, "mBatteryAdvanceInfoEnabled: " + mBatteryAdvanceInfoEnabled);
+                            getSettingsIntelligenceFlag(
+                                    "BatteryUsage__is_accumulated_battery_usage_stats_dump_enabled"));
         }
-        return mBatteryAdvanceInfoEnabled.get();
+        return mAccumulatedBatteryUsageStatsDumpEnabled.get();
+    }
+
+    @Override
+    public boolean isBatteryAdvanceInfoEnabled() {
+        if (!PhenotypeProxy.getBooleanFlagByPackageAndKey(
+                mContext,
+                TURBO_PACKAGE_NAME,
+                "BatteryAdvancedInfo__battery_advanced_info_enabled",
+                false)) {
+            return false;
+        }
+        if (Settings.Global.getInt(
+                        mContext.getContentResolver(), BATTERY_ADVANCED_INFO_CONDITIONS, 0)
+                == 0) {
+            return false;
+        }
+        return PhenotypeProxy.getStringListFlagByPackageAndKey(
+                        mContext,
+                        TURBO_PACKAGE_NAME,
+                        "BatteryAdvancedInfo__battery_advanced_info_supported_languages",
+                        Arrays.asList("en"))
+                .contains(
+                        mContext.getResources()
+                                .getConfiguration()
+                                .getLocales()
+                                .get(0)
+                                .getLanguage());
+    }
+
+    @Override
+    public boolean isBatteryAdvanceInfoVersionEligible(Context context) {
+        int availableCoreVersion =
+                PhenotypeProxy.getIntFlagByPackageAndKey(
+                        context,
+                        TURBO_PACKAGE_NAME,
+                        "BatteryAdvancedInfo__battery_advanced_info_available_core_version",
+                        -1);
+        if (availableCoreVersion <= 0) {
+            return false;
+        }
+        try {
+            return (int)
+                            mPackageManager.getApplicationInfo(AICORE_PACKAGE_NAME, 0)
+                                    .longVersionCode
+                    >= availableCoreVersion;
+        } catch (Exception e) {
+            Log.e(TAG, "failed to check battery advance info version: ", e);
+            return false;
+        }
+    }
+
+    @Override
+    public void launchBatteryAdvanceInfoMenu(Context context) {
+        try {
+            new SubSettingLauncher(context)
+                    .setDestination(BatteryAdvanceInfoSettings.class.getName())
+                    .setSourceMetricsCategory(SettingsEnums.BATTERY_ADVANCED_INFO_SETTINGS)
+                    .launch();
+        } catch (Exception e) {
+            Log.e(TAG, "failed to launchBatteryAdvanceInfoMenu()", e);
+        }
     }
 
     @Override

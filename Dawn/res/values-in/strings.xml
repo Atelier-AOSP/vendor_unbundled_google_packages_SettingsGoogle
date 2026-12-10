@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Tambahkan akun</string>
     <string name="onboarding_add_location">Tambahkan lokasi</string>
+    <string name="onboarding_add_specific_address_v2">Tambahkan alamat spesifik</string>
     <string name="onboarding_address_confirm_introduction">Konfirmasi bahwa alamat Anda sudah yang terbaru dan presisi, termasuk alamat yang disimpan sebelumnya. Tindakan ini diperlukan untuk memberikan info transportasi umum terbaru.</string>
     <string name="onboarding_address_error_dialog_message">Setelan ini akan memungkinkan Anda mendapatkan info transportasi umum terbaru terkait perjalanan Anda secara tepat waktu, saat Anda di rumah maupun di kantor</string>
     <string name="onboarding_address_error_dialog_title">Setel lokasi rumah dan kantor untuk melanjutkan</string>
     <string name="onboarding_address_introduction">Setelan ini akan memungkinkan Anda mendapatkan info transportasi umum terbaru terkait perjalanan Anda secara tepat waktu, saat Anda di rumah maupun di kantor.</string>
     <string name="onboarding_address_introduction_link">Pelajari lebih lanjut alamat rumah dan kantor Anda</string>
+    <string name="onboarding_address_introduction_v2">Gunakan Akun Google yang sama dengan Maps dan alamat spesifik untuk mendapatkan info transportasi umum terbaru saat Anda berada di rumah atau kantor.</string>
     <string name="onboarding_allset_introduction">Notifikasi layar kunci akan menjadi lebih bermanfaat karena dapat mempelajari perjalanan Anda.</string>
+    <string name="onboarding_allset_introduction_detailed">Notifikasi layar kunci akan menjadi lebih bermanfaat karena dapat mempelajari perjalanan Anda. Anda dapat menyesuaikan setelan ini kapan saja di Setelan > Mode > Mode transportasi umum.</string>
     <string name="onboarding_allset_title">Selesai.</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Pelajari lebih lanjut izin akses lokasi</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Untuk mendapatkan info terbaru tentang perjalanan dengan transportasi umum di perangkat, perbarui setelan lokasi latar belakang Google Maps ke \"Selalu izinkan\" dan \"Gunakan lokasi presisi\".</string>
@@ -27,6 +30,7 @@ Mengubah setelan ini mungkin memengaruhi fitur Maps lainnya."</string>
     <string name="onboarding_background_location_negative_title">Lokasi latar belakang aktif</string>
     <string name="onboarding_background_location_positive_content">Aktifkan di Setelan untuk mengizinkan Google mengirimkan info transportasi umum secara tepat waktu saat Anda berada di rumah atau kantor.</string>
     <string name="onboarding_background_location_positive_title">Lokasi latar belakang nonaktif</string>
+    <string name="onboarding_button_adjust_settings">Sesuaikan setelan</string>
     <string name="onboarding_button_close">Tutup</string>
     <string name="onboarding_button_done">Selesai</string>
     <string name="onboarding_button_next">Berikutnya</string>
@@ -34,6 +38,7 @@ Mengubah setelan ini mungkin memengaruhi fitur Maps lainnya."</string>
     <string name="onboarding_button_skip">Lewati</string>
     <string name="onboarding_button_to_google_wallet">Buka Google Wallet</string>
     <string name="onboarding_choose_account">Pilih akun</string>
+    <string name="onboarding_choose_account_v2">Pilih akun</string>
     <string name="onboarding_confirm_location">Konfirmasi lokasi rumah &amp; kantor</string>
     <string name="onboarding_confirm_permissions">Konfirmasi setelan lokasi</string>
     <string name="onboarding_enable_location_dialog_message">Lokasi perangkat Anda dinonaktifkan. Aktifkan lokasi perangkat agar Google dapat mengakses detail perjalanan Anda.</string>
@@ -47,6 +52,7 @@ Mengubah setelan ini mungkin memengaruhi fitur Maps lainnya."</string>
     <string name="onboarding_finish_title">Membuat profil</string>
     <string name="onboarding_get_started">Mulai</string>
     <string name="onboarding_home_address">Alamat rumah</string>
+    <string name="onboarding_home_location_v2">Alamat rumah</string>
     <string name="onboarding_introduction_alternative_sentence_content">Setel lokasi rumah dan kantor untuk mendapatkan info transportasi umum terbaru terkait perjalanan secara tepat waktu</string>
     <string name="onboarding_introduction_first_sentence_content">Optimalkan pengalaman transportasi umum Anda dengan info terbaru secara real-time di layar utama dan layar kunci</string>
     <string name="onboarding_introduction_first_sentence_title">Cepat &amp; lancar</string>
@@ -85,6 +91,7 @@ Hal ini mungkin adalah masalah sementara. Coba lagi atau hubungkan ke jaringan W
     <string name="onboarding_transit_mode_vibrate_only">Hanya getar</string>
     <string name="onboarding_transit_mode_volume_introduction">Sesuaikan setelan volume saat Anda berada di transportasi umum</string>
     <string name="onboarding_work_address">Alamat kantor</string>
+    <string name="onboarding_work_location_v2">Lokasi kerja</string>
     <string name="transit_mode_connectivity_settings_category">Konektivitas di transportasi umum</string>
     <string name="transit_mode_footer_introduction">Dapatkan info terbaru tentang perjalanan Anda secara real-time tentang waktu keberangkatan, keterlambatan, dan rute alternatif.</string>
     <string name="transit_mode_footer_learn_more_text">Setel notifikasi perjalanan</string>

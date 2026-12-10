@@ -19,7 +19,7 @@
     <string name="security_settings_face_enroll_introduction_message" product="tablet">Use o rosto para desbloquear o tablet e para autenticar seu login ou suas compras em apps</string>
 
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_looking" product="default">O celular pode ser desbloqueado se você olhar para ele, mesmo que essa não seja sua intenção. Ele também pode ser desbloqueado por alguém que se pareça muito com você, como um gêmeo idêntico, ou se alguém o segurar perto do seu rosto.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">O smartphone pode ser desbloqueado se você olhar para ele, mesmo que essa não seja sua intenção. Ele também pode ser desbloqueado por alguém que se pareça muito com você, como um gêmeo idêntico, ou se alguém segurar o telefone perto do seu rosto.</string>
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">O tablet pode ser desbloqueado se você olhar para ele, mesmo que essa não seja sua intenção. Ele também pode ser desbloqueado por alguém que se pareça muito com você, como um gêmeo idêntico, ou se alguém o segurar perto do seu rosto.</string>
 
@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">O desbloqueio facial pode exigir que a criança fique de olhos abertos para desbloquear o tablet ou para confirmar a identidade dela. Você e a criança podem ativar essa opção nas Configurações quando quiserem.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">O desbloqueio facial cria um modelo único do seu rosto para confirmar sua identidade. Para isso, será necessário tirar fotos de vários ângulos durante a configuração.\n\nO modelo do seu rosto é atualizado sempre que você usa o desbloqueio facial. As imagens não são armazenadas, mas o modelo em si fica salvo no seu telefone, em segurança, e nunca sai do aparelho. Todo o processamento ocorre de forma segura no dispositivo.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"O desbloqueio facial cria um modelo único do seu rosto para confirmar sua identidade. Para isso, será necessário tirar fotos de vários ângulos durante a configuração.
+
+O modelo do seu rosto é atualizado sempre que você usa o desbloqueio facial. As imagens não são armazenadas, mas o modelo fica salvo no seu telefone, em segurança, e nunca sai do aparelho. Todo o tratamento ocorre de forma segura no dispositivo."</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">O Desbloqueio Facial cria um modelo único do seu rosto para confirmar sua identidade. Para criar esse modelo durante a configuração, é necessário tirar fotos de vários ângulos do seu rosto.\n\nQuando você utiliza o Desbloqueio Facial, as imagens são usadas para atualizar o modelo de rosto. Essas imagens nunca são armazenadas, mas o modelo fica salvo em segurança no tablet e nunca é enviado para fora dele. Todo o processamento ocorre de forma segura no tablet.</string>
 

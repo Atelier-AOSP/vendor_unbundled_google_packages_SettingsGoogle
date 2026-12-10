@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="onboarding_location_title"
+    android:persistent="false"
+    android:title="@string/onboarding_set_location">
+
+    <com.android.settingslib.widget.ListDialogSwitcherPreference
+        android:key="onboarding_account_preference"/>
+
+    <com.google.android.settings.dawn.CustomizedThemeIllustrationPreference
+        android:key="onboarding_address_preview"
+        settings:dynamicColor="true"
+        settings:lottie_rawRes="@drawable/dawn_setup_home_work"/>
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="onboarding_address_introduction"
+        android:title="@string/onboarding_address_introduction_v2"/>
+
+    <PreferenceCategory
+        android:key="onboarding_location_category"
+        android:layout="@layout/dawn_preference_category_small_padding"
+        settings:selectable="false">
+
+        <Preference
+            android:key="onboarding_home_address"
+            android:icon="@drawable/dawn_ic_home"
+            android:title="@string/onboarding_home_location_v2"
+            android:summary="@string/onboarding_add_specific_address_v2"/>
+
+        <Preference
+            android:key="onboarding_work_address"
+            android:icon="@drawable/dawn_ic_work"
+            android:title="@string/onboarding_work_location_v2"
+            android:summary="@string/onboarding_add_specific_address_v2"/>
+    </PreferenceCategory>
+</PreferenceScreen>

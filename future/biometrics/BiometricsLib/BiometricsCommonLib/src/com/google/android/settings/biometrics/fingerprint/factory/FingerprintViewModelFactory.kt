@@ -20,6 +20,7 @@ import com.android.settings.biometrics.GatekeeperPasswordProvider
 import com.android.settings.biometrics.ParentalControlsUtils
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.RestrictedLockUtilsInternal
+import com.google.android.settings.biometrics.R
 import com.google.android.settings.biometrics.combination.data.repository.AccessRepositoryImpl
 import com.google.android.settings.biometrics.combination.data.repository.VibratorRepositoryImpl
 import com.google.android.settings.biometrics.combination.interactor.VibratorInteractorImpl
@@ -42,7 +43,6 @@ import com.google.android.settings.biometrics.fingerprint.interactor.Fingerprint
 import com.google.android.settings.biometrics.fingerprint.interactor.ScreenProtectorInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.Sp001AllowListInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.SpAccessPolicyImpl
-import com.google.android.settings.biometrics.fingerprint.interactor.UsUdfpsCalibratorInteractor
 import com.google.android.settings.biometrics.fingerprint.ui.model.CredentialModel
 import com.google.android.settings.biometrics.fingerprint.ui.model.EnrollmentRequest
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.AccessibilityViewModel
@@ -52,7 +52,6 @@ import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.Fingerpri
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.IntroViewModel
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.LockPatternInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.SetEnrollResultViewModel
-import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.UsUdfpsCalibratorViewModel
 import java.time.Clock
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -84,7 +83,10 @@ open class FingerprintViewModelFactory : ViewModelProvider.Factory {
                     val fingerprintsRepository =
                         getFingerprintsRepository(application, fingerprintManager)
                     val accessRepository = AccessRepositoryImpl.getInstance(userManager)
-                    val frrRepository = FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier)
+                    val frrRepository =
+                        FrrRepositoryImpl.getInstance(
+                            application.resources.getBoolean(R.bool.config_pixel_hal_features)
+                        )
                     return FingerprintMetricsViewModelImpl(
                         enrollmentRequest,
                         credentialModel.userId,
@@ -111,6 +113,11 @@ open class FingerprintViewModelFactory : ViewModelProvider.Factory {
                 val fingerprintManager = getFingerprintManager(application)
                 val enrollmentRequest = extras[ENROLLMENT_REQUEST_KEY] as? EnrollmentRequest
                 val credentialModel = extras[CREDENTIAL_MODEL_KEY] as? CredentialModel
+                val faceManagerRepository =
+                    FaceManagerRepositoryImpl.getInstance(
+                        application.userId,
+                        Utils.getFaceManagerOrNull(application),
+                    )
                 val parentalControlsEnforcedAdmin =
                     ParentalControlsUtils.parentConsentRequired(
                         application,
@@ -139,6 +146,7 @@ open class FingerprintViewModelFactory : ViewModelProvider.Factory {
                             fingerprintsRepository,
                         ),
                         enrollmentRequest,
+                        faceManagerRepository.isSupport(),
                     )
                         as T
                 }
@@ -178,20 +186,6 @@ open class FingerprintViewModelFactory : ViewModelProvider.Factory {
                         as T
                 }
             }
-            modelClass.isAssignableFrom(UsUdfpsCalibratorViewModel::class.java) -> {
-                val enrollmentRequest = extras[ENROLLMENT_REQUEST_KEY] as? EnrollmentRequest
-                if (enrollmentRequest != null) {
-                    val mainThreadHandler = application.mainThreadHandler
-                    return UsUdfpsCalibratorViewModel(
-                        UsUdfpsCalibratorInteractor(
-                            mainThreadHandler,
-                            enrollmentRequest.calibratorUuid,
-                        ),
-                        enrollmentRequest,
-                    )
-                        as T
-                }
-            }
             modelClass.isAssignableFrom(AccessibilityViewModel::class.java) -> {
                 return AccessibilityViewModel(
                     CheckAccessibilityStatusInteractorImpl(AccessibilityRepositoryImpl(application))
@@ -220,7 +214,10 @@ open class FingerprintViewModelFactory : ViewModelProvider.Factory {
                         )
                     val lockPatternUtils = LockPatternUtils(application)
                     val accessRepository = AccessRepositoryImpl.getInstance(userManager)
-                    val frrRepository = FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier)
+                    val frrRepository =
+                        FrrRepositoryImpl.getInstance(
+                            application.resources.getBoolean(R.bool.config_pixel_hal_features)
+                        )
                     return FrrCommonNotificationViewModelImpl(
                         userId,
                         LockPatternInteractorImpl(

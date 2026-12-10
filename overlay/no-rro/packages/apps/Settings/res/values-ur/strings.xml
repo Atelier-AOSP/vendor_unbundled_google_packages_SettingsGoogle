@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">آواز، صوتی کنٹرول، اعصاب کی حرکی سرگرمی سے متعلق مہارتیں، ہاتھ، مائیک، مائیکروفون، ڈکٹیشن، بات کرنا، کنٹرول</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">بیٹری اور چارجنگ</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">خلاصہ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">خلاصہ برائے %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more">‏<a href="https://policies.google.com/terms/generative-ai">‫AI کے ذریعے تخلیق کردہ مواد</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">بیٹری کے استعمال کے خلاصے</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"‏فون چارج ہونے کے دوران بیٹری کے استعمال اور اسکرین کے وقت کی پیمائش نہیں کی جاتی ہے۔
+حسب معمول بیٹری لائف کا حساب آپ کی پچھلی 14 دنوں کی سرگرمی کی بنیاد پر کیا جاتا ہے۔
+سسٹم ایپس آپ کے Pixel کے لیے ضروری سافٹ ویئر ہیں اور انہیں آف نہیں کیا جا سکتا۔ آسان بنانے کے لیے، خلاصوں میں صرف وہ ایپس شامل ہیں جنہیں آپ فعال طور پر استعمال کرتے ہیں۔"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">تغیر پذیر بیٹری آن کریں</string>
 

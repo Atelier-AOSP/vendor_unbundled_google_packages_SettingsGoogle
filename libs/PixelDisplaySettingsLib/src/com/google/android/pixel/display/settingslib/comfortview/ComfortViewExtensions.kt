@@ -6,7 +6,6 @@ package com.google.android.pixel.display.settingslib.comfortview
 
 import android.content.Context
 import android.database.ContentObserver
-import android.hardware.display.ColorDisplayManager
 import android.net.Uri
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
@@ -18,13 +17,10 @@ import kotlinx.coroutines.flow.conflate
 fun Context.isComfortViewFlagEnabled(): Boolean = true
 
 fun Context.isComfortViewAvailableInSettings(): Boolean =
-    isComfortViewFlagEnabled() and !areAccessibilityTransformsEnabled and isComfortViewAvailable()
+    isComfortViewFlagEnabled() and isComfortViewAvailable()
 
 fun Context.isComfortViewAvailable(): Boolean =
     resources.getBoolean(com.android.internal.R.bool.config_cv_available)
-
-val Context.areAccessibilityTransformsEnabled: Boolean
-    get() = ColorDisplayManager.areAccessibilityTransformsEnabled(this)
 
 fun Context.contentUriChangesFlow(uri: Uri, userId: Int): Flow<Unit> =
     callbackFlow {

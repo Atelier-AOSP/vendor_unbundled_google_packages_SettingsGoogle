@@ -58,7 +58,7 @@
     <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">使用 Nexus Imprint 解锁</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">Pixel Imprint 会为您创建一个具有唯一性的指纹模型，用于验证您的身份。为了在设置过程中创建指纹模型，您需要录入不同位置的指纹图像。</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">Pixel Imprint 会为您创建一个独一无二的指纹模型，用于验证您的身份。在设置过程中，该功能会从不同角度采集您的指纹图像，以此构建指纹模型。</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">Pixel Imprint 会为您的孩子创建一个具有唯一性的指纹模型，用于验证其身份。为了在设置过程中创建指纹模型，孩子需要截取指纹不同部位的图像。</string>
@@ -137,6 +137,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">语音, 语音控制, 电机, 手, 麦克, 麦克风, 语音输入, 说话, 控制, voice, voice control, motor, hand, mic, microphone, dictation, talk, control</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">电池和充电</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">摘要</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s的摘要</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI 生成的内容</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">电池用量摘要</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"手机充电时，系统不会衡量电池用量和屏幕使用时间。
+常规电池续航时间是根据您过去 14 天的使用情况计算得出的。
+系统应用对 Pixel 至关重要，因此无法关闭。为简化起见，摘要仅包含您主动使用的应用。"</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">开启自动调节电池用量功能</string>
@@ -264,7 +281,7 @@
     <string name="safety_center_app_security_search_terms">应用安全性, Play 保护机制, Google Play 保护机制, 应用安全, App security, Play Protect, Google Play Protect, App safety</string>
 
     <!-- Safety Center account security subpage summary [CHAR LIMIT=NONE] -->
-    <string name="safety_center_account_security_summary">Google 账号受到保护</string>
+    <string name="safety_center_account_security_summary">Google 账号已受保护</string>
 
     <!-- Safety Center account security source search terms [CHAR LIMIT=NONE] -->
     <string name="safety_center_account_security_search_terms">Google 安全检查, Google 安全性, 安全检查, 账号安全性, Google 账号安全性, Google 账号, Google security checkup, Google Security , Security checkup, Account security, Google account security, Google account</string>

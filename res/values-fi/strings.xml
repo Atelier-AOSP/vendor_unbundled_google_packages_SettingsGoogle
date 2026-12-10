@@ -35,6 +35,39 @@ Jos sovellus saa pääsyn, se voi "<b>kerätä ja ladata automaattisesti virhera
 Jos pääsy perutaan, sovelluksen täytyy pyytää lupaasi virheraportin keräämiseen ja lataamiseen erikseen kutakin ongelmaraporttia varten."</string>
     <string name="basic_battery_saver_summary">Rajoittaa visuaalisia tehosteita ja taustatoimintaa. Laittaa tumman teeman päälle, jos se ei vielä ole.</string>
     <string name="basic_battery_saver_title">Akun vakiosäästö</string>
+    <string name="battery_advance_info_battery_usage_data_error">Yhteenveto ei ole saatavilla, koska viimeaikaisessa akkudatassa on ongelma. Katso alta yleiskatsaus käytöstäsi.</string>
+    <string name="battery_advance_info_description">Katso yhteenveto sovelluksen ja akun käytöstä, niin voit parantaa akunkestoa. Data pysyy yksityisenä, eikä se koskaan poistu laitteeltasi.</string>
+    <string name="battery_advance_info_disabled_error">Ota %1$s käyttöön, niin näet yhteenvedon</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Käytä akun käytön yhteenvetoja</string>
+    <string name="battery_advance_info_enabled_switch_title">Yhteenvedot akun käytöstä</string>
+    <string name="battery_advance_info_error_action">Ota käyttöön asetuksissa</string>
+    <string name="battery_advance_info_error_unavailable">Yhteenveto ei ole saatavilla. Tarkista myöhemmin.</string>
+    <string name="battery_advance_info_feedback_done">Kiitos palautteesta</string>
+    <string name="battery_advance_info_feedback_hint">Anna meille palautetta</string>
+    <string name="battery_advance_info_feedback_submit">Lähetä</string>
+    <string name="battery_advance_info_feedback_title">Miksi valitsit tämän arvion?</string>
+    <string name="battery_advance_info_feedback_type_other">Muu</string>
+    <string name="battery_advance_info_learn_more_description">Lue lisää tekoälyn luomasta sisällöstä</string>
+    <string name="battery_advance_info_model_download_content">"Päivitetään Gemini Nanoa…
+Yhteenveto on saatavilla muutaman minuutin kuluttua"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negatiivinen palaute</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Epätarkka</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Ei informatiivinen</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Vaikeaselkoinen</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Huonot toiminnot</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Tietoja puuttuu</string>
+    <string name="battery_advance_info_no_response_error">%1$s ei vastaa. Tarkista tilanne myöhemmin uudelleen.</string>
+    <string name="battery_advance_info_positive_feedback_description">Positiivinen palaute</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Tarkka</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Informatiivinen</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Helposti ymmärrettävä</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Hyödyllisiä toimintoja</string>
+    <string name="battery_advance_info_settings_footer">"Tavallinen akunkesto lasketaan 14 viime päivän toiminnan perusteella.
+Järjestelmäsovellukset ovat välttämättömiä ohjelmistoja Pixelille, eikä niitä voi laittaa pois päältä. Yhteenvedoissa näkyvät vain aktiivisesti käyttämäsi sovellukset."</string>
+    <string name="battery_advance_info_since_last_full_charge">Yhteenveto edellisen täyden latauksen jälkeen</string>
+    <string name="battery_advance_info_update_action">Päivitä Google Play Kaupassa</string>
+    <string name="battery_advance_info_version_error">Päivitä %1$s, niin näet yhteenvedon</string>
+    <string name="battery_advance_info_wifi_error">Yhdistä Wi-Fi-verkkoon, jotta voit päivittää Gemini Nanon ja nähdä yhteenvedon</string>
     <string name="battery_saver_reminder_category">Muistutukset</string>
     <string name="battery_saver_reminder_switch_summary">Tilaa ilmoitukset akun alhaisesta varaustasosta</string>
     <string name="battery_saver_reminder_switch_title">Virransäästömuistutukset</string>
@@ -70,6 +103,8 @@ Jos pääsy perutaan, sovelluksen täytyy pyytää lupaasi virheraportin kerää
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Käytä kasvojentunnistusavauksen lisäksi sormenjälkiavausta, niin lukituksen avaaminen on helpompaa</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Sormenjälkiavauksen käyttöönotto</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Sormenjälkiavauksen käyttöönotto työprofiilille</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Ota kasvojentunnistusavaus käyttöön, niin lukituksen avaaminen on helpompaa</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Ota sormenjälkiavaus käyttöön, niin lukituksen avaaminen on helpompaa</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Peru</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Laiteasetukset</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Suorita diagnostiikka</string>
@@ -88,6 +123,10 @@ Jos pääsy perutaan, sovelluksen täytyy pyytää lupaasi virheraportin kerää
     <string name="charging_optimization_remaining_time_label">Lataus valmis %1$s mennessä</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Langaton lataus valmis •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Langaton lataus valmis %1$s mennessä •</string>
+    <string name="charging_string_battery_charging">Teholataus</string>
+    <string name="charging_string_battery_charging_summary">%1$s • Teholataus</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Teholataus – Täynnä klo %2$s mennessä</string>
+    <string name="charging_string_battery_charging_with_time">Teholataus • Täynnä klo %1$s mennessä</string>
     <string name="clear_calling_footer">"Selkeä-ääniset puhelut ei lähetä audiota tai keskusteluja Googlelle yksityisyytesi suojaamiseksi.
 
 Selkeä-ääniset puhelut toimii Wi-Fi-puheluiden ja useimpien mobiiliverkkojen kautta (ei ole saatavilla 3G-verkoissa)."</string>
@@ -177,6 +216,16 @@ Selkeä-ääniset puhelut toimii Wi-Fi-puheluiden ja useimpien mobiiliverkkojen 
     <string name="connectivity_helper_d2d_summary">Ilmoita toiselle osapuolelle, kun puhelimessa on yhteysongelmia puheluiden aikana</string>
     <string name="connectivity_helper_d2d_title">Jaa yhteyden tiedot</string>
     <string name="connectivity_helper_footnote">Voit jakaa yhteyden tiedot, kun toinen osapuoli käyttää tuettua laitetta ja verkkoa</string>
+    <string name="contextual_cursor_dashboard_summary">Osoita ja valitse näytöllä näkyviä elementtejä Geminiä varten, kun haluat kysyä niistä, vertailla niitä tai luoda niistä sisältöä</string>
+    <string name="contextual_cursor_footer_text">Jos haluat käyttää Magic Pointeria, aseta Google-sovellus <annotation key="url">oletusavustajasovellukseksi</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Magic Pointer ei ole saatavilla alle 13-vuotiaiden tileillä. <annotation key="url">Lue lisää Magic Pointerista</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Käynnistä Magic Pointer heiluttamalla kohdistinta</string>
+    <string name="contextual_cursor_preferences_category">Valinnat</string>
+    <string name="contextual_cursor_shortcut_title">Pikanäppäin</string>
+    <string name="contextual_cursor_speed_summary">Säädä, kuinka herkästi Magic Pointer käynnistyy kohdistinta heiluttamalla</string>
+    <string name="contextual_cursor_speed_title">Kohdistimen heilutusherkkyys</string>
+    <string name="contextual_cursor_summary">Osoita ja valitse näytöllä näkyviä elementtejä Geminiä varten, kun haluat kysyä niistä, vertailla niitä tai luoda niistä sisältöä. LINK_BEGINLue lisää Magic PointeristaLINK_END</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">Näyttö sammuu automaattisesti, jos et käytä laitetta</string>
     <string name="contextual_timeout_title">Mukautuva aikakatkaisu</string>
     <string name="debugging_data_title">Virheenkorjausdata</string>
@@ -184,13 +233,12 @@ Selkeä-ääniset puhelut toimii Wi-Fi-puheluiden ja useimpien mobiiliverkkojen 
  "<li>Yhdistä Wi-Fi-verkkoon</li>"
  "<li>Laita Wi-Fi-puhelut uudelleen päälle</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Puhelin yrittää myöhemmin uudelleen automaattisesti.</string>
+    <string name="desktop_os_version_title">Versio tietokoneelle</string>
     <string name="device_hub_summary">Varmista, että laite toimii mahdollisimman hyvin</string>
     <string name="device_hub_title">Laitteen kunto ja tuki</string>
     <string name="discover_tips_button">Löydä vinkkejä</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Puhelinta ladataan</string>
-    <string name="double_tap_screen_to_sleep_summary">Sammuta näyttö kaksoisnapauttamalla tyhjää kohtaa lukitusnäytöllä.</string>
-    <string name="double_tap_screen_to_sleep_title">Sammuta näyttö kaksoisnapauttamalla</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Selkeä-ääniset puhelut toimii Wi-Fi-puheluiden ja useimpien mobiiliverkkojen 
     <string name="keywords_battery_share_settings">akunjako, käänteinen langaton lataus</string>
     <string name="keywords_comfort_filters">Mukavuussuodattimet, silmien mukavuus, mukavuusnäkymä, yövalo</string>
     <string name="keywords_contextual_screen_timeout">näyttö, aikakatkaisu, mukautuva, konteksti</string>
-    <string name="keywords_double_tap_screen_to_sleep">sammuta kaksoisnapauttamalla, lukitusnäyttö</string>
     <string name="keywords_hearing_devices">huonokuuloinen, kuulon heikkeneminen, henkilökohtaiseen äänenvahvistukseen tarkoitetut tuotteet (PSAP)</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, valot, tehosteet, hehku, ilmoitukset, puhelut, ilmoitukset, suosikkiyhteyshenkilöt</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, valot, tehosteet, hehku, avustaja</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, valot, tehosteet, hehku, ilmoitukset, puhelut, hälytykset</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, valot, tehosteet, hehku</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Hohtopalkki, Hohto palkki, Valo palkki, Valopalkki, valot, tehosteet, hehku, ilmoitukset, puhelut, ilmoitukset, suosikkiyhteyshenkilöt</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, hohtopalkki, hohto palkki, valo palkki, valopalkki, valot, tehosteet, hehku, ilmoitukset, viestit, keskustelut, ilmoitukset, suosikkikontaktit</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Hehkupalkki, Hehku palkki, Valo palkki, Valopalkki, Gemini, valot, tehosteet, hehku, avustaja</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Hehkupalkki, Hehku palkki, Valo palkki, Valopalkki, Gemini, valot, tehosteet, hehku, ilmoitukset, puhelut, hälytykset</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Hehkupalkki, Hehku palkki, Valo palkki, Valopalkki, valot, tehosteet, hehku</string>
     <string name="keywords_limited_warranty">takuu, rajoitettu takuu, lupaus, korjaus, tuotepalautusvaltuutus, vaihto</string>
     <string name="keywords_magnifier">Zoomaus, suurennus, heikko näkö, suurenna, muuta suuremmaksi</string>
     <string name="keywords_notification_sound">ääni, haptinen teknologia, värinä, ilmoitus, hälytys</string>
@@ -258,22 +306,49 @@ Selkeä-ääniset puhelut toimii Wi-Fi-puheluiden ja useimpien mobiiliverkkojen 
     <string name="keywords_satellite_sos">satellite sos, sos</string>
     <string name="keywords_touch_sensitivity">kosketus, herkkyys, herkkä, näytön suojakalvo, reagoiva, reagoivuus</string>
     <string name="keywords_touch_sensitivity_settings">kosketus, mukautuva, herkkyys, herkkä, näytönsuojus, suojakalvo, responsiivinen, responsiivisuus</string>
+    <string name="keywords_unlock_with_google_account">nollaus, palautus, lukituksen avaaminen Google-tilillä, LSKF-palautus, LSKF-nollaus</string>
     <string name="language_picker_page">Kielivalitsimen sivu</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Lue lisää</a></string>
     <string name="led_preference_title">LED-tilaosoittimen kuviot</string>
     <string name="legal_source_code_description">Osien lähdekoodin tiedot ovat saatavilla sitä mukaa, kun avoin lähdekoodi löytyy Pixel-ohjekeskuksesta.</string>
     <string name="legal_source_code_title">Lähdekoodi</string>
+    <string name="light_animations_aria_color_blue">Sininen</string>
+    <string name="light_animations_aria_color_cyan">Syaani</string>
+    <string name="light_animations_aria_color_green">Vihreä</string>
+    <string name="light_animations_aria_color_orange">Oranssi</string>
+    <string name="light_animations_aria_color_pink">Vaaleanpunainen</string>
+    <string name="light_animations_aria_color_purple">Violetti</string>
+    <string name="light_animations_aria_color_red">Punainen</string>
+    <string name="light_animations_aria_color_soft_red">Pehmeä punainen</string>
+    <string name="light_animations_aria_color_teal">Turkoosi</string>
+    <string name="light_animations_aria_color_white">Valkoinen</string>
+    <string name="light_animations_aria_color_yellow">Keltainen</string>
+    <string name="light_animations_aria_none">Ei valoa</string>
+    <string name="light_animations_btn_done">Valmis</string>
+    <string name="light_animations_btn_preview">Esikatsele</string>
+    <string name="light_animations_calls_only">Vain puhelut</string>
+    <string name="light_animations_calls_title">Puhelut</string>
     <string name="light_animations_category_when_to_use">Hallinnoi kokemuksia</string>
-    <string name="light_animations_description">Pysy hetkessä menettämättä yhteyttä. [Pixel Glow] käyttää laitteen takaosassa hienovaraisia valoja ja värejä, jotka kertovat tärkeästä toiminnasta, kun laitteen näyttö on alaspäin.</string>
-    <string name="light_animations_favorite_calls_summary">Hienovaraiset valo kertovat, kun suosikkikontaktisi soittaa sinulle</string>
+    <string name="light_animations_description">Pysy hetkessä menettämättä yhteyttä. HiLight käyttää laitteen takaosassa hienovaraisia valoja ja värejä, jotka kertovat tärkeästä toiminnasta, kun laitteen näyttö on alaspäin.</string>
+    <string name="light_animations_favorite_calls_summary">Hehkuu, kun suosikkikontaktisi soittavat sinulle</string>
     <string name="light_animations_favorite_calls_title">Puhelut suosikeilta</string>
+    <string name="light_animations_favorite_message_summary">Hehkuu, kun suosikkikontaktisi lähettävät sinulle viestejä</string>
+    <string name="light_animations_favorite_message_title">Viestit suosikeilta</string>
     <string name="light_animations_feedback_summary">Ääniohjatut interaktiot visuaalisen palautteen avulla</string>
     <string name="light_animations_feedback_title">Geminille puhuminen</string>
-    <string name="light_animations_footer_note">Käytä Pixel Glow ‑ominaisuutta varoen, jos olet herkkä valolle. Jos valoilmoitukset ovat päällä, Pixel Glow ei näy saapuvissa puheluissa.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glowin esikatseluanimaatio</string>
+    <string name="light_animations_footer_note">Käytä HiLightia varoen, jos olet herkkä valolle. Jos valoilmoitukset ovat päällä, HiLight ei näy saapuvissa puheluissa.</string>
+    <string name="light_animations_illustration_content_description">HiLight-esikatseluanimaatio</string>
+    <string name="light_animations_messages_title">Viestit</string>
+    <string name="light_animations_picker_subtitle">Valitse väri: %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Valitse väri</string>
+    <string name="light_animations_picker_title">HiLight suosikeille</string>
+    <string name="light_animations_picker_title_contact">HiLight tälle: %1$s</string>
+    <string name="light_animations_preview_enabled">Esikatselu on käytössä</string>
     <string name="light_animations_summary">Saat hienovaraisia valo- ja väri-ilmoituksia, kun laitteen näyttö on alaspäin</string>
-    <string name="light_animations_switch_title">Käytä Pixel Glow ‑ominaisuutta</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Käytä HiLightia</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Laita päälle</string>
+    <string name="light_animations_turn_on_in_settings">Laita ensin päälle HiLight-asetuksista</string>
     <string name="limited_warranty_introduction">Valitse ostomaa, niin näet laitteen takuun. Takuu on luettevissa myös osoitteessa g.co/devicewarranty</string>
     <string name="limited_warranty_title">Rajoitettu takuu</string>
     <string name="night_light_intensity_title">Voimakkuus</string>
@@ -302,11 +377,14 @@ Selkeä-ääniset puhelut toimii Wi-Fi-puheluiden ja useimpien mobiiliverkkojen 
     <string name="phone_ringtone_title">Soittoääni</string>
     <string name="play_application_detail_indication_summary">Tarkista päivitykset</string>
     <string name="play_application_update_entry_title">Sovelluspäivitykset</string>
+    <string name="power_usage_battery_category">Akku</string>
+    <string name="power_usage_charging_category">Lataaminen</string>
     <string name="repair_mode_active_summary">Korjaustilassa</string>
     <string name="repair_mode_summary">Turvallinen ympäristö laitteen korjausta varten</string>
     <string name="repair_mode_title">Korjaustila</string>
     <string name="request_google_account_summary">Lisää Google-tili</string>
     <string name="reset_emoney_title">Tyhjennä Osaifu-Keitai-palveluiden data</string>
+    <string name="retail_demo_title">Esittelytila</string>
     <string name="reverse_charging_auto_turn_on_title">Laita päälle automaattisesti</string>
     <string name="reverse_charging_charging_wirelessly_message">Ei käytettävissä, koska puhelin latautuu langattomasti</string>
     <string name="reverse_charging_detail_charging_overheat_message">Ei saatavilla lämpötilan takia. Anna puhelimen jäähtyä ja yritä uudelleen.</string>
@@ -358,6 +436,7 @@ Kokeile kääntämällä puhelin ympäri."</string>
     <string name="security_settings_face_enroll_too_hot_message">Kasvojentunnistusavauksen käyttöönottoa ei voi suorittaa loppuun, koska puhelin on liian kuuma. Yritä uudelleen, kun puhelin on jäähtynyt.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Ohita kasvojentunnistusavaus</string>
     <string name="security_settings_face_enroll_too_hot_title">Puhelin on liian kuuma</string>
+    <string name="security_settings_fingerprint_description_no_face">Sormenjälkesi tallennetaan vain laitteelle, eikä sormenjälkiäsi lähetetä koskaan Googlelle.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Lapsi voi avata puhelimen lukituksen tai todentaa henkilöllisyytensä sormenjäljen avulla</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Lapsen sormenjäljet tallennetaan vain laitteelle, eikä niitä koskaan lähetetä Googlelle</string>
     <string name="setup_suggestion_summary">Vielä muutama vaihe</string>
@@ -382,7 +461,7 @@ Kokeile kääntämällä puhelin ympäri."</string>
     <string name="software_update_up_to_date_summary">Ajan tasalla</string>
     <string name="software_update_up_to_specific_date_summary">Päivitetty %1$s</string>
     <string name="software_update_update_available_summary">Päivitys saatavilla</string>
-    <string name="sound_vibration_patterns_category_title">Ääni- ja värinäkuviot</string>
+    <string name="sound_vibration_patterns_category_title">Ääni- ja värinävalinnat</string>
     <string name="spatial_audio_head_tracking_available">Pään liikkeiden seuranta on saatavilla</string>
     <string name="spatial_audio_head_tracking_unavailable">Pään liikkeiden seuranta ei ole saatavilla</string>
     <string name="speed_boost_summary_off">Pois päältä</string>
@@ -390,6 +469,7 @@ Kokeile kääntämällä puhelin ympäri."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Viestittele hätäkeskuksen kanssa, kun et voi yhdistää mobiili- tai Wi-Fi-verkkoon</string>
+    <string name="supervision_twa_warning">Lasketaan Chromessa käytetyksi ajaksi</string>
     <string name="suw_limited_warranty_title">Rajoitettu takuu</string>
     <string name="suw_warranty_next_button_text">Seuraava</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Kokeile kääntämällä puhelin ympäri."</string>
     <string name="touch_sensitivity_title">Näytönsuojustila</string>
     <string name="touch_sensitivity_title_v2">Suurempi herkkyys</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Pidä puhelinta kasvojesi edessä</string>
+    <string name="unlock_with_account_toggle_summary">Jos unohdat PIN-koodin tai salasanan, avaa laitteen lukitus linkitetyllä Google-tilillä.</string>
+    <string name="unlock_with_account_toggle_title">Avaa lukitus Google-tilillä</string>
+    <string name="unsupported_language_both_message">TalkBack ja Teksti puhuttuna eivät ole saatavilla kielellä %1$s. Jos valitset tämän kielen, ne laitetaan pois päältä.</string>
+    <string name="unsupported_language_both_title">Laitetaanko näytönlukuohjelma pois päältä?</string>
+    <string name="unsupported_language_dialog_cancel">Peru</string>
+    <string name="unsupported_language_dialog_turn_off">Laita pois päältä</string>
+    <string name="unsupported_language_select_to_speak_message">Teksti puhuttuna ei ole saatavilla kielellä %1$s. Jos valitset tämän kielen, Teksti puhuttuna laitetaan pois päältä.</string>
+    <string name="unsupported_language_select_to_speak_title">Laitetaanko Teksti puhuttuna pois päältä?</string>
+    <string name="unsupported_language_talkback_message">TalkBack ei ole saatavilla kielellä %1$s. Jos valitset tämän kielen, TalkBack laitetaan pois päältä.</string>
+    <string name="unsupported_language_talkback_title">Laitetaanko TalkBack pois päältä?</string>
+    <string name="use_contextual_cursor_title">Käytä Magic Pointeria</string>
     <string name="vpn_app_bypass">Estä valitut sovellukset</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Nykyiset operaattorisovellukset</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Estetäänkö %1$d operaattorisovelluksen käyttö VPN:llä?</string>

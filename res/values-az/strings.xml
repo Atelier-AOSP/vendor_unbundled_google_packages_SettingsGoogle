@@ -35,8 +35,41 @@ Giriş imkanı verdikdə şəxsi və iş profillərinin tətbiq və sistem jurna
 Giriş imkanını ləğv etdikdə tətbiq hər problem hesabatı üzrə baq hesabatı toplamaq və yükləmək üçün icazə almalıdır."</string>
     <string name="basic_battery_saver_summary">Vizual effekt və arxa fon fəaliyyətinə limit qoyur. Artıq aktiv deyilsə, tünd temanı aktivləşdirir.</string>
     <string name="basic_battery_saver_title">Standart Enerjiyə Qənaət</string>
+    <string name="battery_advance_info_battery_usage_data_error">Son batareya datanızla bağlı problemə görə xülasə əlçatan deyil. İstifadənizin ümumi icmalı üçün aşağıya baxın.</string>
+    <string name="battery_advance_info_description">Batareyanın ömrünü yaxşılaşdırmaq üçün tətbiq və batareya istifadənizin xülasəsinə baxın. Datanız məxfi qalır və heç vaxt cihazdan kənara ötürülmür.</string>
+    <string name="battery_advance_info_disabled_error">Xülasəyə baxmaq üçün %1$s tətbiqini aktivləşdirin</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Batareya istifadəsi xülasələrindən istifadə edin</string>
+    <string name="battery_advance_info_enabled_switch_title">Batareya istifadəsi xülasələri</string>
+    <string name="battery_advance_info_error_action">Ayarlarda aktivləşdirin</string>
+    <string name="battery_advance_info_error_unavailable">Xülasə əlçatan deyil. Daha sonra yoxlayın.</string>
+    <string name="battery_advance_info_feedback_done">Rəy üçün təşəkkür edirik</string>
+    <string name="battery_advance_info_feedback_hint">Rəyinizi bizimlə paylaşın</string>
+    <string name="battery_advance_info_feedback_submit">Təqdim edin</string>
+    <string name="battery_advance_info_feedback_title">Niyə bu qiymətləndirməni seçdiniz?</string>
+    <string name="battery_advance_info_feedback_type_other">Digər</string>
+    <string name="battery_advance_info_learn_more_description">Sİ tərəfindən yaradılmış kontent haqqında ətraflı məlumat</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano güncəllənir...
+Xülasə bir neçə dəqiqə ərzində əlçatan olacaq"</string>
+    <string name="battery_advance_info_negative_feedback_description">Mənfi rəy</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Qeyri-dəqiq</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Faydalı deyil</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Anlamaq çətindir</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Keyfiyyətsiz əməliyyatlar</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Əskik məlumat</string>
+    <string name="battery_advance_info_no_response_error">%1$s cavab vermir. Daha sonra yenidən yoxlayın.</string>
+    <string name="battery_advance_info_positive_feedback_description">Müsbət rəy</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Dəqiq</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Faydalı</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Anlamaq asandır</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Faydalı əməliyyatlar</string>
+    <string name="battery_advance_info_settings_footer">"Adi batareya istifadəsi son 14 günlük fəaliyyətiniz əsasında hesablanır.
+Sistem tətbiqləri Pixel üçün vacib proqram təminatıdır və deaktiv edilə bilməz. Sadə dillə desək, xülasələrə yalnız aktiv şəkildə istifadə etdiyiniz tətbiqlər daxildir."</string>
+    <string name="battery_advance_info_since_last_full_charge">Son tam şarjdan sonra xülasə</string>
+    <string name="battery_advance_info_update_action">Google Play Marketdə güncəlləyin</string>
+    <string name="battery_advance_info_version_error">Xülasəyə baxmaq üçün %1$s tətbiqini güncəlləyin</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano-nu güncəlləmək və xülasəyə baxmaq üçün Wi-Fi-a qoşulun</string>
     <string name="battery_saver_reminder_category">Xatırladıcılar</string>
-    <string name="battery_saver_reminder_switch_summary">Enerji az olduqda xatırlatmalar alın</string>
+    <string name="battery_saver_reminder_switch_summary">Batareya az olduqda xatırlatmalar alın</string>
     <string name="battery_saver_reminder_switch_title">Enerjiyə Qənaət xatırlatmaları</string>
     <string name="battery_saver_schedule_category">Cədvəl</string>
     <string name="battery_saver_schedule_switch_summary">Batareya ayarladığınız səviyyəyə düşdükdə Enerjiyə Qənaət aktiv olur</string>
@@ -70,6 +103,8 @@ Giriş imkanını ləğv etdikdə tətbiq hər problem hesabatı üzrə baq hesa
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Daha rahat kiliddən çıxarmaq üçün Üz ilə Kiliddən Açma ilə yanaşı Barmaqla Kiliddən Açma funksiyasından da istifadə edin</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Barmaqla Kiliddən Açmanı ayarlayın</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">İş üçün Barmaqla Kiliddən Açma ayarlayın</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Daha rahat kiliddən çıxarmaq üçün Üz ilə Kiliddən Açmanı ayarlayın</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Daha rahat kiliddən çıxarmaq üçün Barmaqla Kiliddən Açmanı ayarlayın</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Ləğv edin</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Cihaz ayarları</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Diaqnostikanı işə salın</string>
@@ -88,6 +123,10 @@ Giriş imkanını ləğv etdikdə tətbiq hər problem hesabatı üzrə baq hesa
     <string name="charging_optimization_remaining_time_label">%1$s radələrinə qədər şarjetmə bitəcək</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Simsiz şarjetmə tamamlandı •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Simsiz şarjetmə %1$s radələrinə qədər tamamlanacaq •</string>
+    <string name="charging_string_battery_charging">Maksimum sürətli şarj</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Maksimum sürətli şarj</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Ekstremal şarj - %2$s radələrinə qədər tam şarj olacaq</string>
+    <string name="charging_string_battery_charging_with_time">Ekstremal şarj • %1$s radələrinə qədər tam şarj olacaq</string>
     <string name="clear_calling_footer">"Məxfiliyi qorumaq üçün Təmiz səsli zəng audio və ya söhbətləri Google-a göndərmir.
 
 Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G şəbəkələri üçün əlçatan deyil."</string>
@@ -176,7 +215,17 @@ Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G ş�
     <string name="connectivity_helper_call_quality_title">Bildirişlər alın</string>
     <string name="connectivity_helper_d2d_summary">Zəng zamanı telefonunuzda bağlantı problemi olduqda digər şəxsi xəbərdar edin</string>
     <string name="connectivity_helper_d2d_title">Bağlantı məlumatlarını paylaşın</string>
-    <string name="connectivity_helper_footnote">Digər zəng edən dəstəklənən cihaz və şəbəkədən istifadə etdikdə bağlantı məlumatlarını paylaşa bilərsiniz</string>
+    <string name="connectivity_helper_footnote">Qarşı tərəf dəstəklənən cihaz və şəbəkədən istifadə etdikdə bağlantı məlumatlarını paylaşa bilərsiniz</string>
+    <string name="contextual_cursor_dashboard_summary">Soruşmaq, müqayisə etmək və ya Gemini ilə yaratmaq üçün ekrandakı obyektləri işarələyib seçin</string>
+    <string name="contextual_cursor_footer_text">Sehrli göstəricidən istifadə etmək üçün Google tətbiqini <annotation key="url">defolt yardım tətbiqi</annotation> kimi ayarlayın</string>
+    <string name="contextual_cursor_footer_u13_text">Sehrli göstərici 13 yaşdan kiçik uşaq hesabları üçün əlçatan deyil. <annotation key="url">Sehrli göstərici haqqında ətraflı məlumat</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Sehrli göstəricini işə salmaq üçün kursoru tərpədin</string>
+    <string name="contextual_cursor_preferences_category">Tərcihlər</string>
+    <string name="contextual_cursor_shortcut_title">Klaviatura qısayolu</string>
+    <string name="contextual_cursor_speed_summary">Sehrli göstəricini işə salmaq üçün kursorun nə qədər asanlıqla tərpənməsini tənzimləyin</string>
+    <string name="contextual_cursor_speed_title">Kursorun tərpənmə həssaslığı</string>
+    <string name="contextual_cursor_summary">Soruşmaq, müqayisə etmək və ya Gemini ilə yaratmaq üçün ekrandakı obyektləri işarələyib seçin. LINK_BEGINSehrli göstəricinin işləmə qaydası haqqında ətraflı məlumatLINK_END</string>
+    <string name="contextual_cursor_title">Sehrli göstərici</string>
     <string name="contextual_timeout_description">Cihazdan istifadə etmədikdə ekran avtomatik olaraq sönür</string>
     <string name="contextual_timeout_title">Adaptiv vaxt limiti</string>
     <string name="debugging_data_title">Sazlama datası</string>
@@ -184,13 +233,12 @@ Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G ş�
  "<li>Wi‑Fi-ya qoşulun</li>"
  "<li>Wi‑Fi zəngini yenidən aktiv edin</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefon daha sonra avtomatik olaraq yenidən cəhd edəcək.</string>
+    <string name="desktop_os_version_title">Masaüstü versiyası</string>
     <string name="device_hub_summary">Cihazın ən yaxşı şəkildə işlədiyindən əmin olun</string>
-    <string name="device_hub_title">Cihazın durumu və dəstək</string>
+    <string name="device_hub_title">Cihaz vəziyyəti və dəstək</string>
     <string name="discover_tips_button">Məsləhətlərə baxın</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefon batareya yığır</string>
-    <string name="double_tap_screen_to_sleep_summary">Ekranı söndürmək üçün kilid ekranında boş sahəyə iki dəfə toxunun.</string>
-    <string name="double_tap_screen_to_sleep_title">Ekranı söndürmək üçün iki dəfə toxunun</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G ş�
     <string name="keywords_battery_share_settings">enerji paylaşımı, tərs simsiz şarj</string>
     <string name="keywords_comfort_filters">Rahatlıq filtrləri, Göz rahatlığı, Rahat görünüş, Gecə işığı</string>
     <string name="keywords_contextual_screen_timeout">ekran, vaxt limiti, adaptiv, kontekstual</string>
-    <string name="keywords_double_tap_screen_to_sleep">yuxu rejiminə qoymaq üçün iki dəfə toxunun, kilid ekranı</string>
     <string name="keywords_hearing_devices">eşitmə çətinliyi, eşitmə qabiliyyətinin itməsi, fərdi səs gücləndirmə məhsulları</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, işıqlar, effektlər, parıltı, bildirişlər, zənglər, xəbərdarlıqlar, sevimli kontaktlar</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, işıqlar, effektlər, parıltı, assistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, işıqlar, effektlər, parıltı, bildirişlər, zənglər, xəbərdarlıqlar</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, işıqlar, effektlər, parıltı</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, İşıq zolağı, İşıq zolağı, İşıq zolağı, İşıq zolağı, işıqlar, effektlər, parıltı, bildirişlər, zənglər, xəbərdarlıqlar, sevimli kontaktlar</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, İşıq zolağı, İşıq paneli, İşıqlı panel, işıqlar, effektlər, parıltı, bildirişlər, mesajlar, söhbətlər, xəbərdarlıqlar, sevimli kontaktlar</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, İşıq zolağı, İşıq zolağı, İşıq zolağı, İşıq zolağı, Gemini, işıqlar, effektlər, parıltı, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, İşıq zolağı, İşıq zolağı, İşıq zolağı, İşıq zolağı, Gemini, işıqlar, effektlər, parıltı, bildirişlər, zənglər, xəbərdarlıqlar</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, İşıq zolağı, İşıq zolağı, İşıq zolağı, İşıq zolağı, işıqlar, effektlər, parıltı</string>
     <string name="keywords_limited_warranty">zəmanət, təminat, məhdud zəmanət, vəd, təmir, rma, dəyişdirmə</string>
     <string name="keywords_magnifier">Zum, Böyütmə, Zəif görmə, Böyütmək, böyük göstərmək</string>
     <string name="keywords_notification_sound">səs, taktil funksiyalar, vibrasiya etmək, vibrasiya, bildiriş, xəbərdarlıq</string>
@@ -258,22 +306,49 @@ Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G ş�
     <string name="keywords_satellite_sos">təcili peyk bağlantısı, sos</string>
     <string name="keywords_touch_sensitivity">sensor, həssaslıq, həssas, ekran qoruyucusu, üzlük, reaktiv, reaksiya</string>
     <string name="keywords_touch_sensitivity_settings">sensor, adaptiv, həssaslıq, həssas, ekran qoruyucusu, üzlük, responsiv, reaksiya</string>
+    <string name="keywords_unlock_with_google_account">sıfırlama, bərpa, google hesabı ilə kiliddən çıxarma, lskf bərpası, lskf sıfırlaması</string>
     <string name="language_picker_page">Dil seçici səhifə</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Ətraflı məlumat</a></string>
     <string name="led_preference_title">LED göstərici modelləri</string>
     <string name="legal_source_code_description">Açıq mənbə kimi təqdim edilən komponentlər üçün mənbə kodu haqqında detalları Pixel yardım mərkəzində tapa bilərsiniz.</string>
     <string name="legal_source_code_title">Mənbə kodu</string>
+    <string name="light_animations_aria_color_blue">Göy</string>
+    <string name="light_animations_aria_color_cyan">Mavi</string>
+    <string name="light_animations_aria_color_green">Yaşıl</string>
+    <string name="light_animations_aria_color_orange">Narıncı</string>
+    <string name="light_animations_aria_color_pink">Çəhrayı</string>
+    <string name="light_animations_aria_color_purple">Bənövşəyi</string>
+    <string name="light_animations_aria_color_red">Qırmızı</string>
+    <string name="light_animations_aria_color_soft_red">Solğun qırmızı</string>
+    <string name="light_animations_aria_color_teal">Firuzəyi</string>
+    <string name="light_animations_aria_color_white">Ağ</string>
+    <string name="light_animations_aria_color_yellow">Sarı</string>
+    <string name="light_animations_aria_none">İşıq yoxdur</string>
+    <string name="light_animations_btn_done">Hazırdır</string>
+    <string name="light_animations_btn_preview">Önizləmə</string>
+    <string name="light_animations_calls_only">Yalnız zənglər</string>
+    <string name="light_animations_calls_title">Telefon zəngləri</string>
     <string name="light_animations_category_when_to_use">Təcrübələri idarə edin</string>
-    <string name="light_animations_description">Əlaqəni itirmədən anı yaşayın. [Pixel Glow] cihazınızın arxa tərəfindəki zəif işıq və rəngdən istifadə edərək üzü aşağı olduqda vacib fəaliyyət barədə sizə məlumat verir.</string>
-    <string name="light_animations_favorite_calls_summary">Sevimli kontaktlarınız sizə zəng etdikdə yanan zəif işıqlar</string>
+    <string name="light_animations_description">Əlaqəni itirmədən anı yaşayın. HiLight cihazınızın arxa tərəfindəki zəif işıq və rəngdən istifadə edərək üzüaşağı olduqda vacib fəaliyyət barədə sizə məlumat verir.</string>
+    <string name="light_animations_favorite_calls_summary">Sevimli kontaktlarınız sizə zəng etdikdə işıq saçır</string>
     <string name="light_animations_favorite_calls_title">Sevimlilərdən gələn zənglər</string>
+    <string name="light_animations_favorite_message_summary">Sevimli kontaktlarınız sizə mesaj göndərdikdə işıq saçır</string>
+    <string name="light_animations_favorite_message_title">Sevimlilərdən gələn mesajlar</string>
     <string name="light_animations_feedback_summary">Vizual rəy vasitəsilə səsli idarəetmə interaksiyaları</string>
     <string name="light_animations_feedback_title">Gemini ilə danışırsınız</string>
-    <string name="light_animations_footer_note">İşığa həssassınızsa, Pixel Glow-dan ehtiyatla istifadə edin. İşıqlı bildirişləri aktiv etmisinizsə, gələn zənglər üçün Pixel Glow-u görməyəcəksiniz.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow üzrə önizləmə animasiyası</string>
+    <string name="light_animations_footer_note">İşığa qarşı həssassınızsa, HiLight-dan ehtiyatla istifadə edin. İşıqlı bildirişləri aktiv etmisinizsə, gələn zənglər üçün HiLight-ı görməyəcəksiniz.</string>
+    <string name="light_animations_illustration_content_description">HiLight önizləmə animasiyası</string>
+    <string name="light_animations_messages_title">Mesajlar</string>
+    <string name="light_animations_picker_subtitle">%1$s üçün rəng seçin</string>
+    <string name="light_animations_picker_subtitle_no_contact">Rəng seçin</string>
+    <string name="light_animations_picker_title">Sevimlilər üçün HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s üçün HiLight</string>
+    <string name="light_animations_preview_enabled">Önizləmə aktivdir</string>
     <string name="light_animations_summary">Cihaz üzüaşağı olduqda məlumatlı qalmaq üçün zəif işıq və rəngdən istifadə edin</string>
-    <string name="light_animations_switch_title">Pixel Glow-dan istifadə edin</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight istifadə edin</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aktiv edin</string>
+    <string name="light_animations_turn_on_in_settings">Əvvəlcə HiLight ayarlarında aktiv edin</string>
     <string name="limited_warranty_introduction">Bu cihazın zəmanətinə baxmaq üçün alış ölkəsinə toxunun. Bu zəmanət həmçinin burada əlçatandır: g.co/devicewarranty</string>
     <string name="limited_warranty_title">Məhdud Zəmanət</string>
     <string name="night_light_intensity_title">İntensivlik</string>
@@ -302,11 +377,14 @@ Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G ş�
     <string name="phone_ringtone_title">Zəng melodiyası</string>
     <string name="play_application_detail_indication_summary">Güncəllənmələri yoxlayın</string>
     <string name="play_application_update_entry_title">Tətbiq güncəllənmələri</string>
+    <string name="power_usage_battery_category">Batareya</string>
+    <string name="power_usage_charging_category">Şarj</string>
     <string name="repair_mode_active_summary">Təmir rejimində</string>
     <string name="repair_mode_summary">Cihaz təmiri üçün təhlükəsiz mühit</string>
     <string name="repair_mode_title">Təmir rejimi</string>
     <string name="request_google_account_summary">Google hesabı əlavə edin</string>
     <string name="reset_emoney_title">Osaifu-keitai xidmətləri üçün datanı silin</string>
+    <string name="retail_demo_title">Pərakəndə demo</string>
     <string name="reverse_charging_auto_turn_on_title">Avtomatik aktiv edin</string>
     <string name="reverse_charging_charging_wirelessly_message">Telefon simsiz şarj edildiyinə görə əlçatan deyil</string>
     <string name="reverse_charging_detail_charging_overheat_message">Temperatur ilə əlaqədar əlçatan deyil. Telefonun soyumasını gözləyin və yenidən cəhd edin</string>
@@ -318,7 +396,7 @@ Təmiz səsli zəng Wi-Fi zəngi və əksər şəbəkələrdə işləyir. 3G ş�
 Enerjisi paylaşılan telefonun şarjı daha tez bitir. Cihaz aşkarlanmayanda enerji paylaşımı bir neçə dəqiqə sonra avtomatik deaktiv olur. Keyfiyyətli şarj üçün telefonun üzlüyünü və metal əşyalar kimi mane ola biləcək digər aksesuarları çıxarın."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">Enerjiyə qənaət rejimində olduğuna görə enerjini paylaşmaq olmur</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C cihazı qoşulduğuna görə enerjini paylaşmaq olmur</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C cihazı qoşulduğuna görə Batareya Paylaşımı əlçatan deyil</string>
     <string name="reverse_charging_detail_unsupported_charger_message">Batareya Paylaşımı şarjetmə zamanı əlçatan olmur</string>
 
     <string name="reverse_charging_instructions_title">"Pixel ilə digər cihazları şarj edin.
@@ -334,7 +412,7 @@ Sınamaq üçün telefonu tərsinə çevirin."</string>
     <string name="reverse_charging_switch_title">Digər cihazları Pixel telefonunun arxa səthinə qoyub şarj edin</string>
     <string name="reverse_charging_title">Enerji paylaşımı</string>
     <string name="reverse_charging_unplug_usb_cable_message">USB-C cihazı qoşulduğuna görə əlçatan deyil</string>
-    <string name="reverse_charging_warning_summary">Enerji %1$s həddindən aşağı olduğuna görə əlçatan deyil</string>
+    <string name="reverse_charging_warning_summary">Batareya %1$s həddindən aşağı olduğuna görə əlçatan deyil</string>
     <string name="reverse_charging_warning_title">Enerji %1$s faizdən aşağı olduğuna görə enerjini paylaşmaq olmur</string>
     <string name="robust_open_close_detection_description">Pixel Fold-un açıq və ya bağlı olduğunu daha dəqiq təyin etməyə kömək edir. Batareya istifadəsini artırır.</string>
     <string name="robust_open_close_detection_title">Etibarlı açma/bağlama aşkarlama</string>
@@ -358,6 +436,7 @@ Sınamaq üçün telefonu tərsinə çevirin."</string>
     <string name="security_settings_face_enroll_too_hot_message">Telefon çox qızdığına görə Üz ilə Kiliddən Açmanın ayarlanması tamamlanmadı. Telefon soyuduqdan sonra yenidən cəhd edin.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Üz ilə Kiliddən Açmanı ötürün</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefon çox qızıb</string>
+    <string name="security_settings_fingerprint_description_no_face">Barmaq izləri yalnız cihazda saxlanır və Google-a göndərilmir.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Övladınızın telefonunu açmaq və ya tətbiqlərdə kimliyini doğrulamaq üçün barmaq izindən istifadə edin</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Övladınızın barmaq izləri yalnız cihazda saxlanılır və Google-a göndərilmir</string>
     <string name="setup_suggestion_summary">Bir neçə mərhələ qalıb</string>
@@ -390,6 +469,7 @@ Sınamaq üçün telefonu tərsinə çevirin."</string>
     <string name="speed_boost_title">Spektr sürətinin artırılması</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Mobil və ya Wi‑Fi şəbəkəsinə qoşula bilmədiyiniz zaman təcili xidmətlərə mesaj göndərin</string>
+    <string name="supervision_twa_warning">Chrome-da vaxt kimi hesablanır</string>
     <string name="suw_limited_warranty_title">Məhdud zəmanət</string>
     <string name="suw_warranty_next_button_text">Sonra</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Sınamaq üçün telefonu tərsinə çevirin."</string>
     <string name="touch_sensitivity_title">Ekran qoruyucu rejimi</string>
     <string name="touch_sensitivity_title_v2">Artırılmış həssaslıq</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Telefonu üzünüzün önündə saxlayın</string>
+    <string name="unlock_with_account_toggle_summary">PIN və ya parolu unutsanız, əlaqələndirilmiş Google hesabından istifadə edərək cihazı kiliddən çıxarın.</string>
+    <string name="unlock_with_account_toggle_title">Google Hesabı ilə kiliddən çıxarın</string>
+    <string name="unsupported_language_both_message">TalkBack və Basıb dinləyin funksiyası %1$s dilində əlçatan deyil. Bu dili seçsəniz, onlar deaktiv ediləcək.</string>
+    <string name="unsupported_language_both_title">Ekran oxuyucusu deaktiv edilsin?</string>
+    <string name="unsupported_language_dialog_cancel">Ləğv edin</string>
+    <string name="unsupported_language_dialog_turn_off">Deaktiv edin</string>
+    <string name="unsupported_language_select_to_speak_message">Basıb dinləyin funksiyası %1$s dilində əlçatan deyil. Bu dili seçsəniz, Basıb dinləyin funksiyası deaktiv ediləcək.</string>
+    <string name="unsupported_language_select_to_speak_title">Basıb dinləyin funksiyası deaktiv edilsin?</string>
+    <string name="unsupported_language_talkback_message">TalkBack %1$s dilində əlçatan deyil. Bu dili seçsəniz, TalkBack deaktiv ediləcək.</string>
+    <string name="unsupported_language_talkback_title">TalkBack deaktiv edilsin?</string>
+    <string name="use_contextual_cursor_title">Sehrli göstəricidən istifadə edin</string>
     <string name="vpn_app_bypass">Seçilmiş tətbiqləri istisna edin</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Cari operator tətbiqləri</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">%1$d operator tətbiqi VPN-dən istisna edilsin?</string>

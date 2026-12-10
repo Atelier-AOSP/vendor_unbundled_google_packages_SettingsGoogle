@@ -35,6 +35,39 @@ Erişim izni verirseniz bu uygulama, gönderdiğiniz tüm sorun raporlarıyla il
 Erişim iznini iptal ederseniz uygulamanın, her sorun raporuyla ilgili bir hata raporu toplayıp yüklemesi için izninizi istemesi gerekir."</string>
     <string name="basic_battery_saver_summary">Görsel efektleri ve arka plan etkinliğini sınırlandırır. Açık değilse koyu temayı açar.</string>
     <string name="basic_battery_saver_title">Standart Pil Tasarrufu</string>
+    <string name="battery_advance_info_battery_usage_data_error">Son pil verilerinizle ilgili bir sorun nedeniyle özet kullanılamıyor. Kullanımınızla ilgili genel bakış için aşağıya göz atın.</string>
+    <string name="battery_advance_info_description">Pilinizin ömrünü uzatmak için uygulama ve pil kullanımınızın özetini görün. Verileriniz gizli kalır ve her zaman cihazınızda tutulur.</string>
+    <string name="battery_advance_info_disabled_error">Özeti görmek için %1$s uygulamasını etkinleştirin</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Pil kullanımı özetlerini kullan</string>
+    <string name="battery_advance_info_enabled_switch_title">Pil kullanımı özetleri</string>
+    <string name="battery_advance_info_error_action">Ayarlarda etkinleştir</string>
+    <string name="battery_advance_info_error_unavailable">Kullanılabilir özet yok. Daha sonra tekrar kontrol edin.</string>
+    <string name="battery_advance_info_feedback_done">Geri bildiriminiz için teşekkür ederiz</string>
+    <string name="battery_advance_info_feedback_hint">Görüşlerinizi bizimle paylaşın</string>
+    <string name="battery_advance_info_feedback_submit">Gönder</string>
+    <string name="battery_advance_info_feedback_title">Neden bu puanı seçtiniz?</string>
+    <string name="battery_advance_info_feedback_type_other">Diğer</string>
+    <string name="battery_advance_info_learn_more_description">Yapay zekayla üretilen içerik hakkında daha fazla bilgi</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano güncelleniyor...
+Özet birkaç dakika içinde kullanılabilecek"</string>
+    <string name="battery_advance_info_negative_feedback_description">Olumsuz geri bildirim</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Hatalı</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Faydalı değil</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Anlaşılması zor</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Kötü işlemler</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Eksik bilgi</string>
+    <string name="battery_advance_info_no_response_error">%1$s yanıt vermiyor. Daha sonra tekrar kontrol edin.</string>
+    <string name="battery_advance_info_positive_feedback_description">Olumlu geri bildirim</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Doğru</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Bilgilendirici</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Anlaması kolay</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Faydalı işlemler</string>
+    <string name="battery_advance_info_settings_footer">"Normal pil ömrü, son 14 gün içindeki etkinliğinize göre hesaplanır.
+Sistem uygulamaları, Pixel cihazınız için gerekli yazılımlardır ve devre dışı bırakılamaz. Özetler yalnızca aktif olarak kullandığınız uygulamaları içerir."</string>
+    <string name="battery_advance_info_since_last_full_charge">Son tam şarjdan bu yana özet</string>
+    <string name="battery_advance_info_update_action">"Google Play Store'da güncelleyin"</string>
+    <string name="battery_advance_info_version_error">Özeti görmek için %1$s uygulamasını güncelleyin</string>
+    <string name="battery_advance_info_wifi_error">"Gemini Nano'yu güncellemek ve özeti görmek için kablosuz ağa bağlanın"</string>
     <string name="battery_saver_reminder_category">Hatırlatıcılar</string>
     <string name="battery_saver_reminder_switch_summary">Pil seviyesi azaldığında hatırlatıcı alın</string>
     <string name="battery_saver_reminder_switch_title">Pil Tasarrufu hatırlatıcıları</string>
@@ -62,7 +95,7 @@ Erişim iznini iptal ederseniz uygulamanın, her sorun raporuyla ilgili bir hata
     <string name="biometric_safety_issue_add_more_fingerprints_title">Daha fazla parmak izi ekleyin</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title_for_work">İş profiline daha fazla parmak izi ekleyin</string>
     <string name="biometric_safety_issue_setup_face_unlock_subtitle">Cihazın kilidini daha kolay açmak için Parmak İzi Kilidi ile birlikte Yüz Tanıma Kilidi\'ni kullanın</string>
-    <string name="biometric_safety_issue_setup_face_unlock_title">Yüz Tanıma Kilidi\'ni kurun</string>
+    <string name="biometric_safety_issue_setup_face_unlock_title">Yüz Tanıma Kilidi kurulumu</string>
     <string name="biometric_safety_issue_setup_face_unlock_title_for_work">İş profilinde Yüz Tanıma Kilidi\'ni kurun</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_subtitle">Cihazın kilidini daha kolay açmak için hem Parmak İzi Kilidi\'ni hem de Yüz Tanıma Kilidi\'ni kurun</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title">Parmak İzi Kilidi ve Yüz Tanıma Kilidi\'ni kurun</string>
@@ -70,6 +103,8 @@ Erişim iznini iptal ederseniz uygulamanın, her sorun raporuyla ilgili bir hata
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Cihazın kilidini daha kolay açmak için Yüz Tanıma Kilidi ile birlikte Parmak İzi Kilidi\'ni kullanın</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Parmak İzi Kilidi\'ni ayarlayın.</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">İş profilinde Parmak İzi Kilidi\'ni ayarlayın</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">"Cihazın kilidini daha kolay açmak için Yüz Tanıma Kilidi'ni ayarlayın"</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">"Cihazın kilidini daha kolay açmak için Parmak İzi Kilidi'ni ayarlayın"</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">İptal</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Cihaz ayarları</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">"Teşhis Aracı'nı çalıştır"</string>
@@ -88,6 +123,10 @@ Erişim iznini iptal ederseniz uygulamanın, her sorun raporuyla ilgili bir hata
     <string name="charging_optimization_remaining_time_label">Saat %1$s olduğunda şarjı dolacak</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Kablosuz şarj doldu •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Saat %1$s olduğunda kablosuz şarj dolacak •</string>
+    <string name="charging_string_battery_charging">Turbo Şarj</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Turbo Şarj</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Turbo Şarj - Tamamen dolacağı saat: %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Turbo Şarj • Tamamen dolacağı saat: %1$s</string>
     <string name="clear_calling_footer">"Net Görüşme Sesi, gizliliğinizi korumak için Google'a ses veya konuşma göndermez.
 
 Net Görüşme Sesi kablosuz çağrıda ve çoğu ağda çalışır, 3G ağlarında ise kullanılamaz."</string>
@@ -177,6 +216,16 @@ Net Görüşme Sesi kablosuz çağrıda ve çoğu ağda çalışır, 3G ağları
     <string name="connectivity_helper_d2d_summary">Aramalar sırasında telefonunuzda bağlantı sorunları olduğunda karşı tarafı bilgilendirin</string>
     <string name="connectivity_helper_d2d_title">Bağlantı bilgilerini paylaşın</string>
     <string name="connectivity_helper_footnote">Aramadaki diğer kişi desteklenen bir cihaz ve ağ kullandığında bağlantı bilgilerini paylaşabilirsiniz</string>
+    <string name="contextual_cursor_dashboard_summary">Gemini ile soru sormak, karşılaştırma yapmak veya içerik oluşturmak için ekranınızdaki nesneleri işaretleyip seçin</string>
+    <string name="contextual_cursor_footer_text">"Sihirli İmleç'i kullanmak için Google uygulamasını "<annotation key="url">varsayılan asistan uygulaması</annotation> olarak ayarlayın</string>
+    <string name="contextual_cursor_footer_u13_text">Sihirli İmleç, 13 yaşından küçüklerin hesaplarında kullanılamaz. <annotation key="url">Sihirli İmleç hakkında daha fazla bilgi edinin</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">"Sihirli İmleç'i başlatmak için imlecinizi hareket ettirin"</string>
+    <string name="contextual_cursor_preferences_category">Tercihler</string>
+    <string name="contextual_cursor_shortcut_title">Klavye kısayolu</string>
+    <string name="contextual_cursor_speed_summary">"Sihirli İmleç'i başlatmak için gerekli imleç oynatma hassasiyetini ayarlayın"</string>
+    <string name="contextual_cursor_speed_title">İmleç oynatma hassasiyeti</string>
+    <string name="contextual_cursor_summary">"Gemini ile soru sormak, karşılaştırma yapmak veya içerik oluşturmak için ekranınızdaki nesneleri işaretleyip seçin. LINK_BEGINSihirli İmleç'in işleyiş şekli hakkında daha fazla bilgi edininLINK_END"</string>
+    <string name="contextual_cursor_title">Sihirli İmleç</string>
     <string name="contextual_timeout_description">Cihazınızı kullanmadığınızda ekranınızı otomatik olarak kapatır</string>
     <string name="contextual_timeout_title">Uyarlanabilir kapanma</string>
     <string name="debugging_data_title">Hata ayıklama verileri</string>
@@ -184,13 +233,12 @@ Net Görüşme Sesi kablosuz çağrıda ve çoğu ağda çalışır, 3G ağları
  "<li>Kablosuz ağa bağlanın</li>"
  "<li>Kablosuz çağrı özelliğini tekrar etkinleştirin</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefonunuz daha sonra otomatik olarak tekrar deneyecektir.</string>
+    <string name="desktop_os_version_title">Masaüstü sürümü</string>
     <string name="device_hub_summary">Cihazınızın en iyi şekilde çalıştığından emin olun</string>
     <string name="device_hub_title">Cihaz sağlığı ve desteği</string>
     <string name="discover_tips_button">İpuçlarını keşfedin</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefonunuz şarj oluyor</string>
-    <string name="double_tap_screen_to_sleep_summary">Ekranı kapatmak için kilit ekranında boş bir alana iki kez dokunun.</string>
-    <string name="double_tap_screen_to_sleep_title">Ekranı kapatmak için iki kez dokunun</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Net Görüşme Sesi kablosuz çağrıda ve çoğu ağda çalışır, 3G ağları
     <string name="keywords_battery_share_settings">pil paylaşımı, ters kablosuz şarj</string>
     <string name="keywords_comfort_filters">Konfor filtreleri, Göz Rahatlığı, Konfor Görünümü, Gece Işığı</string>
     <string name="keywords_contextual_screen_timeout">ekran, zaman aşımı, uyarlanabilir, bağlamsal</string>
-    <string name="keywords_double_tap_screen_to_sleep">Uyku moduna geçmek için iki kez dokunun, ekranı kilitleyin</string>
     <string name="keywords_hearing_devices">işitme zorluğu, işitme kaybı, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, ışıklar, efektler, ışıltı, bildirimler, aramalar, uyarılar, favori kişiler</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, ışıklar, efektler, ışıltı, asistan</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ışıklar, efektler, ışıltı, bildirimler, aramalar, uyarılar</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, ışıklar, efektler, ışıltı</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, ışıklar, efektler, ışıltı, bildirimler, aramalar, uyarılar, favori kişiler</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, ışıklar, efektler, ışıltı, bildirimler, mesajlar, görüşmeler, uyarılar, favori kişiler</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, Gemini, ışıklar, efektler, ışıltı, asistan</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, Gemini, ışıklar, efektler, ışıltı, bildirimler, aramalar, uyarılar</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, ışıklar, efektler, ışıltı</string>
     <string name="keywords_limited_warranty">garanti, sınırlı garanti, taahhüt, onarım, rma, değiştirme</string>
     <string name="keywords_magnifier">Yakınlaştırma, Büyütme, Az görme, Genişlet, büyüt</string>
     <string name="keywords_notification_sound">ses, dokunma teknolojisi, titreşme, titreşim, bildirim, uyarı</string>
@@ -258,24 +306,51 @@ Net Görüşme Sesi kablosuz çağrıda ve çoğu ağda çalışır, 3G ağları
     <string name="keywords_satellite_sos">acil uydu bağlantısı, acil durum</string>
     <string name="keywords_touch_sensitivity">dokunma, hassasiyet, hassas, ekran koruyucu, film, duyarlı, yanıt verme</string>
     <string name="keywords_touch_sensitivity_settings">dokunma, hassasiyet, hassas, ekran koruyucu, film, duyarlı, yanıt verme</string>
+    <string name="keywords_unlock_with_google_account">sıfırlama, kurtarma, google hesabı ile kilit açma, lskf kurtarma, lskf sıfırlama</string>
     <string name="language_picker_page">Dil seçici sayfası</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Daha Fazla Bilgi</a></string>
     <string name="led_preference_title">LED göstergesi kalıpları</string>
     <string name="legal_source_code_description">Açık kaynak olarak kullanıma sunulan bileşenlerin kaynak koduyla ilgili ayrıntıları Pixel yardım merkezinde bulabilirsiniz.</string>
     <string name="legal_source_code_title">Kaynak kodu</string>
+    <string name="light_animations_aria_color_blue">Mavi</string>
+    <string name="light_animations_aria_color_cyan">Camgöbeği</string>
+    <string name="light_animations_aria_color_green">Yeşil</string>
+    <string name="light_animations_aria_color_orange">Turuncu</string>
+    <string name="light_animations_aria_color_pink">Pembe</string>
+    <string name="light_animations_aria_color_purple">Mor</string>
+    <string name="light_animations_aria_color_red">Kırmızı</string>
+    <string name="light_animations_aria_color_soft_red">Yumuşak kırmızı</string>
+    <string name="light_animations_aria_color_teal">Camgöbeği</string>
+    <string name="light_animations_aria_color_white">Beyaz</string>
+    <string name="light_animations_aria_color_yellow">Sarı</string>
+    <string name="light_animations_aria_none">Işık yok</string>
+    <string name="light_animations_btn_done">Bitti</string>
+    <string name="light_animations_btn_preview">Önizleme</string>
+    <string name="light_animations_calls_only">Yalnızca aramalar</string>
+    <string name="light_animations_calls_title">Telefon aramaları</string>
     <string name="light_animations_category_when_to_use">Deneyimleri yönet</string>
-    <string name="light_animations_description">İletişimi koparmadan anın tadını çıkarın. [Pixel Glow], cihazınız yüzüstü dururken önemli etkinliklerden haberdar olmanız için cihazınızın arkasında hafif ışık ve renkler kullanır.</string>
-    <string name="light_animations_favorite_calls_summary">Favori kişileriniz sizi aradığında hafif ışıklar</string>
+    <string name="light_animations_description">İletişimi koparmadan anın tadını çıkarın. HiLight cihazınız yüzüstü dururken önemli etkinliklerden haberdar olmanız için cihazınızın arkasında hafif ışık ve renkler kullanır.</string>
+    <string name="light_animations_favorite_calls_summary">Favori kişileriniz sizi aradığında parlar</string>
     <string name="light_animations_favorite_calls_title">Favori kişilerden çağrılar</string>
+    <string name="light_animations_favorite_message_summary">Favori kişileriniz size mesaj gönderdiğinde parlar</string>
+    <string name="light_animations_favorite_message_title">Favori kişilerden mesajlar</string>
     <string name="light_animations_feedback_summary">Görsel geri bildirim kullanarak temassız etkileşimler</string>
     <string name="light_animations_feedback_title">Gemini ile sohbet</string>
-    <string name="light_animations_footer_note">"Işığa karşı hassasiyetiniz varsa Pixel Glow'u dikkatli kullanın. Işıklı Bildirim özelliğini etkinleştirdiyseniz gelen aramalar için Pixel Glow gösterilmez."</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow önizleme animasyonu</string>
+    <string name="light_animations_footer_note">"Işığa karşı hassasiyetiniz varsa HiLight'ı dikkatli kullanın. Işıklı Bildirim özelliğini etkinleştirdiyseniz gelen aramalar için HiLight gösterilmez."</string>
+    <string name="light_animations_illustration_content_description">HiLight önizleme animasyonu</string>
+    <string name="light_animations_messages_title">Mesajlar</string>
+    <string name="light_animations_picker_subtitle">%1$s için bir renk seçin</string>
+    <string name="light_animations_picker_subtitle_no_contact">Renk seçin</string>
+    <string name="light_animations_picker_title">Favoriler için HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s için HiLight</string>
+    <string name="light_animations_preview_enabled">Önizleme etkin</string>
     <string name="light_animations_summary">Cihazınız yüzüstü dururken bildirimlerden haberdar olmak için hafif ışık ve renklerden yararlanın</string>
-    <string name="light_animations_switch_title">"Pixel Glow'u kullan"</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">"HiLight'ı kullan"</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aç</string>
+    <string name="light_animations_turn_on_in_settings">İlk olarak HiLight ayarlarında etkinleştirin</string>
     <string name="limited_warranty_introduction">Bu cihazla ilgili garantiyi görmek için cihazın satın alındığı ülkeye dokunun. Garantiyi g.co/devicewarranty sayfasında da bulabilirsiniz.</string>
-    <string name="limited_warranty_title">Sınırlı Garanti</string>
+    <string name="limited_warranty_title">Sınırlı garanti</string>
     <string name="night_light_intensity_title">Yoğunluk</string>
     <string name="night_light_schedule_dialog_title">Gece Işığı planlayıcı</string>
     <string name="night_light_shedule_dialog_custom">Özel</string>
@@ -302,11 +377,14 @@ Net Görüşme Sesi kablosuz çağrıda ve çoğu ağda çalışır, 3G ağları
     <string name="phone_ringtone_title">Zil sesi</string>
     <string name="play_application_detail_indication_summary">Güncellemeleri denetleyin</string>
     <string name="play_application_update_entry_title">Uygulama güncellemeleri</string>
+    <string name="power_usage_battery_category">Pil</string>
+    <string name="power_usage_charging_category">Şarj</string>
     <string name="repair_mode_active_summary">Onarım modunda</string>
     <string name="repair_mode_summary">Cihaz onarımı için güvenli ortam</string>
     <string name="repair_mode_title">Onarım modu</string>
     <string name="request_google_account_summary">Bir Google Hesabı ekleyin</string>
     <string name="reset_emoney_title">Osaifu-keitai hizmetleriyle ilgili verileri sil</string>
+    <string name="retail_demo_title">Mağaza demo</string>
     <string name="reverse_charging_auto_turn_on_title">Otomatik olarak aç</string>
     <string name="reverse_charging_charging_wirelessly_message">Telefon kablosuz olarak şarj edildiğinden kullanılamıyor</string>
     <string name="reverse_charging_detail_charging_overheat_message">Aşırı ısındığından kullanılamıyor. Telefonun soğumasını bekleyip tekrar deneyin.</string>
@@ -358,6 +436,7 @@ Denemek için telefonunuzu çevirin."</string>
     <string name="security_settings_face_enroll_too_hot_message">Telefon çok fazla ısındığından Yüz Tanıma Kilidi kurulumu tamamlanamadı. Telefon soğuduktan sonra tekrar deneyin.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Yüz Tanıma Kilidi\'ni atla</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefon çok ısındı</string>
+    <string name="security_settings_fingerprint_description_no_face">"Parmak izleriniz yalnızca cihazda saklanır ve hiçbir zaman Google'a gönderilmez"</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Çocuğunuzun parmak izini kullanarak telefonunun kilidini açın veya uygulamalarda kimliğini doğrulayın</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Çocuğunuzun parmak izleri yalnızca cihazda saklanır, hiçbir zaman Google\'a gönderilmez</string>
     <string name="setup_suggestion_summary">Yalnızca birkaç adım kaldı</string>
@@ -390,6 +469,7 @@ Denemek için telefonunuzu çevirin."</string>
     <string name="speed_boost_title">Spectrum Hız Artışı</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Mobil veya kablosuz ağa bağlanamadığınızda acil durum hizmetleriyle mesajlaşın</string>
+    <string name="supervision_twa_warning">"Chrome'da geçirilen süre olarak sayılır"</string>
     <string name="suw_limited_warranty_title">Sınırlı garanti</string>
     <string name="suw_warranty_next_button_text">Sonraki</string>
     <string name="suw_warranty_ok_button_text">Tamam</string>
@@ -407,6 +487,17 @@ Denemek için telefonunuzu çevirin."</string>
     <string name="touch_sensitivity_title">Ekran koruyucu modu</string>
     <string name="touch_sensitivity_title_v2">Daha yüksek hassasiyet</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Telefonunuzu yüzünüzün önünde tutun</string>
+    <string name="unlock_with_account_toggle_summary">"PIN'inizi veya şifrenizi unutursanız bağlı Google Hesabınızı kullanarak cihazınızın kilidini açabilirsiniz."</string>
+    <string name="unlock_with_account_toggle_title">Google Hesabı ile kilidi açın</string>
+    <string name="unsupported_language_both_message">TalkBack ile Seç ve Dinle, %1$s dilinde kullanılamıyor. Bu dili seçerseniz özellikler devre dışı bırakılır.</string>
+    <string name="unsupported_language_both_title">Ekran okuyucu kapatılsın mı?</string>
+    <string name="unsupported_language_dialog_cancel">İptal</string>
+    <string name="unsupported_language_dialog_turn_off">Kapat</string>
+    <string name="unsupported_language_select_to_speak_message">Seç ve Dinle, %1$s dilinde kullanılamıyor. Bu dili seçerseniz Seç ve Dinle özelliği devre dışı bırakılır.</string>
+    <string name="unsupported_language_select_to_speak_title">Seç ve Dinle devre dışı bırakılsın mı?</string>
+    <string name="unsupported_language_talkback_message">TalkBack, %1$s dilinde kullanılamıyor. Bu dili seçerseniz TalkBack devre dışı bırakılır.</string>
+    <string name="unsupported_language_talkback_title">TalkBack kapatılsın mı?</string>
+    <string name="use_contextual_cursor_title">"Sihirli İmleç'i kullan"</string>
     <string name="vpn_app_bypass">Seçilen uygulamaları hariç tut</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Mevcut operatör uygulamaları</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">"%1$d operatör uygulaması VPN'den hariç tutulsun mu?"</string>

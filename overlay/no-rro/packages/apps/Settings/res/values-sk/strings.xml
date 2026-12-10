@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">hlas, hlasové ovládanie, motorické, ručne, mikrofón, diktovanie, hovorenie, ovládanie</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batéria a nabíjanie</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Súhrn</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Súhrn za obdobie %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Obsah vygenerovaný umelou inteligenciou</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Súhrny spotreby batérie</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Počas nabíjania telefónu sa nemeria spotreba batérie ani čas používania.
+Obvyklá výdrž batérie sa počíta na základe aktivity za posledných 14 dní.
+Systémové aplikácie sú základný softvér pre Pixel a nedajú sa vypnúť. Pre zjednodušenie zahŕňajú súhrny iba aplikácie, ktoré aktívne používate."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Zapnite adaptáciu batérie</string>
 
@@ -174,7 +191,7 @@
     <string name="sound_dashboard_summary">Hlasitosť a hmatová odozva</string>
 
     <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
-    <string name="permissions_usage_summary">Aktivita aplikácie a asistenta s umelou inteligenciou</string>
+    <string name="permissions_usage_summary">Aktivita v aplikáciách a pomocou asistenta s umelou inteligenciou</string>
 
     <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
          select what the USB connection for this device should be used for. This choice
@@ -212,7 +229,7 @@
     <string name="my_device_info_account_preference_title">Účet Google</string>
 
     <!-- Title of the 'Content Capture' feature toggle in the Settings -> Privacy screen [CHAR LIMIT=none]-->
-    <string name="content_capture">Prispôsobiť pomocou dát aplikácií</string>
+    <string name="content_capture">Prispôsobovať pomocou dát aplikácií</string>
 
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title">Okamžitý text</string>

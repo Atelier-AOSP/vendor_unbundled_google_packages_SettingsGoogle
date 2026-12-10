@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">إضافة حساب</string>
     <string name="onboarding_add_location">إضافة موقع جغرافي</string>
+    <string name="onboarding_add_specific_address_v2">إضافة عنوان محدّد</string>
     <string name="onboarding_address_confirm_introduction">يُرجى التأكّد من أنّ عناوينك حديثة ودقيقة، بما في ذلك العناوين المحفوظة مسبقًا. هذا الإجراء ضروري للحصول على آخر المعلومات عن وسائل النقل العام.</string>
     <string name="onboarding_address_error_dialog_message">سيتيح لك ذلك الحصول أولاً بأوّل على آخر مستجدات وسائل النقل العام الخاصة بمسارك وأنت في المنزل أو العمل.</string>
     <string name="onboarding_address_error_dialog_title">يجب ضبط الموقع الجغرافي لكلٍ من المنزل والعمل للمتابعة</string>
     <string name="onboarding_address_introduction">سيتيح لك ذلك الحصول أولاً بأوّل على آخر مستجدات وسائل النقل العام الخاصة بمسارك وأنت في المنزل أو العمل.</string>
     <string name="onboarding_address_introduction_link">مزيد من المعلومات حول عنوانَي المنزل والعمل</string>
+    <string name="onboarding_address_introduction_v2">‏يمكنك استخدام حساب Google نفسه الذي استخدمته في \"خرائط Google\" وعنوانًا محدّدًا لتلقّي آخر المعلومات بشأن وسائل النقل العام في الوقت الفعلي أثناء تواجدك في المنزل أو العمل.</string>
     <string name="onboarding_allset_introduction">ستصبح الإشعارات على شاشة القفل أكثر فائدة عند تعلّمها مسار تنقّلك.</string>
+    <string name="onboarding_allset_introduction_detailed">‏ستصبح الإشعارات على شاشة القفل أكثر فائدة عندما تتعرّف على مسار رحلتك. ويمكنك تعديل هذه الإعدادات في أي وقت من خلال \"الإعدادات\" > \"الأوضاع\" > \"وضع التنقّل\".</string>
     <string name="onboarding_allset_title">تم الانتهاء من عملية الإعداد.</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">المزيد حول أذونات تحديد الموقع الجغرافي</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">‏ليصلك كل جديد عن رحلاتك بالنقل العام على جهازك، يجب ضبط إعدادات \"رصد الموقع الجغرافي في الخلفية\" في \"خرائط Google\" على \"السماح طوال الوقت\" و\"استخدام الموقع الجغرافي الدقيق\".</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">\"رصد الموقع الجغرافي في الخلفية\" مفعَّل</string>
     <string name="onboarding_background_location_positive_content">‏يمكنك تفعيل هذا الخيار من \"الإعدادات\" كي تتمكّن Google من إرسال آخر المستجدات عن وسائل النقل العام في الوقت الفعلي أثناء تواجدك في المنزل أو العمل.</string>
     <string name="onboarding_background_location_positive_title">\"رصد الموقع الجغرافي في الخلفية\" غير مفعَّل</string>
+    <string name="onboarding_button_adjust_settings">ضبط الإعدادات</string>
     <string name="onboarding_button_close">إغلاق</string>
     <string name="onboarding_button_done">تم</string>
     <string name="onboarding_button_next">التالي</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">التخطّي</string>
     <string name="onboarding_button_to_google_wallet">‏الانتقال إلى \"محفظة Google\"</string>
     <string name="onboarding_choose_account">يُرجى اختيار حساب</string>
+    <string name="onboarding_choose_account_v2">اختيار حساب</string>
     <string name="onboarding_confirm_location">تأكيد موقعَي المنزل والعمل</string>
     <string name="onboarding_confirm_permissions">تأكيد إعدادات الموقع الجغرافي</string>
     <string name="onboarding_enable_location_dialog_message">‏تم إيقاف خدمة تحديد الموقع الجغرافي لجهازك. يُرجى تفعيلها كي تتمكّن Google من الوصول إلى تفاصيل رحلتك.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">جارٍ إنشاء الملف الشخصي</string>
     <string name="onboarding_get_started">البدء</string>
     <string name="onboarding_home_address">عنوان المنزل</string>
+    <string name="onboarding_home_location_v2">الموقع الجغرافي للمنزل</string>
     <string name="onboarding_introduction_alternative_sentence_content">يمكنك ضبط الموقع الجغرافي لكلٍ من المنزل والعمل للحصول في الوقت المناسب على آخر المعلومات عن وسائل النقل العام حسب رحلاتك</string>
     <string name="onboarding_introduction_first_sentence_content">يمكنك تحسين تجربة استخدامك لوسائل النقل العام بعرض كل جديد عنها في الوقت الفعلي على الشاشة الرئيسية وشاشة القفل</string>
     <string name="onboarding_introduction_first_sentence_title">ميزة سريعة وسلِسة</string>
@@ -85,12 +91,13 @@
     <string name="onboarding_transit_mode_vibrate_only">اهتزاز فقط</string>
     <string name="onboarding_transit_mode_volume_introduction">يمكنك تخصيص إعدادات مستوى الصوت لوقت استخدام وسائل النقل العام</string>
     <string name="onboarding_work_address">عنوان العمل</string>
+    <string name="onboarding_work_location_v2">الموقع الجغرافي للعمل</string>
     <string name="transit_mode_connectivity_settings_category">إمكانية الاتصال في \"وضع التنقّل\"</string>
     <string name="transit_mode_footer_introduction">يمكنك الاطّلاع على آخر الأخبار في الوقت الفعلي حول أوقات المغادرة والتأخيرات والمسارات البديلة.</string>
     <string name="transit_mode_footer_learn_more_text">طريقة إعداد إشعارات رحلاتك</string>
     <string name="transit_mode_settings_introduction">يمكنك تحديد أوقات لإعادة تفعيل \"وضع التنقّل\" تلقائيًا، وضبط إعدادات مفضّلة لمستوى صوت الجهاز والبلوتوث.</string>
     <string name="transit_mode_settings_title">إعدادات الوضع</string>
     <string name="transit_mode_subtext">يمكنك ضبط مستوى الصوت والبلوتوث وغير ذلك</string>
-    <string name="transit_mode_title">التنقّل</string>
+    <string name="transit_mode_title">النقل العام</string>
     <string name="transit_mode_volume_settings_category">إعدادات مستوى الصوت في \"وضع التنقّل\"</string>
 </resources>

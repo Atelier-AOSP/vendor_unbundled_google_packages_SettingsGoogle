@@ -5,13 +5,17 @@
 package com.google.android.settings.dawn;
 
 import android.accounts.Account;
+import android.app.Activity;
 import android.app.settings.SettingsEnums;
+import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Bitmap;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.provider.Settings;
 import android.text.TextUtils;
 import android.util.Log;
@@ -28,15 +32,21 @@ import androidx.preference.Preference;
 
 import com.android.settings.accounts.AddAccountSettings;
 import com.android.settingslib.HelpUtils;
+import com.android.settingslib.utils.ThreadUtils;
 import com.android.settingslib.widget.IllustrationPreference;
+import com.android.settingslib.widget.ListDialogItemInfo;
+import com.android.settingslib.widget.ListDialogSwitcherPreference;
 import com.android.settingslib.widget.TopIntroPreference;
 
 import com.google.android.settings.dawn.MetricEventProperties.ADDRESS_CHANGE_STATUS;
 import com.google.android.settings.dawn.MetricEventProperties.ADDRESS_EXISTENCE_STATUS;
+import com.google.android.settings.dawn.MetricEventProperties.ONBOARDING_SOURCE_TYPE;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+
+import kotlin.Unit;
 
 public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragment {
     private static final String TAG = "OnboardingAddressFragment";
@@ -57,9 +67,15 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
     private static final String EXTRA_ACCOUNT_NAME = "extra.accountName";
     private static final String EXTRA_RESULT_PERSISTENCE_KEY = "result.persistenceKey";
     private static final String EXTRA_ACCOUNT_TYPES = "account_types";
+    private static final String EXTRA_SKIP_TRANSIT_FRAGMENT = "skip_transit_fragment";
+    private static final String EXTRA_LAUNCHED_FROM_WALLET = "launched_from_wallet";
+    private static final String EXTRA_ENTRY_SOURCE = "entry_source";
+    // Result of SettingsIntelligence's transit onboarding when the user leaves the flow.
+    private static final int RESULT_EXIT_ONBOARDING = 111; // ???
     // GMS account settings screen ids for the home and work address editors; no public constants.
     private static final int SCREEN_ID_HOME_ADDRESS = 10759;
     private static final int SCREEN_ID_WORK_ADDRESS = 10760;
+    private static final long DOUBLE_CLICK_INTERVAL_MS = 1000L;
 
     private AccountInfoViewModel mAccountInfoViewModel;
     private String[] mAccountItems;
@@ -72,6 +88,7 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
     ActivityResultLauncher<Intent> mHomeAddressActivityResultLauncher;
     private LocationHistoryViewModel mLocationHistoryViewModel;
     private int mSelectIndex;
+    ActivityResultLauncher<Intent> mTransitActivityResultLauncher;
     private UserAddressesViewModel mUserAddressViewModel;
     Preference mWorkAddrPref;
     private ActivityResultLauncher<Intent> mWorkAddressActivityResultLauncher;
@@ -88,6 +105,7 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
     private boolean mHasWorkAddressLoaded = false;
     boolean mPendingHomeAddressConfirmation = false;
     private boolean mPendingWorkAddressConfirmation = false;
+    private long mLastClickTime = 0;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -98,7 +116,11 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         Log.d(TAG, "onCreatePreferences");
-        addPreferencesFromResource(R.xml.onboarding_address);
+        if (OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+            addPreferencesFromResource(R.xml.onboarding_address_v2);
+        } else {
+            addPreferencesFromResource(R.xml.onboarding_address);
+        }
     }
 
     @Override
@@ -127,18 +149,13 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
         introduction.setLearnMoreAction(v -> openLearnMorePage());
         mAddressPreviewPref = findPreference(KEY_PREVIEW);
         Context context = requireContext();
+        ViewModelProvider provider = new ViewModelProvider(requireActivity());
+        mUserAddressViewModel = provider.get(UserAddressesViewModel.class);
+        mLocationHistoryViewModel = provider.get(LocationHistoryViewModel.class);
+        mAccountInfoViewModel = provider.get(AccountInfoViewModel.class);
+        mDataStoreViewModel = provider.get(DataStoreViewModel.class);
         mAccountPref = findPreference(KEY_ACCOUNT);
-        if (OnboardingUtils.getAccounts(context).length > 1) {
-            mAccountPref.setSelectable(true);
-            mAccountPref.setOnPreferenceClickListener(preference -> {
-                showAccountPicker(
-                        OnboardingUtils.getAccountsName(context),
-                        OnboardingUtils.getActiveAccount(context).name);
-                return true;
-            });
-        } else {
-            mAccountPref.setSelectable(false);
-        }
+        configureAccountPreference(mAccountPref, context);
         mHomeAddrPref = findPreference(KEY_HOME_ADDRESS);
         mHomeAddrPref.setWidgetLayoutResource(R.layout.preference_widget_add);
         mHomeAddrPref.setOnPreferenceClickListener(preference -> {
@@ -165,11 +182,6 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
             }
             return true;
         });
-        ViewModelProvider provider = new ViewModelProvider(requireActivity());
-        mUserAddressViewModel = provider.get(UserAddressesViewModel.class);
-        mLocationHistoryViewModel = provider.get(LocationHistoryViewModel.class);
-        mAccountInfoViewModel = provider.get(AccountInfoViewModel.class);
-        mDataStoreViewModel = provider.get(DataStoreViewModel.class);
         mDataStoreViewModel
                 .getTransitSettingsLaunched()
                 .observe(
@@ -217,10 +229,23 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
                 .observe(
                         getViewLifecycleOwner(),
                         name -> {
-                            if (mAccountPref != null && name != null) {
-                                mAccountPref.setTitle(name);
-                            } else {
+                            if (mAccountPref == null || name == null) {
                                 Log.w(TAG, "no account set");
+                                return;
+                            }
+                            if (!OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+                                mAccountPref.setTitle(name);
+                                return;
+                            }
+                            AccountItem account = findCachedAccount(name);
+                            String displayName =
+                                    account != null ? account.getDisplayName() : null;
+                            if (TextUtils.isEmpty(displayName)) {
+                                mAccountPref.setTitle(name);
+                                mAccountPref.setSummary(null);
+                            } else {
+                                mAccountPref.setTitle(displayName);
+                                mAccountPref.setSummary(name);
                             }
                         });
         mAccountInfoViewModel
@@ -233,15 +258,17 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
                             }
                             if (bitmap != null) {
                                 mAccountPref.setIcon(new BitmapDrawable(getResources(), bitmap));
-                                return;
+                            } else {
+                                Log.d(TAG, "use default icon");
+                                Drawable accountIcon =
+                                        OnboardingUtils.getIconForAccount(
+                                                OnboardingUtils.getActiveAccount(context),
+                                                context);
+                                if (accountIcon != null) {
+                                    mAccountPref.setIcon(accountIcon);
+                                }
                             }
-                            Log.d(TAG, "use default icon");
-                            Drawable accountIcon =
-                                    OnboardingUtils.getIconForAccount(
-                                            OnboardingUtils.getActiveAccount(context), context);
-                            if (accountIcon != null) {
-                                mAccountPref.setIcon(accountIcon);
-                            }
+                            configureAccountPreference(mAccountPref, context);
                         });
         getMetricsFeatureProvider()
                 .action(
@@ -325,14 +352,17 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
                         status.getValue());
     }
 
-    private static void updateAddressPreference(Preference preference, AddressData addressData) {
+    private void updateAddressPreference(Preference preference, AddressData addressData) {
         switch (addressData.status) {
             case SUCCESS:
                 preference.setSummary(addressData.address);
                 preference.setWidgetLayoutResource(R.layout.preference_widget_edit);
                 break;
             case EMPTY:
-                preference.setSummary(R.string.onboarding_add_location);
+                preference.setSummary(
+                        OnboardingUtils.isUiRefreshV2Enabled(requireContext())
+                                ? R.string.onboarding_add_specific_address_v2
+                                : R.string.onboarding_add_location);
                 preference.setWidgetLayoutResource(R.layout.preference_widget_add);
                 break;
             case ERROR_CANNOT_FETCH:
@@ -368,10 +398,14 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
         }
         TopIntroPreference introduction = findPreference(KEY_INTRODUCTION);
         if (introduction != null) {
-            introduction.setTitle(
-                    mIsHomeAddressAdded || mIsWorkAddressAdded
-                            ? R.string.onboarding_address_confirm_introduction
-                            : R.string.onboarding_address_introduction);
+            if (OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+                introduction.setTitle(R.string.onboarding_address_introduction_v2);
+            } else {
+                introduction.setTitle(
+                        mIsHomeAddressAdded || mIsWorkAddressAdded
+                                ? R.string.onboarding_address_confirm_introduction
+                                : R.string.onboarding_address_introduction);
+            }
         }
         if (mInitialAddressMetricRecorded) {
             return;
@@ -478,10 +512,47 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
     }
 
     private void onNextBtnClick(View view) {
+        long now = SystemClock.elapsedRealtime();
+        if (now - mLastClickTime < DOUBLE_CLICK_INTERVAL_MS) {
+            Log.d(TAG, "Prevented double click on next button.");
+            return;
+        }
+        mLastClickTime = now;
         if (!mInitialPermissionsEnabled) {
             Log.d(TAG, "launch permission fragment");
             launchFragment(new OnboardingPermissionsFragment(), TAG_PERMISSION);
-        } else if (mIsTransitSettingsLaunched || isWorkProfile()) {
+            return;
+        }
+        if (!OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+            launchFallbackFragment();
+            return;
+        }
+        Log.d(TAG, "launch transit intent");
+        Intent intent = new Intent(OnboardingUtils.ACTION_TRANSIT_ONBOARDING);
+        intent.setPackage(OnboardingUtils.SETTINGS_INTELLIGENCE_PACKAGE);
+        intent.putExtra(EXTRA_SKIP_TRANSIT_FRAGMENT, mIsTransitSettingsLaunched || isWorkProfile());
+        boolean launchedFromWallet = false;
+        int entrySource = ONBOARDING_SOURCE_TYPE.UNKNOWN.getValue();
+        if (requireActivity() instanceof OnboardingSettingsActivity) {
+            OnboardingSettingsActivity activity = (OnboardingSettingsActivity) requireActivity();
+            launchedFromWallet = activity.isLaunchedFromWallet();
+            entrySource =
+                    new ViewModelProvider(activity)
+                            .get(EntrySourceViewModel.class)
+                            .getEntrySourceValue();
+        }
+        intent.putExtra(EXTRA_LAUNCHED_FROM_WALLET, launchedFromWallet);
+        intent.putExtra(EXTRA_ENTRY_SOURCE, entrySource);
+        try {
+            mTransitActivityResultLauncher.launch(intent);
+        } catch (ActivityNotFoundException e) {
+            Log.e(TAG, "Failed to launch transit onboarding activity, fallback to V1", e);
+            launchFallbackFragment();
+        }
+    }
+
+    private void launchFallbackFragment() {
+        if (mIsTransitSettingsLaunched || isWorkProfile()) {
             Log.d(TAG, "launch finish fragment");
             launchFragment(new OnboardingFinishFragment(), TAG_FINISH);
         } else {
@@ -552,6 +623,7 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
                             Log.d(TAG, "onActivityResult, add account result");
                             Context context = requireContext();
                             updateActiveAccount();
+                            configureAccountPreference(mAccountPref, context);
                             resetAddressLoadingState();
                             mTriggerByAccountChange = true;
                             mLocationHistoryViewModel.requestLocationHistoryStatus(
@@ -582,6 +654,26 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
                             mUserAddressViewModel.requestWorkAddress(
                                     OnboardingUtils.getActiveAccountIndex(requireContext()),
                                     getVersionInfo(result));
+                        });
+        mTransitActivityResultLauncher =
+                registerForActivityResult(
+                        new ActivityResultContracts.StartActivityForResult(),
+                        result -> {
+                            if (result == null) {
+                                return;
+                            }
+                            int resultCode = result.getResultCode();
+                            FragmentActivity activity = getActivity();
+                            if (!(activity instanceof OnboardingSettingsActivity)) {
+                                return;
+                            }
+                            if (resultCode == Activity.RESULT_OK) {
+                                Log.d(TAG, "Transit completed. Finishing onboarding.");
+                                ((OnboardingSettingsActivity) activity).finishOnboarding();
+                            } else if (resultCode == RESULT_EXIT_ONBOARDING) {
+                                Log.d(TAG, "User exited onboarding. Just finishing activity.");
+                                activity.finish();
+                            }
                         });
     }
 
@@ -636,5 +728,148 @@ public class OnboardingAddressFragment extends CollapsingToolbarFooterBaseFragme
             return;
         }
         mUserAddressViewModel.init((MainServiceRequester) requireActivity(), mAccountInfoViewModel);
+    }
+
+    void configureAccountPreference(Preference preference, Context context) {
+        boolean uiRefreshV2Enabled = OnboardingUtils.isUiRefreshV2Enabled(context);
+        Log.d(TAG, "configureAccountPreference, uiRefreshV2Enabled: " + uiRefreshV2Enabled);
+        if (preference == null) {
+            return;
+        }
+        int accountCount = OnboardingUtils.getAccounts(context).length;
+        boolean selectable = uiRefreshV2Enabled ? accountCount >= 1 : accountCount > 1;
+        preference.setSelectable(selectable);
+        if (!selectable) {
+            if (uiRefreshV2Enabled && preference instanceof ListDialogSwitcherPreference) {
+                ((ListDialogSwitcherPreference) preference).setOnItemSelectedListener(null);
+            }
+            preference.setOnPreferenceClickListener(null);
+            return;
+        }
+        if (!uiRefreshV2Enabled || !(preference instanceof ListDialogSwitcherPreference)) {
+            preference.setOnPreferenceClickListener(
+                    pref -> {
+                        showAccountPicker(
+                                OnboardingUtils.getAccountsName(context),
+                                OnboardingUtils.getActiveAccount(context).name);
+                        return true;
+                    });
+            return;
+        }
+        ListDialogSwitcherPreference switcher = (ListDialogSwitcherPreference) preference;
+        switcher.initialize(getViewLifecycleOwner());
+        switcher.setDialogTitle(getString(R.string.onboarding_choose_account_v2));
+        String[] accountNames = OnboardingUtils.getAccountsName(context);
+        Account activeAccount = OnboardingUtils.getActiveAccount(context);
+        String activeAccountName = activeAccount != null ? activeAccount.name : null;
+        ThreadUtils.postOnBackgroundThread(
+                () -> loadAccountSwitcherItems(switcher, accountNames, activeAccountName, context));
+        switcher.setDialogButton(
+                getString(R.string.onboarding_add_account),
+                context.getDrawable(R.drawable.dawn_ic_add),
+                () -> {
+                    mCurrentAccounts = OnboardingUtils.getAccounts(context);
+                    launchAddAccountScreen();
+                    return Unit.INSTANCE;
+                });
+        switcher.setOnItemSelectedListener(
+                item -> {
+                    onAccountSwitched(context, item.getId());
+                    return Unit.INSTANCE;
+                });
+    }
+
+    /** Builds the switcher items off the main thread; avatars are decoded synchronously. */
+    private void loadAccountSwitcherItems(
+            ListDialogSwitcherPreference switcher,
+            String[] accountNames,
+            String activeAccountName,
+            Context context) {
+        List<ListDialogItemInfo> items = new ArrayList<>();
+        for (String accountName : accountNames) {
+            Drawable checkIcon =
+                    TextUtils.equals(accountName, activeAccountName)
+                            ? context.getDrawable(com.android.settings.R.drawable.ic_check_24dp)
+                            : null;
+            AccountItem account = findCachedAccount(accountName);
+            Uri avatarUri = account != null ? account.getAvatarUri() : null;
+            String displayName = account != null ? account.getDisplayName() : null;
+            String title;
+            String summary;
+            if (TextUtils.isEmpty(displayName)) {
+                title = accountName;
+                summary = null;
+            } else {
+                title = displayName;
+                summary = accountName;
+            }
+            Drawable icon = null;
+            if (avatarUri != null) {
+                Bitmap avatar = mAccountInfoViewModel.getBitmapFromUri(avatarUri);
+                if (avatar != null) {
+                    icon = new BitmapDrawable(context.getResources(), avatar);
+                }
+            }
+            if (icon == null) {
+                icon =
+                        OnboardingUtils.getIconForAccount(
+                                new Account(accountName, OnboardingUtils.ACCOUNT_TYPE_GOOGLE),
+                                context);
+            }
+            items.add(new ListDialogItemInfo(accountName, title, summary, icon, checkIcon));
+        }
+        ThreadUtils.postOnMainThread(
+                () -> {
+                    if (!isAdded()) {
+                        return;
+                    }
+                    switcher.setItems(items);
+                    if (activeAccountName == null) {
+                        return;
+                    }
+                    for (ListDialogItemInfo item : items) {
+                        if (TextUtils.equals(item.getId(), activeAccountName)) {
+                            switcher.onItemSelected(item);
+                            return;
+                        }
+                    }
+                });
+    }
+
+    private void onAccountSwitched(Context context, String accountName) {
+        String[] accountNames = OnboardingUtils.getAccountsName(context);
+        int index = -1;
+        for (int i = 0; i < accountNames.length; i++) {
+            if (TextUtils.equals(accountNames[i], accountName)) {
+                index = i;
+                break;
+            }
+        }
+        if (index == -1 || index == OnboardingUtils.getActiveAccountIndex(context)) {
+            return;
+        }
+        Account account = new Account(accountName, OnboardingUtils.ACCOUNT_TYPE_GOOGLE);
+        OnboardingUtils.setActiveAccount(account);
+        mAccountInfoViewModel.fetchAccountAvatar(account.name);
+        resetAddressLoadingState();
+        int activeIndex = OnboardingUtils.getActiveAccountIndex(context);
+        Log.d(TAG, "Account change, active index: " + activeIndex);
+        mTriggerByAccountChange = true;
+        mLocationHistoryViewModel.requestLocationHistoryStatus(activeIndex);
+        mUserAddressViewModel.requestHomeAddress(activeIndex, null);
+        mUserAddressViewModel.requestWorkAddress(activeIndex, null);
+    }
+
+    private AccountItem findCachedAccount(String accountName) {
+        List<AccountItem> accounts = mAccountInfoViewModel.getAccountCache();
+        if (accounts == null) {
+            return null;
+        }
+        for (AccountItem account : accounts) {
+            if (TextUtils.equals(account.getName(), accountName)) {
+                return account;
+            }
+        }
+        return null;
     }
 }

@@ -103,7 +103,7 @@
     <string name="three_finger_tap_launch_gemini">Iniciar Gemini</string>
 
     <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
-    <string name="accessibility_disability_support_title">Contactar con Asistencia para Personas con Discapacidad de Google</string>
+    <string name="accessibility_disability_support_title">Contactar con Asistencia de Google para Personas con Discapacidad</string>
 
     <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
     <string name="hac_disclaimer_message">Puede aumentar el volumen de audio para mejorar la compatibilidad con las telebobinas y reducir el ruido no deseado</string>
@@ -131,6 +131,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voz, control por voz, habilidades motoras, motricidad, mano, micrófono, dictado, hablar, controlar</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batería y carga</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Resumen</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Resumen del %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Contenido generado por IA</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Resúmenes del uso de batería</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"El uso de batería y el tiempo de pantalla no se miden mientras el teléfono se está cargando.
+La duración habitual de la batería se calcula según tu actividad de los últimos 14 días.
+Las aplicaciones del sistema son software esencial para tu Pixel y no se pueden desactivar. Para simplificar, los resúmenes solo incluyen las aplicaciones que usas activamente."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activar batería inteligente</string>

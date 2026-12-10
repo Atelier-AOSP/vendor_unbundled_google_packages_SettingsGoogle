@@ -7,6 +7,8 @@
     android:id="@+id/face_enroll_confirmation"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    app:sudAnimationIcon="@raw/icon_lock"
+    app:sudIsAnimatedIconDelayed="false"
     style="@style/FaceLayoutTheme">
     <LinearLayout
         android:orientation="vertical"

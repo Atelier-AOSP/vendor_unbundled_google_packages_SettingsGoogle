@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/wifi_selection_screen_title">
+    <com.android.settingslib.widget.SpacePreference android:layout_height="@dimen/wifi_toggle_padding_top"/>
+    <com.android.settingslib.RestrictedSwitchPreference
+        android:title="@string/wifi_toggle_title"
+        android:key="main_toggle_wifi"
+        android:summaryOff="@string/wifi_toggle_summary_off"
+        settings:allowDividerAbove="true"/>
+    <PreferenceCategory
+        android:title="@string/wifi_entries_title"
+        android:key="wifi_entries"/>
+    <com.android.settingslib.widget.FooterPreference
+        android:persistent="false"
+        android:selectable="false"
+        android:key="pref_wifi_selection_screen_footer_key"
+        settings:controller="com.google.android.settings.troubleshooting.WifiSelectionFooterPreferenceController"
+        settings:searchable="false"/>
+</PreferenceScreen>

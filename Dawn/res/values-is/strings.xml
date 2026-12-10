@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Bæta reikningi við</string>
     <string name="onboarding_add_location">Bæta staðsetningu við</string>
+    <string name="onboarding_add_specific_address_v2">Bæta við tilteknu heimilisfangi</string>
     <string name="onboarding_address_confirm_introduction">Staðfestu að heimilisföngin þín séu rétt, þ.m.t. þau sem þú hefur áður vistað. Þetta er nauðsynlegt svo að hægt sé að senda þér samgöngutilkynningar.</string>
     <string name="onboarding_address_error_dialog_message">Þetta gerir þér kleift að fá tímanlegar samgöngutilkynningar um ferðirnar þínar á milli vinnu og heimilis áður en þú leggur af stað</string>
     <string name="onboarding_address_error_dialog_title">Skráðu heimilisfang vinnu og heimilis til að halda áfram</string>
     <string name="onboarding_address_introduction">Þetta gerir þér kleift að fá tímanlegar samgöngutilkynningar um ferðirnar þínar á milli vinnu og heimilis áður en þú leggur af stað.</string>
     <string name="onboarding_address_introduction_link">Nánar um heimilisföng vinnu og heimilis</string>
+    <string name="onboarding_address_introduction_v2">Notaðu sama Google-reikning og Kort og tilgreindu heimilisfang til að fá tímanlegar samgönguupplýsingar þegar þú ert heima eða í vinnunni.</string>
     <string name="onboarding_allset_introduction">Tilkynningar á lásskjá verða gagnlegri eftir því sem þær læra meira inn á daglegar ferðir þínar.</string>
+    <string name="onboarding_allset_introduction_detailed">Tilkynningar á lásskjá verða gagnlegri eftir því sem þær læra meira inn á daglegar ferðir þínar. Þú getur breytt þessum stillingum hvenær sem er í Stillingar > Stillingar > Samgöngustilling.</string>
     <string name="onboarding_allset_title">Þá er allt klárt!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Nánar um staðsetningarheimildir</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Uppfærðu stillingar bakgrunnsstaðsetningar Google-korta í „Leyfa alltaf“ og „Nota nákvæma staðsetningu“ til að fá tilkynningar um ferðir milli vinnu og heimilis í tækinu þínu.</string>
@@ -27,6 +30,7 @@ Breytingar á þessari stillingu gætu haft áhrif á aðra eiginleika í Kortum
     <string name="onboarding_background_location_negative_title">Kveikt er á bakgrunnsstaðsetningu</string>
     <string name="onboarding_background_location_positive_content">Kveiktu á þessu í stillingunum til að gera Google kleift að senda þér tímanlegar samgönguupplýsingar þegar þú ert heima eða í vinnunni.</string>
     <string name="onboarding_background_location_positive_title">Slökkt er á bakgrunnsstaðsetningu</string>
+    <string name="onboarding_button_adjust_settings">Breyta stillingum</string>
     <string name="onboarding_button_close">Loka</string>
     <string name="onboarding_button_done">Lokið</string>
     <string name="onboarding_button_next">Áfram</string>
@@ -34,6 +38,7 @@ Breytingar á þessari stillingu gætu haft áhrif á aðra eiginleika í Kortum
     <string name="onboarding_button_skip">Sleppa</string>
     <string name="onboarding_button_to_google_wallet">Fara í Google-veski</string>
     <string name="onboarding_choose_account">Veldu reikning</string>
+    <string name="onboarding_choose_account_v2">Veldu reikning</string>
     <string name="onboarding_confirm_location">Staðfestu heimilisfang vinnu og heimilis</string>
     <string name="onboarding_confirm_permissions">Staðfesta staðsetningarstillingar</string>
     <string name="onboarding_enable_location_dialog_message">Slökkt er á staðsetningu tækisins. Kveiktu á henni til að veita Google upplýsingar um ferðir þínar á milli vinnu og heimilis.</string>
@@ -47,6 +52,7 @@ Breytingar á þessari stillingu gætu haft áhrif á aðra eiginleika í Kortum
     <string name="onboarding_finish_title">Býr til prófíl</string>
     <string name="onboarding_get_started">Hefjast handa</string>
     <string name="onboarding_home_address">Heimilisfang</string>
+    <string name="onboarding_home_location_v2">Heimilisfang</string>
     <string name="onboarding_introduction_alternative_sentence_content">Skráðu heimilisfang vinnu og heimilis til að fá tímanlegar samgöngutilkynningar um ferðir þínar á milli vinnu og heimilis</string>
     <string name="onboarding_introduction_first_sentence_content">Hámarkaðu skilvirkni ferðanna þinna með tilkynningum á heima- og lásskjánum þínum í rauntíma</string>
     <string name="onboarding_introduction_first_sentence_title">Hratt og hnökralaust</string>
@@ -68,8 +74,8 @@ Breytingar á þessari stillingu gætu haft áhrif á aðra eiginleika í Kortum
     <string name="onboarding_no_data_network_dialog_title">Eitthvað fór úrskeiðis</string>
     <string name="onboarding_permission_dialog_negative">Hætta við</string>
     <string name="onboarding_permission_dialog_positive">Stillingar tímalínu</string>
-    <string name="onboarding_permissions_error_dialog_message">Til að halda áfram þarf að vera kveikt á báðum stillingunum. Það veitir Google-kortum aðgang að upplýsingum um ferðir þínar á milli vinnu og heimilis til að fínstilla þær.</string>
-    <string name="onboarding_permissions_error_dialog_title">Staðfesta báðar staðsetningarstillingar</string>
+    <string name="onboarding_permissions_error_dialog_message">Til að þú getir haldið áfram þarf að vera kveikt á báðum stillingunum. Það veitir Google-kortum aðgang að upplýsingum um ferðir þínar á milli vinnu og heimilis til að fínstilla þær.</string>
+    <string name="onboarding_permissions_error_dialog_title">Staðfestu báðar staðsetningarstillingar</string>
     <string name="onboarding_permissions_introduction">Veittu Google-kortum aðgang að upplýsingum um ferðir þínar á milli vinnu og heimilis til að fínstilla þær. Til að halda áfram þarf að vera kveikt á báðum stillingunum.</string>
     <string name="onboarding_set_location">Skráðu heimilisfang vinnu og heimilis</string>
     <string name="onboarding_setup_transit_mode">Setja samgöngustillingu upp</string>
@@ -85,6 +91,7 @@ Breytingar á þessari stillingu gætu haft áhrif á aðra eiginleika í Kortum
     <string name="onboarding_transit_mode_vibrate_only">Aðeins titringur</string>
     <string name="onboarding_transit_mode_volume_introduction">Stilltu hljóðstyrkinn á meðan þú ferðast með almenningssamgöngum</string>
     <string name="onboarding_work_address">Heimilisfang vinnu</string>
+    <string name="onboarding_work_location_v2">Vinnustaðsetning</string>
     <string name="transit_mode_connectivity_settings_category">Tengigeta í almenningssamgöngum</string>
     <string name="transit_mode_footer_introduction">Vertu með á nótunum varðandi ferðir þínar á milli vinnu og heimilis með rauntímatilkynningum um brottfarartíma, tafir og tillögur að öðrum leiðum</string>
     <string name="transit_mode_footer_learn_more_text">Setja upp tilkynningar um ferðir á milli vinnu og heimilis</string>

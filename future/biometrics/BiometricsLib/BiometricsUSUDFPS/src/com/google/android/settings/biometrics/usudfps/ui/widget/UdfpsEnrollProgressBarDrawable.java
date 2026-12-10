@@ -17,6 +17,7 @@ import android.os.VibrationAttributes;
 import android.os.VibrationEffect;
 import android.os.Vibrator;
 import android.util.AttributeSet;
+import android.util.Log;
 import android.view.accessibility.AccessibilityManager;
 import android.view.animation.DecelerateInterpolator;
 import android.view.animation.Interpolator;
@@ -28,6 +29,7 @@ import androidx.annotation.Nullable;
 import com.android.settings.R;
 
 public class UdfpsEnrollProgressBarDrawable extends Drawable {
+    private static final String TAG = "UsUdfpsProgressBar";
     private static final Interpolator DEACCEL = new DecelerateInterpolator();
     private static final VibrationEffect VIBRATE_EFFECT_ERROR =
             VibrationEffect.createWaveform(new long[] {0, 5, 55, 60}, -1);
@@ -153,6 +155,10 @@ public class UdfpsEnrollProgressBarDrawable extends Drawable {
         if (mRemainingSteps == remaining && mTotalSteps == total) {
             return;
         }
+        if (total > 0 && remaining == 0) {
+            Log.d(TAG, "performHaptic: Bypassing redundant final vibration");
+            return;
+        }
         if (mVibrator == null) {
             return;
         }
@@ -179,7 +185,11 @@ public class UdfpsEnrollProgressBarDrawable extends Drawable {
                     Process.myUid(),
                     mContext.getOpPackageName(),
                     SUCCESS_VIBRATION_EFFECT,
-                    getClass().getSimpleName() + "::OnEnrollmentProgress",
+                    String.format(
+                            "%s::OnEnrollmentProgress(remaining=%d, total=%d)",
+                            getClass().getSimpleName(),
+                            remaining,
+                            total),
                     HARDWARE_FEEDBACK_VIBRATION_ATTRIBUTES);
         }
     }

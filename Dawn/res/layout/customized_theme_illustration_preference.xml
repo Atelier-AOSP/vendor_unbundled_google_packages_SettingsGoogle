@@ -13,10 +13,11 @@
         android:gravity="center_vertical"
         android:layout_gravity="center"
         android:orientation="vertical"
+        android:paddingTop="22dp"
+        android:paddingBottom="14dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:paddingHorizontal="@dimen/settingslib_illustration_padding"
-        android:paddingVertical="@dimen/settingslib_illustration_vertical_padding">
+        android:paddingHorizontal="16dp">
         <ImageView
             android:id="@+id/background_view"
             android:layout_gravity="center"

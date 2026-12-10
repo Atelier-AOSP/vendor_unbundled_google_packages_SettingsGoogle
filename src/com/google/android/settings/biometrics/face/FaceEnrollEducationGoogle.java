@@ -6,6 +6,7 @@ package com.google.android.settings.biometrics.face;
 
 import android.app.settings.SettingsEnums;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -92,5 +93,28 @@ public class FaceEnrollEducationGoogle extends FaceEnrollEducation {
             intent.putExtra("gaze_enabled", mSwitchGaze.isChecked());
         }
         super.onNextButtonClick(view);
+    }
+
+    @Override
+    public void setContentView(int layoutResID) {
+        if (layoutResID == com.android.settings.R.layout.face_enroll_education && isDesktop()) {
+            layoutResID = R.layout.face_enroll_education_desktop;
+        }
+        super.setContentView(layoutResID);
+    }
+
+    @Override
+    public void adjustIllustrationLottiePosition() {
+        if (isDesktop()) {
+            return;
+        }
+        super.adjustIllustrationLottiePosition();
+    }
+
+    private boolean isDesktop() {
+        // ??? Stock checks FEATURE_PC, then returns false: R8 folded a second condition
+        // (likely a build-time flag) that can't be recovered.
+        getPackageManager().hasSystemFeature(PackageManager.FEATURE_PC);
+        return false;
     }
 }

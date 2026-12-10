@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Бүртгэл нэмнэ үү</string>
     <string name="onboarding_add_location">Байршил нэмнэ үү</string>
+    <string name="onboarding_add_specific_address_v2">Тодорхой хаяг нэмнэ үү</string>
     <string name="onboarding_address_confirm_introduction">Өмнө нь хадгалсан хаягуудыг оруулаад таны хаяг яг одоогийн, үнэн зөв эсэхийг баталгаажуулна уу. Энэ нь танд нийтийн тээврийн шинэ мэдээлэл өгөхөд шаардлагатай.</string>
     <string name="onboarding_address_error_dialog_message">Энэ нь таныг гэртээ, ажил дээрээ байх үед ажил, гэрийн хоорондох зайн талаарх шинэ мэдээллийг цаг тухайд нь авах боломжийг олгоно</string>
     <string name="onboarding_address_error_dialog_title">Үргэлжлүүлэхийн тулд гэр, ажлын байршил тохируулна уу</string>
     <string name="onboarding_address_introduction">Энэ нь таныг гэртээ, ажил дээрээ байх үед ажил, гэрийн хоорондох зайн талаарх шинэ мэдээллийг цаг тухайд нь авах боломжийг олгоно.</string>
     <string name="onboarding_address_introduction_link">Гэр, ажлынхаа хаягийн талаар нэмэлт мэдээлэл аваарай</string>
+    <string name="onboarding_address_introduction_v2">Гэртээ эсвэл ажил дээрээ байхдаа нийтийн тээврийн мэдээллийг цаг алдалгүй авахын тулд Газрын зураг дээрхтэй ижил Google Бүртгэл болон тодорхой хаяг ашиглана уу.</string>
     <string name="onboarding_allset_introduction">Түгжээтэй дэлгэцийн мэдэгдэл таны ажилдаа ирж, очих замыг мэддэг болсноор илүү тустай болно.</string>
+    <string name="onboarding_allset_introduction_detailed">Түгжээтэй дэлгэцийн мэдэгдэл таны ажилдаа ирж, очих замыг мэддэг болсноор илүү тустай болно. Та эдгээр тохиргоог Тохиргоо > Горим > Транзит горимоос хүссэн үедээ өөрчлөх боломжтой.</string>
     <string name="onboarding_allset_title">Тохируулж дууслаа!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Байршлын зөвшөөрлийн талаар нэмэлт мэдээлэл авах</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Төхөөрөмж дээрээ ажил, гэр лүүгээ очих замын нийтийн тээврийн шинэ мэдээллийг авахын тулд Google Газрын зургийн арын байршлын тохиргоогоо \"Байнга зөвшөөрөх\", \"Нарийвчилсан байршлыг ашиглах\" болгож шинэчилнэ үү.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Арын байршил асаалттай байна</string>
     <string name="onboarding_background_location_positive_content">Google-д таныг гэрт, ажил дээрээ байх үед нийтийн тээврийн цагаа олсон мэдээлэл илгээхийг зөвшөөрөхийн тулд Тохиргооноос асаана уу.</string>
     <string name="onboarding_background_location_positive_title">Арын байршил унтраалттай байна</string>
+    <string name="onboarding_button_adjust_settings">Тохиргоог тохируулах</string>
     <string name="onboarding_button_close">Хаах</string>
     <string name="onboarding_button_done">Болсон</string>
     <string name="onboarding_button_next">Дараах</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Алгасах</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet руу очих</string>
     <string name="onboarding_choose_account">Бүртгэл сонгох</string>
+    <string name="onboarding_choose_account_v2">Бүртгэл сонгох</string>
     <string name="onboarding_confirm_location">Гэр, ажлын байршлыг баталгаажуулах</string>
     <string name="onboarding_confirm_permissions">Байршлын тохиргоог баталгаажуулах</string>
     <string name="onboarding_enable_location_dialog_message">Таны төхөөрөмжийн байршил унтраасан байна. Үүнийг асаана уу. Ингэснээр Google таны ажил, гэр лүүгээ очих замын талаарх дэлгэрэнгүй мэдээлэлд хандах боломжтой.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Профайл үүсгэж байна</string>
     <string name="onboarding_get_started">Эхлүүлэх</string>
     <string name="onboarding_home_address">Гэрийн хаяг</string>
+    <string name="onboarding_home_location_v2">Гэрийн байршил</string>
     <string name="onboarding_introduction_alternative_sentence_content">Ажилдаа ирж, очих талаарх нийтийн тээврийн цагаа олсон шинэ мэдээллийг авахын тулд гэр, ажлын байршил тохируулна уу</string>
     <string name="onboarding_introduction_first_sentence_content">Нүүр хуудас, түгжээтэй дэлгэц дээрээ бодит цагийн шинэ мэдээллээр нийтийн тээврийн хэрэглээгээ оновчилно уу</string>
     <string name="onboarding_introduction_first_sentence_title">Шуурхай, саадгүй</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Зөвхөн чичрэх</string>
     <string name="onboarding_transit_mode_volume_introduction">Та нийтийн тээврээр явж байхдаа дууны түвшнийг тохируулна уу</string>
     <string name="onboarding_work_address">Ажлын хаяг</string>
+    <string name="onboarding_work_location_v2">Ажлын байршил</string>
     <string name="transit_mode_connectivity_settings_category">Нийтийн тээврээр явах үеийн холболт</string>
     <string name="transit_mode_footer_introduction">Хөдлөх цаг, саатал, өөр маршрутын талаарх бодит цагийн шинэ мэдээллээр ажилдаа ирж, очих замынхаа талаар мэдээлэлтэй байгаарай.</string>
     <string name="transit_mode_footer_learn_more_text">Ажилдаа ирж, очих мэдэгдэл тохируулах</string>

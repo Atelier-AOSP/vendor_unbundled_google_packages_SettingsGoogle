@@ -26,8 +26,6 @@ public class ComponentCheckReceiver extends BroadcastReceiver {
             return;
         }
         Log.d(TAG, "updating component state");
-        // ??? Stock also logs "Flag is disabled" on this path; the flag check was folded away
-        // by R8 (always enabled).
         if (isUnsupportedDevice()) {
             Log.i(TAG, "Unsupported device");
             setComponentEnabledState(context, OnboardingSettingsActivity.class, false);

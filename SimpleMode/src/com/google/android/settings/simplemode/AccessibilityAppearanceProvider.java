@@ -157,6 +157,9 @@ public class AccessibilityAppearanceProvider extends ContentProvider {
             return null;
         }
         SimpleModeUtils.setWallpaper(getContext());
+        // ??? Both values are constants R8 folded to false; where they come from and what they
+        // would change in the launcher layout isn't recoverable.
+        Log.d(TAG, "dolphinEnabled: false isAIWidgetSupported: false");
         InputStream inputStream =
                 getContext().getResources().openRawResource(R.raw.simple_mode_launcher_layout);
         try {

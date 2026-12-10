@@ -27,14 +27,18 @@
     <string name="frr_notification_set_face_unlock_description">Käytä kasvojentunnistusavausta, kun sormenjälkeä ei tunnisteta, esimerkiksi sormien ollessa märät</string>
     <string name="frr_notification_set_face_unlock_title">Ota kasvojentunnistusavaus käyttöön</string>
     <string name="frr_notification_title">Onko sormenjälkiavauksessa ongelmia?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Tarkista uudelleen, kun olet ottanut sormenjälkiavauksen käyttöön</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Lue lisää osoitteesta &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Kasvosi tallennetaan vain laitteelle, eikä kasvojasi lähetetä koskaan Googlelle</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Saat parhaan käyttökokemuksen, kun otat käyttöön kasvojentunnistusavauksen ja sormenjälkiavauksen</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Turvallinen ja hyödyllinen</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Jos sinulla on näytönsuojus, saat parhaan tuloksen, kun laitat sen paikoilleen ennen sormenjäljen käyttöönottoa.\n\nSaat parhaan tuloksen, kun käytät Made For Google ‑sertifioitua näytönsuojusta. Sormenjälki ei ehkä toimi muiden näytönsuojusten kanssa.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">"Jos sinulla on näytönsuojus, saat parhaan tuloksen, kun laitat sen paikoilleen ennen sormenjäljen käyttöönottoa.
+
+Sormenjälki toimii parhaiten Made For Google ‑sertifioitujen näytönsuojusten kanssa. Muiden kanssa se ei välttämättä toimi."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Sormenjälkesi tallennetaan vain laitteelle, eikä sormenjälkiäsi lähetetä koskaan Googlelle.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Saat parhaan käyttökokemuksen, kun lisäät vähintään kaksi sormenjälkeä ja otat kasvojentunnistusavauksen käyttöön.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Lue lisää osoitteessa &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Saat parhaan käyttökokemuksen, kun lisäät vähintään kaksi sormenjälkeä</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Etenemispalkki. %2$s kaksoisnapauttamalla.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Pidä sormi tunnistimella, kunnes tunnet värinän. Ota käyttöön vain yksi sormi kerrallaan.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Pidä sormi tunnistimella, kunnes etenemispalkki täyttyy. Ota käyttöön vain yksi sormi kerrallaan.</string>

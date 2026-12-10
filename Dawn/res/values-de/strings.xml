@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Konto hinzufügen</string>
     <string name="onboarding_add_location">Standort hinzufügen</string>
+    <string name="onboarding_add_specific_address_v2">Bestimmte Adresse hinzufügen</string>
     <string name="onboarding_address_confirm_introduction">Bestätige, dass deine Adressen aktuell und korrekt sind, einschließlich derjenigen, die du zuvor gespeichert hast. Wir benötigen diese Angaben, um dir aktuelle Informationen zu öffentlichen Verkehrsmitteln senden zu können.</string>
     <string name="onboarding_address_error_dialog_message">Dies ist erforderlich, damit du aktuelle Informationen zu öffentlichen Verkehrsmitteln auf deiner Pendelstrecke erhältst, wenn du noch zu Hause oder am Arbeitsplatz bist</string>
     <string name="onboarding_address_error_dialog_title">Zum Fortfahren Privat- und Arbeitsadresse festlegen</string>
     <string name="onboarding_address_introduction">So erhältst du aktuelle Informationen zu öffentlichen Verkehrsmitteln auf deiner Pendelstrecke, wenn du noch zu Hause oder am Arbeitsplatz bist.</string>
     <string name="onboarding_address_introduction_link">Informationen zu deiner Privat- und Arbeitsadresse</string>
-    <string name="onboarding_allset_introduction">Benachrichtigungen auf dem Sperrbildschirm werden mit der Zeit hilfreicher, da sie deine Pendelstrecke kennenlernen.</string>
+    <string name="onboarding_address_introduction_v2">Verwende dasselbe Google-Konto wie in Maps und eine bestimmte Adresse, um aktuelle Informationen zu öffentlichen Verkehrsmitteln zu erhalten, wenn du zu Hause oder auf der Arbeit bist.</string>
+    <string name="onboarding_allset_introduction">Benachrichtigungen auf dem Sperrbildschirm werden mit der Zeit hilfreicher, da sie an deine Pendelstrecke angepasst werden.</string>
+    <string name="onboarding_allset_introduction_detailed">Benachrichtigungen auf dem Sperrbildschirm werden mit der Zeit hilfreicher, da sie an deine Pendelstrecke angepasst werden. Du kannst diese Einstellungen jederzeit unter „Einstellungen“ > „Modi“ > „Pendler-Modus“ ändern.</string>
     <string name="onboarding_allset_title">Fertig.</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Weitere Informationen zu Berechtigungen zur Standortermittlung</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Wenn du auf deinem Gerät aktuelle Informationen zu öffentlichen Verkehrsmitteln auf deiner Pendelstrecke erhalten möchtest, musst du die Google Maps-Einstellungen zur Standortermittlung im Hintergrund zu „Immer zulassen“ und „Genauen Standort verwenden“ ändern.</string>
@@ -27,6 +30,7 @@ Wenn du diese Einstellung änderst, kann sich das auf andere Maps-Funktionen aus
     <string name="onboarding_background_location_negative_title">Standortermittlung im Hintergrund ist aktiviert</string>
     <string name="onboarding_background_location_positive_content">Aktiviere diese Option in den Einstellungen, damit Google dir aktuelle Informationen zu öffentlichen Verkehrsmitteln senden kann, wenn du zu Hause oder am Arbeitsplatz bist.</string>
     <string name="onboarding_background_location_positive_title">Standortermittlung im Hintergrund ist deaktiviert</string>
+    <string name="onboarding_button_adjust_settings">Einstellungen anpassen</string>
     <string name="onboarding_button_close">Schließen</string>
     <string name="onboarding_button_done">Fertig</string>
     <string name="onboarding_button_next">Weiter</string>
@@ -34,6 +38,7 @@ Wenn du diese Einstellung änderst, kann sich das auf andere Maps-Funktionen aus
     <string name="onboarding_button_skip">Überspringen</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet aufrufen</string>
     <string name="onboarding_choose_account">Konto auswählen</string>
+    <string name="onboarding_choose_account_v2">Konto auswählen</string>
     <string name="onboarding_confirm_location">Privat- und Arbeitsadresse bestätigen</string>
     <string name="onboarding_confirm_permissions">Standorteinstellungen bestätigen</string>
     <string name="onboarding_enable_location_dialog_message">Die Standortermittlung deines Geräts ist deaktiviert. Aktiviere sie, damit Google auf die Details deiner Pendelstrecke zugreifen kann.</string>
@@ -47,6 +52,7 @@ Wenn du diese Einstellung änderst, kann sich das auf andere Maps-Funktionen aus
     <string name="onboarding_finish_title">Profil erstellen</string>
     <string name="onboarding_get_started">Jetzt starten</string>
     <string name="onboarding_home_address">Privatadresse</string>
+    <string name="onboarding_home_location_v2">Zuhause</string>
     <string name="onboarding_introduction_alternative_sentence_content">Wenn du Privat- und Arbeitsadressen festlegst, erhältst du aktuelle Informationen zu öffentlichen Verkehrsmitteln auf deiner Pendelstrecke</string>
     <string name="onboarding_introduction_first_sentence_content">Mit Echtzeitbenachrichtigungen auf dem Start- und Sperrbildschirm kannst du öffentliche Verkehrsmittel effizienter nutzen</string>
     <string name="onboarding_introduction_first_sentence_title">Schnell und nahtlos</string>
@@ -85,11 +91,12 @@ Das könnte ein vorübergehendes Problem sein. Versuche es einfach noch einmal o
     <string name="onboarding_transit_mode_vibrate_only">Nur vibrieren</string>
     <string name="onboarding_transit_mode_volume_introduction">Lautstärkeeinstellungen in öffentlichen Verkehrsmitteln anpassen</string>
     <string name="onboarding_work_address">Arbeitsadresse</string>
+    <string name="onboarding_work_location_v2">Arbeit</string>
     <string name="transit_mode_connectivity_settings_category">Konnektivität beim Pendeln</string>
     <string name="transit_mode_footer_introduction">Mit Echtzeit-Updates zu Abfahrtszeiten, Verspätungen und alternativen Routen bist du beim Pendeln immer bestens informiert.</string>
     <string name="transit_mode_footer_learn_more_text">Benachrichtigungen zur Pendelstrecke einrichten</string>
     <string name="transit_mode_settings_introduction">Du kannst planen, zu welchen Zeiten der Pendler-Modus automatisch aktiviert werden soll, und Einstellungen für die Lautstärke deines Geräts und Bluetooth festlegen.</string>
-    <string name="transit_mode_settings_title">Moduseinstellungen</string>
+    <string name="transit_mode_settings_title">Einstellungen für den Modus</string>
     <string name="transit_mode_subtext">Lautstärke, Bluetooth und mehr festlegen</string>
     <string name="transit_mode_title">Pendler-Modus</string>
     <string name="transit_mode_volume_settings_category">Lautstärkeeinstellungen beim Pendeln</string>

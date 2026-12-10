@@ -31,7 +31,7 @@ import com.google.android.settings.biometrics.usudfps.ui.viewmodel.SpSetupResult
 import com.google.android.settings.biometrics.usudfps.ui.viewmodel.SpSetupViewModel
 import kotlinx.coroutines.launch
 
-class SpSetupActivity : FragmentActivity(R.layout.nav_fragment_activity) {
+class SpSetupActivity : FragmentActivity() {
 
     private val viewModel: SpSetupViewModel by viewModels()
     private val setupResultViewModel: SpSetupResultViewModel by viewModels()
@@ -46,6 +46,7 @@ class SpSetupActivity : FragmentActivity(R.layout.nav_fragment_activity) {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         ThemeUseCase(this).applyTheme()
+        setContentView(R.layout.nav_fragment_activity)
         Log.d(TAG, "onCreate() savedInstance:${savedInstanceState != null}")
         if (!viewModel.isValidToEditSp()) {
             Log.d(TAG, "finish activity due to permission")

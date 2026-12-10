@@ -35,6 +35,39 @@ Si concedeixes l'accés, permetràs que aquesta aplicació "<b>"reculli i pengi 
 Si revoques l'accés, l'aplicació haurà de sol·licitar el teu permís per recollir i penjar un informe d'errors per cada informe de problemes concret."</string>
     <string name="basic_battery_saver_summary">Limita els efectes visuals i l\'activitat en segon pla. Activa el tema fosc si encara no està activat.</string>
     <string name="basic_battery_saver_title">Estalvi de bateria estàndard</string>
+    <string name="battery_advance_info_battery_usage_data_error">"El resum no està disponible a causa d'un problema amb les dades recents de la bateria. A continuació trobaràs un resum general de l'ús que n'has fet."</string>
+    <string name="battery_advance_info_description">"Consulta un resum de l'ús que fas de les aplicacions i de la bateria per ajudar-te a augmentar la durada de la bateria. Les teves dades continuen sent privades i no surten mai del dispositiu."</string>
+    <string name="battery_advance_info_disabled_error">"Activa l'aplicació %1$s per veure un resum"</string>
+    <string name="battery_advance_info_enabled_main_switch_title">"Utilitza resums de l'ús de la bateria"</string>
+    <string name="battery_advance_info_enabled_switch_title">"Resums de l'ús de la bateria"</string>
+    <string name="battery_advance_info_error_action">Activa a la configuració</string>
+    <string name="battery_advance_info_error_unavailable">El resum no està disponible. Comprova-ho més tard.</string>
+    <string name="battery_advance_info_feedback_done">Gràcies pels suggeriments</string>
+    <string name="battery_advance_info_feedback_hint">"Envia'ns els teus suggeriments"</string>
+    <string name="battery_advance_info_feedback_submit">Envia</string>
+    <string name="battery_advance_info_feedback_title">Per què has triat aquesta valoració?</string>
+    <string name="battery_advance_info_feedback_type_other">Altres</string>
+    <string name="battery_advance_info_learn_more_description">Més informació sobre el contingut generat per IA</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano s'està actualitzant...
+El resum estarà disponible d'aquí a uns quants minuts"</string>
+    <string name="battery_advance_info_negative_feedback_description">Comentaris negatius</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Imprecís</string>
+    <string name="battery_advance_info_negative_feedback_type_2">No aclaridor</string>
+    <string name="battery_advance_info_negative_feedback_type_3">"Difícil d'entendre"</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Accions deficients</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Falta informació</string>
+    <string name="battery_advance_info_no_response_error">%1$s no respon. Torna-ho a provar més tard.</string>
+    <string name="battery_advance_info_positive_feedback_description">Comentaris positius</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Precís</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Aclaridor</string>
+    <string name="battery_advance_info_positive_feedback_type_3">"Fàcil d'entendre"</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Accions útils</string>
+    <string name="battery_advance_info_settings_footer">"La durada habitual de la bateria es calcula en funció de l'activitat dels 14 darrers dies.
+Les aplicacions del sistema són programari essencial per al Pixel i no es poden desactivar. Per simplificar els resums, només s'hi inclouen les aplicacions que utilitzes activament."</string>
+    <string name="battery_advance_info_since_last_full_charge">Resum des de la darrera càrrega completa</string>
+    <string name="battery_advance_info_update_action">Actualitza a Google Play Store</string>
+    <string name="battery_advance_info_version_error">"Actualitza l'aplicació %1$s per veure un resum"</string>
+    <string name="battery_advance_info_wifi_error">"Connecta't a una Wi‐Fi per actualitzar Gemini Nano i veure un resum"</string>
     <string name="battery_saver_reminder_category">Recordatoris</string>
     <string name="battery_saver_reminder_switch_summary">Obtén recordatoris quan quedi poca bateria</string>
     <string name="battery_saver_reminder_switch_title">Recordatoris d\'Estalvi de bateria</string>
@@ -70,6 +103,8 @@ Si revoques l'accés, l'aplicació haurà de sol·licitar el teu permís per rec
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Per facilitar el desbloqueig, utilitza Desbloqueig amb empremta digital juntament amb Desbloqueig facial</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Configura Desbloqueig amb empremta digital</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Configura Desbloqueig amb empremta digital per a la feina</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Per facilitar el desbloqueig, configura Desbloqueig facial</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Per facilitar el desbloqueig, configura Desbloqueig amb empremta digital</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Cancel·la</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Configuració del dispositiu</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Executa el diagnòstic</string>
@@ -88,6 +123,10 @@ Si revoques l'accés, l'aplicació haurà de sol·licitar el teu permís per rec
     <string name="charging_optimization_remaining_time_label">S\'acabarà de carregar a les %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">La càrrega sense fil s\'ha completat •</string>
     <string name="charging_optimization_wireless_remaining_time_label">La càrrega sense fil es completarà a les %1$s •</string>
+    <string name="charging_string_battery_charging">Càrrega extrema</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Càrrega extrema</string>
+    <string name="charging_string_battery_charging_summary_with_time">"%1$s - Càrrega extrema - S'haurà completat a les %2$s"</string>
+    <string name="charging_string_battery_charging_with_time">"Càrrega extrema • S'haurà completat a les %1$s"</string>
     <string name="clear_calling_footer">"Per protegir la teva privadesa, la funció Trucades nítides no envia àudio ni converses a Google.
 
 Aquesta funció s'utilitza en trucades per Wi‑Fi i la majoria de xarxes, però no està disponible per a xarxes 3G."</string>
@@ -177,6 +216,16 @@ Aquesta funció s'utilitza en trucades per Wi‑Fi i la majoria de xarxes, però
     <string name="connectivity_helper_d2d_summary">"Notifica l'altra persona quan el teu telèfon tingui problemes de connexió durant les trucades"</string>
     <string name="connectivity_helper_d2d_title">Comparteix informació de connexió</string>
     <string name="connectivity_helper_footnote">Pots compartir la informació sobre la connexió si la persona amb qui parles utilitza un dispositiu i una xarxa compatibles</string>
+    <string name="contextual_cursor_dashboard_summary">Apunta i selecciona objectes a la pantalla per preguntar, comparar o crear amb Gemini</string>
+    <string name="contextual_cursor_footer_text">"Per utilitzar el Punter màgic, configura l'aplicació Google com a "<annotation key="url">"aplicació d'assistència predeterminada"</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">El Punter màgic no està disponible per als comptes de menors de 13 anys. <annotation key="url">Més informació sobre el Punter màgic</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Mou el cursor per iniciar el Punter màgic</string>
+    <string name="contextual_cursor_preferences_category">Preferències</string>
+    <string name="contextual_cursor_shortcut_title">Tecles de drecera</string>
+    <string name="contextual_cursor_speed_summary">Ajusta la facilitat amb què es mou el cursor per iniciar el Punter màgic</string>
+    <string name="contextual_cursor_speed_title">Sensibilitat del moviment del cursor</string>
+    <string name="contextual_cursor_summary">Apunta i selecciona objectes a la pantalla per preguntar, comparar o crear amb Gemini. LINK_BEGINMés informació sobre com funciona el Punter màgicLINK_END</string>
+    <string name="contextual_cursor_title">Punter màgic</string>
     <string name="contextual_timeout_description">Apaga automàticament la pantalla si no estàs utilitzant el dispositiu</string>
     <string name="contextual_timeout_title">"Temps d'espera adaptatiu"</string>
     <string name="debugging_data_title">Dades de depuració</string>
@@ -184,13 +233,12 @@ Aquesta funció s'utilitza en trucades per Wi‑Fi i la majoria de xarxes, però
  "<li>"Connecta't a una xarxa Wi‑Fi"</li>"
  "<li>Torna a activar Trucades per Wi‑Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">El telèfon ho tornarà a provar automàticament més tard.</string>
+    <string name="desktop_os_version_title">Versió per a ordinadors</string>
     <string name="device_hub_summary">"Assegura't que el dispositiu funciona de la millor manera"</string>
-    <string name="device_hub_title">Estat i assist. dispositiu</string>
+    <string name="device_hub_title">Estat i assistència del dispositiu</string>
     <string name="discover_tips_button">Descobreix consells</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Càrrega del telèfon</string>
-    <string name="double_tap_screen_to_sleep_summary">Fes doble toc en un espai buit de la pantalla de bloqueig per apagar la pantalla.</string>
-    <string name="double_tap_screen_to_sleep_title">Fes doble toc per apagar la pantalla</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Aquesta funció s'utilitza en trucades per Wi‑Fi i la majoria de xarxes, però
     <string name="keywords_battery_share_settings">compartició de bateria, càrrega sense fil inversa</string>
     <string name="keywords_comfort_filters">Filtres de confort, Confort per a la vista, Vista còmoda, Llum nocturna</string>
     <string name="keywords_contextual_screen_timeout">"pantalla, temps d'espera, adaptatiu, contextual"</string>
-    <string name="keywords_double_tap_screen_to_sleep">fes doble toc per posar en repòs o bloquejar la pantalla</string>
     <string name="keywords_hearing_devices">deficiències auditives, pèrdua auditiva, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, llums, efectes, lluentor, notificacions, trucades, alertes, contactes preferits</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, llums, efectes, lluentor, assistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, llums, efectes, lluentor, notificacions, trucades, alertes</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, llums, efectes, lluentor</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, llums, efectes, lluentor, notificacions, trucades, alertes, contactes preferits</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, llums, efectes, lluentor, notificacions, missatges, converses, alertes, contactes preferits</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, llums, efectes, lluentor, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, llums, efectes, lluentor, notificacions, trucades, alertes</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, llums, efectes, lluentor</string>
     <string name="keywords_limited_warranty">garantia, garantia limitada, promesa, reparació, rma, substitució</string>
     <string name="keywords_magnifier">zoom, ampliació, poca visió, ampliar, fer més gran</string>
     <string name="keywords_notification_sound">so, tecnologia hàptica, vibrar, vibració, notificació, alerta</string>
@@ -258,22 +306,49 @@ Aquesta funció s'utilitza en trucades per Wi‑Fi i la majoria de xarxes, però
     <string name="keywords_satellite_sos">SOS per satèl·lit, SOS</string>
     <string name="keywords_touch_sensitivity">tacte, sensibilitat, sensible, protector de pantalla, protector, responsiu, responsivitat</string>
     <string name="keywords_touch_sensitivity_settings">tàctil, adaptatiu, sensibilitat, sensible, protector de pantalla, protector, responsiu, responsivitat</string>
+    <string name="keywords_unlock_with_google_account">"restabliment, recuperació, desbloqueig amb el compte de google, recuperació d'lskf, restabliment d'lskf"</string>
     <string name="language_picker_page">Pàgina del selector d\'idioma</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Més informació</a></string>
     <string name="led_preference_title">"Patrons d'indicadors LED"</string>
     <string name="legal_source_code_description">"Pots trobar els detalls sobre el codi font dels components que estan disponibles com a codi obert al Centre d'ajuda de Pixel."</string>
     <string name="legal_source_code_title">Codi font</string>
+    <string name="light_animations_aria_color_blue">Blau</string>
+    <string name="light_animations_aria_color_cyan">Cian</string>
+    <string name="light_animations_aria_color_green">Verd</string>
+    <string name="light_animations_aria_color_orange">Taronja</string>
+    <string name="light_animations_aria_color_pink">Rosa</string>
+    <string name="light_animations_aria_color_purple">Porpra</string>
+    <string name="light_animations_aria_color_red">Vermell</string>
+    <string name="light_animations_aria_color_soft_red">Vermell suau</string>
+    <string name="light_animations_aria_color_teal">Verd blavós</string>
+    <string name="light_animations_aria_color_white">Blanc</string>
+    <string name="light_animations_aria_color_yellow">Groc</string>
+    <string name="light_animations_aria_none">No hi ha cap llum</string>
+    <string name="light_animations_btn_done">Fet</string>
+    <string name="light_animations_btn_preview">Previsualitza</string>
+    <string name="light_animations_calls_only">Només trucades</string>
+    <string name="light_animations_calls_title">Trucades telefòniques</string>
     <string name="light_animations_category_when_to_use">Gestiona les experiències</string>
-    <string name="light_animations_description">"Gaudeix del moment sense perdre el contacte. [Pixel Glow] utilitza llum i colors subtils a la part posterior del dispositiu per informar-te d'activitat important quan està cap per avall."</string>
-    <string name="light_animations_favorite_calls_summary">Llums subtils quan els teus contactes preferits et truquen</string>
+    <string name="light_animations_description">"Gaudeix del moment sense perdre el contacte. HiLight utilitza llum i colors subtils a la part posterior del dispositiu per informar-te d'activitat important quan està cap per avall."</string>
+    <string name="light_animations_favorite_calls_summary">"S'il·lumina quan els teus contactes preferits et truquen"</string>
     <string name="light_animations_favorite_calls_title">Trucades dels preferits</string>
+    <string name="light_animations_favorite_message_summary">"S'il·lumina quan els teus contactes preferits t'envien missatges"</string>
+    <string name="light_animations_favorite_message_title">Missatges dels preferits</string>
     <string name="light_animations_feedback_summary">Interaccions amb mans lliures mitjançant avisos visuals</string>
     <string name="light_animations_feedback_title">Parlar amb Gemini</string>
-    <string name="light_animations_footer_note">Utilitza Pixel Glow amb precaució si ets sensible a la llum. Si tens activades les notificacions amb flaix, no veuràs Pixel Glow per a les trucades entrants.</string>
-    <string name="light_animations_illustration_content_description">Animació de previsualització de Pixel Glow</string>
+    <string name="light_animations_footer_note">Utilitza HiLight amb precaució si ets sensible a la llum. Si tens activades les notificacions amb flaix, no veuràs HiLight per a les trucades entrants.</string>
+    <string name="light_animations_illustration_content_description">Animació de previsualització de HiLight</string>
+    <string name="light_animations_messages_title">Missatges</string>
+    <string name="light_animations_picker_subtitle">Selecciona un color per a %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Selecciona un color</string>
+    <string name="light_animations_picker_title">HiLight per als preferits</string>
+    <string name="light_animations_picker_title_contact">HiLight per a %1$s</string>
+    <string name="light_animations_preview_enabled">La previsualització està activada</string>
     <string name="light_animations_summary">Utilitza llums i colors subtils per estar al dia quan el dispositiu estigui cap avall</string>
-    <string name="light_animations_switch_title">Utilitza Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Utilitza HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Activa</string>
+    <string name="light_animations_turn_on_in_settings">Primer, activa-ho a la configuració de HiLight</string>
     <string name="limited_warranty_introduction">"Toca el país de compra per veure la garantia d'aquest dispositiu. La garantia també està disponible a g.co/devicewarranty."</string>
     <string name="limited_warranty_title">Garantia limitada</string>
     <string name="night_light_intensity_title">Intensitat</string>
@@ -302,11 +377,14 @@ Aquesta funció s'utilitza en trucades per Wi‑Fi i la majoria de xarxes, però
     <string name="phone_ringtone_title">So de trucada</string>
     <string name="play_application_detail_indication_summary">Cerca actualitzacions</string>
     <string name="play_application_update_entry_title">Actualitzacions d\'aplicacions</string>
+    <string name="power_usage_battery_category">Bateria</string>
+    <string name="power_usage_charging_category">Càrrega</string>
     <string name="repair_mode_active_summary">En mode de reparació</string>
     <string name="repair_mode_summary">Entorn segur per a la reparació del dispositiu</string>
     <string name="repair_mode_title">Mode de reparació</string>
     <string name="request_google_account_summary">Afegeix un Compte de Google</string>
     <string name="reset_emoney_title">"Esborra les dades dels serveis d'Osaifu-Keitai"</string>
+    <string name="retail_demo_title">Demostració per a botigues</string>
     <string name="reverse_charging_auto_turn_on_title">Activa automàticament</string>
     <string name="reverse_charging_charging_wirelessly_message">"No està disponible perquè el telèfon s'està carregant sense fil"</string>
     <string name="reverse_charging_detail_charging_overheat_message">No està disponible a causa de la temperatura. Espera que el telèfon es refredi i torna-ho a provar.</string>
@@ -358,6 +436,7 @@ Per provar-ho, gira el telèfon."</string>
     <string name="security_settings_face_enroll_too_hot_message">No es pot completar la configuració de Desbloqueig facial perquè el telèfon està massa calent. Torna-ho a provar quan es refredi.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Omet Desbloqueig facial</string>
     <string name="security_settings_face_enroll_too_hot_title">El telèfon està massa calent</string>
+    <string name="security_settings_fingerprint_description_no_face">"Les teves empremtes digitals només s'emmagatzemen al dispositiu i no s'envien mai a Google."</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Utilitza l\'empremta digital del teu fill o filla per desbloquejar el seu telèfon o verificar la seva identitat en aplicacions</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Les empremtes digitals del teu fill o filla només s\'emmagatzemen al dispositiu i no s\'envien mai a Google</string>
     <string name="setup_suggestion_summary">Només cal fer uns quants passos més</string>
@@ -390,6 +469,7 @@ Per provar-ho, gira el telèfon."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">"Envia missatges als serveis d'emergències quan no puguis connectar-te a una xarxa mòbil o Wi‑Fi"</string>
+    <string name="supervision_twa_warning">Es compta com a temps a Chrome</string>
     <string name="suw_limited_warranty_title">Garantia limitada</string>
     <string name="suw_warranty_next_button_text">Següent</string>
     <string name="suw_warranty_ok_button_text">"D'acord"</string>
@@ -407,6 +487,17 @@ Per provar-ho, gira el telèfon."</string>
     <string name="touch_sensitivity_title">Mode de protector de pantalla</string>
     <string name="touch_sensitivity_title_v2">Sensibilitat augmentada</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Subjecta el telèfon davant de la cara</string>
+    <string name="unlock_with_account_toggle_summary">Si oblides el PIN o la contrasenya, desbloqueja el dispositiu amb el teu Compte de Google enllaçat.</string>
+    <string name="unlock_with_account_toggle_title">Desbloqueja amb el Compte de Google</string>
+    <string name="unsupported_language_both_message">TalkBack i Escolta la selecció no estan disponibles en %1$s. Si selecciones aquest idioma, es desactivaran.</string>
+    <string name="unsupported_language_both_title">Vols desactivar el lector de pantalla?</string>
+    <string name="unsupported_language_dialog_cancel">Cancel·la</string>
+    <string name="unsupported_language_dialog_turn_off">Desactiva</string>
+    <string name="unsupported_language_select_to_speak_message">La funció Escolta la selecció no està disponible en %1$s. Si selecciones aquest idioma, Escolta la selecció es desactivarà.</string>
+    <string name="unsupported_language_select_to_speak_title">Vols desactivar Escolta la selecció?</string>
+    <string name="unsupported_language_talkback_message">TalkBack no està disponible en %1$s. Si selecciones aquest idioma, TalkBack es desactivarà.</string>
+    <string name="unsupported_language_talkback_title">Vols desactivar TalkBack?</string>
+    <string name="use_contextual_cursor_title">Utilitza el Punter màgic</string>
     <string name="vpn_app_bypass">Exclou les aplicacions seleccionades</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">"Aplicacions de l'operador actuals"</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">"Vols excloure %1$d aplicacions de l'operador de la VPN?"</string>

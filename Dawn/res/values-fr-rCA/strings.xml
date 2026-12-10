@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Ajouter un compte</string>
     <string name="onboarding_add_location">Ajoutez un emplacement</string>
+    <string name="onboarding_add_specific_address_v2">Ajoutez une adresse précise</string>
     <string name="onboarding_address_confirm_introduction">Confirmez que vos adresses sont à jour et exactes, y compris celles enregistrées précédemment. Cette confirmation permet de vous fournir des mises à jour sur les transports en commun.</string>
     <string name="onboarding_address_error_dialog_message">Vous pourrez ainsi recevoir des mises à jour sur les transports en commun pour vos déplacements domicile-travail lorsque vous êtes encore chez vous ou au travail</string>
     <string name="onboarding_address_error_dialog_title">Définir vos adresses personnelle et professionnelle pour continuer</string>
     <string name="onboarding_address_introduction">Vous pourrez ainsi recevoir des mises à jour sur les transports en commun pour vos déplacements domicile-travail lorsque vous êtes encore chez vous ou au travail.</string>
     <string name="onboarding_address_introduction_link">En savoir plus sur vos adresses personnelle et professionnelle</string>
+    <string name="onboarding_address_introduction_v2">Utilisez le même compte Google que Maps et une adresse précise pour recevoir des mises à jour sur les transports en commun en temps opportun lorsque vous êtes chez vous ou au travail.</string>
     <string name="onboarding_allset_introduction">"Les notifications de l'écran de verrouillage deviendront plus utiles à mesure qu'elles en apprendront davantage sur vos déplacements domicile-travail."</string>
+    <string name="onboarding_allset_introduction_detailed">"Les notifications de l'écran de verrouillage deviendront plus utiles à mesure qu'elles en apprendront davantage sur vos déplacements domicile-travail. Vous pouvez ajuster ces paramètres à tout moment dans Paramètres > Modes > Mode Transports en commun."</string>
     <string name="onboarding_allset_title">Tout est prêt!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">En savoir plus sur les autorisations de localisation</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Pour obtenir des mises à jour sur les déplacements domicile-travail en transports en commun sur votre appareil, mettez à jour vos paramètres de localisation en arrière-plan de Google Maps sur « Toujours autoriser » et « Utiliser la position exacte ».</string>
@@ -27,6 +30,7 @@ La modification de ce paramètre peut avoir une incidence sur d'autres fonctionn
     <string name="onboarding_background_location_negative_title">Les données de localisation en arrière-plan sont activées</string>
     <string name="onboarding_background_location_positive_content">Activez cette option dans les paramètres pour permettre à Google de vous envoyer des informations sur les transports en commun en temps opportun lorsque vous êtes chez vous ou au travail.</string>
     <string name="onboarding_background_location_positive_title">Les données de localisation en arrière-plan sont désactivées</string>
+    <string name="onboarding_button_adjust_settings">Régler les paramètres</string>
     <string name="onboarding_button_close">Fermer</string>
     <string name="onboarding_button_done">Terminé</string>
     <string name="onboarding_button_next">Suivant</string>
@@ -34,6 +38,7 @@ La modification de ce paramètre peut avoir une incidence sur d'autres fonctionn
     <string name="onboarding_button_skip">Ignorer</string>
     <string name="onboarding_button_to_google_wallet">Accéder à Google Portefeuille</string>
     <string name="onboarding_choose_account">Sélectionner un compte</string>
+    <string name="onboarding_choose_account_v2">Choisir un compte</string>
     <string name="onboarding_confirm_location">"Confirmer l'adresse (domicile et travail)"</string>
     <string name="onboarding_confirm_permissions">Confirmer les paramètres de localisation</string>
     <string name="onboarding_enable_location_dialog_message">La localisation de votre appareil est désactivée. Activez-la afin que Google puisse accéder aux détails sur vos déplacements domicile-travail.</string>
@@ -42,12 +47,13 @@ La modification de ce paramètre peut avoir une incidence sur d'autres fonctionn
     <string name="onboarding_exit_confirmation_dialog_message">Vous pouvez toujours redémarrer le flux en ouvrant votre appli Mon Pixel et en accédant à « Outils du quotidien »</string>
     <string name="onboarding_exit_confirmation_dialog_positive">Quitter</string>
     <string name="onboarding_exit_confirmation_dialog_title">Quitter maintenant?</string>
-    <string name="onboarding_finish_introduction">"Vous êtes prêt, et vos mises à jour sur les transports en commun s'adapteront à vos déplacements domicile-travail, car Google a besoin de quelques semaines pour connaître votre horaire."</string>
+    <string name="onboarding_finish_introduction">"Tout est prêt, et vos mises à jour des transports en commun s'adapteront à vos déplacements domicile-travail, car Google a besoin de quelques semaines pour connaître votre horaire."</string>
     <string name="onboarding_finish_set_transit_card_introduction">Vous pouvez également ajouter ou gérer des titres de transport dans Google Portefeuille.</string>
     <string name="onboarding_finish_title">Création du profil</string>
     <string name="onboarding_get_started">Commencer</string>
     <string name="onboarding_home_address">Adresse personnelle</string>
-    <string name="onboarding_introduction_alternative_sentence_content">Définissez vos adresses personnelle et professionnelle pour recevoir en temps opportun des mises à jour sur les transports en commun qui concernent vos déplacements domicile-travail</string>
+    <string name="onboarding_home_location_v2">Lieu du domicile</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Définissez vos adresses personnelle et professionnelle pour recevoir en temps opportun des mises à jour sur les transports en commun pour vos déplacements domicile-travail</string>
     <string name="onboarding_introduction_first_sentence_content">"Optimisez votre expérience des transports en commun avec des mises à jour en temps réel sur votre écran d'accueil et de verrouillage"</string>
     <string name="onboarding_introduction_first_sentence_title">Rapide et fluide</string>
     <string name="onboarding_introduction_second_sentence_content">Confirmez les paramètres de localisation lors de la configuration afin que Google puisse vous envoyer des mises à jour proactives sur les heures de départ, les retards et les itinéraires de rechange</string>
@@ -71,7 +77,7 @@ Il peut s'agir d'un problème temporaire. Veuillez réessayer ou vous connecter 
     <string name="onboarding_permissions_error_dialog_message">"Les deux paramètres doivent être activés pour continuer. Cela permet à Google Maps d'accéder aux détails de vos déplacements domicile-travail pour que vous puissiez optimiser vos trajets en transports en commun."</string>
     <string name="onboarding_permissions_error_dialog_title">Confirmer les deux paramètres de localisation</string>
     <string name="onboarding_permissions_introduction">Autorisez Google Maps à accéder aux détails de vos déplacements domicile-travail afin que vous puissiez optimiser vos trajets en transports en commun. Les deux paramètres doivent être activés pour continuer.</string>
-    <string name="onboarding_set_location">Définir les adresses (domicile et travail)</string>
+    <string name="onboarding_set_location">Définir vos adresses personnelle et professionnelle</string>
     <string name="onboarding_setup_transit_mode">Configurer le mode Transports en commun</string>
     <string name="onboarding_transit_mode_bluetooth_text">Activez-le en tout temps afin de pouvoir utiliser des écouteurs</string>
     <string name="onboarding_transit_mode_bluetooth_title">Utiliser le Bluetooth lors des déplacements domicile-travail</string>
@@ -85,6 +91,7 @@ Il peut s'agir d'un problème temporaire. Veuillez réessayer ou vous connecter 
     <string name="onboarding_transit_mode_vibrate_only">Vibration seulement</string>
     <string name="onboarding_transit_mode_volume_introduction">Réglez les paramètres de volume lorsque vous utilisez les transports en commun</string>
     <string name="onboarding_work_address">Adresse professionnelle</string>
+    <string name="onboarding_work_location_v2">Lieu de travail</string>
     <string name="transit_mode_connectivity_settings_category">Connectivité dans les transports en commun</string>
     <string name="transit_mode_footer_introduction">"Gardez une longueur d'avance lors de vos déplacements domicile-travail grâce à des mises à jour en temps réel sur les heures de départ, les retards et les itinéraires de rechange."</string>
     <string name="transit_mode_footer_learn_more_text">Configurer les notifications de déplacements domicile-travail</string>

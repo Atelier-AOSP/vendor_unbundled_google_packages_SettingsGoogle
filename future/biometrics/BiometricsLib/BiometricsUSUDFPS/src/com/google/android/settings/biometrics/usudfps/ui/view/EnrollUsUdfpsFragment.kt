@@ -38,21 +38,19 @@ import com.google.android.settings.biometrics.fingerprint.ui.view.NavOptionsUseC
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.FingerprintEnrollResult
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.FingerprintMetricsViewModel
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.SetEnrollResultViewModel
-import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.UsUdfpsCalibratorViewModel
 import com.google.android.settings.biometrics.usudfps.R as UsUdfpsR
 import com.google.android.settings.biometrics.usudfps.factory.UsudfpsViewModelFactory
-import com.google.android.settings.biometrics.usudfps.ui.model.EnrollStage
-import com.google.android.settings.biometrics.usudfps.ui.model.HareStage
 import com.google.android.settings.biometrics.usudfps.ui.model.UsudfpsProgress
 import com.google.android.settings.biometrics.usudfps.ui.viewmodel.EnrollUsUdfpsViewModel
+import com.google.android.settings.biometrics.usudfps.ui.viewmodel.UsUdfpsCalibratorViewModel
 import com.google.android.settings.biometrics.usudfps.ui.widget.UdfpsEnrollEnrollingView
 import com.google.android.settings.biometrics.usudfps.ui.widget.UdfpsEnrollHelper
 import com.google.android.settings.biometrics.usudfps.ui.widget.UdfpsEnrollView
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
+import com.google.android.setupdesign.template.FloatingSetupProgressIndicatorMixin
 import com.google.android.setupdesign.util.LottieAnimationHelper
 import com.google.android.setupdesign.util.ThemeHelper
-import kotlinx.atomicfu.atomic
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -77,14 +75,8 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
     }
 
     private val lottieColorMappings: List<String> by lazy {
-        activity?.resources?.getStringArray(R.array.udfps_enroll_enrolling)?.toList() ?: emptyList()
+        activity?.resources?.getStringArray(R.array.expressive_color_mapping)?.toList() ?: emptyList()
     }
-
-    private val haveShownTipLottie = atomic(false)
-    private val haveShownLeftEdgeLottie = atomic(false)
-    private val haveShownRightEdgeLottie = atomic(false)
-    private val haveShownCenterLottie = atomic(false)
-    private val haveShownGuideLottie = atomic(false)
 
     private var rotation: Int? = null
     private var rotationJob: Job? = null
@@ -109,39 +101,25 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
             if (progress == null || progress.totalStepsRequired < 0) {
                 return@FlowCollector
             }
-            if (viewModel.getHareMode() is HareMode.Enabled) {
-                if (!isFinished(progress)) {
+            if (!isFinished(progress)) {
+                if (viewModel.getHareMode() is HareMode.Enabled) {
                     updateHareTitleAndDescription()
+                } else {
+                    updateTitleAndDescription()
                 }
-                viewLifecycleOwner.lifecycleScope.launch {
-                    yield()
-                    val currentView = view ?: return@launch
-                    updateProgress(isFromFlow = true, progress = progress)
-                    if (viewModel.isAccessibilityEnabled()) {
-                        val totalSteps = progress.totalStepsRequired
-                        Companion.getUdfpsEnrollView(currentView).contentDescription =
-                            currentView.context.getString(
-                                AR.string.security_settings_udfps_enroll_progress_a11y_message,
-                                ((totalSteps - progress.remainingSteps).toFloat() / totalSteps *
-                                        100f)
-                                    .toInt(),
-                            )
-                    }
-                }
-            } else {
+            }
+            viewLifecycleOwner.lifecycleScope.launch {
+                yield()
+                val currentView = view ?: return@launch
                 updateProgress(isFromFlow = true, progress = progress)
-                updateTitleAndDescription()
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     val totalSteps = progress.totalStepsRequired
-                    val percent =
-                        ((totalSteps - progress.remainingSteps).toFloat() / totalSteps * 100f)
-                            .toInt()
-                    val a11yMsg =
-                        activity!!.getString(
+                    Companion.getUdfpsEnrollView(currentView).contentDescription =
+                        currentView.context.getString(
                             AR.string.security_settings_udfps_enroll_progress_a11y_message,
-                            percent,
+                            ((totalSteps - progress.remainingSteps).toFloat() / totalSteps * 100f)
+                                .toInt(),
                         )
-                    Companion.getUdfpsEnrollView(view!!).contentDescription = a11yMsg
                 }
             }
         }
@@ -432,7 +410,7 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
             "updateHareTitleAndDescription(): current:$stage, next:$nextStage," +
                 " showLottie:$shouldShowLottie",
         )
-        val titleText = Companion.getTitleText(view!!)
+        val titleText = Companion.getTitleText(enrollingView)
         val title = getString(stage.titleResId)
         titleText.text = title
         titleText.contentDescription = title
@@ -448,7 +426,7 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
         if (
             lottieView != null &&
                 shouldShowLottie &&
-                !viewModel.isAccessibilityEnabled() &&
+                !viewModel.isScreenReaderEnabled() &&
                 lottieResId != null
         ) {
             subTitleText.visibility = View.GONE
@@ -480,12 +458,12 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
         if (
             lottieView != null &&
                 shouldShowLottie &&
-                !viewModel.isAccessibilityEnabled() &&
+                !viewModel.isScreenReaderEnabled() &&
                 nextStage != stage
         ) {
-            preloadNextStageLottie(nextStage)
+            preloadNextStageLottie(nextStage.lottieResId, nextStage.toString())
         }
-        if (stage.setFocusOnEnrollingView && viewModel.isAccessibilityEnabled()) {
+        if (stage.setFocusOnEnrollingView && viewModel.isScreenReaderEnabled()) {
             enrollingView.setFocusOnDescription()
         }
         if (stage.adjustScrollableHeaderIfNeeded) {
@@ -496,169 +474,92 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
         }
     }
 
-    private fun preloadNextStageLottie(nextStage: HareStage) {
-        val lottieResId = nextStage.lottieResId ?: return
-        viewLifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
-            Log.d(TAG, "preloadNextStageLottie($nextStage)")
-            val activity = activity
-            if (activity != null) {
-                LottieCompositionFactory.fromRawResSync(activity, lottieResId)
-                lottieColorMappings
+    private fun preloadNextStageLottie(nextLottieResId: Int?, nextStage: String) {
+        if (nextLottieResId != null) {
+            viewLifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
+                Log.d(TAG, "preloadNextStageLottie($nextStage)")
+                val activity = activity
+                if (activity != null) {
+                    LottieCompositionFactory.fromRawResSync(activity, nextLottieResId)
+                    lottieColorMappings
+                }
             }
         }
     }
 
     private fun updateTitleAndDescription() {
-        val titleText = Companion.getTitleText(view!!)
-        val subTitleText = Companion.getSubTitleText(view!!)
-        val enrollStage = viewModel.stageFlow.value
-        Log.d(TAG, "updateTitleAndDescription($enrollStage)")
-
-        when (enrollStage) {
-            EnrollStage.CENTER -> {
-                titleText.setText(AR.string.security_settings_fingerprint_enroll_repeat_title)
-                val lottieView = getIllustrationLottieView()
-                val animRes =
-                    if (useExpressStyle) R.raw.udfps_center_hint_lottie_expressive
-                    else AR.raw.udfps_center_hint_lottie
-                if (useExpressStyle && lottieView != null) {
-                    setupIllustrationAnim(getIllustrationLottieView(), animRes)
-                }
-                if (viewModel.isAccessibilityEnabled() || lottieView == null) {
-                    val msgRes =
-                        if (vibratorViewModel.isVibratorEnabled().value) {
-                            R.string.security_settings_udfps_enroll_start_message_new
-                        } else {
-                            R.string.security_settings_udfps_enroll_start_message_without_haptic
-                        }
-                    subTitleText.setText(msgRes)
-                } else if (haveShownCenterLottie.compareAndSet(false, true)) {
-                    configureEnrollStage(
-                        lottieView,
-                        AR.string.security_settings_sfps_enroll_finger_center_title,
-                        animRes,
-                    )
-                }
-                if (viewModel.isAccessibilityEnabled()) {
-                    (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
-                }
-                adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
+        val stage = viewModel.stageFlow.value
+        val nextStage = viewModel.nextStageFlow.value
+        val enrollingView = view as? UdfpsEnrollEnrollingView ?: return
+        val shouldShowLottie = getShouldShowLottie()
+        Log.d(
+            TAG,
+            "updateTitleAndDescription(): current:$stage, next:$nextStage," +
+                " showLottie:$shouldShowLottie",
+        )
+        val titleText = Companion.getTitleText(enrollingView)
+        val title = getString(stage.titleResId)
+        titleText.text = title
+        titleText.contentDescription = title
+        val currentRotation = rotation
+        val lottieView =
+            if (currentRotation == 0 || currentRotation == 2) {
+                enrollingView.requireViewById<LottieAnimationView>(UsUdfpsR.id.illustration_lottie)
+            } else {
+                null
             }
-            EnrollStage.GUIDED -> {
-                titleText.setText(AR.string.security_settings_fingerprint_enroll_repeat_title)
-                val lottieView = getIllustrationLottieView()
-                val animRes =
-                    if (useExpressStyle) R.raw.udfps_center_hint_lottie_expressive
-                    else AR.raw.udfps_center_hint_lottie
-                if (useExpressStyle && lottieView != null) {
-                    setupIllustrationAnim(getIllustrationLottieView(), animRes)
-                }
-                if (viewModel.isAccessibilityEnabled() || lottieView == null) {
-                    subTitleText.setText(
-                        AR.string.security_settings_udfps_enroll_repeat_a11y_message
-                    )
-                } else if (haveShownGuideLottie.compareAndSet(false, true)) {
-                    configureEnrollStage(
-                        lottieView,
-                        AR.string.security_settings_fingerprint_enroll_repeat_message,
-                        animRes,
-                    )
-                }
-                if (viewModel.isAccessibilityEnabled()) {
-                    (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
-                }
-                adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
-            }
-            EnrollStage.FINGERTIP -> {
-                titleText.setText(AR.string.security_settings_udfps_enroll_fingertip_title)
-                val lottieView = getIllustrationLottieView()
-                val animRes =
-                    if (useExpressStyle) R.raw.udfps_tip_hint_lottie_expressive
-                    else AR.raw.udfps_tip_hint_lottie
-                if (useExpressStyle && lottieView != null) {
-                    setupIllustrationAnim(getIllustrationLottieView(), animRes)
-                }
-                if (lottieView != null && haveShownTipLottie.compareAndSet(false, true)) {
-                    configureEnrollStage(
-                        lottieView,
-                        AR.string.security_settings_udfps_tip_fingerprint_help,
-                        animRes,
-                    )
-                }
-                if (viewModel.isAccessibilityEnabled()) {
-                    (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
-                }
-                adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
-            }
-            EnrollStage.LEFT_EDGE -> {
-                titleText.setText(AR.string.security_settings_udfps_enroll_left_edge_title)
-                val lottieView = getIllustrationLottieView()
-                val animRes =
-                    if (useExpressStyle) R.raw.udfps_left_edge_hint_lottie_expressive
-                    else AR.raw.udfps_left_edge_hint_lottie
-                if (useExpressStyle && lottieView != null) {
-                    setupIllustrationAnim(getIllustrationLottieView(), animRes)
-                }
-                if (lottieView != null && haveShownLeftEdgeLottie.compareAndSet(false, true)) {
-                    configureEnrollStage(
-                        lottieView,
-                        AR.string.security_settings_udfps_side_fingerprint_help,
-                        animRes,
-                    )
-                } else if (lottieView == null) {
-                    val msgRes =
-                        if (viewModel.isStageHalfCompletedFlow.value) {
-                            AR.string.security_settings_fingerprint_enroll_repeat_message
-                        } else {
-                            AR.string.security_settings_udfps_enroll_edge_message
-                        }
-                    subTitleText.setText(msgRes)
-                }
-                if (viewModel.isAccessibilityEnabled()) {
-                    (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
-                }
-                adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
-            }
-            EnrollStage.RIGHT_EDGE -> {
-                titleText.setText(AR.string.security_settings_udfps_enroll_right_edge_title)
-                val lottieView = getIllustrationLottieView()
-                val animRes =
-                    if (useExpressStyle) R.raw.udfps_right_edge_hint_lottie_expressive
-                    else AR.raw.udfps_right_edge_hint_lottie
-                if (useExpressStyle && lottieView != null) {
-                    setupIllustrationAnim(getIllustrationLottieView(), animRes)
-                }
-                if (lottieView != null && haveShownRightEdgeLottie.compareAndSet(false, true)) {
-                    configureEnrollStage(
-                        lottieView,
-                        AR.string.security_settings_udfps_side_fingerprint_help,
-                        animRes,
-                    )
-                } else if (lottieView == null) {
-                    val msgRes =
-                        if (viewModel.isStageHalfCompletedFlow.value) {
-                            AR.string.security_settings_fingerprint_enroll_repeat_message
-                        } else {
-                            AR.string.security_settings_udfps_enroll_edge_message
-                        }
-                    subTitleText.setText(msgRes)
-                }
-                if (viewModel.isAccessibilityEnabled()) {
-                    (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
-                }
-                adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
-            }
-            EnrollStage.UNKNOWN -> {
-                titleText.setText(AR.string.security_settings_fingerprint_enroll_udfps_title)
-                val msgRes =
-                    if (vibratorViewModel.isVibratorEnabled().value) {
-                        R.string.security_settings_udfps_enroll_start_message_new
-                    } else {
-                        R.string.security_settings_udfps_enroll_start_message_without_haptic
+        val subTitleText = Companion.getSubTitleText(enrollingView)
+        val lottieConfig = stage.lottieConfig
+        if (
+            lottieView != null &&
+                shouldShowLottie &&
+                !viewModel.isScreenReaderEnabled() &&
+                lottieConfig != null
+        ) {
+            subTitleText.visibility = View.GONE
+            val lottieDesc = getString(lottieConfig.descResId)
+            LottieCompositionFactory.fromRawRes(requireActivity(), lottieConfig.resId)
+                .addListener { composition ->
+                    if (composition != lottieView.composition) {
+                        lottieView.setComposition(composition)
+                        LottieAnimationHelper.get()
+                            .applyColor(requireContext(), lottieView, lottieColorMappings)
                     }
-                subTitleText.setText(msgRes)
-                requireActivity().title = getString(AR.string.security_settings_udfps_enroll_a11y)
+                    lottieView.contentDescription = lottieDesc
+                    lottieView.visibility = View.VISIBLE
+                    lottieView.playAnimation()
+                }
+        } else {
+            lottieView?.visibility = View.GONE
+            val subtitleResId =
+                if (vibratorViewModel.isVibratorEnabled().value) {
+                    stage.subtitleResId
+                } else {
+                    stage.vibratorDisabledSubtitleResId
+                }
+            if (subtitleResId != null) {
+                subTitleText.setText(subtitleResId)
+                subTitleText.visibility = View.VISIBLE
+            } else {
+                subTitleText.visibility = View.GONE
             }
+        }
+        if (
+            lottieView != null &&
+                shouldShowLottie &&
+                !viewModel.isScreenReaderEnabled() &&
+                nextStage != stage
+        ) {
+            preloadNextStageLottie(nextStage.lottieConfig?.resId, nextStage.toString())
+        }
+        if (stage.setFocusOnEnrollingView && viewModel.isScreenReaderEnabled()) {
+            enrollingView.setFocusOnDescription()
+        }
+        if (stage.adjustScrollableHeaderIfNeeded) {
+            adjustScrollableHeaderIfNeeded(enrollingView)
+        }
+        if (stage.updateActivityTitle) {
+            requireActivity().title = getString(AR.string.security_settings_udfps_enroll_a11y)
         }
     }
 
@@ -666,31 +567,6 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
         val currentRotation = rotation
         if (currentRotation == 0 || currentRotation == 2) {
             adjustScrollableHeader(udfpsEnrollEnrollingView)
-        }
-    }
-
-    private fun setupIllustrationAnim(lottieAnimationView: LottieAnimationView?, animRes: Int) {
-        lottieAnimationView?.setAnimation(animRes)
-        val colorTokens = requireContext().resources.getStringArray(R.array.udfps_enroll_enrolling)
-        LottieAnimationHelper.get()
-            .applyColor(requireContext(), lottieAnimationView, colorTokens.toList())
-    }
-
-    private fun configureEnrollStage(
-        lottieAnimationView: LottieAnimationView,
-        descRes: Int,
-        animRes: Int,
-    ) {
-        if (viewModel.isAccessibilityEnabled()) {
-            return
-        }
-        lottieAnimationView.contentDescription = getString(descRes)
-        Companion.getSubTitleText(view!!).text = ""
-        LottieCompositionFactory.fromRawRes(requireContext(), animRes).addListener { composition ->
-            lottieAnimationView.setComposition(composition)
-            Log.d(TAG, "Set lottie visible for ${lottieAnimationView.contentDescription}")
-            lottieAnimationView.visibility = View.VISIBLE
-            lottieAnimationView.playAnimation()
         }
     }
 
@@ -786,6 +662,16 @@ class EnrollUsUdfpsFragment : Fragment(UsUdfpsR.layout.enroll_usudfps_fragment) 
                     .setButtonType(FooterButton.ButtonType.SKIP)
                     .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Secondary)
                     .build()
+            val progressIndicatorMixin =
+                udfpsEnrollEnrollingView.getMixin(FloatingSetupProgressIndicatorMixin::class.java)
+            if (progressIndicatorMixin != null) {
+                Log.d(TAG, "disableIndicatorClick() as custom string")
+                progressIndicatorMixin.disableIndicatorClick(
+                    udfpsEnrollEnrollingView.context.getString(
+                        R.string.restore_snackbar_msg_during_fingerprint_enrolling
+                    )
+                )
+            }
         }
     }
 }

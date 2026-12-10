@@ -35,6 +35,39 @@ Odobravanje pristupa će omogućiti ovoj aplikaciji "<b> da automatski prikuplja
 Opoziv pristupa će zahtevati da aplikacija zatraži vašu dozvolu za prikupljanje i otpremanje izveštaja o grešci za svaki pojedinačni izveštaj o problemu."</string>
     <string name="basic_battery_saver_summary">Ograničava vizuelne efekte i aktivnosti u pozadini. Uključuje tamnu temu ako već nije uključena.</string>
     <string name="basic_battery_saver_title">Standardna ušteda baterije</string>
+    <string name="battery_advance_info_battery_usage_data_error">Rezime nije dostupan zbog problema sa nedavnim podacima o bateriji. U nastavku pogledajte opšti pregled korišćenja.</string>
+    <string name="battery_advance_info_description">Pogledajte rezime korišćenja aplikacija i potrošnje baterije da biste produžili trajanje baterije. Podaci ostaju privatni i nikada ne napuštaju uređaj.</string>
+    <string name="battery_advance_info_disabled_error">Omogućite aplikaciju %1$s da biste videli rezime</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Koristi rezimee potrošnje baterije</string>
+    <string name="battery_advance_info_enabled_switch_title">Rezimei potrošnje baterije</string>
+    <string name="battery_advance_info_error_action">Omogući u podešavanjima</string>
+    <string name="battery_advance_info_error_unavailable">Rezime nije dostupan. Proverite kasnije.</string>
+    <string name="battery_advance_info_feedback_done">Hvala vam na povratnim informacijama</string>
+    <string name="battery_advance_info_feedback_hint">Delite utiske sa nama</string>
+    <string name="battery_advance_info_feedback_submit">Pošalji</string>
+    <string name="battery_advance_info_feedback_title">Zašto ste se odlučili za ovu ocenu?</string>
+    <string name="battery_advance_info_feedback_type_other">Drugo</string>
+    <string name="battery_advance_info_learn_more_description">Saznajte više o sadržaju koji je generisala veštačka inteligencija</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano se ažurira…
+Rezime će biti dostupan za nekoliko minuta"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negativni utisci</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Netačno</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Ne pruža uvid</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Teško za razumevanje</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Nekorisne radnje</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Nedostaju informacije</string>
+    <string name="battery_advance_info_no_response_error">%1$s ne reaguje. Proverite ponovo kasnije.</string>
+    <string name="battery_advance_info_positive_feedback_description">Pozitivni utisci</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Tačno</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Pruža uvid</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Lako za razumevanje</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Korisne radnje</string>
+    <string name="battery_advance_info_settings_footer">"Uobičajeno trajanje baterije se izračunava na osnovu aktivnosti u poslednjih 14 dana.
+Sistemske aplikacije predstavljaju osnovni softver za Pixel i ne mogu da se isključe. Da bismo pojednostavili, rezimei obuhvataju samo aplikacije koje aktivno koristite."</string>
+    <string name="battery_advance_info_since_last_full_charge">Rezime od poslednjeg potpunog punjenja</string>
+    <string name="battery_advance_info_update_action">Ažuriraj u Google Play prodavnici</string>
+    <string name="battery_advance_info_version_error">Ažurirajte aplikaciju %1$s da biste videli rezime</string>
+    <string name="battery_advance_info_wifi_error">Povežite se na WiFi da biste ažurirali Gemini Nano i videli rezime</string>
     <string name="battery_saver_reminder_category">Podsetnici</string>
     <string name="battery_saver_reminder_switch_summary">Dobijajte podsetnike kada je baterija skoro prazna</string>
     <string name="battery_saver_reminder_switch_title">Podsetnici uštede baterije</string>
@@ -70,6 +103,8 @@ Opoziv pristupa će zahtevati da aplikacija zatraži vašu dozvolu za prikupljan
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Da bi otključavanje bilo praktičnije, koristite otključavanje otiskom prsta i otključavanje licem</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Podesite otključavanje otiskom prsta</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Podesite Otključavanje otiskom prsta za poslovni profil</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Da bi otključavanje bilo praktičnije, podesite otključavanje licem</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Da bi otključavanje bilo praktičnije, podesite otključavanje otiskom prsta</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Otkaži</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Podešavanja uređaja</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Pokreni dijagnostiku</string>
@@ -88,6 +123,10 @@ Opoziv pristupa će zahtevati da aplikacija zatraži vašu dozvolu za prikupljan
     <string name="charging_optimization_remaining_time_label">Punjenje se završava do %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Bežično punjenje je završeno •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Bežično punjenje se završava do %1$s •</string>
+    <string name="charging_string_battery_charging">Intenzivno punjenje</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Intenzivno punjenje</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Intenzivno punjenje – Napuniće se do %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Intenzivno punjenje • Napuniće se do %1$s</string>
     <string name="clear_calling_footer">"Da bi vam zaštitili privatnost, Razgovetni pozivi ne šalju zvuk niti razgovore Google-u.
 
 Razgovetni pozivi rade sa Pozivanjem preko WiFi-ja i većinom mreža, a nisu dostupni za 3G mreže."</string>
@@ -177,6 +216,16 @@ Razgovetni pozivi rade sa Pozivanjem preko WiFi-ja i većinom mreža, a nisu dos
     <string name="connectivity_helper_d2d_summary">Obavestite drugu osobu kada vaš telefon ima problema sa vezom tokom poziva</string>
     <string name="connectivity_helper_d2d_title">Deli informacije o vezi</string>
     <string name="connectivity_helper_footnote">Možete da delite informacije o vezi kada drugi pozivalac koristi podržani uređaj i mrežu</string>
+    <string name="contextual_cursor_dashboard_summary">Usmerite i izaberite objekte na ekranu da biste postavljali pitanja, upoređivali ili stvarali pomoću Gemini-ja</string>
+    <string name="contextual_cursor_footer_text">Da biste koristili Magični pokazivač, podesite aplikaciju Google kao <annotation key="url">podrazumevanu aplikaciju za pomoć</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Magični pokazivač nije dostupan za naloge osoba mlađih od 13 godina. <annotation key="url">Saznajte više o Magičnom pokazivaču</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Pomerite kursor da biste pokrenuli Magični pokazivač</string>
+    <string name="contextual_cursor_preferences_category">Podešavanja</string>
+    <string name="contextual_cursor_shortcut_title">Tasterska prečica</string>
+    <string name="contextual_cursor_speed_summary">Prilagodite koliko je lako pomeriti kursor da bi se pokrenuo Magični pokazivač</string>
+    <string name="contextual_cursor_speed_title">Osetljivost na pomeranje kursora</string>
+    <string name="contextual_cursor_summary">Usmerite i izaberite objekte na ekranu da biste postavljali pitanja, upoređivali ili stvarali pomoću Gemini-ja. LINK_BEGINSaznajte više o tome kako funkcioniše Magični pokazivačLINK_END</string>
+    <string name="contextual_cursor_title">Magični pokazivač</string>
     <string name="contextual_timeout_description">Automatski gasi ekran ako ne koristite uređaj</string>
     <string name="contextual_timeout_title">Prilagodljivo gašenje ekrana</string>
     <string name="debugging_data_title">Otklanjanje grešaka u podacima</string>
@@ -184,13 +233,12 @@ Razgovetni pozivi rade sa Pozivanjem preko WiFi-ja i većinom mreža, a nisu dos
  "<li>Povežite se na WiFi</li>"
  "<li>Ponovo uključite Pozivanje preko WiFi-ja</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefon će automatski ponovo probati kasnije.</string>
+    <string name="desktop_os_version_title">Verzija za računare</string>
     <string name="device_hub_summary">Uverite se da uređaj radi na najbolji mogući način</string>
     <string name="device_hub_title">Stanje uređaja i podrška</string>
     <string name="discover_tips_button">Prikaži savete</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Punjenje telefona</string>
-    <string name="double_tap_screen_to_sleep_summary">Dvaput dodirnite prazan prostor na zaključanom ekranu da biste isključili ekran.</string>
-    <string name="double_tap_screen_to_sleep_title">Dvaput dodirnite da biste isključili ekran</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Razgovetni pozivi rade sa Pozivanjem preko WiFi-ja i većinom mreža, a nisu dos
     <string name="keywords_battery_share_settings">deljenje baterije, obrnuto bežično punjenje</string>
     <string name="keywords_comfort_filters">filteri za udobnost, zaštita za oči, prikaz za udobnost, noćno svetlo</string>
     <string name="keywords_contextual_screen_timeout">ekran, gašenje, prilagodljivo, kontekstualno</string>
-    <string name="keywords_double_tap_screen_to_sleep">dvaput dodirnite za spavanje, zaključani ekran</string>
     <string name="keywords_hearing_devices">oštećenje sluha, gubitak sluha, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, svetla, efekti, sjaj, obaveštenja, pozivi, upozorenja, omiljeni kontakti</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, svetla, efekti, sjaj, pomoćnik</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, svetla, efekti, sjaj, obaveštenja, pozivi, upozorenja</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, svetla, efekti, sjaj</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, svetla, efekti, sjaj, obaveštenja, pozivi, upozorenja, omiljeni kontakti</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, svetleća traka, traka sa svetlom, Lightbar, svetla, efekti, sjaj, obaveštenja, poruke, konverzacije, upozorenja, omiljeni kontakti</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, Gemini, svetla, efekti, sjaj, pomoćnik</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, Gemini, svetla, efekti, sjaj, obaveštenja, pozivi, upozorenja</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, svetla, efekti, sjaj</string>
     <string name="keywords_limited_warranty">garancija, ograničena garancija, obećanje, popravka, ovlašćenje za vraćanje robe, zamena</string>
     <string name="keywords_magnifier">Zumiranje, uvećanje, slabovidost, uveličavanje, povećanje</string>
     <string name="keywords_notification_sound">zvuk, haptika, vibriranje, vibracija, obaveštenje, upozorenje</string>
@@ -258,22 +306,49 @@ Razgovetni pozivi rade sa Pozivanjem preko WiFi-ja i većinom mreža, a nisu dos
     <string name="keywords_satellite_sos">hitna pomoć preko satelita, hitna pomoć</string>
     <string name="keywords_touch_sensitivity">dodir, osetljivost, osetljivo, zaštita ekrana, film, prilagodljivo, prilagodljivost</string>
     <string name="keywords_touch_sensitivity_settings">dodir, adaptivno, osetljivost, osetljivo, zaštita za ekran, film, prilagodljivo, prilagodljivost</string>
+    <string name="keywords_unlock_with_google_account">resetovanje, vraćanje pristupa, otključavanje pomoću google naloga, lskf vraćanje pristupa, lskf resetovanje</string>
     <string name="language_picker_page">Stranica birača jezika</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Saznajte više</a></string>
     <string name="led_preference_title">Šabloni LED indikatora</string>
     <string name="legal_source_code_description">Detalje o izvornom kodu za komponente koje su postale dostupne kao otvoreni kôd možete da pronađete u Pixel centru za pomoć.</string>
     <string name="legal_source_code_title">Izvorni kôd</string>
+    <string name="light_animations_aria_color_blue">Plava</string>
+    <string name="light_animations_aria_color_cyan">Cijan</string>
+    <string name="light_animations_aria_color_green">Zelena</string>
+    <string name="light_animations_aria_color_orange">Narandžasta</string>
+    <string name="light_animations_aria_color_pink">Roze</string>
+    <string name="light_animations_aria_color_purple">Ljubičasta</string>
+    <string name="light_animations_aria_color_red">Crvena</string>
+    <string name="light_animations_aria_color_soft_red">Nežna crvena</string>
+    <string name="light_animations_aria_color_teal">Plavozelena</string>
+    <string name="light_animations_aria_color_white">Bela</string>
+    <string name="light_animations_aria_color_yellow">Žuta</string>
+    <string name="light_animations_aria_none">Nema svetla</string>
+    <string name="light_animations_btn_done">Gotovo</string>
+    <string name="light_animations_btn_preview">Prikaži</string>
+    <string name="light_animations_calls_only">Samo pozivi</string>
+    <string name="light_animations_calls_title">Telefonski pozivi</string>
     <string name="light_animations_category_when_to_use">Upravljajte doživljajima</string>
-    <string name="light_animations_description">Ne morate da prekidate ono što radite da biste uvek bili u toku sa važnim aktivnostima. [Pixel Glow] koristi suptilno osvetljenje i boje na zadnjoj strani uređaja da bi vas obavestio o važnim aktivnostima kada je uređaj okrenut nadole.</string>
-    <string name="light_animations_favorite_calls_summary">Suptilno osvetljenje kada vas pozovu omiljeni kontakti</string>
+    <string name="light_animations_description">Ne morate da prekidate ono što radite da biste uvek bili u toku sa važnim aktivnostima. HiLight koristi suptilno osvetljenje i boje na zadnjoj strani uređaja da bi vas obavestio o važnim aktivnostima kada je uređaj okrenut nadole.</string>
+    <string name="light_animations_favorite_calls_summary">Svetli kada vas pozovu omiljeni kontakti</string>
     <string name="light_animations_favorite_calls_title">Pozivi omiljenih kontakata</string>
+    <string name="light_animations_favorite_message_summary">Svetli kada vam omiljeni kontakti pošalju poruke</string>
+    <string name="light_animations_favorite_message_title">Poruke omiljenih kontakata</string>
     <string name="light_animations_feedback_summary">Hendsfri interakcije pomoću vizuelnih povratnih informacija</string>
     <string name="light_animations_feedback_title">Razgovor sa Gemini-jem</string>
-    <string name="light_animations_footer_note">Koristite Pixel Glow oprezno ako ste osetljivi na svetlo. Ako ste uključili treperuća obaveštenja, Pixel Glow se neće aktivirati za dolazne pozive.</string>
-    <string name="light_animations_illustration_content_description">Animacija pregleda Pixel Glow-a</string>
+    <string name="light_animations_footer_note">Koristite HiLight oprezno ako ste osetljivi na svetlo. Ako ste uključili treperuća obaveštenja, HiLight se neće aktivirati za dolazne pozive.</string>
+    <string name="light_animations_illustration_content_description">Animacija pregleda HiLight-a</string>
+    <string name="light_animations_messages_title">Messages</string>
+    <string name="light_animations_picker_subtitle">Izaberite boju za %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Izaberite boju</string>
+    <string name="light_animations_picker_title">HiLight za omiljene</string>
+    <string name="light_animations_picker_title_contact">HiLight za %1$s</string>
+    <string name="light_animations_preview_enabled">Pregled je uključen</string>
     <string name="light_animations_summary">Koristi suptilno osvetljenje i boje da biste bili u toku kada je uređaj okrenut nadole</string>
-    <string name="light_animations_switch_title">Koristi Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Koristi HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Uključi</string>
+    <string name="light_animations_turn_on_in_settings">Prvo uključite u HiLight podešavanjima</string>
     <string name="limited_warranty_introduction">Dodirnite zemlju kupovine da biste videli garanciju za ovaj uređaj. Garancija je dostupna i na g.co/devicewarranty</string>
     <string name="limited_warranty_title">Ograničena garancija</string>
     <string name="night_light_intensity_title">Intenzitet</string>
@@ -302,11 +377,14 @@ Razgovetni pozivi rade sa Pozivanjem preko WiFi-ja i većinom mreža, a nisu dos
     <string name="phone_ringtone_title">Melodija zvona</string>
     <string name="play_application_detail_indication_summary">Proverite da li ima ažuriranja</string>
     <string name="play_application_update_entry_title">Ažuriranja aplikacija</string>
+    <string name="power_usage_battery_category">Baterija</string>
+    <string name="power_usage_charging_category">Punjenje</string>
     <string name="repair_mode_active_summary">U režimu za popravku</string>
     <string name="repair_mode_summary">Bezbedno okruženje za popravku uređaja</string>
     <string name="repair_mode_title">Režim za popravku</string>
     <string name="request_google_account_summary">Dodajte Google nalog</string>
     <string name="reset_emoney_title">Obriši podatke za Osaifu-keitai usluge</string>
+    <string name="retail_demo_title">Režim demonstracije za maloprodajne objekte</string>
     <string name="reverse_charging_auto_turn_on_title">Automatski uključi</string>
     <string name="reverse_charging_charging_wirelessly_message">Nije dostupno jer se telefon puni bežično</string>
     <string name="reverse_charging_detail_charging_overheat_message">Nije dostupno zbog temperature. Sačekajte da se telefon ohladi, pa probajte ponovo</string>
@@ -358,6 +436,7 @@ Obrnite telefon da biste probali."</string>
     <string name="security_settings_face_enroll_too_hot_message">Podešavanje otključavanja licem ne može da se dovrši jer je telefon previše zagrejan. Probajte ponovo kasnije kada se telefon ohladi.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Preskoči otključavanje licem</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefon je previše zagrejan</string>
+    <string name="security_settings_fingerprint_description_no_face">Otisci prstiju se čuvaju samo na uređaju i nikada se ne šalju Google-u.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Omogućite da dete koristi otisak prsta za otključavanje telefona ili potvrdu identiteta u aplikacijama</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Otisci prstiju deteta se čuvaju samo na uređaju i nikada se ne šalju Google-u</string>
     <string name="setup_suggestion_summary">Još samo nekoliko koraka</string>
@@ -390,6 +469,7 @@ Obrnite telefon da biste probali."</string>
     <string name="speed_boost_title">Spectrum povećanje brzine</string>
     <string name="speed_boost_title_xfinity">Xfinity WiFiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Šaljite poruke hitnim službama kada ne možete da se povežete na mobilnu ili WiFi mrežu</string>
+    <string name="supervision_twa_warning">Računa se kao vreme provedeno u Chrome-u</string>
     <string name="suw_limited_warranty_title">Ograničena garancija</string>
     <string name="suw_warranty_next_button_text">Dalje</string>
     <string name="suw_warranty_ok_button_text">Važi</string>
@@ -407,6 +487,17 @@ Obrnite telefon da biste probali."</string>
     <string name="touch_sensitivity_title">Režim zaštite za ekran</string>
     <string name="touch_sensitivity_title_v2">Povećana osetljivost</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Držite telefon ispred lica</string>
+    <string name="unlock_with_account_toggle_summary">Ako zaboravite PIN ili lozinku, otključajte uređaj pomoću povezanog Google naloga.</string>
+    <string name="unlock_with_account_toggle_title">Otključaj pomoću Google naloga</string>
+    <string name="unsupported_language_both_message">TalkBack i Izaberite za govor nisu dostupni na: %1$s. Ako izaberete ovaj jezik, biće isključeni.</string>
+    <string name="unsupported_language_both_title">Želite da isključite čitač ekrana?</string>
+    <string name="unsupported_language_dialog_cancel">Otkaži</string>
+    <string name="unsupported_language_dialog_turn_off">Isključi</string>
+    <string name="unsupported_language_select_to_speak_message">Funkcija Izaberite za govor nije dostupna na: %1$s. Ako izaberete ovaj jezik, funkcija Izaberite za govor će biti isključena.</string>
+    <string name="unsupported_language_select_to_speak_title">Želite da isključite funkciju Izaberite za govor?</string>
+    <string name="unsupported_language_talkback_message">TalkBack nije dostupan na: %1$s. Ako izaberete ovaj jezik, TalkBack će biti isključen.</string>
+    <string name="unsupported_language_talkback_title">Želite da isključite TalkBack?</string>
+    <string name="use_contextual_cursor_title">Koristi Magični pokazivač</string>
     <string name="vpn_app_bypass">Izuzmi izabrane aplikacije</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Aktuelne aplikacije mobilnih operatera</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Želite da izuzmete aplikacije (%1$d) mobilnog operatera iz VPN-a?</string>
@@ -422,7 +513,7 @@ Obrnite telefon da biste probali."</string>
     <string name="vpn_bypass_carrier_app_toggle_description">UKLJUČITE ili ISKLJUČITE izuzimanje aplikacija mobilnog operatera</string>
     <string name="vpn_bypass_carrier_description">Izuzmi aplikacije mobilnog operatera</string>
     <string name="vpn_bypass_category_title">Aplikacije izuzete iz VPN-a</string>
-    <string name="vpn_bypass_description">Izuzete aplikacija neće koristiti VPN. Neke aplikacije mobilnog operatera rade samo na sopstvenim mrežama bez VPN-a.</string>
+    <string name="vpn_bypass_description">Izuzete aplikacije neće koristiti VPN. Neke aplikacije mobilnog operatera rade samo na sopstvenim mrežama bez VPN-a.</string>
     <string name="vpn_bypass_exclude">Izuzmi</string>
     <string name="vpn_exclude_ntf_content">Imate novoinstalirane aplikacije mobilnih operatera koje možda neće raditi sa VPN-om</string>
     <string name="vpn_exclude_ntf_title">Želite da izuzmete nove aplikacije iz VPN-a?</string>

@@ -35,6 +35,39 @@ Việc cấp quyền truy cập sẽ cho phép ứng dụng này "<b>tự độn
 Việc thu hồi quyền truy cập sẽ khiến ứng dụng phải yêu cầu bạn cấp quyền thu thập và tải báo cáo lỗi lên đối với từng báo cáo vấn đề."</string>
     <string name="basic_battery_saver_summary">Giới hạn hiệu ứng hình ảnh và hoạt động trong nền. Bật giao diện tối nếu chưa bật.</string>
     <string name="basic_battery_saver_title">Trình tiết kiệm pin tiêu chuẩn</string>
+    <string name="battery_advance_info_battery_usage_data_error">Không có thông tin tóm tắt do dữ liệu pin gần đây của bạn gặp vấn đề. Hãy xem bên dưới để biết thông tin tổng quan chung về mức sử dụng của bạn.</string>
+    <string name="battery_advance_info_description">Xem bản tóm tắt về mức sử dụng pin và ứng dụng của bạn để cải thiện thời lượng pin. Dữ liệu của bạn luôn được đảm bảo riêng tư và không bao giờ bị chia sẻ ra ngoài.</string>
+    <string name="battery_advance_info_disabled_error">Bật ứng dụng %1$s để xem thông tin tóm tắt</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Dùng bản tóm tắt về mức sử dụng pin</string>
+    <string name="battery_advance_info_enabled_switch_title">Bản tóm tắt về mức sử dụng pin</string>
+    <string name="battery_advance_info_error_action">Bật trong phần Cài đặt</string>
+    <string name="battery_advance_info_error_unavailable">Không có bản tóm tắt. Hãy kiểm tra sau.</string>
+    <string name="battery_advance_info_feedback_done">Cảm ơn bạn đã phản hồi</string>
+    <string name="battery_advance_info_feedback_hint">Chia sẻ ý kiến phản hồi của bạn với chúng tôi</string>
+    <string name="battery_advance_info_feedback_submit">Gửi</string>
+    <string name="battery_advance_info_feedback_title">Tại sao bạn đánh giá như vậy?</string>
+    <string name="battery_advance_info_feedback_type_other">Khác</string>
+    <string name="battery_advance_info_learn_more_description">Tìm hiểu thêm về nội dung do AI tạo</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano đang cập nhật...
+Bản tóm tắt sẽ có sau vài phút"</string>
+    <string name="battery_advance_info_negative_feedback_description">Phản hồi tiêu cực</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Không chính xác</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Không sâu sắc</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Khó hiểu</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Hành động không phù hợp</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Thiếu thông tin</string>
+    <string name="battery_advance_info_no_response_error">%1$s hiện không phản hồi. Hãy kiểm tra lại sau.</string>
+    <string name="battery_advance_info_positive_feedback_description">Phản hồi tích cực</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Chính xác</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Sâu sắc</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Dễ hiểu</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Hành động hữu ích</string>
+    <string name="battery_advance_info_settings_footer">"Thời lượng pin thông thường được tính dựa trên hoạt động của bạn trong 14 ngày qua.
+Các ứng dụng hệ thống là phần mềm thiết yếu dành cho Pixel và không thể tắt. Để đơn giản hoá, bản tóm tắt chỉ bao gồm những ứng dụng bạn hay dùng."</string>
+    <string name="battery_advance_info_since_last_full_charge">Bản tóm tắt kể từ lần sạc đầy gần đây nhất</string>
+    <string name="battery_advance_info_update_action">Cập nhật trong Cửa hàng Google Play</string>
+    <string name="battery_advance_info_version_error">Cập nhật ứng dụng %1$s để xem thông tin tóm tắt</string>
+    <string name="battery_advance_info_wifi_error">Kết nối Wi-Fi để cập nhật Gemini Nano và xem thông tin tóm tắt</string>
     <string name="battery_saver_reminder_category">Lời nhắc</string>
     <string name="battery_saver_reminder_switch_summary">Nhận lời nhắc khi pin ở mức thấp</string>
     <string name="battery_saver_reminder_switch_title">Lời nhắc tiết kiệm pin</string>
@@ -70,6 +103,8 @@ Việc thu hồi quyền truy cập sẽ khiến ứng dụng phải yêu cầu 
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Để mở khoá dễ dàng hơn, hãy dùng kết hợp cả tính năng Mở khoá bằng vân tay và Mở khoá bằng khuôn mặt</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Thiết lập tính năng Mở khoá bằng vân tay</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Thiết lập tính năng Mở khoá bằng vân tay cho hồ sơ công việc</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Để mở khoá dễ dàng hơn, hãy thiết lập tính năng Mở khoá bằng khuôn mặt</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Để mở khoá dễ dàng hơn, hãy thiết lập tính năng Mở khoá bằng vân tay</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Huỷ</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Cài đặt thiết bị</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Chạy chẩn đoán</string>
@@ -88,6 +123,10 @@ Việc thu hồi quyền truy cập sẽ khiến ứng dụng phải yêu cầu 
     <string name="charging_optimization_remaining_time_label">Sạc xong trước %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Sạc không dây xong •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Sạc không dây xong trước %1$s •</string>
+    <string name="charging_string_battery_charging">Sạc siêu tốc</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Đang sạc siêu tốc</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Đang sạc siêu tốc – Đến %2$s pin sẽ đầy</string>
+    <string name="charging_string_battery_charging_with_time">Đang sạc siêu tốc • Đến %1$s pin sẽ đầy</string>
     <string name="clear_calling_footer">"Để bảo vệ quyền riêng tư của bạn, tính năng Khử tiếng ồn không gửi âm thanh hay cuộc trò chuyện cho Google.
 
 Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hết các mạng (không hoạt động với mạng 3G)."</string>
@@ -113,7 +152,7 @@ Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hế
     <string name="columbus_gesture_training_enrolling_title">Dùng thử chế độ Chạm nhanh</string>
     <string name="columbus_gesture_training_finished_text">Để thay đổi cường độ nhấn cần thiết khi dùng chế độ Chạm nhanh, hãy chuyển đến phần Cài đặt.</string>
     <string name="columbus_gesture_training_finished_title">Bạn đã thiết lập chế độ Chạm nhanh</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Bạn vừa nhấn hai lần vào mặt sau của thiết bị, nhờ đó bạn có thể dùng Trợ lý khi di chuyển. Bạn có thể tùy chỉnh cử chỉ này trong phần cài đặt.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Bạn vừa chạm 2 lần vào mặt sau của thiết bị nên có thể dùng Trợ lý khi di chuyển. Bạn có thể tuỳ chỉnh cử chỉ này trong phần cài đặt.</string>
     <string name="columbus_gesture_training_intro_text_suw">Chụp ảnh màn hình, hiện thông báo hoặc bắt đầu một hành động khác bằng 2 lần nhấn.</string>
     <string name="columbus_gesture_training_intro_title">Chạm nhanh để thực hiện các thao tác nhanh</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Vui lòng chọn một ứng dụng sẽ mở</string>
@@ -177,6 +216,16 @@ Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hế
     <string name="connectivity_helper_d2d_summary">Thông báo cho người khác khi điện thoại của bạn gặp vấn đề về kết nối trong khi gọi điện</string>
     <string name="connectivity_helper_d2d_title">Chia sẻ thông tin kết nối</string>
     <string name="connectivity_helper_footnote">Bạn có thể chia sẻ thông tin kết nối khi người gọi bên kia đang dùng mạng và thiết bị được hỗ trợ</string>
+    <string name="contextual_cursor_dashboard_summary">Trỏ vào và chọn các đối tượng trên màn hình để hỏi, so sánh hoặc sáng tạo bằng Gemini</string>
+    <string name="contextual_cursor_footer_text">Để dùng Con trỏ thần kỳ, hãy thiết lập ứng dụng Google làm <annotation key="url">ứng dụng trợ lý mặc định</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Tính năng Con trỏ thần kỳ không dành cho tài khoản của trẻ dưới 13 tuổi. <annotation key="url">Tìm hiểu thêm về Con trỏ thần kỳ</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Lắc con trỏ để bắt đầu dùng Con trỏ thần kỳ</string>
+    <string name="contextual_cursor_preferences_category">Lựa chọn ưu tiên</string>
+    <string name="contextual_cursor_shortcut_title">Phím tắt</string>
+    <string name="contextual_cursor_speed_summary">Điều chỉnh độ nhạy khi lắc con trỏ để bắt đầu dùng Con trỏ thần kỳ</string>
+    <string name="contextual_cursor_speed_title">Độ nhạy của thao tác lắc con trỏ</string>
+    <string name="contextual_cursor_summary">Trỏ vào và chọn các đối tượng trên màn hình để hỏi, so sánh hoặc sáng tạo bằng Gemini. LINK_BEGINTìm hiểu thêm về cách hoạt động của Con trỏ thần kỳLINK_END</string>
+    <string name="contextual_cursor_title">Con trỏ thần kỳ</string>
     <string name="contextual_timeout_description">Tự động tắt màn hình nếu bạn không dùng thiết bị</string>
     <string name="contextual_timeout_title">Thời gian chờ thích ứng</string>
     <string name="debugging_data_title">Gỡ lỗi dữ liệu</string>
@@ -184,13 +233,12 @@ Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hế
  "<li>Kết nối với Wi‑Fi</li>"
  "<li>Bật lại tính năng Gọi qua Wi‑Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Điện thoại của bạn sẽ tự động thử lại sau.</string>
+    <string name="desktop_os_version_title">Phiên bản dành cho máy tính</string>
     <string name="device_hub_summary">Đảm bảo thiết bị của bạn đang hoạt động hiệu quả nhất</string>
     <string name="device_hub_title">Tình trạng thiết bị và hỗ trợ</string>
     <string name="discover_tips_button">Khám phá mẹo</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Đang sạc điện thoại</string>
-    <string name="double_tap_screen_to_sleep_summary">Nhấn đúp vào một khoảng trống trên màn hình khoá để tắt màn hình.</string>
-    <string name="double_tap_screen_to_sleep_title">Nhấn đúp để tắt màn hình</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hế
     <string name="keywords_battery_share_settings">chia sẻ pin, sạc đảo chiều không dây</string>
     <string name="keywords_comfort_filters">Bộ lọc chế độ xem thoải mái, Chế độ dễ chịu cho mắt, Chế độ xem thoải mái, chế độ Ánh sáng đêm</string>
     <string name="keywords_contextual_screen_timeout">màn hình, thời gian chờ, thích ứng, theo ngữ cảnh</string>
-    <string name="keywords_double_tap_screen_to_sleep">nhấn đúp để ngủ, màn hình khoá</string>
     <string name="keywords_hearing_devices">người có thính giác kém, suy giảm thính lực, trung tâm nhận cuộc gọi cứu hộ công cộng</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, đèn, hiệu ứng, toả sáng, thông báo, cuộc gọi, cảnh báo, người liên hệ yêu thích</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, đèn, hiệu ứng, toả sáng, trợ lý</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ánh sáng, hiệu ứng, toả sáng, thông báo, cuộc gọi, cảnh báo</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, ánh sáng, hiệu ứng, toả sáng</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, đèn, hiệu ứng, phát sáng, thông báo, cuộc gọi, cảnh báo, người liên hệ yêu thích</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, đèn, hiệu ứng, phát sáng, thông báo, tin nhắn, cuộc trò chuyện, cảnh báo, người liên hệ yêu thích</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, đèn, hiệu ứng, phát sáng, trợ lý</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, đèn, hiệu ứng, phát sáng, thông báo, cuộc gọi, cảnh báo</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, đèn, hiệu ứng, phát sáng</string>
     <string name="keywords_limited_warranty">bảo hành, bảo đảm, bảo hành có giới hạn, cam kết, sửa chữa, rma (uỷ quyền trả lại hàng hoá), thay thế</string>
     <string name="keywords_magnifier">Thu phóng, Phóng to, Thị lực kém, Tăng kích cỡ, làm cho lớn hơn</string>
     <string name="keywords_notification_sound">âm thanh, xúc giác, rung, chế độ rung, thông báo, chuông báo</string>
@@ -258,22 +306,49 @@ Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hế
     <string name="keywords_satellite_sos">liên lạc khẩn cấp qua vệ tinh, khẩn cấp</string>
     <string name="keywords_touch_sensitivity">chạm, độ nhạy, nhạy, miếng dán màn hình, màng dán, phản hồi, khả năng phản hồi</string>
     <string name="keywords_touch_sensitivity_settings">chạm, thích ứng, độ nhạy, nhạy, miếng bảo vệ màn hình, màng dán, phản hồi, khả năng phản hồi</string>
+    <string name="keywords_unlock_with_google_account">đặt lại, khôi phục, mở khoá bằng tài khoản google, khôi phục lskf, đặt lại lskf</string>
     <string name="language_picker_page">Trang bộ chọn ngôn ngữ</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Tìm hiểu thêm</a></string>
     <string name="led_preference_title">Mẫu chỉ báo bằng đèn LED</string>
     <string name="legal_source_code_description">Bạn có thể tìm thấy thông tin chi tiết về mã nguồn dành cho các thành phần được cung cấp dưới dạng nguồn mở tại trung tâm trợ giúp của Pixel.</string>
     <string name="legal_source_code_title">Mã nguồn</string>
+    <string name="light_animations_aria_color_blue">Xanh dương</string>
+    <string name="light_animations_aria_color_cyan">Xanh lơ</string>
+    <string name="light_animations_aria_color_green">Xanh lục</string>
+    <string name="light_animations_aria_color_orange">Cam</string>
+    <string name="light_animations_aria_color_pink">Hồng</string>
+    <string name="light_animations_aria_color_purple">Tím</string>
+    <string name="light_animations_aria_color_red">Đỏ</string>
+    <string name="light_animations_aria_color_soft_red">Đỏ nhạt</string>
+    <string name="light_animations_aria_color_teal">Xanh két</string>
+    <string name="light_animations_aria_color_white">Trắng</string>
+    <string name="light_animations_aria_color_yellow">Vàng</string>
+    <string name="light_animations_aria_none">Không có ánh sáng</string>
+    <string name="light_animations_btn_done">Xong</string>
+    <string name="light_animations_btn_preview">Xem trước</string>
+    <string name="light_animations_calls_only">Chỉ cuộc gọi</string>
+    <string name="light_animations_calls_title">Cuộc gọi điện thoại</string>
     <string name="light_animations_category_when_to_use">Quản lý trải nghiệm</string>
-    <string name="light_animations_description">Tận hưởng khoảnh khắc mà vẫn giữ kết nối. [Pixel Glow] dùng ánh sáng và màu sắc tinh tế ở mặt sau thiết bị để thông báo cho bạn về hoạt động quan trọng khi thiết bị đang úp xuống.</string>
-    <string name="light_animations_favorite_calls_summary">Ánh sáng dịu khi có người liên hệ yêu thích gọi cho bạn</string>
+    <string name="light_animations_description">Giữ trọn khoảnh khắc mà không bỏ lỡ thông tin nào. HiLight sử dụng ánh sáng và màu dịu nhẹ ở mặt sau thiết bị khi bạn úp thiết bị xuống nhằm thông báo cho bạn khi có hoạt động quan trọng.</string>
+    <string name="light_animations_favorite_calls_summary">Phát sáng khi có người liên hệ yêu thích gọi cho bạn</string>
     <string name="light_animations_favorite_calls_title">Cuộc gọi từ người liên hệ yêu thích</string>
+    <string name="light_animations_favorite_message_summary">Phát sáng khi người liên hệ yêu thích gửi tin nhắn cho bạn</string>
+    <string name="light_animations_favorite_message_title">Tin nhắn từ người liên hệ yêu thích</string>
     <string name="light_animations_feedback_summary">Tương tác không dùng tay bằng phản hồi trực quan</string>
     <string name="light_animations_feedback_title">Trò chuyện với Gemini</string>
-    <string name="light_animations_footer_note">Hãy thận trọng khi sử dụng Pixel Glow nếu bạn nhạy cảm với ánh sáng. Nếu đã bật tính năng nháy sáng khi có thông báo, thì khi có cuộc gọi đến, tính năng Pixel Glow sẽ không hoạt động.</string>
-    <string name="light_animations_illustration_content_description">Bản xem trước ở dạng ảnh động của tính năng Pixel Glow</string>
+    <string name="light_animations_footer_note">Hãy thận trọng khi dùng HiLight nếu bạn nhạy cảm với ánh sáng. Nếu đã bật tính năng nháy sáng khi có thông báo, thì khi có cuộc gọi đến, tính năng HiLight sẽ không hoạt động.</string>
+    <string name="light_animations_illustration_content_description">Bản xem trước ở dạng ảnh động của tính năng HiLight</string>
+    <string name="light_animations_messages_title">Tin nhắn</string>
+    <string name="light_animations_picker_subtitle">Chọn một màu cho %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Chọn màu</string>
+    <string name="light_animations_picker_title">HiLight cho mục yêu thích</string>
+    <string name="light_animations_picker_title_contact">HiLight cho %1$s</string>
+    <string name="light_animations_preview_enabled">Đã bật chế độ xem trước</string>
     <string name="light_animations_summary">Sử dụng ánh sáng và màu dịu nhẹ để bạn luôn nhận được thông báo khi úp thiết bị xuống</string>
-    <string name="light_animations_switch_title">Sử dụng Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Sử dụng HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Bật</string>
+    <string name="light_animations_turn_on_in_settings">Trước tiên, hãy bật trong phần cài đặt HiLight</string>
     <string name="limited_warranty_introduction">Nhấn vào quốc gia nơi bạn đã mua thiết bị để xem chính sách bảo hành cho thiết bị này. Thông tin bảo hành cũng có sẵn tại g.co/devicewarranty</string>
     <string name="limited_warranty_title">Bảo hành có giới hạn</string>
     <string name="night_light_intensity_title">Cường độ</string>
@@ -302,11 +377,14 @@ Tính năng này hoạt động với tính năng Gọi qua Wi-Fi và hầu hế
     <string name="phone_ringtone_title">Nhạc chuông</string>
     <string name="play_application_detail_indication_summary">Kiểm tra để tìm bản cập nhật</string>
     <string name="play_application_update_entry_title">Bản cập nhật ứng dụng</string>
+    <string name="power_usage_battery_category">Pin</string>
+    <string name="power_usage_charging_category">Sạc pin</string>
     <string name="repair_mode_active_summary">Ở chế độ sửa chữa</string>
     <string name="repair_mode_summary">Môi trường bảo mật để sửa chữa thiết bị</string>
     <string name="repair_mode_title">Chế độ sửa chữa</string>
     <string name="request_google_account_summary">Thêm Tài khoản Google</string>
     <string name="reset_emoney_title">Xoá dữ liệu của các dịch vụ Osaifu-keitai</string>
+    <string name="retail_demo_title">Giới thiệu bán lẻ</string>
     <string name="reverse_charging_auto_turn_on_title">Tự động bật</string>
     <string name="reverse_charging_charging_wirelessly_message">Không dùng được vì điện thoại đang sạc không dây</string>
     <string name="reverse_charging_detail_charging_overheat_message">Không hoạt động do nhiệt độ quá cao. Hãy chờ điện thoại nguội bớt rồi thử lại</string>
@@ -330,7 +408,7 @@ Hãy lật điện thoại để thử."</string>
     <string name="reverse_charging_is_on_summary">Đang bật / Sạc các thiết bị khác</string>
     <string name="reverse_charging_main_switch">Sử dụng tính năng Chia sẻ pin</string>
     <string name="reverse_charging_power_save_mode_is_on_message">Không dùng được vì Trình tiết kiệm pin đang bật</string>
-    <string name="reverse_charging_sharing_level_message">Không dùng được vì pin dưới mức chia sẻ</string>
+    <string name="reverse_charging_sharing_level_message">Không dùng được vì pin ở mức thấp hơn mức có thể chia sẻ</string>
     <string name="reverse_charging_switch_title">Sạc các thiết bị khác bằng cách đặt thiết bị lên mặt sau của chiếc Pixel này</string>
     <string name="reverse_charging_title">Chia sẻ pin</string>
     <string name="reverse_charging_unplug_usb_cable_message">Không dùng được vì đã cắm thiết bị USB-C</string>
@@ -358,6 +436,7 @@ Hãy lật điện thoại để thử."</string>
     <string name="security_settings_face_enroll_too_hot_message">Không thể hoàn tất việc thiết lập tính năng Mở khoá bằng khuôn mặt do điện thoại quá nóng. Hãy chờ điện thoại nguội bớt rồi thử lại sau.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Bỏ qua tính năng Mở khoá bằng khuôn mặt</string>
     <string name="security_settings_face_enroll_too_hot_title">Điện thoại quá nóng</string>
+    <string name="security_settings_fingerprint_description_no_face">Vân tay của bạn chỉ được lưu trữ trên thiết bị và không bao giờ được gửi cho Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Dùng vân tay của con bạn để mở khoá điện thoại hoặc xác minh danh tính của trẻ trong các ứng dụng</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Vân tay của con bạn chỉ được lưu trữ trên thiết bị và không bao giờ được gửi cho Google</string>
     <string name="setup_suggestion_summary">Chỉ một vài bước nữa thôi</string>
@@ -390,6 +469,7 @@ Hãy lật điện thoại để thử."</string>
     <string name="speed_boost_title">Tăng tốc độ dùng mạng Spectrum</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Nhắn tin tới dịch vụ khẩn cấp khi bạn không kết nối được với mạng di động hoặc Wi‑Fi</string>
+    <string name="supervision_twa_warning">Được tính vào thời gian sử dụng Chrome</string>
     <string name="suw_limited_warranty_title">Bảo hành có giới hạn</string>
     <string name="suw_warranty_next_button_text">Tiếp</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Hãy lật điện thoại để thử."</string>
     <string name="touch_sensitivity_title">Chế độ miếng bảo vệ màn hình</string>
     <string name="touch_sensitivity_title_v2">Tăng độ nhạy</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Giơ điện thoại ra trước mặt bạn</string>
+    <string name="unlock_with_account_toggle_summary">Nếu bạn quên mã PIN hoặc mật khẩu, hãy mở khoá thiết bị bằng Tài khoản Google được liên kết.</string>
+    <string name="unlock_with_account_toggle_title">Mở khoá bằng Tài khoản Google</string>
+    <string name="unsupported_language_both_message">TalkBack và tính năng Chọn để nói không hỗ trợ %1$s. Nếu bạn chọn ngôn ngữ này, những tính năng đó sẽ bị tắt.</string>
+    <string name="unsupported_language_both_title">Tắt trình đọc màn hình?</string>
+    <string name="unsupported_language_dialog_cancel">Huỷ</string>
+    <string name="unsupported_language_dialog_turn_off">Tắt</string>
+    <string name="unsupported_language_select_to_speak_message">Tính năng Chọn để nói không hỗ trợ %1$s. Nếu bạn chọn ngôn ngữ này, tính năng Chọn để nói sẽ tắt.</string>
+    <string name="unsupported_language_select_to_speak_title">Tắt tính năng Chọn để nói?</string>
+    <string name="unsupported_language_talkback_message">TalkBack không hỗ trợ %1$s. Nếu bạn chọn ngôn ngữ này, TalkBack sẽ tắt.</string>
+    <string name="unsupported_language_talkback_title">Tắt TalkBack?</string>
+    <string name="use_contextual_cursor_title">Dùng Con trỏ thần kỳ</string>
     <string name="vpn_app_bypass">Loại trừ các ứng dụng đã chọn</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Ứng dụng hiện tại của nhà mạng</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Loại trừ %1$d ứng dụng của nhà mạng khỏi VPN?</string>

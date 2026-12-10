@@ -3,29 +3,40 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string-array name="add_fingerprint_success">
+    <string-array name="expressive_color_mapping">
+        <item>.error:@sud_system_error_dark</item>
         <item>.surfaceContainer:@sud_system_surface_container_dark</item>
+        <item>.onSurface:@sud_system_on_surface_dark</item>
+        <item>.surface:@sud_system_surface_dark</item>
+        <item>.surfaceDim:@sud_system_surface_dim_dark</item>
+        <item>.surfaceBright:@sud_system_surface_bright_dark</item>
+        <item>.surfaceContainerHighest:@sud_system_surface_container_highest_dark</item>
         <item>.primary:@sud_system_primary_dark</item>
+        <item>.primaryFixed:@sud_system_primary_fixed_dark</item>
         <item>.primaryContainer:@sud_system_primary_container_dark</item>
-    </string-array>
-
-    <string-array name="fingerprint_udfps_education_illustration">
         <item>.onPrimary:@sud_system_on_primary_dark</item>
-        <item>.primary:@sud_system_primary_dark</item>
-        <item>.onSurfaceVariant:@sud_system_on_surface_variant_dark</item>
-        <item>.surfaceContainer:@sud_system_surface_container_dark</item>
+        <item>.sContainerLowest:@sud_system_surface_container_lowest_dark</item>
+        <item>.sContainerHigh:@sud_system_surface_container_high_dark</item>
+        <item>.sContainerHighest:@sud_system_surface_container_highest_dark</item>
+        <item>.secondary:@sud_system_secondary_dark</item>
+        <item>.secondaryContainer:@sud_system_secondary_container_dark</item>
+        <item>.onSecondary:@sud_system_on_secondary_dark</item>
+        <item>.onSecondaryContainer:@sud_system_on_secondary_container_dark</item>
+        <item>.secondaryFixed:@sud_system_secondary_fixed_dark</item>
+        <item>.onTertiary:@sud_system_on_tertiary_dark</item>
+        <item>.tertiary:@sud_system_tertiary_dark</item>
+        <item>.tertiaryContainer:@sud_system_tertiary_container_dark</item>
+        <item>.tertiaryFixed:@sud_system_tertiary_fixed_dark</item>
+        <item>.tertiaryFixedDim:@sud_system_tertiary_fixed_dim_dark</item>
+        <item>.inversePrimary:@sud_system_primary_inverse_dark</item>
+        <item>.inverseSurface:@sud_system_surface_inverse_dark</item>
+        <item>.inverseOnSurface:@sud_system_on_surface_inverse_dark</item>
+        <item>.outline:@sud_system_outline_dark</item>
+        <item>.outlineVariant:@sud_system_outline_variant_dark</item>
     </string-array>
 
     <string-array name="touch_sensor_education_2024">
         <item>.669DF6:#669DF6</item>
         <item>.000000:#000000</item>
-    </string-array>
-
-    <string-array name="udfps_enroll_enrolling">
-        <item>.error:@sud_system_error_dark</item>
-        <item>.primary:@sud_system_primary_dark</item>
-        <item>.inverseOnSurface:@sud_system_on_surface_inverse_dark</item>
-        <item>.outlineVariant:@sud_system_outline_variant_dark</item>
-        <item>.onSecondary:@sud_system_on_secondary_dark</item>
     </string-array>
 </resources>

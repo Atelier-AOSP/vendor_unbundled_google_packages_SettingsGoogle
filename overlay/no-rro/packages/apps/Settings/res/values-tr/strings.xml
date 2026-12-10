@@ -132,6 +132,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ses, sesli kontrol, motor, el, mikrofon, sesli erişim, dikte, konuşma, kontrol</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Pil ve şarj</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Özet</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s için özet</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Yapay zekayla üretilen içerik</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Pil kullanımı özetleri</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Telefon şarj olurken pil kullanımı ve ekran süresi ölçülmez.
+Normal pil ömrü, son 14 gün içindeki etkinliğinize göre hesaplanır.
+Sistem uygulamaları, Pixel cihazınız için gerekli yazılımlardır ve devre dışı bırakılamaz. Özetler yalnızca aktif olarak kullandığınız uygulamaları içerir."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Uyarlanabilir Pil\'i aç</string>
 
@@ -165,7 +182,7 @@
     <string name="keywords_gesture">hareket, hareketler</string>
 
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="sound_dashboard_summary">Ses ve dokunma teknolojisi</string>
+    <string name="sound_dashboard_summary">Ses düzeyi ve dokunma teknolojisi</string>
 
     <!-- Sound: Title for the option enabling spatializer effect. [CHAR LIMIT=30] -->
     <string name="spatial_audio_title">Üç boyutlu ses</string>
@@ -242,7 +259,7 @@
     <string name="identity_check_watch_promo_card_title">Kimlik Kontrolü ve Pixel Watch</string>
 
     <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_promo_card_watch_summary">Güncellemeler: &lt;ul&gt;&lt;li&gt;Pixel Watch 3 veya sonraki bir modeli bağlayarak güvenilir yerde olmadığınızda uygulamalara erişmek için biyometri verilerini veya PIN\'inizi kullanabilirsiniz. &lt;/li&gt;&lt;li&gt;Kimlik Kontrolü zamanla kimliğinizi doğrulamanın ve cihazınızdaki uygulamaların güvenliğini sağlamanın daha fazla yolunu ekleyebilir. &lt;a href=https://support.google.com/android?p=identity_check&gt;Korunduğunuz zamanlar ve yerler hakkında daha fazla bilgi edinin&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="identity_check_promo_card_watch_summary">"Güncellemeler: &lt;ul>&lt;li>Pixel Watch 3 veya sonraki bir modeli bağlayarak güvenilir yerde olmadığınızda uygulamalara erişmek için biyometri verilerini veya PIN'inizi kullanabilirsiniz. &lt;/li>&lt;li>Zamanla Kimlik Kontrolü'ne, kimlik doğrulama ve uygulama güvenliğine yönelik yeni özellikler eklenebilir.\" &lt;a href=https://support.google.com/android?p=identity_check>Korunduğunuz zamanlar ve yerler hakkında daha fazla bilgi edinin&lt;/a>&lt;/li>&lt;/ul>"</string>
 
     <!-- Title for promo notification for Identity Check integration with watch ranging -->
     <string name="identity_check_watch_notification_title">Kimlik Kontrolü ve Pixel Watch\'unuz</string>

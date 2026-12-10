@@ -227,6 +227,12 @@ open class FingerprintEnrollmentActivity : FragmentActivity() {
             navGraph.setStartDestination(R.id.find_sensor)
         }
         navController.graph = navGraph
+        navController.addOnDestinationChangedListener { _, destination, _ ->
+            if (destination.id == R.id.finish) {
+                Log.d(TAG, "User entered Confirmation Screen")
+                metricsViewModel.logEnrollmentSuccess()
+            }
+        }
     }
 
     fun onEnrollResult(result: FingerprintEnrollResult) {

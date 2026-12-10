@@ -8,6 +8,7 @@ import android.os.Bundle
 import android.util.Log
 import com.android.settings.R as AR
 import com.android.settings.fuelgauge.batterysaver.BatterySaverSettings
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -36,9 +37,10 @@ class BatterySaverGoogleApiScreen :
         flag { true }
         tags(APP_FUNCTION_BATTERY)
         preference<BatterySaverType, String>(
-            key = "battery_saver_type",
+            key = "prf_battery_saver_mode",
             purpose = R.string.battery_saver_type_purpose,
             type = CustomEnum(BatterySaverType::class, R.string.battery_saver_type_options_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -56,7 +58,7 @@ class BatterySaverGoogleApiScreen :
                 }
             }
             set {
-                preconditions(R.string.battery_saver_type_preconditions) {
+                precondition(R.string.battery_saver_type_preconditions) {
                     if (!FlipendoUtils.isFlipendoInstalled(context)) {
                         HardwareUnsupported(R.string.battery_saver_type_feature_disabled)
                     } else {

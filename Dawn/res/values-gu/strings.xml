@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">એકાઉન્ટ ઉમેરો</string>
     <string name="onboarding_add_location">કોઈ લોકેશન ઉમેરો</string>
+    <string name="onboarding_add_specific_address_v2">કોઈ ચોક્કસ સરનામું ઉમેરો</string>
     <string name="onboarding_address_confirm_introduction">કન્ફર્મ કરો કે તમે અગાઉ સાચવ્યા હોય તે સહિતના તમારા સરનામા વર્તમાન અને ચોક્કસ છે. આ તમને પરિવહનની અપડેટ આપવા માટે જરૂરી છે.</string>
     <string name="onboarding_address_error_dialog_message">આ તમને તમે તમારા ઘર કે ઑફિસમાં હો ત્યારે પણ તમારી મુસાફરી વિશે પરિવહનની અપડેટ સમયસર મેળવવા દેશે</string>
     <string name="onboarding_address_error_dialog_title">ચાલુ રાખવા માટે ઘર અને ઑફિસના લોકેશન સેટ કરો</string>
     <string name="onboarding_address_introduction">આ તમને તમે ઘર કે ઑફિસમાં હો ત્યારે પણ તમારી મુસાફરી વિશે પરિવહનની અપડેટ સમયસર મેળવવા દેશે.</string>
     <string name="onboarding_address_introduction_link">તમારા ઘર અને ઑફિસના સરનામા વિશે વધુ જાણો</string>
+    <string name="onboarding_address_introduction_v2">જ્યારે તમે ઘરે કે ઑફિસમાં હો, ત્યારે પરિવહનની અપડેટ સમયસર મેળવવા માટે Mapsમાં હોય તે જ Google એકાઉન્ટ અને કોઈ ચોક્કસ સરનામાનો ઉપયોગ કરો.</string>
     <string name="onboarding_allset_introduction">લૉકસ્ક્રીન પરના નોટિફિકેશન જેમ જેમ તમારી મુસાફરી વિશે જાણશે, તેમ તેમ તે વધુ મદદરૂપ બનતા જશે.</string>
+    <string name="onboarding_allset_introduction_detailed">લૉક સ્ક્રીન પરના નોટિફિકેશન તમારી મુસાફરીની વિગતો પ્રમાણે વધુ મદદરૂપ બનતા જશે. તમે સેટિંગ > મોડ > પરિવહન મોડમાં જઈને કોઈપણ સમયે આ સેટિંગ ગોઠવી શકો છો.</string>
     <string name="onboarding_allset_title">તમે તૈયાર છો!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">લોકેશનની પરવાનગીઓ વિશે વધુ જાણો</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">તમારા ડિવાઇસ પર પરિવહન વિશેની અપડેટ મેળવવા માટે, તમારા Google Mapsના, બૅકગ્રાઉન્ડમાં લોકેશનના ઍક્સેસ સંબંધિત સેટિંગને \"હંમેશાં મંજૂરી આપો\" અને \"સચોટ લોકેશનનો ઉપયોગ કરો\" પર અપડેટ કરો.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">બૅકગ્રાઉન્ડમાં લોકેશનનો ઍક્સેસ ચાલુ છે</string>
     <string name="onboarding_background_location_positive_content">જ્યારે તમે ઘરે કે ઑફિસમાં હો, ત્યારે Googleને તમને સમયસર પરિવહનની માહિતી મોકલવાની મંજૂરી આપવા માટે સેટિંગમાં ચાલુ કરો.</string>
     <string name="onboarding_background_location_positive_title">બૅકગ્રાઉન્ડમાં લોકેશનનો ઍક્સેસ બંધ છે</string>
+    <string name="onboarding_button_adjust_settings">સેટિંગ ગોઠવો</string>
     <string name="onboarding_button_close">બંધ કરો</string>
     <string name="onboarding_button_done">થઈ ગયું</string>
     <string name="onboarding_button_next">આગળ</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">છોડો</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet પર જાઓ</string>
     <string name="onboarding_choose_account">કોઈ એકાઉન્ટ પસંદ કરો</string>
+    <string name="onboarding_choose_account_v2">એકાઉન્ટ પસંદ કરો</string>
     <string name="onboarding_confirm_location">ઘર અને નોકરીનું લોકેશન કન્ફર્મ કરો</string>
     <string name="onboarding_confirm_permissions">લોકેશન સેટિંગ કન્ફર્મ કરો</string>
     <string name="onboarding_enable_location_dialog_message">તમારા ડિવાઇસનું લોકેશન બંધ છે. તેને ચાલુ કરો, જેથી કરીને Google તમારી મુસાફરીની વિગતો ઍક્સેસ કરી શકે.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">પ્રોફાઇલ બનાવી રહ્યાં છીએ</string>
     <string name="onboarding_get_started">શરૂ કરો</string>
     <string name="onboarding_home_address">ઘરનું સરનામું</string>
+    <string name="onboarding_home_location_v2">ઘરનું લોકેશન</string>
     <string name="onboarding_introduction_alternative_sentence_content">તમારી મુસાફરી વિશે સમયસર પરિવહન સંબંધિત અપડેટ મેળવવા માટે તમારા ઘર અને નોકરીના લોકેશન સેટ કરો</string>
     <string name="onboarding_introduction_first_sentence_content">તમારી હોમ અને લૉક સ્ક્રીન પર રિઅલ-ટાઇમ અપડેટ સાથે તમારા પરિવહનના અનુભવને ઑપ્ટિમાઇઝ કરો</string>
     <string name="onboarding_introduction_first_sentence_title">ઝડપી અને વિક્ષેપરહિત</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">માત્ર વાઇબ્રેટ કરો</string>
     <string name="onboarding_transit_mode_volume_introduction">તમે સાર્વજનિકમાં મુસાફરી કરી રહ્યાં હો ત્યારે વૉલ્યૂમના સેટિંગ ગોઠવો</string>
     <string name="onboarding_work_address">ઑફિસનું સરનામું</string>
+    <string name="onboarding_work_location_v2">ઑફિસનું લોકેશન</string>
     <string name="transit_mode_connectivity_settings_category">પરિવહન દરમિયાન કનેક્ટિવિટી</string>
     <string name="transit_mode_footer_introduction">ઉપડવાના સમય, વિલંબ અને વૈકલ્પિક રસ્તા વિશે રિઅલ ટાઇમ અપડેટ વડે, તમારી મુસાફરી વિશે પહેલેથી માહિતગાર રહો.</string>
     <string name="transit_mode_footer_learn_more_text">મુસાફરી માટેના નોટિફિકેશનનું સેટઅપ કરો</string>

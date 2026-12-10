@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Posibleng kailanganin ng Pag-unlock Gamit ang Mukha na bukas ang mga mata ng iyong anak para i-unlock ang tablet o i-verify na siya ito. Magagawa mo at ng iyong anak na i-on ang opsyong ito anumang oras sa Mga Setting.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">Gumagawa ang Pag-unlock Gamit ang Mukha ng natatanging modelo ng iyong mukha para i-verify na ikaw ito. Para magawa ang face model na ito habang nagse-set up, kukuha ka ng mga larawan ng iyong mukha mula sa iba\'t ibang anggulo.\n\nKapag ginamit mo ang Pag-unlock Gamit ang Mukha, gagamitin ang mga larawan para i-update ang iyong face model. Hindi kailanman sino-store ang mga larawang ginamit para gawin ang iyong face model, pero secure na naka-store ang face model sa telepono mo at hindi ito kailanman lalabas sa telepono. Sa iyong telepono secure na nangyayari ang lahat ng pagpoproseso.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"Gumagawa ang Pag-unlock Gamit ang Mukha ng natatanging modelo ng iyong mukha para i-verify na ikaw ito. Para magawa ang face model na ito habang nagse-set up, kukuha ka ng mga larawan ng mukha mo mula sa iba't ibang anggulo.
+
+Kapag ginamit mo ang Pag-unlock Gamit ang Mukha, gagamitin ang mga larawan para i-update ang iyong face model. Hindi kailanman sino-store ang mga larawang ginamit para gawin ang face model mo, pero secure na naka-store ang face model sa iyong telepono at hindi ito kailanman lalabas sa telepono. Sa telepono mo secure na nangyayari ang lahat ng pagpoproseso."</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Gumagawa ang Pag-unlock Gamit ang Mukha ng natatanging modelo ng iyong mukha para i-verify na ikaw ito. Para magawa ang face model na ito habang nagse-set up, kukuha ka ng mga larawan ng iyong mukha mula sa iba\'t ibang anggulo.\n\nKapag ginamit mo ang Pag-unlock Gamit ang Mukha, gagamitin ang mga larawan para i-update ang iyong face model. Hindi kailanman sino-store ang mga larawang ginamit para gawin ang iyong face model, pero secure na naka-store ang face model sa tablet mo at hindi ito kailanman lalabas sa tablet. Sa iyong tablet, secure na nangyayari ang lahat ng pagpoproseso.</string>
 
@@ -96,7 +98,7 @@
     <string name="smart_battery_summary" product="tablet">Natututo ang Adaptive Battery sa paggamit mo ng tablet para patuloy na i-optimize kung paano ginagamit ng mga app ang baterya. Para mapatagal ang baterya, posibleng bawasan nito ang performance at i-delay nito ang mga notification.</string>
 
     <!-- Title for Display settings [CHAR LIMIT=30] -->
-    <string name="display_settings" product="default">Display at touch</string>
+    <string name="display_settings" product="default">Display at pagpindot</string>
 
     <!-- Introduction title shown in face enrollment when when asking for parental consent for the face unlock feature [CHAR LIMIT=40] -->
     <string name="security_settings_face_enroll_consent_introduction_title" product="default">Payagan ang Pag-unlock Gamit ang Mukha</string>

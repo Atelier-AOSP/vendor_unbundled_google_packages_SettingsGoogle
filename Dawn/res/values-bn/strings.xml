@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">অ্যাকাউন্ট যোগ করুন</string>
     <string name="onboarding_add_location">লোকেশন যোগ করুন</string>
+    <string name="onboarding_add_specific_address_v2">নির্দিষ্ট ঠিকানা যোগ করুন</string>
     <string name="onboarding_address_confirm_introduction">আপনার ঠিকানা আপ-টু-ডেট ও সঠিক কিনা তা কনফার্ম করুন, এর মধ্যে আগে থেকে সেভ করা ঠিকানাও অন্তর্ভুক্ত। আপনাকে ট্রানজিট সংক্রান্ত আপডেট দেওয়ার জন্য এটি প্রয়োজন।</string>
     <string name="onboarding_address_error_dialog_message">আপনি বাড়িতে বা অফিসে থাকলেও এটি যাতায়াতের সময় অনুযায়ী ট্রানজিট সংক্রান্ত আপডেট আপনাকে দিয়ে থাকে</string>
     <string name="onboarding_address_error_dialog_title">চালিয়ে যেতে বাড়ি ও অফিসের লোকেশন সেট করুন</string>
     <string name="onboarding_address_introduction">আপনি বাড়িতে বা কর্মস্থলে থাকলেও এটি যাতায়াতের সময় অনুযায়ী ট্রানজিট সংক্রান্ত আপডেট আপনাকে দিয়ে থাকে।</string>
     <string name="onboarding_address_introduction_link">আপনার বাড়ি ও কর্মস্থলের ঠিকানা সম্পর্কে আরও জানুন</string>
+    <string name="onboarding_address_introduction_v2">আপনি বাড়ি বা অফিসে থাকাকালীন সময়মতো ট্রানজিট সংক্রান্ত আপডেট পেতে, Maps-এ ব্যবহৃত একই Google অ্যাকাউন্ট ও নির্দিষ্ট ঠিকানা ব্যবহার করুন।</string>
     <string name="onboarding_allset_introduction">লকস্ক্রিন বিজ্ঞপ্তি আপনার যাতায়াত সম্পর্কে জানার সাথে সাথে আরও বেশি সহায়ক হয়ে উঠবে।</string>
+    <string name="onboarding_allset_introduction_detailed">"আপনার যাতায়াতের মাধ্যম সম্পর্কে জানলে লক স্ক্রিন বিজ্ঞপ্তি আরও বেশি সহায়ক হয়ে উঠবে। আপনি যেকোনও সময় 'সেটিংস > মোড > ট্রানজিট মোড' বিকল্প থেকে এইসব সেটিংস অ্যাডজাস্ট করতে পারবেন।"</string>
     <string name="onboarding_allset_title">আপনি একদম রেডি!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">লোকেশন সংক্রান্ত অনুমতির বিষয়ে আরও জানুন</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">আপনার ডিভাইসে ট্রানজিট যাতায়াত সংক্রান্ত আপডেট পেতে, Google Maps-এর ব্যাকগ্রাউন্ড লোকেশন সেটিংস \"সবসময় অনুমতি দিন\" এবং \"সুনির্দিষ্ট লোকেশন ব্যবহার করুন\" হিসেবে আপডেট করুন।</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">ব্যাকগ্রাউন্ড লোকেশন চালু আছে</string>
     <string name="onboarding_background_location_positive_content">আপনি বাড়ি বা অফিসে থাকাকালীন, Google যাতে সময়মতো ট্রানজিট সংক্রান্ত তথ্য পাঠাতে পারে তার জন্য সেটিংসে এটি চালু করুন।</string>
     <string name="onboarding_background_location_positive_title">ব্যাকগ্রাউন্ড লোকেশন বন্ধ করা আছে</string>
+    <string name="onboarding_button_adjust_settings">অ্যাডজাস্ট সেটিংস</string>
     <string name="onboarding_button_close">বন্ধ করুন</string>
     <string name="onboarding_button_done">হয়ে গেছে</string>
     <string name="onboarding_button_next">পরবর্তী</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">এড়িয়ে যান</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet-এ যান</string>
     <string name="onboarding_choose_account">অ্যাকাউন্ট বেছে নিন</string>
+    <string name="onboarding_choose_account_v2">অ্যাকাউন্ট বেছে নিন</string>
     <string name="onboarding_confirm_location">বাড়ি &amp; অফিসের লোকেশন কনফার্ম করুন</string>
     <string name="onboarding_confirm_permissions">লোকেশন সেটিংস কনফার্ম করুন</string>
     <string name="onboarding_enable_location_dialog_message">আপনার ডিভাইসের লোকেশন বন্ধ করা আছে। এটি চালু করুন যাতে Google আপনার যাতায়াতের বিবরণ অ্যাক্সেস করতে পারে।</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">প্রোফাইল তৈরি করা হচ্ছে</string>
     <string name="onboarding_get_started">শুরু করুন</string>
     <string name="onboarding_home_address">বাড়ির ঠিকানা</string>
+    <string name="onboarding_home_location_v2">বাড়ির লোকেশন</string>
     <string name="onboarding_introduction_alternative_sentence_content">আপনার যাতায়াত সম্পর্কে সময়মতো ট্রানজিট আপডেট পেতে বাড়ি ও অফিসের লোকেশন সেট করুন</string>
     <string name="onboarding_introduction_first_sentence_content">আপনার হোম ও লক স্ক্রিনে রিয়েল-টাইম আপডেটের মাধ্যমে যাতায়াতের অভিজ্ঞতা অপ্টিমাইজ করুন</string>
     <string name="onboarding_introduction_first_sentence_title">দ্রুত ও নির্বিঘ্নে</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">শুধুমাত্র ভাইব্রেশন</string>
     <string name="onboarding_transit_mode_volume_introduction">আপনি সর্বজনীন ট্রানজিটে থাকার সময় ভলিউমের সেটিংস অ্যাডজাস্ট করুন</string>
     <string name="onboarding_work_address">কর্মস্থলের ঠিকানা</string>
+    <string name="onboarding_work_location_v2">অফিসের লোকেশন</string>
     <string name="transit_mode_connectivity_settings_category">ট্রানজিটের সময় কানেক্টিভিটি</string>
     <string name="transit_mode_footer_introduction">ছাড়ার সময়, দেরি হওয়া এবং বিকল্প রুট সম্পর্কে রিয়েল-টাইমে আপডেটের মাধ্যমে যাতায়াতের সময় এক ধাপ এগিয়ে থাকুন।</string>
     <string name="transit_mode_footer_learn_more_text">যাতায়াত সংক্রান্ত বিজ্ঞপ্তি সেট-আপ করুন</string>

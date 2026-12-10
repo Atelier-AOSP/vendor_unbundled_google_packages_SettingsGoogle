@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Hesap ekle</string>
     <string name="onboarding_add_location">Yer ekle</string>
+    <string name="onboarding_add_specific_address_v2">Belirli bir adres ekleyin</string>
     <string name="onboarding_address_confirm_introduction">Daha önce kaydettiğiniz adresler de dahil olmak üzere adreslerinizin güncel ve doğru olduğunu onaylayın. Toplu taşıma güncellemeleri için bu gereklidir.</string>
     <string name="onboarding_address_error_dialog_message">Bu sayede, işe gidip gelirken kullandığınız toplu taşıma araçlarıyla ilgili son bilgileri evde ya da işteyken zamanında alabilirsiniz.</string>
     <string name="onboarding_address_error_dialog_title">Devam etmek için ev ve iş yeri konumunuzu ayarlayın</string>
     <string name="onboarding_address_introduction">Bu sayede, işe gidip gelirken kullandığınız toplu taşıma araçlarıyla ilgili son bilgileri evde ya da işteyken zamanında alabilirsiniz.</string>
     <string name="onboarding_address_introduction_link">Ev ve iş adresleriniz hakkında daha fazla bilgi</string>
+    <string name="onboarding_address_introduction_v2">"Evde veya işteyken toplu taşıma güncellemelerini zamanında almak için Haritalar ile aynı Google Hesabı'nı ve belirli bir adresi kullanın."</string>
     <string name="onboarding_allset_introduction">Kilit ekranı bildirimleri, işe gidiş-gelişinizi öğrendikçe daha faydalı olur.</string>
+    <string name="onboarding_allset_introduction_detailed">Kilit ekranı bildirimleri, işe gidiş-gelişinizi öğrendikçe daha faydalı olur. Bu ayarları dilediğiniz zaman Ayarlar > Modlar > Toplu Taşıma Modu bölümünden değiştirebilirsiniz.</string>
     <string name="onboarding_allset_title">Hazırsınız.</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Konum izinleri hakkında daha fazla bilgi edinin</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">"Cihazınızda toplu taşımayla işe gidip gelme konusunda güncellemeler almak için Google Haritalar'ın arka planda konum izinlerini \"Her zaman izin ver\" ve \"Tam konumu kullan\" olarak güncelleyin."</string>
@@ -27,6 +30,7 @@ Bu ayarın değiştirilmesi, Haritalar'daki diğer özellikleri etkileyebilir."<
     <string name="onboarding_background_location_negative_title">Arka planda konum ayarı açık</string>
     <string name="onboarding_background_location_positive_content">"Google'ın evde ya da işteyken size toplu taşıma bilgilerini zamanında göndermesi için Ayarlar bölümünde bu ayarı açın."</string>
     <string name="onboarding_background_location_positive_title">Arka planda konum kapalı</string>
+    <string name="onboarding_button_adjust_settings">Ayarları değiştir</string>
     <string name="onboarding_button_close">Kapat</string>
     <string name="onboarding_button_done">Bitti</string>
     <string name="onboarding_button_next">Sonraki</string>
@@ -34,6 +38,7 @@ Bu ayarın değiştirilmesi, Haritalar'daki diğer özellikleri etkileyebilir."<
     <string name="onboarding_button_skip">Atla</string>
     <string name="onboarding_button_to_google_wallet">"Google Cüzdan'a gidin"</string>
     <string name="onboarding_choose_account">Hesap seçin</string>
+    <string name="onboarding_choose_account_v2">Hesap seçin</string>
     <string name="onboarding_confirm_location">Ev ve iş konumlarını onaylama</string>
     <string name="onboarding_confirm_permissions">Konum ayarlarını onaylayın</string>
     <string name="onboarding_enable_location_dialog_message">"Cihazınızın konumu kapalı. Google'ın işe gidip gelme bilgilerinize erişebilmesi için konumu açın."</string>
@@ -47,6 +52,7 @@ Bu ayarın değiştirilmesi, Haritalar'daki diğer özellikleri etkileyebilir."<
     <string name="onboarding_finish_title">Profil oluşturuluyor</string>
     <string name="onboarding_get_started">Başlayın</string>
     <string name="onboarding_home_address">Ev adresi</string>
+    <string name="onboarding_home_location_v2">Ev konumu</string>
     <string name="onboarding_introduction_alternative_sentence_content">İşe gidip gelme rotanızdaki toplu taşıma güncellemelerini zamanında almak için ev ve iş yeri konumunuzu ayarlayın</string>
     <string name="onboarding_introduction_first_sentence_content">Ana ekranınızda ve kilit ekranınızda gerçek zamanlı güncellemelerle toplu taşıma deneyiminizi optimize edin</string>
     <string name="onboarding_introduction_first_sentence_title">Hızlı ve sorunsuz</string>
@@ -85,12 +91,13 @@ Bu geçici bir sorun olabilir. Tekrar deneyin veya farklı bir kablosuz ağa ba�
     <string name="onboarding_transit_mode_vibrate_only">Yalnızca titreşim</string>
     <string name="onboarding_transit_mode_volume_introduction">Toplu taşımadayken ses düzeyi ayarlarını değiştirin</string>
     <string name="onboarding_work_address">İş adresi</string>
+    <string name="onboarding_work_location_v2">İş yeri konumu</string>
     <string name="transit_mode_connectivity_settings_category">"Toplu Taşıma Modu'nda bağlantı"</string>
     <string name="transit_mode_footer_introduction">Kalkış saatleri, gecikmeler ve alternatif rotalar hakkındaki anlık güncellemelerle işe gidip gelirken her zaman bir adım önde olun.</string>
     <string name="transit_mode_footer_learn_more_text">İşe gidip gelme bildirimlerini ayarlayın</string>
     <string name="transit_mode_settings_introduction">"Toplu Taşıma Modu'nun otomatik olarak tekrar açılacağı saatleri planlayın, cihazınızın ses düzeyi ve Bluetooth ile ilgili tercihleri ayarlayın."</string>
     <string name="transit_mode_settings_title">Mod ayarları</string>
-    <string name="transit_mode_subtext">Ses düzeyi, Bluetooth ve diğer özellikleri ayarlayın</string>
+    <string name="transit_mode_subtext">Ses, Bluetooth vb. ayarlayın</string>
     <string name="transit_mode_title">Toplu Taşıma</string>
     <string name="transit_mode_volume_settings_category">"Toplu Taşıma Modu'nda ses düzeyi ayarları"</string>
 </resources>

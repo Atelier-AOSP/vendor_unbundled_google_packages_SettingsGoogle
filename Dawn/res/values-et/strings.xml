@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Konto lisamine</string>
     <string name="onboarding_add_location">Asukoha lisamine</string>
+    <string name="onboarding_add_specific_address_v2">Konkreetse aadressi lisamine</string>
     <string name="onboarding_address_confirm_introduction">Veenduge, et teie aadressid (sh eelnevalt salvestatud aadressid) oleks ajakohased ja täpsed. Seda on vaja teile ühistranspordiga seotud värskenduste saatmiseks.</string>
     <string name="onboarding_address_error_dialog_message">See võimaldab teil saada õigel ajal ühistranspordiga seotud teadaandeid igapäevase reisimise kohta, kui olete alles kodus või tööl.</string>
     <string name="onboarding_address_error_dialog_title">Jätkamiseks määrake kodu ja töökoha asukohad</string>
     <string name="onboarding_address_introduction">See võimaldab teil saada õigel ajal ühistranspordiga seotud teadaandeid igapäevase reisimise kohta, kui olete alles kodus või tööl.</string>
     <string name="onboarding_address_introduction_link">Lisateave koduse ja töökoha aadressi kohta</string>
+    <string name="onboarding_address_introduction_v2">"Kasutage Mapsiga sama Google'i kontot ja konkreetset aadressi, et saada õigeaegseid ühistranspordi teavitusi, kui olete kodus või tööl."</string>
     <string name="onboarding_allset_introduction">Lukustuskuva märguanded muutuvad kasulikumaks, kui need õpivad teie igapäevast reisimist tundma.</string>
+    <string name="onboarding_allset_introduction_detailed">Lukustuskuva märguanded muutuvad kasulikumaks, kui need õpivad teie igapäevast reisimist tundma. Saate neid seadeid igal ajal kohandada jaotises Seaded > Režiimid > Ühistranspordirežiim.</string>
     <string name="onboarding_allset_title">Valmis!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Lisateave asukohale juurdepääsu lubade kohta</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Selleks et saaksite oma seadmes värskendusi ühistranspordiga reisimise kohta, lülitage sisse Google Mapsi asukohale taustal juurdepääsu seaded „Luba alati“ ja „Kasuta täpset asukohta“.</string>
@@ -27,6 +30,7 @@ Selle seade muutmine võib mõjutada teisi Mapsi funktsioone."</string>
     <string name="onboarding_background_location_negative_title">Asukohale taustal juurdepääs on sisse lülitatud</string>
     <string name="onboarding_background_location_positive_content">"Lülitage see seadetes sisse, et lubada Google'il saata õigeaegset ühistransporditeavet, kui olete kodus või tööl."</string>
     <string name="onboarding_background_location_positive_title">Taustal asukohaandmetele juurdepääs on välja lülitatud</string>
+    <string name="onboarding_button_adjust_settings">Muutke seadeid</string>
     <string name="onboarding_button_close">Sule</string>
     <string name="onboarding_button_done">Valmis</string>
     <string name="onboarding_button_next">Järgmine</string>
@@ -34,6 +38,7 @@ Selle seade muutmine võib mõjutada teisi Mapsi funktsioone."</string>
     <string name="onboarding_button_skip">Jäta vahele</string>
     <string name="onboarding_button_to_google_wallet">Ava Google Wallet</string>
     <string name="onboarding_choose_account">Konto valimine</string>
+    <string name="onboarding_choose_account_v2">Konto valimine</string>
     <string name="onboarding_confirm_location">Kodu ja töökoha asukohtade kinnitamine</string>
     <string name="onboarding_confirm_permissions">Asukohaseadete kinnitamine</string>
     <string name="onboarding_enable_location_dialog_message">Teie seadme asukoht on välja lülitatud. Lülitage see sisse, et Google saaks teie igapäevase reisimise üksikasjadele juurde pääseda.</string>
@@ -47,6 +52,7 @@ Selle seade muutmine võib mõjutada teisi Mapsi funktsioone."</string>
     <string name="onboarding_finish_title">Profiili loomine</string>
     <string name="onboarding_get_started">Alustage</string>
     <string name="onboarding_home_address">Kodune aadress</string>
+    <string name="onboarding_home_location_v2">Kodu asukoht</string>
     <string name="onboarding_introduction_alternative_sentence_content">Määrake kodu ja töökoha asukohad, et saada õigeaegseid teadaandeid teie igapäevaseks reisimiseks kasutatava ühistranspordi kohta.</string>
     <string name="onboarding_introduction_first_sentence_content">Optimeerige ühistranspordi kasutamise kogemust reaalajas värskenduste abil ava- ja lukustuskuval.</string>
     <string name="onboarding_introduction_first_sentence_title">Kiire ja sujuv</string>
@@ -85,6 +91,7 @@ See võib olla ajutine probleem. Proovige uuesti või looge ühendus teise WiFi-
     <string name="onboarding_transit_mode_vibrate_only">Ainult vibreerimine</string>
     <string name="onboarding_transit_mode_volume_introduction">Helitugevuse seadete reguleerimine ühistranspordis olles</string>
     <string name="onboarding_work_address">Töökoha aadress</string>
+    <string name="onboarding_work_location_v2">Töökoha asukoht</string>
     <string name="transit_mode_connectivity_settings_category">Ühenduvus ühistranspordis</string>
     <string name="transit_mode_footer_introduction">Hankige reaalajas värskendusi oma igapäevase reisimise väljumisaegade, hilinemiste ja alternatiivsete marsruutide kohta.</string>
     <string name="transit_mode_footer_learn_more_text">Seadistage igapäevase reisimise märguanded</string>

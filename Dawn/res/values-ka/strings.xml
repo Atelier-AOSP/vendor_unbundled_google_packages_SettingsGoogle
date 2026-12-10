@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">ანგარიშის დამატება</string>
     <string name="onboarding_add_location">მდებარეობის დამატება</string>
+    <string name="onboarding_add_specific_address_v2">კონკრეტული მისამართის დამატება</string>
     <string name="onboarding_address_confirm_introduction">დაადასტურეთ, რომ თქვენი მისამართები, მათ შორის, ადრე შენახულებიც, ზუსტი და განახლებულია. ეს საჭიროა თქვენთვის საზოგადოებრივი ტრანსპორტის შესახებ განახლებების მოსაწოდებლად.</string>
     <string name="onboarding_address_error_dialog_message">ეს საშუალებას მოგცემთ, მიიღოთ დროული განახლებები საზოგადოებრივ ტრანსპორტზე სახლში ან სამსახურში ყოფნისას</string>
     <string name="onboarding_address_error_dialog_title">დააყენეთ სახლისა და სამსახურის მდებარეობები გასაგრძელებლად</string>
     <string name="onboarding_address_introduction">ეს საშუალებას მოგცემთ, მიიღოთ დროული განახლებები საზოგადოებრივ ტრანსპორტზე სახლში ან სამსახურში ყოფნისას.</string>
     <string name="onboarding_address_introduction_link">შეიტყვეთ მეტი სახლისა და სამსახურის მისამართების შესახებ</string>
+    <string name="onboarding_address_introduction_v2">გამოიყენეთ Maps-ის მსგავსი Google ანგარიში და კონკრეტული მისამართი, რათა მიიღოთ საზოგადოებრივი ტრანსპორტის დროული განახლებები, როცა სახლში ან სამსახურში ხართ.</string>
     <string name="onboarding_allset_introduction">ჩაკეტილი ეკრანის შეტყობინებები უფრო სასარგებლო გახდება, რადგან ისინი თქვენს სამსახურის მარშრუტს შეისწავლიან.</string>
+    <string name="onboarding_allset_introduction_detailed">დაბლოკილი ეკრანის შეტყობინებები უფრო სასარგებლო გახდება, რადგან ისინი თქვენს სამსახურის მარშრუტს შეისწავლიან. ამ პარამეტრების შეცვლა ნებისმიერ დროს შეგიძლიათ აქ: პარამეტრები > რეჟიმები > სატრანსპორტო რეჟიმი.</string>
     <string name="onboarding_allset_title">ყველაფერი მზადაა!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">შეიტყვეთ მეტი ადგილმდებარეობის ნებართვების შესახებ</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">მოწყობილობაზე სამსახურის მარშრუტის განახლებების მისაღებად განაახლეთ თქვენი Google Maps-ის მდებარეობის პარამეტრები ფონურ რეჟიმში „ყოველთვის დაშვებაზე“ და „ზუსტი მდებარეობის გამოყენებაზე“.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">მდებარეობა ფონურ რეჟიმში ჩართულია</string>
     <string name="onboarding_background_location_positive_content">ჩართეთ პარამეტრებში, რათა მისცეთ Google-ს საზოგადოებრივი ტრანსპორტის ინფორმაციის დროულად გამოგზავნის საშუალება, როდესაც სახლში ან სამსახურში ხართ.</string>
     <string name="onboarding_background_location_positive_title">ფონური მდებარეობა გამორთულია</string>
+    <string name="onboarding_button_adjust_settings">პარამეტრების შესწორება</string>
     <string name="onboarding_button_close">დახურვა</string>
     <string name="onboarding_button_done">მზადაა</string>
     <string name="onboarding_button_next">შემდეგი</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">გამოტოვება</string>
     <string name="onboarding_button_to_google_wallet">Google საფულეში გადასვლა</string>
     <string name="onboarding_choose_account">აირჩიეთ ანგარიში</string>
+    <string name="onboarding_choose_account_v2">აირჩიეთ ანგარიში</string>
     <string name="onboarding_confirm_location">სახლისა და მუშაობის მდებარეობების დადასტურება</string>
     <string name="onboarding_confirm_permissions">დაადასტურეთ მდებარეობის პარამეტრები</string>
     <string name="onboarding_enable_location_dialog_message">თქვენი მოწყობილობის ადგილმდებარეობა გამორთულია. ჩართეთ, რათა Google-მა თქვენი სამსახურის მარშრუტის დეტალებზე წვდომა შეძლოს.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">მიმდინარეობს პროფილის შექმნა</string>
     <string name="onboarding_get_started">დაწყება</string>
     <string name="onboarding_home_address">სახლის მისამართი</string>
+    <string name="onboarding_home_location_v2">სახლის მდებარეობა</string>
     <string name="onboarding_introduction_alternative_sentence_content">დააყენეთ სახლისა და სამსახურის მდებარეობები, რათა მიიღოთ დროული განახლებები საზოგადოებრივ ტრანსპორტზე თქვენი სამსახურის მარშრუტის შესახებ</string>
     <string name="onboarding_introduction_first_sentence_content">მოახდინეთ თქვენი საზოგადოებრივი ტრანსპორტის გამოცდილების ოპტიმიზაცია განახლებებით რეალურ დროში თქვენს მთავარ და ჩაკეტილ ეკრანებზე</string>
     <string name="onboarding_introduction_first_sentence_title">სწრაფი და შეუფერხებელი</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">მხოლოდ ვიბრაცია</string>
     <string name="onboarding_transit_mode_volume_introduction">დააკორექტირეთ ხმის პარამეტრები საზოგადოებრივ ტრანსპორტში ყოფნისას</string>
     <string name="onboarding_work_address">სამსახურის მისამართი</string>
+    <string name="onboarding_work_location_v2">სამსახურის მდებარეობა</string>
     <string name="transit_mode_connectivity_settings_category">კავშირი საზოგადოებრივ ტრანსპორტში</string>
     <string name="transit_mode_footer_introduction">იყავით მუდამ ინფორმირებული თქვენი მარშრუტის შესახებ ტრანსპორტის გასვლის, დაგვიანებისა და ალტერნატიული მარშრუტების შესახებ განახლებების მიღებით რეალურ დროში.</string>
     <string name="transit_mode_footer_learn_more_text">სამსახურის მარშრუტის შეტყობინებების დაყენება</string>

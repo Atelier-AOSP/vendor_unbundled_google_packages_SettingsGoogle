@@ -21,7 +21,7 @@
     <string name="adaptive_vibration_settings_summary">Телефонуңуздун дирилдөөсүн ал чөнтөктө же ызы-чуу болгон жерде болгонуна жараша автоматтык түрдө тууралаңыз</string>
     <string name="adaptive_vibration_summary_off">Өчүк</string>
     <string name="adaptive_vibration_summary_on">Күйүк</string>
-    <string name="adaptive_vibration_title">Ыңгайлашып дирилдөө</string>
+    <string name="adaptive_vibration_title">Дирилдөөнү ыңгайлаштыруу</string>
     <string name="adaptive_vibration_toggle_title">Ыңгайлашып дирилдөөнү колдонуу</string>
     <string name="add_bypassed_application_hint">Колдонмолор кошулган жок</string>
     <string name="advanced_vpn_preference_group_title">Алдын ала орнотулган оюн</string>
@@ -35,8 +35,41 @@
 Эгер уруксат бербесеңиз, колдонмо маалыматтарды сиздин уруксатыңыз менен чогултуп, жүктөп турат."</string>
     <string name="basic_battery_saver_summary">Визуалдык эффекттерди жана фондогу процесстерди чектейт. Эгер күйгүзүлө элек болсо, караңгы теманы күйгүзүңүз.</string>
     <string name="basic_battery_saver_title">Батареяны үнөмдөөчү стандарттуу режим</string>
+    <string name="battery_advance_info_battery_usage_data_error">Батарея тууралуу соңку маалыматта маселе келип чыккандыктан, корутунду жеткиликсиз. Колдонууңуз тууралуу жалпы маалыматты төмөндөн караңыз.</string>
+    <string name="battery_advance_info_description">Батареянын кубатын үнөмдөө үчүн колдонмонун жана батареянын колдонулушу жөнүндө кыскача маалыматты көрүңүз. Маалыматыңыз купуя бойдон түзмөгүңүздө гана сакталат.</string>
+    <string name="battery_advance_info_disabled_error">Кыскача маалыматты көрүү үчүн %1$s колдонмосун иштетиңиз</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Батареянын колдонулушу жөнүндө кыскача маалыматты колдонуу</string>
+    <string name="battery_advance_info_enabled_switch_title">Батареянын колдонулушу жөнүндө кыскача маалымат</string>
+    <string name="battery_advance_info_error_action">Параметрлерден иштетүү</string>
+    <string name="battery_advance_info_error_unavailable">Корутунду жеткиликсиз. Кийинчерээк текшериңиз.</string>
+    <string name="battery_advance_info_feedback_done">Пикириңиз үчүн рахмат</string>
+    <string name="battery_advance_info_feedback_hint">Пикириңизди биз менен бөлүшүңүз</string>
+    <string name="battery_advance_info_feedback_submit">Тапшыруу</string>
+    <string name="battery_advance_info_feedback_title">Эмне үчүн бул рейтингди тандадыңыз?</string>
+    <string name="battery_advance_info_feedback_type_other">Башка</string>
+    <string name="battery_advance_info_learn_more_description">ЖИ түзгөн нерсе тууралуу кеңири маалымат</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano жаңыртылууда...
+Кыскача маалымат бир нече мүнөттөн кийин жеткиликтүү болот"</string>
+    <string name="battery_advance_info_negative_feedback_description">Терс пикир</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Так эмес</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Пайдалуу эмес</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Түшүнүү кыйын</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Начар аракеттер</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Маалымат жетишпейт</string>
+    <string name="battery_advance_info_no_response_error">%1$s жооп бербей жатат. Кийинчерээк кайра текшерип көрүңүз.</string>
+    <string name="battery_advance_info_positive_feedback_description">Оң пикир</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Так</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Пайдалуу маалымат берет</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Түшүнүүгө оңой</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Пайдалуу аракеттер</string>
+    <string name="battery_advance_info_settings_footer">"Батареянын кадимки иштөө мөөнөтү акыркы 14 күндөгү аракеттериңиздин негизинде эсептелет.
+Системанын колдонмолору Pixel үчүн маанилүү программалар жана аларды өчүрүүгө болбойт. Жыйынтыктарда сиз жигердүү колдонгон колдонмолор гана камтылат."</string>
+    <string name="battery_advance_info_since_last_full_charge">Акыркы жолу толук кубатталгандан бери колдонулушу тууралуу кыскача маалымат</string>
+    <string name="battery_advance_info_update_action">"Google Play Store'дон жаңыртуу"</string>
+    <string name="battery_advance_info_version_error">Кыскача маалыматты көрүү үчүн %1$s колдонмосун жаңыртыңыз</string>
+    <string name="battery_advance_info_wifi_error">"Gemini Nano'ну жаңыртып, кыскача маалыматты көрүү үчүн Wi‑Fi тармагына туташыңыз"</string>
     <string name="battery_saver_reminder_category">Эстеткичтер</string>
-    <string name="battery_saver_reminder_switch_summary">Батареянын отуруп баратканын билип турасыз</string>
+    <string name="battery_saver_reminder_switch_summary">Батарея отуруп баратканда эскертмелерди алуу</string>
     <string name="battery_saver_reminder_switch_title">Батареяны үнөмдөгүч режиминин эстеткичтери</string>
     <string name="battery_saver_schedule_category">График</string>
     <string name="battery_saver_schedule_switch_summary">Батарея сиз койгон деңгээлге түшкөндө, кубат үнөмдөө режими күйөт</string>
@@ -58,7 +91,7 @@
     <string name="battery_tip_replacement_summary">Өтө ысып кетиши мүмкүн болгондуктан, батареянын сыйымдуулугу жана кубаттоо майнаптуулугу төмөндөдү, андыктан аны алмаштыруу сунушталат. Көбүрөөк маалымат алуу үчүн &lt;u>g.co/pixel/6abattery&lt;/u> бөлүмүнө өтүңүз.</string>
     <string name="battery_tip_replacement_title">Түзмөгүңүздүн батареясын алмаштырыңыз</string>
     <string name="biometric_safety_issue_add_more_action_title">Дагы кошуу</string>
-    <string name="biometric_safety_issue_add_more_fingerprints_subtitle">Түзмөктүн кулпусун оңой ачуу үчүн бир нече манжа издерин кошуңуз</string>
+    <string name="biometric_safety_issue_add_more_fingerprints_subtitle">Түзмөктүн кулпусун оңой ачуу үчүн дагы манжа издерин кошуңуз</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title">Кошумча манжа издерин кошуңуз</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title_for_work">Жумуш үчүн көбүрөөк манжа издерин кошуу</string>
     <string name="biometric_safety_issue_setup_face_unlock_subtitle">Түзмөктүн кулпусун оңой ачуу үчүн Жүзүнөн таанып ачуу функциясын Манжа изи менен ачуу функциясы менен бирге колдонуңуз</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Түзмөктүн кулпусун оңой ачуу үчүн Манжа изи менен ачуу функцияcын Жүзүнөн таанып ачуу функциясы менен бирге колдонуңуз</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Манжа изи менен ачуу функциясын коюңуз</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Жумуш үчүн манжа изи менен ачуу функциясын тууралоо</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Түзмөктүн кулпусун оңой ачуу үчүн Жүзүнөн таанып ачуу функциясын тууралаңыз</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Түзмөктүн кулпусун оңой ачуу үчүн Манжа изи менен ачуу функциясын тууралаңыз</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Жокко чыгаруу</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Түзмөктүн параметрлери</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Мүчүлүштүктөрдү аныктоо</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">Саат %1$s кубатталып бүтөт</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Зымсыз кубатталып бүттү •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Саат %1$s зымсыз кубатталып бүттү •</string>
+    <string name="charging_string_battery_charging">Ыкчам кубаттоо</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Ыкчам кубаттоо</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Ыкчам кубаттоо - %2$s чейин кубатталып бүтөт</string>
+    <string name="charging_string_battery_charging_with_time">Ыкчам кубаттоо • Саат %1$s кубатталып бүтөт</string>
     <string name="clear_calling_footer">"Купуялыгыңызды коргоо үчүн Таза үн функциясы аудио файлдарды же жазышууларды Google'га жөнөтпөйт.
 
 Таза үн функциясы Wi-Fi аркылуу чалууда жана көптөгөн мобилдик тармактарда иштейт. 3G тармактарында жеткиликсиз."</string>
@@ -177,6 +216,16 @@
     <string name="connectivity_helper_d2d_summary">Чалуу учурунда телефонуңузда келип чыккан туташуу көйгөйлөрү тууралуу башка кишиге кабарлай аласыз</string>
     <string name="connectivity_helper_d2d_title">Туташуу маалыматын бөлүшүү</string>
     <string name="connectivity_helper_footnote">Чалып жаткан башка абонент колдоого алынган түзмөктү же тармакты колдонуп жатса, туташуу маалыматын бөлүшө аласыз</string>
+    <string name="contextual_cursor_dashboard_summary">"Gemini'га суроо берүү, салыштыруу же түзүү үчүн экраныңыздагы объекттерди көрсөтүп, тандаңыз"</string>
+    <string name="contextual_cursor_footer_text">Magic Pointer функциясын колдонуу үчүн Google колдонмосун <annotation key="url">демейки жардамчы колдонмо</annotation> катары орнотуңуз</string>
+    <string name="contextual_cursor_footer_u13_text">Сыйкырдуу көрсөткүч 13 жашка чыга элек аккаунттар үчүн жеткиликсиз. <annotation key="url">Magic Pointer жөнүндө кеңири маалымат</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">"Magic Pointer'ди иштетүү үчүн курсорду жылдырыңыз"</string>
+    <string name="contextual_cursor_preferences_category">Жеке жөндөөлөр</string>
+    <string name="contextual_cursor_shortcut_title">Ыкчам баскыч</string>
+    <string name="contextual_cursor_speed_summary">"Magic Pointer'ди иштетүү үчүн курсорду канчалык деңгээлде чайкоо керектигин тууралаңыз"</string>
+    <string name="contextual_cursor_speed_title">Курсорду жылдыруу сезгичтиги =</string>
+    <string name="contextual_cursor_summary">"Gemini'дан суроо, салыштыруу же түзүү үчүн экраныңыздагы объекттерди көрсөтүп, тандаңыз. LINK_BEGINMagic Pointer кантип иштей турганы жөнүндө кеңири маалыматLINK_END"</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">Түзмөгүңүздү колдонбой турганыңызда экранды автоматтык түрдө өчүрүп коёт</string>
     <string name="contextual_timeout_title">Ыңгайлашуучу таймаут</string>
     <string name="debugging_data_title">Мүчүлүштүктөрдү оңдоо маалыматы</string>
@@ -184,13 +233,12 @@
  "<li>"Wi‑Fi'га туташыңыз"</li>"
  "<li>Wi‑Fi аркылуу чалууну кайра күйгүзүңүз</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Телефонуңуз кийинчерээк автоматтык түрдө кайра аракет кылат.</string>
+    <string name="desktop_os_version_title">Иш такта версиясы</string>
     <string name="device_hub_summary">Түзмөгүңүз эң жакшы иштеп жатканын текшериңиз</string>
     <string name="device_hub_title">Түзмөктүн абалы жана колдоо</string>
     <string name="discover_tips_button">Кеңештерди карап чыгуу</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Телефонду кубаттоо</string>
-    <string name="double_tap_screen_to_sleep_summary">Экранды өчүрүү үчүн кулпу экранындагы бош жерди эки жолу басыңыз.</string>
-    <string name="double_tap_screen_to_sleep_title">Экранды өчүрүү үчүн эки жолу басыңыз</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">батареяны бөлүшүү, зымсыз тескери кубаттоо</string>
     <string name="keywords_comfort_filters">Ыңгайлуу режимдин чыпкалары, Көздүн ыңгайлуулугу, Ыңгайлуу режим, Түнкү режим</string>
     <string name="keywords_contextual_screen_timeout">экран, таймаут, ыңгайлашуучу, контексттик</string>
-    <string name="keywords_double_tap_screen_to_sleep">Уйку режимине коюу үчүн эки жолу басыңыз, кулпу экраны</string>
     <string name="keywords_hearing_devices">начар угуу, дүлөйлүк, жеке үн күчөткүч товарлары</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, жарыктар, эффекттер, жылтылдоо, билдирмелер, чалуулар, эскертүүлөр, тандалма байланыштар</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, жарыктар, эффекттер, жылтылдоо, жардамчы</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, жарыктар, эффекттер, жылтылдоо, билдирмелер, чалуулар, эскертүүлөр</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, жарыктар, эффекттер, жылтылдоо</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, жарыктар, эффекттер, жылтылдоо, билдирмелер, чалуулар, эскертүүлөр, тандалма байланыштар</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, жарыктар, эффекттер, жылтылдоо, билдирмелер, жазышуулар, сүйлөшүүлөр, эскертүүлөр, тандалма байланыштар</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, жарыктар, эффекттер, жаркыроо, жардамчы</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glow bar, Light bar, Lightbar, Gemini, жарыктар, эффекттер, жылтылдоо, билдирмелер, чалуулар, эскертүүлөр</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, жарыктар, эффекттер, жылтылдоо</string>
     <string name="keywords_limited_warranty">кепилдик, чектелген кепилдик, убада, оңдоо, rma, алмаштыруу</string>
     <string name="keywords_magnifier">Чоңойтуп/кичирейтүү, чоңойтуу, начар көрүү, жакындатуу, чоңураак кылуу</string>
     <string name="keywords_notification_sound">добуш, сенсорлор, дирилдөө, билдирме, эскертүү</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">спутник sos, sos</string>
     <string name="keywords_touch_sensitivity">басуу, сезгичтик, сезгич, экранды коргогуч, плёнка, жооп берүүчү, жооп берүү</string>
     <string name="keywords_touch_sensitivity_settings">басуу, ыңгайлаштырылуучу, сезгичтик, сезгич, экранды коргогуч, плёнка, жооп берүүчү, жооп берүү</string>
+    <string name="keywords_unlock_with_google_account">баштапкы абалга кайтаруу, калыбына келтирүү, Google аккаунту менен ачуу, lskf калыбына келтирүү, lskf баштапкы абалга кайтаруу</string>
     <string name="language_picker_page">Тил тандоо барагы</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Кеңири маалымат</a></string>
     <string name="led_preference_title">LED индикаторунун үлгүлөрү</string>
     <string name="legal_source_code_description">"Ачык ресурс катары жеткиликтүү компонеттердин коду жөнүндө кеңири маалыматты Pixel'дин жардам борборунан көрүүгө болот."</string>
     <string name="legal_source_code_title">Код</string>
+    <string name="light_animations_aria_color_blue">Көк</string>
+    <string name="light_animations_aria_color_cyan">Көгүлтүр</string>
+    <string name="light_animations_aria_color_green">Жашыл</string>
+    <string name="light_animations_aria_color_orange">Кызгылт сары</string>
+    <string name="light_animations_aria_color_pink">Кызгылтым</string>
+    <string name="light_animations_aria_color_purple">Кызгылт</string>
+    <string name="light_animations_aria_color_red">Кызыл</string>
+    <string name="light_animations_aria_color_soft_red">Жумшак кызыл</string>
+    <string name="light_animations_aria_color_teal">Көгүш жашыл</string>
+    <string name="light_animations_aria_color_white">Ак</string>
+    <string name="light_animations_aria_color_yellow">Сары</string>
+    <string name="light_animations_aria_none">Жарык жок</string>
+    <string name="light_animations_btn_done">Бүттү</string>
+    <string name="light_animations_btn_preview">Алдын ала көрүү</string>
+    <string name="light_animations_calls_only">Чалуулар гана</string>
+    <string name="light_animations_calls_title">Телефон чалуулары</string>
     <string name="light_animations_category_when_to_use">Куралды тескөө</string>
-    <string name="light_animations_description">Телефонго көп алаксыбай, байланышта болуп туруңуз. [Pixel Glow] түзмөгүңүздүн артындагы билинер-билинбес жарык жана түстөр аркылуу маанилүү нерселер тууралуу кабарлайт.</string>
-    <string name="light_animations_favorite_calls_summary">Тандалма байланыштарыңыз сизге чалганда билинер-билинбес жарыктар күйөт</string>
+    <string name="light_animations_description">Телефонго көп алаксыбай, байланышта болуп туруңуз. HiLight түзмөгүңүздүн артындагы билинер-билинбес жарык жана түстөр аркылуу маанилүү нерселер тууралуу кабарлайт.</string>
+    <string name="light_animations_favorite_calls_summary">Тандалма байланыштарыңыз сизге чалганда жаркырайт</string>
     <string name="light_animations_favorite_calls_title">Тандалма байланыштар (чалуулар)</string>
+    <string name="light_animations_favorite_message_summary">Тандалма байланыштарыңыз сизге билдирүү жөнөткөндө жаркырайт</string>
+    <string name="light_animations_favorite_message_title">Тандалгандар (билдирүүлөр)</string>
     <string name="light_animations_feedback_summary">Визуалдык сигналдар аркылуу үн режиминде аракеттешүү</string>
     <string name="light_animations_feedback_title">Gemini менен сүйлөшүү</string>
-    <string name="light_animations_footer_note">Эгер жарыкка сезимтал болсоңуз, Pixel Glow функциясын абайлап колдонуңуз. Эгер жарык менен коштолгон билдирмелерди күйгүзгөн болсоңуз, келген чалуулар үчүн Pixel Glow функциясын көрбөйсүз.</string>
-    <string name="light_animations_illustration_content_description">"Pixel Glow'ду алдын ала көрүү анимациясы"</string>
+    <string name="light_animations_footer_note">Эгер жарыкка сезимтал болсоңуз, HiLight функциясын абайлап колдонуңуз. Эгер жарык менен коштолгон билдирмелерди күйгүзгөн болсоңуз, келген чалуулар үчүн HiLight функциясын көрбөйсүз.</string>
+    <string name="light_animations_illustration_content_description">"HiLight'ты алдын ала көрүү анимациясы"</string>
+    <string name="light_animations_messages_title">Жазышуулар</string>
+    <string name="light_animations_picker_subtitle">%1$s үчүн түс тандаңыз</string>
+    <string name="light_animations_picker_subtitle_no_contact">Түс тандоо</string>
+    <string name="light_animations_picker_title">Тандалмалар үчүн HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s үчүн HiLight</string>
+    <string name="light_animations_preview_enabled">Алдын ала көрүү иштетилди</string>
     <string name="light_animations_summary">Түзмөгүңүздүн экраны ылдый карап турганда билинер-билинбес жарык жана түстөр аркылуу баарынан кабардар болуп туруңуз</string>
-    <string name="light_animations_switch_title">"Pixel Glow'ду колдонуу"</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">"HiLight'ты колдонуу"</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Күйгүзүү</string>
+    <string name="light_animations_turn_on_in_settings">Алгач HiLight параметрлеринен күйгүзүңүз</string>
     <string name="limited_warranty_introduction">Бул түзмөккө берилген кепилдикти көрүү үчүн аны саткан өлкөнү таптаңыз. Ошондой эле кепилдикти g.co/devicewarranty бөлүмүнөн көрүүгө болот</string>
     <string name="limited_warranty_title">Чектелген кепилдик</string>
     <string name="night_light_intensity_title">Жарыктыгы</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">Рингтон</string>
     <string name="play_application_detail_indication_summary">Жаңыртууларды карап көрүү</string>
     <string name="play_application_update_entry_title">Колдонмонун жаңыртуулары</string>
+    <string name="power_usage_battery_category">Батарея</string>
+    <string name="power_usage_charging_category">Кубаттоо</string>
     <string name="repair_mode_active_summary">Оңдоо режиминде</string>
     <string name="repair_mode_summary">Түзмөктү оңдоо үчүн коопсуз чөйрө</string>
     <string name="repair_mode_title">Оңдоо режими</string>
     <string name="request_google_account_summary">Google аккаунтун кошуу</string>
     <string name="reset_emoney_title">Osaifu-keitai кызматтарынын маалыматтарын өчүрүү</string>
+    <string name="retail_demo_title">Чекене соода дүкөнү үчүн демо режим</string>
     <string name="reverse_charging_auto_turn_on_title">Автоматтык түрдө күйөт</string>
     <string name="reverse_charging_charging_wirelessly_message">Жеткиликсиз, анткени телефон зымсыз кубатталып жатат</string>
     <string name="reverse_charging_detail_charging_overheat_message">Температурадам улам жеткиликсиз. Түзмөгүңүз муздагыча күтө туруп, андан соң кайталап көрүңүз</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">Телефон ысып кеткендиктен, Жүзүнөн таанып ачуу функциясын аягына чейин тууралоо мүмкүн эмес. Телефон муздагандан кийин кайра аракет кылыңыз.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Жүзүнөн таанып ачууну өткөрүп жиберүү</string>
     <string name="security_settings_face_enroll_too_hot_title">Телефон ысып кетти</string>
+    <string name="security_settings_fingerprint_description_no_face">"Манжаңыздын издери түзмөктө гана сакталат жана эч качан Google'га жөнөтүлбөйт."</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Балаңыздын телефонунун кулпусун ачып же өзү экенин ырастоо үчүн анын манжа изин колдонуңуз</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Балаңыздын манжа издери түзмөктө гана сакталат жана эч качан Google\'га жөнөтүлбөйт</string>
     <string name="setup_suggestion_summary">Дагы бир нече кадам калды</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">Spectrum Ылдамдатуусу</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Мобилдик Интернетке же Wi-Fi тармагына туташа албаганда кырсыктаганда жардамга келчү кызматтарга билдирүү жөнөтө аласыз</string>
+    <string name="supervision_twa_warning">"Chrome'догу убакыт катары эсептелет"</string>
     <string name="suw_limited_warranty_title">Чектелген кепилдик</string>
     <string name="suw_warranty_next_button_text">Кийинки</string>
     <string name="suw_warranty_ok_button_text">Жарайт</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">Экранды коргоо режими</string>
     <string name="touch_sensitivity_title_v2">Жакшыртылган сезгичтик</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Телефонду жүзүңүздүн алдына алып келиңиз</string>
+    <string name="unlock_with_account_toggle_summary">Эгер PIN кодду же сырсөздү унутуп калсаңыз, түзмөктүн кулпусун байланышкан Google аккаунтуңуз менен ачыңыз.</string>
+    <string name="unlock_with_account_toggle_title">Google аккаунту менен ачуу</string>
+    <string name="unsupported_language_both_message">TalkBack жана \"Басып туруп угуңуз\" функциялары %1$s тилинде жеткиликсиз. Эгер бул тилди тандасаңыз, алар өчүрүлөт.</string>
+    <string name="unsupported_language_both_title">Экрандагыны окугуч өчүрүлсүнбү?</string>
+    <string name="unsupported_language_dialog_cancel">Жокко чыгаруу</string>
+    <string name="unsupported_language_dialog_turn_off">Өчүрүү</string>
+    <string name="unsupported_language_select_to_speak_message">\"Басып туруп угуңуз\" функциясы %1$s тилинде жеткиликсиз. Эгер бул тилди тандасаңыз, \"Басып туруп угуңуз\" функциясы өчүрүлөт.</string>
+    <string name="unsupported_language_select_to_speak_title">\"Басып туруп угуңуз\" функциясы өчүрүлсүнбү?</string>
+    <string name="unsupported_language_talkback_message">TalkBack %1$s тилинде жеткиликсиз. Эгер бул тилди тандасаңыз, TalkBack өчүрүлөт.</string>
+    <string name="unsupported_language_talkback_title">Talkback өчүрүлсүнбү?</string>
+    <string name="use_contextual_cursor_title">"Magic Pointer'ди колдонуу"</string>
     <string name="vpn_app_bypass">Таандалган колдонмолор камтылбасын</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Байланыш операторунун учурдагы колдонмолору</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">"VPN'ден байланыш операторунун %1$d колдонмосу чыгарылсынбы?"</string>

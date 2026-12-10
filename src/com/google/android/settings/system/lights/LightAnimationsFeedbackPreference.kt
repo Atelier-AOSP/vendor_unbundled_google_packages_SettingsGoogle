@@ -12,7 +12,7 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.google.android.settings.R
 import com.google.android.settings.system.lights.domain.LightAnimationSettingStore
 import com.google.android.settings.system.lights.domain.LightAvailabilityChecker
@@ -24,6 +24,8 @@ class LightAnimationsFeedbackPreference(private val userId: Int?) :
         R.string.light_animations_switch_title,
     ),
     PreferenceAvailabilityProvider {
+
+    override val icon = R.drawable.ic_light_feedback
 
     override val keywords: Int
         get() = R.string.keywords_light_animations_feedback
@@ -49,7 +51,7 @@ class LightAnimationsFeedbackPreference(private val userId: Int?) :
     override fun isAvailable(context: Context) =
         LightAvailabilityChecker(context).hasLightAnimationFeedbackLights()
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     private class SettingsSecureIntAsBooleanStore(
         private val context: Context,

@@ -157,9 +157,7 @@ public class ColumbusAppListPreferenceController extends BasePreferenceControlle
 
     private List<ShortcutInfo> queryForShortcuts() {
         LauncherApps.ShortcutQuery query = new LauncherApps.ShortcutQuery();
-        query.setQueryFlags(
-                LauncherApps.ShortcutQuery.FLAG_MATCH_DYNAMIC
-                        | LauncherApps.ShortcutQuery.FLAG_MATCH_MANIFEST);
+        query.setQueryFlags(LauncherApps.ShortcutQuery.FLAG_MATCH_MANIFEST);
         List<ShortcutInfo> shortcuts = null;
         try {
             shortcuts = mLauncherApps.getShortcuts(query, UserHandle.of(mCurrentUser));

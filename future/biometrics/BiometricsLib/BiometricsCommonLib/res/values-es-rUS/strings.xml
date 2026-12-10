@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">Usa el Desbloqueo facial si no se reconoce tu huella dactilar (p. ej., si tienes los dedos mojados)</string>
     <string name="frr_notification_set_face_unlock_title">Configura el Desbloqueo facial</string>
     <string name="frr_notification_title">¿Tienes problemas con el Desbloqueo con huellas dactilares?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Vuelve a consultar cuando termines de configurar el Desbloqueo con huellas dactilares</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Más información en &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">El modelo de tu rostro solo se almacena en el dispositivo y no se envía a Google</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Para obtener la mejor experiencia, configura el Desbloqueo facial junto con el Desbloqueo con huellas dactilares</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Seguro y útil</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Si tienes un protector de pantalla, aplícalo antes de configurar tu huella dactilar para un mejor rendimiento.\n\nSi quieres obtener los mejores resultados, utiliza un protector de pantalla que tenga la certificación Made for Google. Es posible que tu huella dactilar no funcione con otros protectores.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Las huellas dactilares solo se almacenan en el dispositivo y nunca se envían a Google</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Para obtener la mejor experiencia, agrega 2 o más huellas dactilares, y configura el Desbloqueo facial</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Para obtener la mejor experiencia, agrega 2 o más huellas dactilares y configura el Desbloqueo facial</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Más información en &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Para obtener la mejor experiencia, agrega 2 huellas dactilares o más</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Barra de progreso. Presiona dos veces para %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Mantén todo el dedo en el sensor hasta que notes una vibración. Configura un solo dedo a la vez.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Mantén todo el dedo en el sensor hasta que se complete la barra de progreso. Configura un solo dedo a la vez.</string>

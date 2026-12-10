@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">語音, 語音控制, 動作, 手, 麥克風, 語音輸入, 說話, 控制</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">電池和充電</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">摘要</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s的摘要</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI 生成內容</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">電池用量摘要</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"手機充電時，系統不會估算電池用量和螢幕時間。
+一般的電池續航力是根據過去 14 天的活動記錄計算得出。
+系統應用程式是 Pixel 運作的關鍵，因此無法關閉。為求簡潔，摘要僅列出你主動使用的應用程式。"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">開啟自動調節電池用量功能</string>
 
@@ -245,7 +262,7 @@
     <string name="identity_check_watch_promo_card_title">身分驗證與 Pixel Watch</string>
 
     <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_promo_card_watch_summary">最新消息：&lt;ul&gt;&lt;li&gt;只要連結 Pixel Watch 3 以上機型，即使不在信任地點，仍能使用生物辨識或 PIN 碼存取應用程式。&lt;/li&gt;&lt;li&gt;「身分驗證」日後會逐步新增更多驗證方式，保護裝置上的應用程式。&lt;a href=https://support.google.com/android?p=identity_check&gt;進一步瞭解啟動保護機制的場合與時機&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="identity_check_promo_card_watch_summary">最新消息：&lt;ul>&lt;li>只要連結 Pixel Watch 3 以上機型，即使不在信任地點，仍能使用生物辨識或 PIN 碼存取應用程式。&lt;/li>&lt;li>「身分驗證」日後會逐步新增更多驗證方式，保護裝置上的應用程式。&lt;a href=https://support.google.com/android?p=identity_check>進一步瞭解保護機制的啟動時機與地點&lt;/a>&lt;/li>&lt;/ul></string>
 
     <!-- Title for promo notification for Identity Check integration with watch ranging -->
     <string name="identity_check_watch_notification_title">身分驗證與 Pixel Watch</string>

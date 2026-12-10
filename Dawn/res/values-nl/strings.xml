@@ -5,15 +5,18 @@
 <resources>
     <string name="onboarding_add_account">Account toevoegen</string>
     <string name="onboarding_add_location">Voeg een locatie toe</string>
+    <string name="onboarding_add_specific_address_v2">Voeg een specifiek adres toe</string>
     <string name="onboarding_address_confirm_introduction">Check of je adres up-to-date en correct is, inclusief eerder opgeslagen adressen. Dit is nodig om je ov-updates te kunnen geven.</string>
     <string name="onboarding_address_error_dialog_message">Zo krijg je op tijd ov-updates over je woon-werkverkeer als je nog thuis of op je werk bent</string>
     <string name="onboarding_address_error_dialog_title">Stel je woon- en werklocaties in om door te gaan</string>
     <string name="onboarding_address_introduction">Zo krijg je op tijd ov-updates over je woon-werkverkeer als je nog thuis of op je werk bent.</string>
-    <string name="onboarding_address_introduction_link">Meer informatie over je woon- en werkadres</string>
+    <string name="onboarding_address_introduction_link">Meer informatie over je woon- en je werkadres</string>
+    <string name="onboarding_address_introduction_v2">Gebruik hetzelfde Google-account als Maps en een specifiek adres om thuis en op je werk tijdig ov-updates te ontvangen.</string>
     <string name="onboarding_allset_introduction">Meldingen op het vergrendelscherm worden nuttiger naarmate het systeem je woon-werkverkeer beter leert kennen.</string>
+    <string name="onboarding_allset_introduction_detailed">Meldingen op het vergrendelscherm worden nuttiger naarmate het systeem je woon-werkverkeer beter leert kennen. Je kunt deze instellingen op elk moment aanpassen via Instellingen > Modi > Onderwegstand.</string>
     <string name="onboarding_allset_title">Je bent helemaal klaar</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Meer informatie over locatierechten</string>
-    <string name="onboarding_background_location_bottom_sheet_dialog_message">Als je updates over woon-werkverkeer met het openbaar vervoer wilt krijgen op je apparaat, update je de instellingen voor locatie op de achtergrond van Google Maps naar Altijd toestaan en Exacte locatie gebruiken.</string>
+    <string name="onboarding_background_location_bottom_sheet_dialog_message">Als je op je apparaat updates wilt krijgen over woon-werkverkeer met het openbaar vervoer, zet je de instellingen voor locatie op de achtergrond van Google Maps op Altijd toestaan en Exacte locatie gebruiken.</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_negative">Nee, bedankt</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_positive">Instellingen</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_title">Locatietoegang vereist</string>
@@ -27,6 +30,7 @@ Als je deze instelling wijzigt, kan dit van invloed zijn op andere Maps-functies
     <string name="onboarding_background_location_negative_title">Locatie op de achtergrond staat aan</string>
     <string name="onboarding_background_location_positive_content">Zet dit aan in Instellingen zodat Google je tijdige ov-informatie kan sturen als je thuis of op je werk bent.</string>
     <string name="onboarding_background_location_positive_title">Locatie op de achtergrond staat uit</string>
+    <string name="onboarding_button_adjust_settings">Instellingen aanpassen</string>
     <string name="onboarding_button_close">Sluiten</string>
     <string name="onboarding_button_done">Klaar</string>
     <string name="onboarding_button_next">Volgende</string>
@@ -34,6 +38,7 @@ Als je deze instelling wijzigt, kan dit van invloed zijn op andere Maps-functies
     <string name="onboarding_button_skip">Overslaan</string>
     <string name="onboarding_button_to_google_wallet">Ga naar Google Wallet</string>
     <string name="onboarding_choose_account">Een account kiezen</string>
+    <string name="onboarding_choose_account_v2">Account kiezen</string>
     <string name="onboarding_confirm_location">Thuis- en werklocaties bevestigen</string>
     <string name="onboarding_confirm_permissions">Locatie-instellingen bevestigen</string>
     <string name="onboarding_enable_location_dialog_message">De locatie van je apparaat staat uit. Zet deze aan zodat Google toegang heeft tot informatie over je woon-werkverkeer.</string>
@@ -47,8 +52,9 @@ Als je deze instelling wijzigt, kan dit van invloed zijn op andere Maps-functies
     <string name="onboarding_finish_title">Profiel maken</string>
     <string name="onboarding_get_started">Aan de slag</string>
     <string name="onboarding_home_address">Woonadres</string>
+    <string name="onboarding_home_location_v2">Thuisadres</string>
     <string name="onboarding_introduction_alternative_sentence_content">Stel je thuis- en werklocaties in om op tijd ov-updates over je woon-werkroute te krijgen</string>
-    <string name="onboarding_introduction_first_sentence_content">Optimaliseer de ov-functionaliteit met realtime updates op je start- en vergrendelscherm</string>
+    <string name="onboarding_introduction_first_sentence_content">Optimaliseer de ov-functionaliteit met realtime updates op het startscherm en het vergrendelscherm</string>
     <string name="onboarding_introduction_first_sentence_title">Snel en naadloos</string>
     <string name="onboarding_introduction_second_sentence_content">Bevestig de locatie-instellingen tijdens het instellen zodat Google proactieve updates kan sturen over vertrektijden, vertragingen en alternatieve routes</string>
     <string name="onboarding_introduction_second_sentence_title">Perfect aangepast</string>
@@ -58,9 +64,9 @@ Als je deze instelling wijzigt, kan dit van invloed zijn op andere Maps-functies
     <string name="onboarding_maps_timeline_button">Tijdlijn-instellingen</string>
     <string name="onboarding_maps_timeline_dialog_message">Als je Tijdlijn wilt uitzetten, wijzig je je instellingen op het volgende scherm.</string>
     <string name="onboarding_maps_timeline_dialog_title">Naar de activiteitsopties van je Google-account?</string>
-    <string name="onboarding_maps_timeline_negative_content">Laat dit aanstaan zodat Google op het juiste moment updates kan sturen op basis van je geschiedenis van woon-werkverkeer.</string>
+    <string name="onboarding_maps_timeline_negative_content">Laat dit aanstaan zodat Google op het juiste moment updates kan sturen op basis van de geschiedenis van je woon-werkverkeer.</string>
     <string name="onboarding_maps_timeline_negative_title">Tijdlijn staat aan</string>
-    <string name="onboarding_maps_timeline_positive_content">Zet deze functie aan in je Google-accountinstellingen om op het juiste moment updates te krijgen op basis van je geschiedenis van woon-werkverkeer.</string>
+    <string name="onboarding_maps_timeline_positive_content">Laat dit aanstaan zodat Google op het juiste moment updates kan sturen op basis van de geschiedenis van je woon-werkverkeer.</string>
     <string name="onboarding_maps_timeline_positive_title">Tijdlijn staat uit</string>
     <string name="onboarding_no_data_network_dialog_message">"Je hebt geen netwerkverbinding.
 DIt kan een tijdelijk probleem zijn. Probeer het opnieuw of maak verbinding met een ander wifi-netwerk."</string>
@@ -85,6 +91,7 @@ DIt kan een tijdelijk probleem zijn. Probeer het opnieuw of maak verbinding met 
     <string name="onboarding_transit_mode_vibrate_only">Alleen trillen</string>
     <string name="onboarding_transit_mode_volume_introduction">Volume-instellingen aanpassen terwijl je met het openbaar vervoer reist</string>
     <string name="onboarding_work_address">Werkadres</string>
+    <string name="onboarding_work_location_v2">Werkadres</string>
     <string name="transit_mode_connectivity_settings_category">Connectiviteit tijdens het reizen</string>
     <string name="transit_mode_footer_introduction">Blijf op de hoogte van je woon-werkverkeer met realtime updates over vertrektijden, vertragingen en alternatieve routes.</string>
     <string name="transit_mode_footer_learn_more_text">Meldingen over woon-werkverkeer instellen</string>

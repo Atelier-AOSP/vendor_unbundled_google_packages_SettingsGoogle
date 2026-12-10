@@ -35,6 +35,39 @@
 Пры адсутнасці доступу праграме неабходна будзе запытваць дазвол на збіранне і запампоўванне справаздач пра памылкі для кожнай асобнай справаздачы аб праблеме."</string>
     <string name="basic_battery_saver_summary">Абмяжоўвае візуальныя эфекты і фонавыя працэсы, а таксама ўключае цёмную тэму.</string>
     <string name="basic_battery_saver_title">Стандартны рэжым энергазберажэння</string>
+    <string name="battery_advance_info_battery_usage_data_error">Зводка недаступная з-за праблемы з нядаўнімі данымі пра зарад акумулятара. Ніжэй прыведзены агульны агляд вашага выкарыстання.</string>
+    <string name="battery_advance_info_description">Праглядзіце зводку па выкарыстанні праграм і зараду, каб павялічыць час працы ад акумулятара. Вашы даныя застаюцца прыватнымі і ніколі не пакідаюць вашу прыладу.</string>
+    <string name="battery_advance_info_disabled_error">Каб праглядаць зводку, уключыце праграму \"%1$s\"</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Выкарыстоўваць зводкі па выкарыстанні зараду</string>
+    <string name="battery_advance_info_enabled_switch_title">Зводкі па выкарыстанні зараду</string>
+    <string name="battery_advance_info_error_action">Уключыць у наладах</string>
+    <string name="battery_advance_info_error_unavailable">Зводка недаступная. Паглядзіце пазней.</string>
+    <string name="battery_advance_info_feedback_done">Дзякуй за водгук</string>
+    <string name="battery_advance_info_feedback_hint">Адпраўце нам водгук</string>
+    <string name="battery_advance_info_feedback_submit">Адправіць</string>
+    <string name="battery_advance_info_feedback_title">Чаму вы выбралі гэту ацэнку?</string>
+    <string name="battery_advance_info_feedback_type_other">Іншае</string>
+    <string name="battery_advance_info_learn_more_description">Даведацца больш пра змесціва, створанае з дапамогай штучнага інтэлекту</string>
+    <string name="battery_advance_info_model_download_content">"Ідзе абнаўленне Gemini Nano…
+Зводка будзе даступная праз некалькі хвілін"</string>
+    <string name="battery_advance_info_negative_feedback_description">Адмоўны водгук</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Недакладныя звесткі</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Неінфарматыўныя звесткі</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Даныя складана зразумець</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Нездавальняючыя дзеянні</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Няпоўная інфармацыя</string>
+    <string name="battery_advance_info_no_response_error">Праграма \"%1$s\" не адказвае. Вярніцеся на гэту старонку пазней.</string>
+    <string name="battery_advance_info_positive_feedback_description">Станоўчы водгук</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Дакладныя звесткі</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Інфарматыўныя звесткі</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Даныя лёгка зразумець</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Карысныя дзеянні</string>
+    <string name="battery_advance_info_settings_footer">"Звычайны час працы ад акумулятара разлічваецца на падставе вашых дзеянняў за апошнія 14 дзён.
+Сістэмныя праграмы з’яўляюцца абавязковымі для прылады Pixel, таму іх немагчыма выключыць. Для сцісласці ў зводках паказваюцца толькі тыя праграмы, якімі вы актыўна карыстаецеся."</string>
+    <string name="battery_advance_info_since_last_full_charge">Зводка з моманту апошняй поўнай зарадкі</string>
+    <string name="battery_advance_info_update_action">Абнавіць у Краме Google Play</string>
+    <string name="battery_advance_info_version_error">Каб праглядзець зводку, абнавіце праграму \"%1$s\"</string>
+    <string name="battery_advance_info_wifi_error">Каб абнавіць Gemini Nano і праглядзець зводку, падключыцеся да Wi-Fi</string>
     <string name="battery_saver_reminder_category">Напаміны</string>
     <string name="battery_saver_reminder_switch_summary">Атрымлівайце напаміны пра нізкі зарад акумулятара</string>
     <string name="battery_saver_reminder_switch_title">Напаміны рэжыму энергазберажэння</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Для большай зручнасці выкарыстоўвайце разблакіроўку адбіткам пальца разам з распазнаваннем твару</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Наладзіць разблакіроўку адбіткам пальца</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Наладзьце разблакіроўку адбіткам пальца для працоўнага профілю</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Для большай зручнасці наладзьце распазнаванне твару</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Для большай зручнасці наладзьце разблакіроўку адбіткам пальца</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Скасаваць</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Налады прылады</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Запусціць дыягностыку</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">Зарадка будзе завершана к %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Бесправадная зарадка завершана •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Бесправадная зарадка будзе завершана к %1$s •</string>
+    <string name="charging_string_battery_charging">Экстрэмальная зарадка</string>
+    <string name="charging_string_battery_charging_summary">%1$s – экстрэмальная зарадка</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Экстрэмальная зарадка – прылада зарадзіцца поўнасцю да %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Экстрэмальная зарадка • Прылада зарадзіцца поўнасцю да %1$s</string>
     <string name="clear_calling_footer">"Дзеля аховы вашай прыватнасці функцыя \"Паляпшэнне якасці гуку\" не адпраўляе ў Google аўдыязапісы і расшыфроўкі размоў.
 
 Паляпшэнне якасці гуку працуе ў Wi‑Fi-тэлефаніі і большасці сетак, не працуе ў 3G-сетках."</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">Паспрабуйце Хуткі дотык</string>
     <string name="columbus_gesture_training_finished_text">Каб змяніць сілу націску, патрэбную для выкарыстання Хуткага дотыку, адкрыйце Налады.</string>
     <string name="columbus_gesture_training_finished_title">Вы наладзілі Хуткі дотык</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Вы двойчы дакрануліся да задняй панэлі прылады, і цяпер можаце вызываць Памочніка на хаду. Гэты жэст можна адрэгуляваць у наладах.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Вы двойчы дакрануліся да задняй панэлі прылады і цяпер можаце вызываць Памочніка на хаду. Гэты жэст можна наладзіць у меню \"Налады\".</string>
     <string name="columbus_gesture_training_intro_text_suw">Рабіце здымкі экрана, праглядайце апавяшчэнні ці запускайце іншае дзеянне двума дотыкамі.</string>
     <string name="columbus_gesture_training_intro_title">Хуткі дотык для хуткіх дзеянняў</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Выберыце праграму, якую трэба адкрыць</string>
@@ -177,6 +216,16 @@
     <string name="connectivity_helper_d2d_summary">Апавяшчаць іншую асобу, калі ў вашага тэлефона ўзнікаюць праблемы з падключэннем у час выклікаў</string>
     <string name="connectivity_helper_d2d_title">Абагульваць даныя аб падключэнні</string>
     <string name="connectivity_helper_footnote">Вы можаце абагульваць інфармацыю пра падключэнне, калі іншы абанент выкарыстоўвае прыладу і сетку, якія падтрымліваюцца</string>
+    <string name="contextual_cursor_dashboard_summary">Наводзьце курсор на аб’екты на экране і выбірайце іх, каб задаваць пытанні, выконваць параўнанне або ствараць змесціва з дапамогай Gemini</string>
+    <string name="contextual_cursor_footer_text">Каб выкарыстоўваць магічны курсор, зрабіце праграму Google <annotation key="url">стандартнай праграмай-памочнікам</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Магічны курсор недаступны для ўліковых запісаў карыстальнікаў, якім не споўнілася 13 гадоў. <annotation key="url">Даведацца больш пра магічны курсор</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Каб запусціць магічны курсор, паварушыце мышшу</string>
+    <string name="contextual_cursor_preferences_category">Параметры</string>
+    <string name="contextual_cursor_shortcut_title">Спалучэнне клавіш</string>
+    <string name="contextual_cursor_speed_summary">Наколькі моцна трэба паварушыць мышшу, каб запусціць магічны курсор</string>
+    <string name="contextual_cursor_speed_title">Адчувальнасць да варушэння мышшу</string>
+    <string name="contextual_cursor_summary">Наводзьце курсор на аб’екты на экране і выбірайце іх, каб задаваць пытанні, выконваць параўнанне або ствараць змесціва з дапамогай Gemini. LINK_BEGINДаведацца больш пра тое, як працуе магічны курсорLINK_END</string>
+    <string name="contextual_cursor_title">Магічны курсор</string>
     <string name="contextual_timeout_description">Аўтаматычна выключае экран, калі вы не карыстаецеся прыладай</string>
     <string name="contextual_timeout_title">Адаптыўны час чакання</string>
     <string name="debugging_data_title">Адладка даных</string>
@@ -184,13 +233,12 @@
 "<li>Падключыцеся да Wi-Fi.</li>"
 "<li>Зноў уключыце Wi‑Fi-тэлефанію.</li></ul></string>
     <string name="description_wfc_assistance_try_again_later">Тэлефон аўтаматычна паспрабуе ўключыць яе пазней.</string>
+    <string name="desktop_os_version_title">Версія для ПК</string>
     <string name="device_hub_summary">Забяспечце максімальную прадукцыйнасць сваёй прылады</string>
     <string name="device_hub_title">Стан прылады і падтрымка</string>
     <string name="discover_tips_button">Паглядзець парады</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Зарадка тэлефона</string>
-    <string name="double_tap_screen_to_sleep_summary">Каб выключыць экран, двойчы націсніце на пустую вобласць экрана блакіроўкі.</string>
-    <string name="double_tap_screen_to_sleep_title">Выключаць экран двайным дотыкам</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">перадача зараду акумулятара, зваротная бесправадная зарадка</string>
     <string name="keywords_comfort_filters">Фільтры для камфортнага прагляду, зручнасць для вачэй, камфортны прагляд, начная падсветка</string>
     <string name="keywords_contextual_screen_timeout">экран, час чакання, адаптыўны, кантэкстуальны</string>
-    <string name="keywords_double_tap_screen_to_sleep">двойчы націснуць для пераходу ў рэжым сну, заблакіраваць экран</string>
     <string name="keywords_hearing_devices">парушэнне слыху, страта слыху, персанальныя прадукты для ўзмацнення гуку</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, святло, эфекты, ззянне, апавяшчэнні, выклікі, абвесткі, абраныя кантакты</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, святло, эфекты, ззянне, памочнік</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, святло, эфекты, ззянне, апавяшчэнні, выклікі, абвесткі</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, святло, эфекты, ззянне</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, святло, эфекты, ззянне, апавяшчэнні, выклікі, абвесткі, абраныя кантакты</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, светлавая панэль, святло, эфекты, ззянне, апавяшчэнні, паведамленні, размовы, абвесткі, абраныя кантакты</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, Gemini, святло, эфекты, ззянне, памочнік</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, Gemini, святло, эфекты, ззянне, апавяшчэнні, выклікі, абвесткі</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, святло, эфекты, ззянне</string>
     <string name="keywords_limited_warranty">гарантыя, абмежаваная гарантыя, даваць гарантыю, рамонт, дазвол на вяртанне тавару, замена</string>
     <string name="keywords_magnifier">маштаб, павелічэнне, слабы зрок, павялічыць, зрабіць большым</string>
     <string name="keywords_notification_sound">гук, тактыльны водгук, вібравыклік, вібрацыя, апавяшчэнне, абвестка</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">экстраннае спадарожнікавае падключэнне, sos</string>
     <string name="keywords_touch_sensitivity">дакрануцца, адчувальнасць, адчувальны, ахоўная плёнка, плёнка, аператыўны, хуткая рэакцыя</string>
     <string name="keywords_touch_sensitivity_settings">дакрануцца, адаптыўны, адчувальнасць, адчувальны, ахоўная плёнка, ахоўнае шкло, плёнка, аператыўны, хуткая рэакцыя</string>
+    <string name="keywords_unlock_with_google_account">скінуць, аднавіць, разблакіраваць з дапамогай уліковага запісу google, аднаўленне lskf, скід lskf</string>
     <string name="language_picker_page">Старонка з інструментам выбару мовы</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Даведацца больш</a></string>
     <string name="led_preference_title">Сігналы LED індыкатара</string>
     <string name="legal_source_code_description">Падрабязныя звесткі пра зыходны код кампанентаў, даступных як ПЗ з адкрытым зыходным кодам, можна знайсці ў даведачным цэнтры Pixel.</string>
     <string name="legal_source_code_title">Зыходны код</string>
+    <string name="light_animations_aria_color_blue">Сіні</string>
+    <string name="light_animations_aria_color_cyan">Блакітны</string>
+    <string name="light_animations_aria_color_green">Зялёны</string>
+    <string name="light_animations_aria_color_orange">Аранжавы</string>
+    <string name="light_animations_aria_color_pink">Ружовы</string>
+    <string name="light_animations_aria_color_purple">Фіялетавы</string>
+    <string name="light_animations_aria_color_red">Чырвоны</string>
+    <string name="light_animations_aria_color_soft_red">Бледна-чырвоны</string>
+    <string name="light_animations_aria_color_teal">Зеленавата-блакітны</string>
+    <string name="light_animations_aria_color_white">Белы</string>
+    <string name="light_animations_aria_color_yellow">Жоўты</string>
+    <string name="light_animations_aria_none">Няма светлавога эфекту</string>
+    <string name="light_animations_btn_done">Гатова</string>
+    <string name="light_animations_btn_preview">Перадпрагляд</string>
+    <string name="light_animations_calls_only">Толькі выклікі</string>
+    <string name="light_animations_calls_title">Тэлефонныя выклікі</string>
     <string name="light_animations_category_when_to_use">Кіраванне функцыямі</string>
-    <string name="light_animations_description">Заставайцеся на сувязі, не адцягваючыся ад таго, што адбываецца вакол. [Pixel Glow] выкарыстоўвае мяккае святло і колер на задняй панэлі прылады, каб паведамляць вам пра важныя дзеянні, калі прылада ляжыць экранам уніз.</string>
-    <string name="light_animations_favorite_calls_summary">Мяккае святло пры выкліках ад абраных кантактаў</string>
+    <string name="light_animations_description">Заставайцеся на сувязі, не адцягваючы ўвагу ад таго, што адбываецца вакол. HiLight з дапамогай мяккага святла і колеру на задняй панэлі прылады паведамляе пра важныя дзеянні, калі прылада ляжыць экранам уніз.</string>
+    <string name="light_animations_favorite_calls_summary">Падсветка пры выкліках ад абраных кантактаў</string>
     <string name="light_animations_favorite_calls_title">Выклікі ад абраных кантактаў</string>
+    <string name="light_animations_favorite_message_summary">Падсветка пры атрыманні паведамленняў ад абраных кантактаў</string>
+    <string name="light_animations_favorite_message_title">Паведамленні ад абраных кантактаў</string>
     <string name="light_animations_feedback_summary">Узаемадзеянне з дапамогай галасавога кіравання і візуальнай зваротнай сувязі</string>
     <string name="light_animations_feedback_title">Размова з Gemini</string>
-    <string name="light_animations_footer_note">Калі ў вас павышаная адчувальнасць да святла, выкарыстоўвайце функцыю Pixel Glow з асцярожнасцю. Калі ў вас уключаны флэш-апавяшчэнні, вы не будзеце бачыць эфекты Pixel Glow падчас уваходных выклікаў.</string>
-    <string name="light_animations_illustration_content_description">Анімацыя перадпрагляду эфектаў Pixel Glow</string>
+    <string name="light_animations_footer_note">Калі ў вас павышаная адчувальнасць да святла, выкарыстоўвайце HiLight з асцярожнасцю. Калі ў вас уключаны флэш-апавяшчэнні, вы не будзеце бачыць эфекты HiLight падчас уваходных выклікаў.</string>
+    <string name="light_animations_illustration_content_description">Анімацыя перадпрагляду эфекту HiLight</string>
+    <string name="light_animations_messages_title">Паведамленні</string>
+    <string name="light_animations_picker_subtitle">%1$s: выберыце колер для гэтага элемента</string>
+    <string name="light_animations_picker_subtitle_no_contact">Выберыце колер</string>
+    <string name="light_animations_picker_title">Эфект HiLight для абраных</string>
+    <string name="light_animations_picker_title_contact">Эфект HiLight для элемента \"%1$s\"</string>
+    <string name="light_animations_preview_enabled">Перадпрагляд уключаны</string>
     <string name="light_animations_summary">Выкарыстоўваць мяккае святло і колеры, каб паведамляць інфармацыю, калі прылада ляжыць экранам уніз</string>
-    <string name="light_animations_switch_title">Выкарыстоўваць Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Выкарыстоўваць HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Уключыць</string>
+    <string name="light_animations_turn_on_in_settings">Спачатку ўключыце гэту функцыю ў наладах HiLight</string>
     <string name="limited_warranty_introduction">Націсніце на краіну куплі, каб праглядзець гарантыю на гэту прыладу. Гарантыя таксама даступная на старонцы g.co/devicewarranty</string>
     <string name="limited_warranty_title">Абмежаваная гарантыя</string>
     <string name="night_light_intensity_title">Інтэнсіўнасць</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">Рынгтон</string>
     <string name="play_application_detail_indication_summary">Праверце наяўнасць абнаўленняў</string>
     <string name="play_application_update_entry_title">Абнаўленні праграм</string>
+    <string name="power_usage_battery_category">Акумулятар</string>
+    <string name="power_usage_charging_category">Ідзе зарадка</string>
     <string name="repair_mode_active_summary">У рэжыме рамонту</string>
     <string name="repair_mode_summary">Бяспечнае асяроддзе для рамонту прылады</string>
     <string name="repair_mode_title">Рэжым рамонту</string>
     <string name="request_google_account_summary">Дадайце Уліковы запіс Google</string>
     <string name="reset_emoney_title">Сцерці даныя для сэрвісаў Osaifu-Keitai</string>
+    <string name="retail_demo_title">Дэманстрацыйны рэжым для пунктаў продажу</string>
     <string name="reverse_charging_auto_turn_on_title">Уключаць аўтаматычна</string>
     <string name="reverse_charging_charging_wirelessly_message">Недаступна, таму што ідзе бесправадная зарадка тэлефона</string>
     <string name="reverse_charging_detail_charging_overheat_message">Функцыя недаступная з-за надта высокай тэмпературы. Пачакайце, пакуль тэлефон астыне, і паўтарыце спробу.</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">Не ўдалося завяршыць наладжванне распазнавання твару, бо тэлефон перагрэўся. Паўтарыце спробу пазней, калі тэлефон астыне.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Прапусціць распазнаванне твару</string>
     <string name="security_settings_face_enroll_too_hot_title">Тэлефон перагрэўся</string>
+    <string name="security_settings_fingerprint_description_no_face">Адбіткі пальцаў захоўваюцца толькі на прыладзе і ніколі не адпраўляюцца ў Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Выкарыстоўвайце адбітак пальца дзіцяці, каб разблакіраваць тэлефон ці спраўдзіць асобу</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Адбіткі пальцаў дзіцяці захоўваюцца толькі на прыладзе і ніколі не перадаюцца ў Google</string>
     <string name="setup_suggestion_summary">Яшчэ некалькі крокаў</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Wi-Fi PowerBoost ад Xfinity</string>
     <string name="summary_for_satellite_sos_entry">Пры немагчымасці падключыцца да мабільнай сеткі ці Wi-Fi адпраўце паведамленне экстранным службам</string>
+    <string name="supervision_twa_warning">Залічваецца як час выкарыстання Chrome</string>
     <string name="suw_limited_warranty_title">Абмежаваная гарантыя</string>
     <string name="suw_warranty_next_button_text">Далей</string>
     <string name="suw_warranty_ok_button_text">ОК</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">Рэжым ахаванага экрана</string>
     <string name="touch_sensitivity_title_v2">Павышаная адчувальнасць</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Трымайце тэлефон перад тварам</string>
+    <string name="unlock_with_account_toggle_summary">Калі вы забудзеце PIN-код або пароль, разблакіруйце прыладу з дапамогай прывязанага Уліковага запісу Google.</string>
+    <string name="unlock_with_account_toggle_title">Разблакіроўка з дапамогай Уліковага запісу Google</string>
+    <string name="unsupported_language_both_message">Функцыі TalkBack і \"Чытаць уголас\" недаступныя на гэтай мове (%1$s). Калі вы выбераце гэту мову, яны будуць выключаны.</string>
+    <string name="unsupported_language_both_title">Выключыць праграму чытання з экрана?</string>
+    <string name="unsupported_language_dialog_cancel">Скасаваць</string>
+    <string name="unsupported_language_dialog_turn_off">Выключыць</string>
+    <string name="unsupported_language_select_to_speak_message">Функцыя \"Чытаць уголас\" недаступная на гэтай мове (%1$s). Калі вы выбераце гэту мову, функцыя \"Чытаць уголас\" выключыцца.</string>
+    <string name="unsupported_language_select_to_speak_title">Выключыць функцыю \"Чытаць уголас\"?</string>
+    <string name="unsupported_language_talkback_message">Функцыя TalkBack недаступная на гэтай мове (%1$s). Калі вы выбераце гэту мову, функцыя TalkBack выключыцца.</string>
+    <string name="unsupported_language_talkback_title">Выключыць TalkBack?</string>
+    <string name="use_contextual_cursor_title">Выкарыстоўваць магічны курсор</string>
     <string name="vpn_app_bypass">Выключыць абраныя праграмы</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Бягучыя праграмы аператара</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Не выкарыстоўваць VPN для праграм аператара (%1$d шт.)?</string>

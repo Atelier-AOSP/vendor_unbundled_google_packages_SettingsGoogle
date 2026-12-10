@@ -35,11 +35,44 @@
 அணுகலை வழங்கவில்லை எனில், ஒவ்வொரு சிக்கல் அறிக்கைக்கும் ஒரு பிழை அறிக்கையைச் சேகரித்துப் பதிவேற்ற ஆப்ஸ் உங்களிடம் அனுமதி கேட்கும்."</string>
     <string name="basic_battery_saver_summary">விஷுவல் எஃபெக்ட்டுகளையும் பின்னணிச் செயல்பாடுகளையும் குறைக்கும். டார்க் தீம் ஏற்கெனவே ஆன் செய்யப்படவில்லை எனில் அதை ஆன் செய்யும்.</string>
     <string name="basic_battery_saver_title">இயல்புநிலை பேட்டரி சேமிப்பு</string>
+    <string name="battery_advance_info_battery_usage_data_error">உங்களது சமீபத்திய பேட்டரித் தரவில் சிக்கல் இருப்பதால் சுருக்க விவரம் கிடைக்கவில்லை. உங்கள் பயன்பாடு பற்றிய பொதுவான மேலோட்டப் பார்வையைக் கீழே பாருங்கள்.</string>
+    <string name="battery_advance_info_description">பேட்டரி ஆயுளை மேம்படுத்த உதவும் வகையில் உங்கள் ஆப்ஸ் மற்றும் பேட்டரி உபயோகத்தின் சுருக்க விவரத்தைப் பார்க்கலாம். உங்கள் தரவு தனிப்பட்டதாகவே இருக்கும், உங்கள் சாதனத்தில் இருந்து பகிரப்படாது.</string>
+    <string name="battery_advance_info_disabled_error">சுருக்க விவரத்தைப் பார்க்க %1$s ஆப்ஸை ஆன் செய்யவும்</string>
+    <string name="battery_advance_info_enabled_main_switch_title">பேட்டரி உபயோகச் சுருக்க விவரங்களைப் பயன்படுத்துதல்</string>
+    <string name="battery_advance_info_enabled_switch_title">பேட்டரி உபயோகச் சுருக்க விவரங்கள்</string>
+    <string name="battery_advance_info_error_action">அமைப்புகளில் ஆன் செய்</string>
+    <string name="battery_advance_info_error_unavailable">சுருக்க விவரம் இல்லை. பிறகு பார்க்கவும்.</string>
+    <string name="battery_advance_info_feedback_done">கருத்துக்கு நன்றி</string>
+    <string name="battery_advance_info_feedback_hint">உங்கள் கருத்தை எங்களுடன் பகிருங்கள்</string>
+    <string name="battery_advance_info_feedback_submit">சமர்ப்பி</string>
+    <string name="battery_advance_info_feedback_title">இந்த ரேட்டிங்கை ஏன் தேர்வுசெய்தீர்கள்?</string>
+    <string name="battery_advance_info_feedback_type_other">மற்றவை</string>
+    <string name="battery_advance_info_learn_more_description">AI ஜெனரேட்டட் உள்ளடக்கம் குறித்து மேலும் தெரிந்துகொள்ளலாம்</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano புதுப்பிக்கப்படுகிறது...
+சில நிமிடங்களில் சுருக்க விவரம் கிடைக்கும்"</string>
+    <string name="battery_advance_info_negative_feedback_description">எதிர்மறைக் கருத்து</string>
+    <string name="battery_advance_info_negative_feedback_type_1">துல்லியமற்றது</string>
+    <string name="battery_advance_info_negative_feedback_type_2">அர்த்தமுள்ளதாக இல்லை</string>
+    <string name="battery_advance_info_negative_feedback_type_3">புரிந்துகொள்ள கடினமானது</string>
+    <string name="battery_advance_info_negative_feedback_type_4">மோசமான செயல்கள்</string>
+    <string name="battery_advance_info_negative_feedback_type_5">தகவல்கள் விடுபட்டுள்ளன</string>
+    <string name="battery_advance_info_no_response_error">%1$s பதிலளிக்கவில்லை. பிறகு பார்க்கவும்.</string>
+    <string name="battery_advance_info_positive_feedback_description">நேர்மறைக் கருத்து</string>
+    <string name="battery_advance_info_positive_feedback_type_1">துல்லியம்</string>
+    <string name="battery_advance_info_positive_feedback_type_2">அர்த்தமுள்ளதாக இருந்தது</string>
+    <string name="battery_advance_info_positive_feedback_type_3">புரிந்துகொள்ள எளிதானது</string>
+    <string name="battery_advance_info_positive_feedback_type_4">பயனுள்ள செயல்கள்</string>
+    <string name="battery_advance_info_settings_footer">"கடந்த 14 நாட்களில் உங்கள் செயல்பாடுகளின் அடிப்படையில் வழக்கமான பேட்டரி ஆயுள் கணக்கிடப்படும்.
+சிஸ்டம் ஆப்ஸ் உங்கள் Pixel சாதனத்திற்கு அத்தியாவசியமான மென்பொருட்கள் ஆகும், அவற்றை ஆஃப் செய்ய முடியாது. எளிமையாக்க, சுருக்க விவரங்களில் நீங்கள் தொடர்ந்து பயன்படுத்தும் ஆப்ஸ் மட்டுமே சேர்க்கப்படும்."</string>
+    <string name="battery_advance_info_since_last_full_charge">சுருக்க விவரம்: கடைசியாக முழுமையாகச் சார்ஜானது முதல்</string>
+    <string name="battery_advance_info_update_action">Google Play Storeரில் புதுப்பி</string>
+    <string name="battery_advance_info_version_error">சுருக்க விவரத்தைப் பார்க்க %1$s ஆப்ஸைப் புதுப்பிக்கவும்</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano மாடலைப் புதுப்பித்து சுருக்க விவரத்தைப் பார்க்க வைஃபையுடன் இணைக்கவும்</string>
     <string name="battery_saver_reminder_category">நினைவூட்டல்கள்</string>
     <string name="battery_saver_reminder_switch_summary">பேட்டரி குறைவாக இருக்கும்போது நினைவூட்டல்களைப் பெறலாம்</string>
     <string name="battery_saver_reminder_switch_title">பேட்டரி சேமிப்பு பற்றிய நினைவூட்டல்கள்</string>
     <string name="battery_saver_schedule_category">திட்ட அட்டவணை</string>
-    <string name="battery_saver_schedule_switch_summary">பேட்டரி சார்ஜ் நீங்கள் அமைத்திருக்கும் சதவீதத்தை அடையும்போது பேட்டரி சேமிப்பு ஆன் ஆகும்</string>
+    <string name="battery_saver_schedule_switch_summary">பேட்டரி சார்ஜ் நீங்கள் அமைத்திருக்கும் சதவீதத்திற்குக் குறையும்போது பேட்டரி சேமிப்பு ஆன் ஆகும்.</string>
     <string name="battery_saver_schedule_switch_title">பேட்டரி நிலையைப் பொறுத்து ஆன் ஆகுதல்</string>
     <string name="battery_schedule_summary">பேட்டரி சேமிப்பை எப்போது இயக்குவது என நிர்வகிக்கலாம்</string>
 
@@ -49,7 +82,7 @@
     <string name="battery_tip_battery_health_learn_more_description">பேட்டரி நிலை குறித்து மேலும் அறிக</string>
     <string name="battery_tip_battery_health_reduced_title">பேட்டரியின் திறன் குறைந்துவிட்டது</string>
     <string name="battery_tip_battery_health_unknown_title">பேட்டரி நிலையைக் கண்டறிய முடியவில்லை</string>
-    <string name="battery_tip_dock_defender_active_title">பேட்டரியைப் பாதுகாப்பதற்காகச் சார்ஜிங் நிறுத்தி வைக்கப்பட்டுள்ளது</string>
+    <string name="battery_tip_dock_defender_active_title">பேட்டரியைப் பாதுகாப்பதற்காகச் சார்ஜிங் இடைநிறுத்தப்பட்டுள்ளது</string>
     <string name="battery_tip_dock_defender_button_learn_more">மேலும் அறிக</string>
     <string name="battery_tip_dock_defender_button_override">மீறிச் செயல்படுதல்</string>
     <string name="battery_tip_dock_defender_future_bypass_title">90% வரை சார்ஜ் செய்யப்படுகிறது</string>
@@ -58,7 +91,7 @@
     <string name="battery_tip_replacement_summary">பேட்டரி அதிக சூடாக வாய்ப்புள்ளதால், பேட்டரி திறனும் சார்ஜிங் செயல்திறனும் குறையும், இதனால் பேட்டரியை மாற்றும்படி பரிந்துரைக்கப்படுகிறது. உதவி விருப்பத்தேர்வுகள் உள்ளன, கூடுதல் தகவல்களுக்கு &lt;u>g.co/pixel/6abattery&lt;/u> எனும் பக்கத்தைப் பாருங்கள்.</string>
     <string name="battery_tip_replacement_title">பேட்டரியை மாற்றும்படி பரிந்துரைக்கப்படுகிறது</string>
     <string name="biometric_safety_issue_add_more_action_title">கூடுதலாகச் சேர்</string>
-    <string name="biometric_safety_issue_add_more_fingerprints_subtitle">மிகவும் வசதியாக அன்லாக் செய்ய, கூடுதல் கைரேகைகளைச் சேர்க்கவும்</string>
+    <string name="biometric_safety_issue_add_more_fingerprints_subtitle">இன்னும் சௌகரியமாக அன்லாக் செய்ய, கூடுதல் கைரேகைகளைச் சேருங்கள்</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title">கூடுதல் கைரேகைகளை சேருங்கள்</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title_for_work">பணிக்குக் கூடுதல் கைரேகைகளைச் சேர்த்தல்</string>
     <string name="biometric_safety_issue_setup_face_unlock_subtitle">இன்னும் சௌகரியமாக அன்லாக் செய்ய, கைரேகை அன்லாக் அம்சத்துடன் முகம் காட்டித் திறத்தல் அம்சத்தைப் பயன்படுத்துங்கள்</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">இன்னும் சௌகரியமாக அன்லாக் செய்ய, முகம் காட்டித் திறத்தல் அம்சத்துடன் கைரேகை அன்லாக் அம்சத்தைப் பயன்படுத்துங்கள்</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">கைரேகை அன்லாக் அம்சத்தை அமையுங்கள்</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">பணிக்குக் கைரேகை அன்லாக்கை அமைத்தல்</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">இன்னும் சௌகரியமாக அன்லாக் செய்ய, முகம் காட்டித் திறத்தல் அம்சத்தை அமையுங்கள்</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">இன்னும் சௌகரியமாக அன்லாக் செய்ய, கைரேகை அன்லாக் அம்சத்தை அமையுங்கள்</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">ரத்துசெய்</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">சாதன அமைப்புகள்</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">கண்டறிதலை இயக்கு</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$sக்கு சார்ஜிங் நிறைவாகும்</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">வயர்லெஸ் முறையில் சார்ஜாகிவிட்டது •</string>
     <string name="charging_optimization_wireless_remaining_time_label">%1$sக்கு வயர்லெஸ் முறையில் சார்ஜாகிவிட்டது •</string>
+    <string name="charging_string_battery_charging">விரைவு சார்ஜிங்</string>
+    <string name="charging_string_battery_charging_summary">%1$s - விரைவு சார்ஜிங்</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - அதிவிரைவு சார்ஜிங் - %2$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
+    <string name="charging_string_battery_charging_with_time">அதிவிரைவு சார்ஜிங் • %1$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
     <string name="clear_calling_footer">"உங்கள் தனியுரிமையைப் பாதுகாக்க 'தெளிவான அழைப்பு' அம்சம் ஆடியோ/உரையாடல்களை Googleளுக்கு அனுப்பாது.
 
 பெரும்பாலான நெட்வொர்க்குகளிலும் வைஃபை அழைப்பிலும் ‘தெளிவான அழைப்பு’ அம்சம் இயங்கும், 3ஜி நெட்வொர்க்குகளில் இயங்காது."</string>
@@ -177,6 +216,16 @@
     <string name="connectivity_helper_d2d_summary">அழைப்புகளின்போது உங்கள் மொபைலில் இணைப்புச் சிக்கல்கள் ஏற்படும் சமயத்தில் மறுமுனையில் உள்ள அழைப்பாளருக்கு அது குறித்துத் தெரியப்படுத்தலாம்</string>
     <string name="connectivity_helper_d2d_title">இணைப்புத் தகவல்களைப் பகிருங்கள்</string>
     <string name="connectivity_helper_footnote">ஓர் ஆதரிக்கப்படும் சாதனத்தையும் நெட்வொர்க்கையும் மறுமுனையில் உள்ள அழைப்பாளர் பயன்படுத்தும்போது நீங்கள் இணைப்புத் தகவல்களைப் பகிரலாம்</string>
+    <string name="contextual_cursor_dashboard_summary">Gemini மூலம் கேட்க, ஒப்பிட அல்லது உருவாக்க உங்கள் திரையில் உள்ளவற்றைக் காட்டித் தேர்ந்தெடுக்கலாம்</string>
+    <string name="contextual_cursor_footer_text">மேஜிக் பாயிண்டரைப் பயன்படுத்த, Google ஆப்ஸை <annotation key="url">இயல்புநிலை அசிஸ்ட் ஆப்ஸாக</annotation> அமையுங்கள்</string>
+    <string name="contextual_cursor_footer_u13_text">13 வயதிற்குட்பட்டர்களின் கணக்குகளுக்கு மேஜிக் பாயிண்டர் கிடைக்காது. <annotation key="url">மேஜிக் பாயிண்டர் பற்றி மேலும் அறிக</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">மேஜிக் பாயிண்டரைத் தொடங்க கர்சரை அசைத்தல்</string>
+    <string name="contextual_cursor_preferences_category">விருப்பத்தேர்வுகள்</string>
+    <string name="contextual_cursor_shortcut_title">கீபோர்டு ஷார்ட்கட்</string>
+    <string name="contextual_cursor_speed_summary">மேஜிக் பாயிண்டரைத் தொடங்க கர்சர் எவ்வளவு எளிதாக அசைக்கப்பட வேண்டும் என்பதை மாற்றலாம்</string>
+    <string name="contextual_cursor_speed_title">கர்சர் அசைவு உணர்திறன்</string>
+    <string name="contextual_cursor_summary">Gemini மூலம் கேட்க, ஒப்பிட அல்லது உருவாக்க உங்கள் திரையில் உள்ளவற்றைக் காட்டித் தேர்ந்தெடுக்கலாம். LINK_BEGINமேஜிக் பாயிண்டர் செயல்படும் விதம் பற்றி மேலும் அறிகLINK_END</string>
+    <string name="contextual_cursor_title">மேஜிக் பாயிண்டர்</string>
     <string name="contextual_timeout_description">நீங்கள் சாதனத்தைப் பயன்படுத்தாதபோது, திரை தானாகவே அணையும்</string>
     <string name="contextual_timeout_title">அடாப்டிவ் அணைவு</string>
     <string name="debugging_data_title">பிழைதிருத்தத் தரவு</string>
@@ -184,13 +233,12 @@
  "<li>வைஃபையுடன் இணைக்கவும்</li>"
  "<li>வைஃபை அழைப்பை மீண்டும் ஆன் செய்யவும்</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">உங்கள் மொபைல் பிறகு தானாகவே அதை மீண்டும் முயலும்.</string>
+    <string name="desktop_os_version_title">டெஸ்க்டாப் பதிப்பு</string>
     <string name="device_hub_summary">உங்கள் சாதனம் சிறப்பாக இயங்குவதை உறுதிசெய்துகொள்ளலாம்</string>
     <string name="device_hub_title">சாதன இயக்கம் &amp; உதவி</string>
     <string name="discover_tips_button">உதவிக்குறிப்புகளைக் கண்டறி</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">மொபைலைச் சார்ஜ் செய்கிறது</string>
-    <string name="double_tap_screen_to_sleep_summary">திரையை ஆஃப் செய்ய பூட்டுத் திரையில் உள்ள காலி இடத்தில் இருமுறை தட்டுங்கள்.</string>
-    <string name="double_tap_screen_to_sleep_title">திரையை ஆஃப் செய்ய இருமுறை தட்டுதல்</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -229,7 +277,7 @@
     <string name="fast_pair_device_not_found_other_device_description">இந்தச் சாதனத்தை Pixel ஃபோனுக்கு அருகில் நகர்த்தி மீண்டும் முயலவும்.</string>
     <string name="fast_pair_device_not_found_tws_headphone_description">இயர்பட்களுக்கான பெட்டியைத் திறந்து உங்கள் Pixel ஃபோனுக்கு அருகில் நகர்த்தி மீண்டும் முயலவும்.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">கைரேகையை அமை</string>
-    <string name="firmware_update_accessory_version_number_title">துணைக்கருவிக்கான நிலைபொருள்</string>
+    <string name="firmware_update_accessory_version_number_title">துணைக்கருவிக்கான ஃபர்ம்வேர்</string>
     <string name="firmware_update_status_category">சாதன நிலைபொருளின் நிலை</string>
     <string name="firmware_update_status_title">நிலைபொருள் புதுப்பிப்பு உள்ளது</string>
     <string name="firmware_update_version_number_category">சாதன நிலைபொருளின் பதிப்பு</string>
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">பேட்டரி பகிர்வு, ரிவர்ஸ் வயர்லெஸ் சார்ஜிங்</string>
     <string name="keywords_comfort_filters">கம்ஃபர்ட் ஃபில்டர்கள், ஐ கம்ஃபர்ட், கம்ஃபர்ட் வியூ, நைட் லைட்</string>
     <string name="keywords_contextual_screen_timeout">திரை, அணைவு நேரம், அடாப்டிவ், சூழமைவு</string>
-    <string name="keywords_double_tap_screen_to_sleep">உறக்கப் பயன்முறையை ஆன் செய்ய இருமுறை தட்டி திரையைப் பூட்டவும்</string>
     <string name="keywords_hearing_devices">செவித்திறன் குறைபாடு, செவித்திறன் இழப்பு, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, லைட்டுகள், எஃபெக்ட்டுகள், ஒளிர்வு, அறிவிப்புகள், அழைப்புகள், விழிப்பூட்டல்கள், விருப்பமான தொடர்புகள்</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, லைட்டுகள், எஃபெக்ட்டுகள், ஒளிர்வு, அசிஸ்டண்ட்</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, லைட்டுகள், எஃபெக்ட்டுகள், ஒளிர்வு, அறிவிப்புகள், அழைப்புகள், விழிப்பூட்டல்கள்</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, லைட்டுகள், எஃபெக்ட்டுகள், ஒளிர்வு</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அறிவிப்புகள், அழைப்புகள், விழிப்பூட்டல்கள், விருப்பமான தொடர்புகள்</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, க்ளோபார், க்ளோ பார், லைட் பார், லைட்பார், லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அறிவிப்புகள், மெசேஜ்கள், உரையாடல்கள், விழிப்பூட்டல்கள், விருப்பமான தொடர்புகள்</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அசிஸ்டண்ட்</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அறிவிப்புகள், அழைப்புகள், விழிப்பூட்டல்கள்</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு</string>
     <string name="keywords_limited_warranty">உத்திரவாதம், வரம்பிற்குட்பட்ட உத்திரவாதம், வாக்குறுதி, சரிசெய்தல், RMA, மாற்றுதல்</string>
     <string name="keywords_magnifier">அளவை மாற்றுதல், பெரிதாக்கல், குறைந்த பார்வைத் திறன், பெரிதாக்கல், பெரிதாக்குதல்</string>
     <string name="keywords_notification_sound">ஒலி, ஹாப்டிக்ஸ், அதிர்வுறுதல், அதிர்வு, அறிவிப்பு, விழிப்பூட்டல்</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">சாட்டிலைட் SOS, SOS</string>
     <string name="keywords_touch_sensitivity">தொடுதல், உணர்திறன், உணர்தல்திறன், திரைக் காப்பான், ஃபிலிம், இணங்குதல், இணக்கத்தன்மை</string>
     <string name="keywords_touch_sensitivity_settings">தொடுதல், அடாப்டிவ், உணர்திறன், உணர்தல்திறன், ஸ்கிரீன் கார்டு, ஃபிலிம், இணங்குதல், இணக்கத்தன்மை</string>
+    <string name="keywords_unlock_with_google_account">ரீசெட் செய்தல், மீட்டெடுத்தல், Google கணக்கு மூலம் அன்லாக் செய்தல், lskf மீட்டெடுத்தல், lskf மீட்டமைத்தல்</string>
     <string name="language_picker_page">மொழித் தேர்வுப் பக்கம்</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">மேலும் அறிக</a></string>
     <string name="led_preference_title">LED இண்டிகேட்டர் பேட்டர்ன்கள்</string>
     <string name="legal_source_code_description">கூறுகளுக்கான மூலக் குறியீடு குறித்த விவரங்கள் ஓப்பன் சோர்ஸாக உள்ளன, அவற்றை Pixel உதவி மையத்தில் கண்டறியலாம்.</string>
     <string name="legal_source_code_title">மூலக் குறியீடு</string>
+    <string name="light_animations_aria_color_blue">நீலம்</string>
+    <string name="light_animations_aria_color_cyan">சியான்</string>
+    <string name="light_animations_aria_color_green">பச்சை</string>
+    <string name="light_animations_aria_color_orange">ஆரஞ்சு</string>
+    <string name="light_animations_aria_color_pink">பிங்க்</string>
+    <string name="light_animations_aria_color_purple">ஊதா</string>
+    <string name="light_animations_aria_color_red">சிவப்பு</string>
+    <string name="light_animations_aria_color_soft_red">மென்மையான சிவப்பு</string>
+    <string name="light_animations_aria_color_teal">டீல் நிறம்</string>
+    <string name="light_animations_aria_color_white">வெள்ளை</string>
+    <string name="light_animations_aria_color_yellow">மஞ்சள்</string>
+    <string name="light_animations_aria_none">லைட் எஃபெக்ட்டை முடக்கும்</string>
+    <string name="light_animations_btn_done">முடிந்தது</string>
+    <string name="light_animations_btn_preview">மாதிரிக்காட்சி</string>
+    <string name="light_animations_calls_only">அழைப்புகளுக்கு மட்டும்</string>
+    <string name="light_animations_calls_title">மொபைல் அழைப்புகள்</string>
     <string name="light_animations_category_when_to_use">அனுபவங்களை நிர்வகித்தல்</string>
-    <string name="light_animations_description">வேறு வேலைகளில் இருந்தாலும் எதையும் தவறவிடாதீர்கள். உங்கள் சாதனம் கீழ்நோக்கி இருக்கும்போது முக்கியமான செயல்பாடு குறித்து உங்களுக்குத் தெரிவிக்க, சாதனத்தின் பின்புறத்தில் மென்மையான ஒளியையும் வண்ணத்தையும் [Pixel Glow] பயன்படுத்தும்.</string>
-    <string name="light_animations_favorite_calls_summary">பிடித்தமான தொடர்புகளிடமிருந்து அழைப்பு வரும்போது மென்மையாக ஒளிரும்</string>
+    <string name="light_animations_description">வேறு வேலைகளில் இருந்தாலும் எதையும் தவறவிடாதீர்கள். உங்கள் சாதனத்தின் திரை கீழ்நோக்கி இருக்கும்போது முக்கியமான செயல்பாடு குறித்து உங்களுக்குத் தெரிவிக்க, சாதனத்தின் பின்புறத்தில் மென்மையான ஒளியையும் வண்ணத்தையும் HiLight பயன்படுத்தும்.</string>
+    <string name="light_animations_favorite_calls_summary">பிடித்தமான தொடர்புகளிடமிருந்து அழைப்பு வரும்போது ஒளிரும்</string>
     <string name="light_animations_favorite_calls_title">பிடித்தமானவர்களின் அழைப்புகள்</string>
+    <string name="light_animations_favorite_message_summary">பிடித்தமான தொடர்புகளிடமிருந்து மெசேஜ்கள் வரும்போது ஒளிரும்</string>
+    <string name="light_animations_favorite_message_title">பிடித்தவர்களிடமிருந்து வரும் மெசேஜ்கள்</string>
     <string name="light_animations_feedback_summary">காட்சிக் குறிப்புகள் மூலம் கைகளைப் பயன்படுத்தாமல் அணுகலாம்</string>
     <string name="light_animations_feedback_title">Gemini உடன் பேசுதல்</string>
-    <string name="light_animations_footer_note">நீங்கள் ஒளி உணர்திறன் பாதிப்புடையவர் என்றால் Pixel Glow அம்சத்தை எச்சரிக்கையுடன் பயன்படுத்துங்கள். ஃபிளாஷ் அறிவிப்புகளை ஆன் செய்திருந்தால், உள்வரும் அழைப்புகளுக்கு Pixel Glow காட்டப்படாது.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow மாதிரிக்காட்சி அனிமேஷன்</string>
+    <string name="light_animations_footer_note">நீங்கள் ஒளி உணர்திறன் பாதிப்புடையவர் என்றால் HiLight அம்சத்தை எச்சரிக்கையுடன் பயன்படுத்துங்கள். ஃபிளாஷ் அறிவிப்புகளை ஆன் செய்திருந்தால், உள்வரும் அழைப்புகளுக்கு HiLight காட்டப்படாது.</string>
+    <string name="light_animations_illustration_content_description">HiLight மாதிரிக்காட்சி அனிமேஷன்</string>
+    <string name="light_animations_messages_title">Messages</string>
+    <string name="light_animations_picker_subtitle">%1$sக்கான வண்ணத்தைத் தேர்ந்தெடுங்கள்</string>
+    <string name="light_animations_picker_subtitle_no_contact">வண்ணத்தைத் தேர்ந்தெடுங்கள்</string>
+    <string name="light_animations_picker_title">விருப்பமானவர்களுக்கான HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$sக்கான HiLight</string>
+    <string name="light_animations_preview_enabled">மாதிரிக்காட்சி இயக்கப்பட்டுள்ளது</string>
     <string name="light_animations_summary">சாதனத்தின் திரை கீழ்நோக்கி இருக்கும்போது அறிவிப்புகளைத் தெரிந்துகொள்ள மென்மையான ஒளியையும் வண்ணத்தையும் பயன்படுத்தலாம்</string>
-    <string name="light_animations_switch_title">Pixel Glow பயன்படுத்துதல்</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight அம்சத்தைப் பயன்படுத்துதல்</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">ஆன் செய்தல்</string>
+    <string name="light_animations_turn_on_in_settings">முதலில் HiLight அமைப்புகளில் ஆன் செய்யுங்கள்</string>
     <string name="limited_warranty_introduction">இந்தச் சாதனத்திற்கான உத்திரவாதத்தைப் பார்க்க, அதை வாங்கிய நாட்டைத் தட்டவும். உத்திரவாதத்தை g.co/devicewarranty என்ற பக்கத்திலும் பார்க்கலாம்</string>
     <string name="limited_warranty_title">வரம்பிற்குட்பட்ட உத்திரவாதம்</string>
     <string name="night_light_intensity_title">ஒளிச்செறிவு</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">ரிங்டோன்</string>
     <string name="play_application_detail_indication_summary">புதுப்பிப்புகள் உள்ளனவா என்று பாருங்கள்</string>
     <string name="play_application_update_entry_title">ஆப்ஸ் புதுப்பிப்புகள்</string>
+    <string name="power_usage_battery_category">பேட்டரி</string>
+    <string name="power_usage_charging_category">சார்ஜிங்</string>
     <string name="repair_mode_active_summary">பழுதுபார்ப்புப் பயன்முறையில் உள்ளது</string>
     <string name="repair_mode_summary">சாதனத்தைப் பழுதுபார்ப்பதற்கான பாதுகாப்பான சூழல்</string>
     <string name="repair_mode_title">ரிப்பேர் மோட்</string>
     <string name="request_google_account_summary">Google கணக்கைச் சேருங்கள்</string>
     <string name="reset_emoney_title">Osaifu-keitai சேவைகளுக்கான தரவை அழித்தல்</string>
+    <string name="retail_demo_title">விற்பனையாளர் டெமோ</string>
     <string name="reverse_charging_auto_turn_on_title">தானாகவே இயக்குதல்</string>
     <string name="reverse_charging_charging_wirelessly_message">மொபைல் வயர்லெஸ் முறையில் சார்ஜ் செய்யப்படுவதால் பயன்படுத்த முடியாது</string>
     <string name="reverse_charging_detail_charging_overheat_message">வெப்பநிலை காரணமாகக் கிடைக்கவில்லை. மொபைலின் வெப்பம் குறைந்த பிறகு மீண்டும் முயலவும்</string>
@@ -318,7 +396,7 @@
 இந்த அம்சத்தைப் பயன்படுத்தும்போது உங்கள் மொபைலின் பேட்டரி விரைவில் காலியாகிவிடும். வேறொரு சாதனத்தைக் கண்டறிய முடியவில்லையெனில் சில நிமிடங்களுக்குப் பிறகு பேட்டரி பகிர்வு தானாகவே முடங்கிவிடும். சிறந்த முறையில் சார்ஜ் செய்ய, மொபைலின் கவரையும் சார்ஜிங் செயல்முறையில் இடையூறை ஏற்படுத்தக்கூடிய பிற பொருட்களையும் (உலோகப் பொருட்கள் போன்ற) அகற்றவும்."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">பேட்டரி சேமிப்பான் ஆன் செய்யப்பட்டுள்ளதால் பேட்டரி பகிர்வைப் பயன்படுத்த முடியாது</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C சாதனம் பிளக் இன் செய்யப்பட்டுள்ளதால் பேட்டரி பகிர்வைப் பயன்படுத்த முடியாது</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C சாதனம் செருகப்பட்டுள்ளதால் பேட்டரி பகிர்வைப் பயன்படுத்த முடியாது</string>
     <string name="reverse_charging_detail_unsupported_charger_message">சார்ஜ் செய்யும்போது பேட்டரி பகிர்வைப் பயன்படுத்த முடியாது</string>
 
     <string name="reverse_charging_instructions_title">"உங்கள் Pixel மூலம் பிற சாதனங்களைச் சார்ஜ் செய்யுங்கள்.
@@ -333,7 +411,7 @@
     <string name="reverse_charging_sharing_level_message">பகிர்வதற்குத் தேவையான அளவை விட பேட்டரி குறைவாக உள்ளதால் பயன்படுத்த முடியாது</string>
     <string name="reverse_charging_switch_title">உங்கள் Pixelலின் பின்புறத்தின் மேல் வைப்பதன் மூலம் பிற சாதனங்களைச் சார்ஜ் செய்யலாம்</string>
     <string name="reverse_charging_title">பேட்டரி பகிர்வு</string>
-    <string name="reverse_charging_unplug_usb_cable_message">USB-C சாதனம் பிளக் இன் செய்யப்பட்டதால் பயன்படுத்த முடியாது</string>
+    <string name="reverse_charging_unplug_usb_cable_message">USB-C சாதனம் செருகப்பட்டதால் பயன்படுத்த முடியாது</string>
     <string name="reverse_charging_warning_summary">பேட்டரி %1$sக்குக் கீழே உள்ளதால் பயன்படுத்த முடியாது</string>
     <string name="reverse_charging_warning_title">பேட்டரி %1$sக்குக் கீழே உள்ளதால் பேட்டரி பகிர்வைப் பயன்படுத்த முடியாது</string>
     <string name="robust_open_close_detection_description">உங்கள் Pixel Fold திறந்துள்ளதா அல்லது மூடப்பட்டுள்ளதா என மிகத் துல்லியமாகச் சொல்ல உதவும். பேட்டரி உபயோகத்தை அதிகரிக்கும்.</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">மொபைல் மிகவும் சூடாக இருப்பதால் முகம் காட்டித் திறத்தல் அம்சத்தை அமைக்க முடியவில்லை. மொபைலின் சூடு குறைந்த பிறகு மீண்டும் முயலவும்.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">முகம் காட்டித் திறத்தலை தவிர்</string>
     <string name="security_settings_face_enroll_too_hot_title">மொபைல் மிகவும் சூடாக உள்ளது</string>
+    <string name="security_settings_fingerprint_description_no_face">சாதனத்தில் மட்டுமே உங்கள் கைரேகைகள் சேமிக்கப்படும், ஒருபோதும் அவை Googleளுக்கு அனுப்பப்படாது.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">உங்கள் பிள்ளையின் கைரேகையைப் பயன்படுத்தி அவரது மொபைலை அன்லாக் செய்யலாம் அல்லது ஆப்ஸைத் திறக்கும்போது அது அவர்தான் என்பதை உறுதிப்படுத்தலாம்</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">உங்கள் பிள்ளையின் கைரேகைகள் சாதனத்தில் மட்டுமே சேமிக்கப்படும், ஒருபோதும் அவை Googleளுக்கு அனுப்பப்படாது</string>
     <string name="setup_suggestion_summary">இன்னும் சில படிகளே உள்ளன</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">Spectrum வேகத்தை அதிகரித்தல்</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">மொபைல்/வைஃபை நெட்வொர்க்குடன் இணைக்க முடியாதபோது அவசரகாலச் சேவைகளுக்கு மெசேஜ் அனுப்பலாம்</string>
+    <string name="supervision_twa_warning">Chromeமைப் பயன்படுத்திய நேரமாகக் கணக்கிடப்படும்</string>
     <string name="suw_limited_warranty_title">வரம்பிற்குட்பட்ட உத்திரவாதம்</string>
     <string name="suw_warranty_next_button_text">அடுத்து</string>
     <string name="suw_warranty_ok_button_text">சரி</string>
@@ -407,7 +487,18 @@
     <string name="touch_sensitivity_title">ஸ்கிரீன் கார்டுப் பயன்முறை</string>
     <string name="touch_sensitivity_title_v2">அதிகரிக்கப்பட்ட உணர்திறன்</string>
     <string name="traffic_light_face_enrolling_title_accessibility">மொபைலை உங்கள் முகத்திற்கு நேராகப் பிடியுங்கள்</string>
-    <string name="vpn_app_bypass">தேர்வுசெய்த ஆப்ஸைத் விலக்குதல்</string>
+    <string name="unlock_with_account_toggle_summary">பின் அல்லது கடவுச்சொல்லை மறந்துவிட்டால், இணைக்கப்பட்ட Google கணக்கைப் பயன்படுத்தி உங்கள் சாதனத்தை அன்லாக் செய்யலாம்.</string>
+    <string name="unlock_with_account_toggle_title">Google கணக்கு மூலம் அன்லாக் செய்தல்</string>
+    <string name="unsupported_language_both_message">TalkBack மற்றும் பேசும் திரை %1$s மொழியில் கிடைக்கவில்லை. இந்த மொழியைத் தேர்ந்தெடுத்தால் அவை ஆஃப் செய்யப்படும்.</string>
+    <string name="unsupported_language_both_title">ஸ்கிரீன் ரீடரை ஆஃப் செய்யவா?</string>
+    <string name="unsupported_language_dialog_cancel">ரத்துசெய்</string>
+    <string name="unsupported_language_dialog_turn_off">ஆஃப் செய்</string>
+    <string name="unsupported_language_select_to_speak_message">பேசும் திரை %1$s மொழியில் கிடைக்கவில்லை. இந்த மொழியைத் தேர்ந்தெடுத்தால், பேசும் திரை ஆஃப் செய்யப்படும்.</string>
+    <string name="unsupported_language_select_to_speak_title">பேசும் திரையை ஆஃப் செய்யவா?</string>
+    <string name="unsupported_language_talkback_message">TalkBack %1$s மொழியில் கிடைக்கவில்லை. இந்த மொழியைத் தேர்ந்தெடுத்தால் TalkBack ஆஃப் செய்யப்படும்.</string>
+    <string name="unsupported_language_talkback_title">TalkBackகை ஆஃப் செய்யவா?</string>
+    <string name="use_contextual_cursor_title">மேஜிக் பாயிண்டரைப் பயன்படுத்துதல்</string>
+    <string name="vpn_app_bypass">தேர்வுசெய்த ஆப்ஸை விலக்குதல்</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">தற்போதைய கேரியர் ஆப்ஸ்</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">VPNனில் இருந்து %1$d மொபைல் நிறுவன ஆப்ஸை விலக்கவா?</string>
     <string name="vpn_bypass_bottom_sheet_new_installed_description">சில மொபைல் நிறுவன ஆப்ஸ் அவற்றின் சொந்த நெட்வொர்க்குகளில் மட்டுமே செயல்படும்</string>
@@ -420,7 +511,7 @@
     <string name="vpn_bypass_carrier_app_bottom_sheet_description">VPNனைத் தவிர்த்துவிட்டு உங்கள் மொபைலின் வழக்கமான நெட்வொர்க் இணைப்பைப் பயன்படுத்துவதற்கான அனுமதியை கேரியர் ஆப்ஸுக்கு வழங்குவதன் மூலம் அவற்றைச் செயலிழப்பிலிருந்து தடுக்கலாம்.</string>
     <string name="vpn_bypass_carrier_app_suggestion_text">புதிதாக நிறுவப்பட்ட மொபைல் நிறுவன ஆப்ஸைப் பார்க்கவும்</string>
     <string name="vpn_bypass_carrier_app_toggle_description">மொபைல் நிறுவன ஆப்ஸை விலக்குதல் ஆன்/ஆஃப்</string>
-    <string name="vpn_bypass_carrier_description">மொபைல் நிறுவன ஆப்ஸைத் விலக்குதல்</string>
+    <string name="vpn_bypass_carrier_description">மொபைல் நிறுவன ஆப்ஸை விலக்குதல்</string>
     <string name="vpn_bypass_category_title">VPNனில் இருந்து விலக்கப்பட்ட ஆப்ஸ்</string>
     <string name="vpn_bypass_description">விலக்கப்பட்ட ஆப்ஸ் VPNனைப் பயன்படுத்தாது. சில மொபைல் நிறுவன ஆப்ஸ் VPN இல்லாமல் அவற்றின் சொந்த நெட்வொர்க்குகளில் மட்டுமே செயல்படும்.</string>
     <string name="vpn_bypass_exclude">விலக்கு</string>

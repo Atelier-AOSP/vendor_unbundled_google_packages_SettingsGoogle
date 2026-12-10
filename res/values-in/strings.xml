@@ -4,7 +4,7 @@
 -->
 <resources>
     <string name="accessibility_keyboard_haptics_title">Sentuhan keyboard</string>
-    <string name="accessibility_screen_magnifier_summary">Gunakan kamera untuk memperbesar detail di sekitar Anda</string>
+    <string name="accessibility_screen_magnifier_summary">Gunakan kamera untuk memperbesar detail di sekitar</string>
     <string name="accessibility_screen_magnifier_title">Kaca Pembesar</string>
     <string name="adaptive_alert_vibration_title">Getaran notifikasi adaptif</string>
     <string name="adaptive_battery_switch_des">Untuk memperpanjang masa pakai baterai, Baterai Adaptif dapat mengurangi performa dan aktivitas latar belakang. Beberapa notifikasi mungkin tertunda.</string>
@@ -35,6 +35,39 @@ Dengan memberikan akses, aplikasi ini akan dapat "<b>mengumpulkan dan mengupload
 Jika akses dicabut, aplikasi harus meminta izin Anda untuk mengumpulkan dan mengupload laporan bug bagi setiap laporan masalah."</string>
     <string name="basic_battery_saver_summary">Membatasi efek visual dan aktivitas latar belakang. Mengaktifkan tema gelap, jika belum diaktifkan.</string>
     <string name="basic_battery_saver_title">Penghemat Baterai Standar</string>
+    <string name="battery_advance_info_battery_usage_data_error">Ringkasan tidak tersedia karena ada masalah pada data baterai terbaru Anda. Lihat di bawah untuk mengetahui ringkasan umum penggunaan Anda.</string>
+    <string name="battery_advance_info_description">Lihat ringkasan penggunaan aplikasi dan baterai untuk membantu mengoptimalkan daya tahan baterai Anda. Data Anda tetap bersifat pribadi dan tidak akan dikirim ke luar perangkat Anda.</string>
+    <string name="battery_advance_info_disabled_error">Aktifkan aplikasi %1$s untuk melihat ringkasan</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Gunakan ringkasan penggunaan baterai</string>
+    <string name="battery_advance_info_enabled_switch_title">Ringkasan penggunaan baterai</string>
+    <string name="battery_advance_info_error_action">Aktifkan di setelan</string>
+    <string name="battery_advance_info_error_unavailable">Ringkasan tidak tersedia. Periksa nanti.</string>
+    <string name="battery_advance_info_feedback_done">Terima kasih atas masukan Anda</string>
+    <string name="battery_advance_info_feedback_hint">Sampaikan masukan Anda kepada kami</string>
+    <string name="battery_advance_info_feedback_submit">Kirim</string>
+    <string name="battery_advance_info_feedback_title">Mengapa Anda memilih rating ini?</string>
+    <string name="battery_advance_info_feedback_type_other">Lainnya</string>
+    <string name="battery_advance_info_learn_more_description">Pelajari lebih lanjut konten buatan AI</string>
+    <string name="battery_advance_info_model_download_content">"Mengupdate Gemini Nano...
+Ringkasan akan tersedia dalam beberapa menit"</string>
+    <string name="battery_advance_info_negative_feedback_description">Masukan negatif</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Tidak akurat</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Tidak informatif</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Sulit dipahami</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Tindakan buruk</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Informasi tidak lengkap</string>
+    <string name="battery_advance_info_no_response_error">%1$s tidak merespons. Periksa kembali nanti.</string>
+    <string name="battery_advance_info_positive_feedback_description">Masukan positif</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Akurat</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Informatif</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Mudah dipahami</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Tindakan bermanfaat</string>
+    <string name="battery_advance_info_settings_footer">"Daya tahan baterai biasa dihitung berdasarkan aktivitas Anda selama 14 hari terakhir.
+Aplikasi sistem adalah software penting untuk Pixel Anda dan tidak dapat dinonaktifkan. Agar sederhana, ringkasan hanya menyertakan aplikasi yang aktif Anda gunakan."</string>
+    <string name="battery_advance_info_since_last_full_charge">Ringkasan sejak terakhir kali daya baterai terisi penuh</string>
+    <string name="battery_advance_info_update_action">Update di Google Play Store</string>
+    <string name="battery_advance_info_version_error">Update aplikasi %1$s untuk melihat ringkasan</string>
+    <string name="battery_advance_info_wifi_error">Hubungkan ke Wi-Fi untuk mengupdate Gemini Nano dan melihat ringkasan</string>
     <string name="battery_saver_reminder_category">Pengingat</string>
     <string name="battery_saver_reminder_switch_summary">Dapatkan pengingat saat daya baterai rendah</string>
     <string name="battery_saver_reminder_switch_title">Pengingat Penghemat Baterai</string>
@@ -70,14 +103,16 @@ Jika akses dicabut, aplikasi harus meminta izin Anda untuk mengumpulkan dan meng
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Untuk memudahkan proses pembukaan kunci, gunakan fitur Buka dengan Sidik Jari dan Buka dengan Wajah</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Siapkan fitur Buka dengan Sidik Jari</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Siapkan fitur Buka dengan Sidik Jari untuk profil kerja</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Untuk memudahkan proses pembukaan kunci, siapkan fitur Buka dengan Wajah</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Untuk memudahkan proses pembukaan kunci, siapkan fitur Buka dengan Sidik Jari</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Batal</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Setelan perangkat</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Jalankan diagnostik</string>
     <string name="bluetooth_diagnosis_can_not_connect_alert_dialog_message">Untuk mengetahui detail selengkapnya, buka setelan perangkat</string>
     <string name="bluetooth_diagnosis_can_not_connect_alert_dialog_title">Tidak dapat terhubung ke %1$s</string>
-    <string name="bluetooth_diagnosis_can_not_find_alert_dialog_message">Jalankan pengujian untuk memeriksa koneksi perangkat Anda</string>
+    <string name="bluetooth_diagnosis_can_not_find_alert_dialog_message">Jalankan pengujian untuk memeriksa koneksi perangkat</string>
     <string name="bluetooth_diagnosis_can_not_find_alert_dialog_title">Tidak dapat menemukan perangkat Anda</string>
-    <string name="bluetooth_diagnosis_can_not_pair_alert_dialog_message">Jalankan pengujian untuk memeriksa koneksi perangkat Anda</string>
+    <string name="bluetooth_diagnosis_can_not_pair_alert_dialog_message">Jalankan pengujian untuk memeriksa koneksi perangkat</string>
     <string name="bluetooth_diagnosis_can_not_pair_alert_dialog_title">Tidak dapat menyambungkan dengan %1$s</string>
     <string name="category_wfc_assistance_recovery_instruction">Solusi yang dapat dilakukan</string>
     <string name="charge_cycle_count">Jumlah siklus pengisian daya</string>
@@ -88,6 +123,10 @@ Jika akses dicabut, aplikasi harus meminta izin Anda untuk mengumpulkan dan meng
     <string name="charging_optimization_remaining_time_label">Selesai mengisi daya pada %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Selesai mengisi daya secara nirkabel •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Selesai mengisi daya secara nirkabel pada %1$s •</string>
+    <string name="charging_string_battery_charging">Pengisian Daya Ekstrem</string>
+    <string name="charging_string_battery_charging_summary">%1$s • Pengisian Daya Ekstrem</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Pengisian Daya Ekstrem - Penuh dalam %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Pengisian Daya Ekstrem • Penuh dalam %1$s</string>
     <string name="clear_calling_footer">"Untuk melindungi privasi Anda, Panggilan Jernih tidak akan mengirimkan audio atau percakapan ke Google.
 
 Panggilan Jernih berfungsi pada panggilan Wi-Fi dan sebagian besar jaringan, tidak tersedia untuk jaringan 3G."</string>
@@ -177,6 +216,16 @@ Panggilan Jernih berfungsi pada panggilan Wi-Fi dan sebagian besar jaringan, tid
     <string name="connectivity_helper_d2d_summary">Beri tahu orang lain jika ponsel Anda mengalami masalah koneksi saat panggilan telepon berlangsung</string>
     <string name="connectivity_helper_d2d_title">Bagikan info koneksi</string>
     <string name="connectivity_helper_footnote">Anda dapat berbagi info koneksi jika penelepon lain menggunakan perangkat dan jaringan yang didukung</string>
+    <string name="contextual_cursor_dashboard_summary">Arahkan dan pilih objek di layar Anda untuk bertanya, membandingkan, atau membuat sesuatu dengan Gemini</string>
+    <string name="contextual_cursor_footer_text">Untuk menggunakan Magic Cursor, siapkan aplikasi Google sebagai <annotation key="url">aplikasi bantuan default</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Magic Cursor tidak tersedia untuk akun yang berusia di bawah 13 tahun. <annotation key="url">Pelajari lebih lanjut Magic Cursor</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Gerakkan kursor untuk memulai Magic Cursor</string>
+    <string name="contextual_cursor_preferences_category">Preferensi</string>
+    <string name="contextual_cursor_shortcut_title">Pintasan keyboard</string>
+    <string name="contextual_cursor_speed_summary">Sesuaikan seberapa sensitif kursor Anda bergerak untuk memulai Magic Cursor</string>
+    <string name="contextual_cursor_speed_title">Sensitivitas gerakan kursor</string>
+    <string name="contextual_cursor_summary">Arahkan dan pilih objek di layar Anda untuk bertanya, membandingkan, atau membuat sesuatu dengan Gemini. LINK_BEGINPelajari lebih lanjut cara kerja Magic CursorLINK_END</string>
+    <string name="contextual_cursor_title">Magic Cursor</string>
     <string name="contextual_timeout_description">Otomatis mematikan layar jika Anda tidak menggunakan perangkat</string>
     <string name="contextual_timeout_title">Waktu tunggu adaptif</string>
     <string name="debugging_data_title">Data proses debug</string>
@@ -184,13 +233,12 @@ Panggilan Jernih berfungsi pada panggilan Wi-Fi dan sebagian besar jaringan, tid
  "<li>Hubungkan ke Wi-Fi</li>"
  "<li>Aktifkan kembali panggilan Wi-Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Ponsel Anda akan otomatis mencobanya lagi nanti.</string>
-    <string name="device_hub_summary">Pastikan perangkat Anda berjalan optimal</string>
+    <string name="desktop_os_version_title">Versi desktop</string>
+    <string name="device_hub_summary">Pastikan perangkat berjalan optimal</string>
     <string name="device_hub_title">Dukungan &amp; kesehatan perangkat</string>
     <string name="discover_tips_button">Temukan tips</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Mengisi baterai ponsel</string>
-    <string name="double_tap_screen_to_sleep_summary">Ketuk dua kali area kosong di layar kunci untuk menonaktifkan layar.</string>
-    <string name="double_tap_screen_to_sleep_title">Ketuk dua kali untuk menonaktifkan layar</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Panggilan Jernih berfungsi pada panggilan Wi-Fi dan sebagian besar jaringan, tid
     <string name="keywords_battery_share_settings">berbagi baterai, pengisian daya nirkabel terbalik</string>
     <string name="keywords_comfort_filters">Filter kenyamanan, Kenyamanan Mata, Tampilan Nyaman, Cahaya Malam</string>
     <string name="keywords_contextual_screen_timeout">layar, waktu tunggu, adaptif, kontekstual</string>
-    <string name="keywords_double_tap_screen_to_sleep">ketuk dua kali untuk masuk ke mode tidur, mengunci layar</string>
     <string name="keywords_hearing_devices">gangguan pendengaran, kehilangan pendengaran, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, cahaya, efek, glow, notifikasi, panggilan, pemberitahuan, kontak favorit</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, cahaya, efek, glow, asisten</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, cahaya, efek, glow, notifikasi, panggilan, pemberitahuan</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, cahaya, efek, glow</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, efek, glow, notifikasi, panggilan, pemberitahuan, kontak favorit</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, efek, glow, notifikasi, pesan, percakapan, pemberitahuan, kontak favorit</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, cahaya, efek, glow, asisten</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, cahaya, efek, glow, notifikasi, panggilan, pemberitahuan</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, efek, glow</string>
     <string name="keywords_limited_warranty">jaminan, garansi, garansi terbatas, dijamin, perbaikan, rma, penggantian</string>
     <string name="keywords_magnifier">Zoom, Pembesaran, Gangguan penglihatan, Perbesar, buat lebih besar</string>
     <string name="keywords_notification_sound">suara, haptik, getar, getaran, notifikasi, pemberitahuan</string>
@@ -258,22 +306,49 @@ Panggilan Jernih berfungsi pada panggilan Wi-Fi dan sebagian besar jaringan, tid
     <string name="keywords_satellite_sos">sos via satelit, sos</string>
     <string name="keywords_touch_sensitivity">sentuh, sensitivitas, sensitif, pelindung layar, film, responsif, responsivitas</string>
     <string name="keywords_touch_sensitivity_settings">sentuh, adaptif, sensitivitas, sensitif, pelindung layar, film, responsif, responsivitas</string>
+    <string name="keywords_unlock_with_google_account">reset, pemulihan, buka kunci dengan akun google, pemulihan lskf, reset lskf</string>
     <string name="language_picker_page">Halaman pemilih bahasa</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Pelajari Lebih Lanjut</a></string>
     <string name="led_preference_title">Pola indikator LED</string>
     <string name="legal_source_code_description">Detail tentang kode sumber untuk komponen yang tersedia sebagai open source dapat ditemukan di pusat bantuan Pixel.</string>
     <string name="legal_source_code_title">Kode sumber</string>
+    <string name="light_animations_aria_color_blue">Biru</string>
+    <string name="light_animations_aria_color_cyan">Sian</string>
+    <string name="light_animations_aria_color_green">Hijau</string>
+    <string name="light_animations_aria_color_orange">Oranye</string>
+    <string name="light_animations_aria_color_pink">Merah Muda</string>
+    <string name="light_animations_aria_color_purple">Ungu</string>
+    <string name="light_animations_aria_color_red">Merah</string>
+    <string name="light_animations_aria_color_soft_red">Merah lembut</string>
+    <string name="light_animations_aria_color_teal">Hijau Kebiruan</string>
+    <string name="light_animations_aria_color_white">Putih</string>
+    <string name="light_animations_aria_color_yellow">Kuning</string>
+    <string name="light_animations_aria_none">Tidak ada cahaya</string>
+    <string name="light_animations_btn_done">Selesai</string>
+    <string name="light_animations_btn_preview">Pratinjau</string>
+    <string name="light_animations_calls_only">Hanya panggilan</string>
+    <string name="light_animations_calls_title">Panggilan telepon</string>
     <string name="light_animations_category_when_to_use">Kelola pengalaman</string>
-    <string name="light_animations_description">Tetap terhubung tanpa kehilangan momen. [Pixel Glow] menggunakan cahaya dan warna lembut di bagian belakang perangkat untuk memberi tahu Anda tentang aktivitas penting saat perangkat diletakkan menghadap ke bawah.</string>
-    <string name="light_animations_favorite_calls_summary">Cahaya lembut saat kontak favorit menelepon Anda</string>
+    <string name="light_animations_description">Tetap terhubung tanpa kehilangan momen. HiLight menggunakan cahaya dan warna lembut di bagian belakang perangkat untuk memberi tahu Anda tentang aktivitas penting saat perangkat diletakkan menghadap ke bawah.</string>
+    <string name="light_animations_favorite_calls_summary">Menyala saat kontak favorit menelepon Anda</string>
     <string name="light_animations_favorite_calls_title">Panggilan dari kontak favorit</string>
+    <string name="light_animations_favorite_message_summary">Menyala saat kontak favorit mengirim pesan kepada Anda</string>
+    <string name="light_animations_favorite_message_title">Pesan dari kontak favorit</string>
     <string name="light_animations_feedback_summary">Interaksi handsfree menggunakan respons visual</string>
     <string name="light_animations_feedback_title">Berbicara dengan Gemini</string>
-    <string name="light_animations_footer_note">Gunakan Pixel Glow dengan hati-hati jika Anda sensitif terhadap cahaya. Jika notifikasi flash diaktifkan, Anda tidak akan melihat Pixel Glow untuk panggilan masuk.</string>
-    <string name="light_animations_illustration_content_description">Animasi pratinjau Pixel Glow</string>
+    <string name="light_animations_footer_note">Gunakan HiLight dengan hati-hati jika Anda sensitif terhadap cahaya. Jika notifikasi flash diaktifkan, Anda tidak akan melihat HiLight untuk panggilan masuk.</string>
+    <string name="light_animations_illustration_content_description">Animasi pratinjau HiLight</string>
+    <string name="light_animations_messages_title">Pesan</string>
+    <string name="light_animations_picker_subtitle">Pilih warna untuk %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Pilih warna</string>
+    <string name="light_animations_picker_title">HiLight untuk favorit</string>
+    <string name="light_animations_picker_title_contact">HiLight untuk %1$s</string>
+    <string name="light_animations_preview_enabled">Pratinjau Diaktifkan</string>
     <string name="light_animations_summary">Gunakan cahaya dan warna lembut untuk tetap mendapatkan informasi saat perangkat menghadap ke bawah</string>
-    <string name="light_animations_switch_title">Gunakan Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Gunakan HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aktifkan</string>
+    <string name="light_animations_turn_on_in_settings">Aktifkan di setelan HiLight terlebih dahulu</string>
     <string name="limited_warranty_introduction">Ketuk negara pembelian untuk melihat garansi perangkat ini. Informasi garansi juga tersedia di g.co/devicewarranty</string>
     <string name="limited_warranty_title">Garansi Terbatas</string>
     <string name="night_light_intensity_title">Intensitas</string>
@@ -302,11 +377,14 @@ Panggilan Jernih berfungsi pada panggilan Wi-Fi dan sebagian besar jaringan, tid
     <string name="phone_ringtone_title">Nada dering</string>
     <string name="play_application_detail_indication_summary">Periksa update</string>
     <string name="play_application_update_entry_title">Update aplikasi</string>
+    <string name="power_usage_battery_category">Baterai</string>
+    <string name="power_usage_charging_category">Pengisian daya</string>
     <string name="repair_mode_active_summary">Dalam mode perbaikan</string>
     <string name="repair_mode_summary">Lingkungan aman untuk reparasi perangkat</string>
     <string name="repair_mode_title">Mode reparasi</string>
     <string name="request_google_account_summary">Tambahkan Akun Google</string>
     <string name="reset_emoney_title">Hapus data untuk layanan Osaifu-keitai</string>
+    <string name="retail_demo_title">Demo promo</string>
     <string name="reverse_charging_auto_turn_on_title">Aktifkan otomatis</string>
     <string name="reverse_charging_charging_wirelessly_message">Tidak tersedia karena ponsel mengisi daya secara nirkabel</string>
     <string name="reverse_charging_detail_charging_overheat_message">Fitur tidak tersedia karena suhu. Tunggu ponsel dingin dan coba lagi</string>
@@ -330,11 +408,11 @@ Balik ponsel Anda untuk mencobanya."</string>
     <string name="reverse_charging_is_on_summary">Aktif / Isi daya perangkat lain</string>
     <string name="reverse_charging_main_switch">Gunakan Berbagi Baterai</string>
     <string name="reverse_charging_power_save_mode_is_on_message">Tidak tersedia karena Penghemat Baterai aktif</string>
-    <string name="reverse_charging_sharing_level_message">Tidak tersedia karena baterai di bawah level berbagi</string>
+    <string name="reverse_charging_sharing_level_message">Tidak tersedia karena daya baterai di bawah level berbagi</string>
     <string name="reverse_charging_switch_title">Isi daya perangkat lain dengan menempelkannya ke bagian belakang Pixel</string>
     <string name="reverse_charging_title">Berbagi Baterai</string>
     <string name="reverse_charging_unplug_usb_cable_message">Tidak tersedia karena perangkat USB-C dicolokkan</string>
-    <string name="reverse_charging_warning_summary">Tidak tersedia karena baterai di bawah %1$s</string>
+    <string name="reverse_charging_warning_summary">Tidak tersedia karena daya baterai di bawah %1$s</string>
     <string name="reverse_charging_warning_title">Berbagi Baterai tidak tersedia karena daya baterai di bawah %1$s</string>
     <string name="robust_open_close_detection_description">Membantu Pixel Fold untuk mengetahui apakah ponsel ditutup atau dibuka secara lebih akurat. Meningkatkan penggunaan baterai.</string>
     <string name="robust_open_close_detection_title">Deteksi buka/tutup dengan tepat</string>
@@ -358,6 +436,7 @@ Balik ponsel Anda untuk mencobanya."</string>
     <string name="security_settings_face_enroll_too_hot_message">Penyiapan Buka dengan Wajah tidak dapat diselesaikan karena ponsel terlalu panas. Coba lagi nanti saat ponsel sudah dingin.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Lewati Buka dengan Wajah</string>
     <string name="security_settings_face_enroll_too_hot_title">Ponsel terlalu panas</string>
+    <string name="security_settings_fingerprint_description_no_face">Sidik jari Anda hanya disimpan di perangkat dan tidak pernah dikirimkan ke Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Gunakan sidik jari anak Anda untuk membuka kunci ponsel atau memverifikasi dirinya di aplikasi</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Sidik jari anak Anda hanya disimpan di perangkat dan tidak pernah dikirimkan ke Google.</string>
     <string name="setup_suggestion_summary">Tinggal beberapa langkah lagi</string>
@@ -368,7 +447,7 @@ Balik ponsel Anda untuk mencobanya."</string>
     <string name="smart_battery_summary_off">Nonaktif</string>
     <string name="smart_battery_summary_on">Aktif</string>
     <string name="software_update_banner_checking">Memeriksa update…</string>
-    <string name="software_update_banner_up_to_date">Perangkat Anda sudah menjalankan versi terbaru</string>
+    <string name="software_update_banner_up_to_date">Perangkat sudah menjalankan versi terbaru</string>
     <string name="software_update_banner_update_available">Update tersedia</string>
     <string name="software_update_can_be_updated_header">Buat Pixel jadi lebih baik</string>
     <string name="software_update_detail_indication_1_update_available">1 update tersedia</string>
@@ -390,6 +469,7 @@ Balik ponsel Anda untuk mencobanya."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Kirim pesan ke layanan darurat saat Anda tidak dapat terhubung ke jaringan seluler atau Wi-Fi</string>
+    <string name="supervision_twa_warning">Terhitung sebagai waktu penggunaan di Chrome</string>
     <string name="suw_limited_warranty_title">Garansi terbatas</string>
     <string name="suw_warranty_next_button_text">Berikutnya</string>
     <string name="suw_warranty_ok_button_text">Oke</string>
@@ -407,6 +487,17 @@ Balik ponsel Anda untuk mencobanya."</string>
     <string name="touch_sensitivity_title">Mode pelindung layar</string>
     <string name="touch_sensitivity_title_v2">Peningkatan sensitivitas</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Pegang ponsel di depan wajah Anda</string>
+    <string name="unlock_with_account_toggle_summary">Jika Anda lupa PIN atau sandi, buka kunci perangkat Anda menggunakan Akun Google yang ditautkan.</string>
+    <string name="unlock_with_account_toggle_title">Buka kunci dengan Akun Google</string>
+    <string name="unsupported_language_both_message">TalkBack dan Klik untuk Diucapkan tidak tersedia dalam bahasa %1$s. Jika Anda memilih bahasa ini, fitur tersebut akan dinonaktifkan.</string>
+    <string name="unsupported_language_both_title">Nonaktifkan pembaca layar?</string>
+    <string name="unsupported_language_dialog_cancel">Batal</string>
+    <string name="unsupported_language_dialog_turn_off">Nonaktifkan</string>
+    <string name="unsupported_language_select_to_speak_message">Klik untuk Diucapkan tidak tersedia dalam bahasa %1$s. Jika Anda memilih bahasa ini, Klik untuk Diucapkan akan dinonaktifkan.</string>
+    <string name="unsupported_language_select_to_speak_title">Nonaktifkan Klik untuk Diucapkan?</string>
+    <string name="unsupported_language_talkback_message">TalkBack tidak tersedia dalam bahasa %1$s. Jika Anda memilih bahasa ini, TalkBack akan dinonaktifkan.</string>
+    <string name="unsupported_language_talkback_title">Nonaktifkan TalkBack?</string>
+    <string name="use_contextual_cursor_title">Gunakan Magic Cursor</string>
     <string name="vpn_app_bypass">Kecualikan aplikasi yang dipilih</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Aplikasi operator saat ini</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Kecualikan %1$d aplikasi operator dari VPN?</string>

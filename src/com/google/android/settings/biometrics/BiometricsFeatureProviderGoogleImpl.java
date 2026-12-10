@@ -42,7 +42,7 @@ public class BiometricsFeatureProviderGoogleImpl implements BiometricsFeaturePro
     @Override
     public BiometricsLogger getBiometricsLogger() {
         if (mBiometricsLogger == null) {
-            mBiometricsLogger = new BiometricsLoggerImpl();
+            mBiometricsLogger = new BiometricsLoggerImpl(mContext);
         }
         return mBiometricsLogger;
     }

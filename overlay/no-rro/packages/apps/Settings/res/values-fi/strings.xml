@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ääni, ääniohjaus, motoriikka, käsi, mikki, mikrofoni, sanelu, puhe, ohjaus</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Akku ja lataaminen</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Yhteenveto</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Yhteenveto: %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Tekoälyn luoma sisältö</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Yhteenvedot akun käytöstä</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Akun käyttöä ja laitteen käyttöaikaa ei mitata puhelimen latautuessa.
+Tavallinen akunkesto lasketaan 14 viime päivän toiminnan perusteella.
+Järjestelmäsovellukset ovat välttämättömiä ohjelmistoja Pixelille, eikä niitä voi laittaa pois päältä. Yhteenvedot sisältävät vain aktiivisesti käyttämäsi sovellukset."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Ota käyttöön mukautuva virta</string>
 

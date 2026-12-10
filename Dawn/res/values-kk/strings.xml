@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Аккаунт қосу</string>
     <string name="onboarding_add_location">Локация қосу</string>
+    <string name="onboarding_add_specific_address_v2">Нақты мекенжайды қосу</string>
     <string name="onboarding_address_confirm_introduction">Мекенжайларыңыздың, соның ішінде сақталған мекенжайлардың дұрыс және қолданыста екенін растаңыз. Бұл сізге қоғамдық көлік қозғалысы туралы өзекті ақпаратты жіберу үшін қажет.</string>
     <string name="onboarding_address_error_dialog_message">Қоғамдық көлік қозғалысы туралы өзекті ақпаратты үйден немесе жұмыстан шықпай тұрып ала аласыз.</string>
     <string name="onboarding_address_error_dialog_title">Жалғастыру үшін үй мен жұмыс орындарын орнатыңыз</string>
     <string name="onboarding_address_introduction">Қоғамдық көлік қозғалысы туралы өзекті ақпаратты үйден немесе жұмыстан шықпай тұрып ала аласыз.</string>
     <string name="onboarding_address_introduction_link">Үй және жұмыс мекенжайлары туралы толық ақпарат</string>
+    <string name="onboarding_address_introduction_v2">Үйде немесе жұмыста болғанда қоғамдық көлік туралы уақытылы жаңартулар алу үшін Maps қолданбасында пайдаланатын Google аккаунтын және нақты мекенжайды пайдаланыңыз.</string>
     <string name="onboarding_allset_introduction">Құлыптаулы экрандағы хабарландырулар жұмысқа барып-келу жолыңызды үйренген сайын пайдалырақ болады.</string>
+    <string name="onboarding_allset_introduction_detailed">Құлыптаулы экрандағы хабарландырулар жұмысқа барып-келу жолыңызды үйренген сайын пайдалырақ болады. Бұл параметрлерді кез келген уақытта \"Параметрлер > Режимдер > Қоғамдық көлік режимі\" тармағында реттеуге болады.</string>
     <string name="onboarding_allset_title">Барлығы дайын!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Локация рұқсаттары туралы толық ақпарат</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Құрылғыда қоғамдық көлік қозғалысы туралы ақпарат алу үшін Google Maps-тің локацияны фондық режимде пайдалану параметрлерін \"Әрдайым рұқсат беру\" және \"Нақты локацияны пайдалану\" деп өзгертіңіз.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Локацияны фондық режимде пайдалану рұқсаты қосулы</string>
     <string name="onboarding_background_location_positive_content">Google үйде не жұмыста болған кезіңізде қоғамдық көлік туралы ақпаратты уақытында жіберуі үшін, параметрлерге өтіп, қосыңыз.</string>
     <string name="onboarding_background_location_positive_title">Локацияны фондық режимде пайдалану рұқсаты өшірулі</string>
+    <string name="onboarding_button_adjust_settings">Параметрлерді реттеу</string>
     <string name="onboarding_button_close">Жабу</string>
     <string name="onboarding_button_done">Дайын</string>
     <string name="onboarding_button_next">Келесі</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Өткізіп жіберу</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet қолданбасына өту</string>
     <string name="onboarding_choose_account">Аккаунт таңдау</string>
+    <string name="onboarding_choose_account_v2">Аккаунт таңдау</string>
     <string name="onboarding_confirm_location">Үй және жұмыс орындарын растаңыз</string>
     <string name="onboarding_confirm_permissions">Локация параметрлерін растаңыз</string>
     <string name="onboarding_enable_location_dialog_message">Құрылғыңыздың локациясы өшірулі. Google сіздің тұрақты маршруттарыңыз туралы мәліметтерді пайдалана алуы үшін, оны қосыңыз.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Профиль жасау</string>
     <string name="onboarding_get_started">Бастау</string>
     <string name="onboarding_home_address">Үй мекенжайы</string>
+    <string name="onboarding_home_location_v2">Үй мекенжайы</string>
     <string name="onboarding_introduction_alternative_sentence_content">Маршруттағы қоғамдық көлік туралы уақтылы жаңалықтар алып отыру үшін үй мен жұмыс орындарын орнатыңыз.</string>
     <string name="onboarding_introduction_first_sentence_content">Қоғамдық көлік қозғалысы туралы ақпарат нақты уақыт режимінде басты экранда және құлып экранында көрсетіледі. Осылайша маршрутты оңтайландыра аласыз.</string>
     <string name="onboarding_introduction_first_sentence_title">Жылдам әрі кедергісіз</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Тек діріл</string>
     <string name="onboarding_transit_mode_volume_introduction">Қоғамдық көлікте болған кезде, дыбыс деңгейінің параметрлерін түзетіңіз</string>
     <string name="onboarding_work_address">Жұмыс мекенжайы</string>
+    <string name="onboarding_work_location_v2">Жұмыс локациясы</string>
     <string name="transit_mode_connectivity_settings_category">Қоғамдық көлікпен жүргендегі байланыс</string>
     <string name="transit_mode_footer_introduction">Көліктің жүретін уақыты, кідірістері мен басқа маршруттар туралы нақты уақыттағы өзгерістерден хабардар болыңыз.</string>
     <string name="transit_mode_footer_learn_more_text">Маршрут хабарландыруларын реттеу</string>

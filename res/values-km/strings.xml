@@ -35,6 +35,39 @@
 ការដកសិទ្ធិចូលប្រើប្រាស់នឹងតម្រូវឱ្យកម្មវិធីស្នើសុំការអនុញ្ញាតពីអ្នក ដើម្បីប្រមូល និងបង្ហោះរបាយការណ៍អំពីបញ្ហាសម្រាប់របាយការណ៍បញ្ហានីមួយៗ។"</string>
     <string name="basic_battery_saver_summary">ដាក់កំហិតលើ​បែបផែនរូបភាព និងសកម្មភាពនៅផ្ទៃខាងក្រោយ។ បើកទម្រង់រចនាងងឹត ប្រសិនបើមិនទាន់បើក។</string>
     <string name="basic_battery_saver_title">មុខងារ​សន្សំ​ថ្មស្តង់ដា</string>
+    <string name="battery_advance_info_battery_usage_data_error">មិនអាចមើលសេចក្ដីសង្ខេបបានទេ ដោយសារមានបញ្ហាពាក់ព័ន្ធនឹងទិន្នន័យថ្មថ្មីៗរបស់អ្នក។ សូមមើលខាងក្រោមសម្រាប់ទិដ្ឋភាពរួមទូទៅនៃការប្រើប្រាស់របស់អ្នក។</string>
+    <string name="battery_advance_info_description">មើលសេចក្ដីសង្ខេបអំពីការប្រើប្រាស់ថ្ម និងកម្មវិធីរបស់អ្នក ដើម្បីជួយកែលម្អកម្រិតថាមពលថ្មរបស់អ្នក។ ទិន្នន័យរបស់អ្នកនៅតែមានលក្ខណៈឯកជន និងមិនចាកចេញពីឧបករណ៍របស់អ្នកឡើយ។</string>
+    <string name="battery_advance_info_disabled_error">បើកកម្មវិធី %1$s ដើម្បីមើលសេចក្ដីសង្ខេប</string>
+    <string name="battery_advance_info_enabled_main_switch_title">ប្រើសេចក្ដីសង្ខេបអំពីការប្រើប្រាស់ថ្ម</string>
+    <string name="battery_advance_info_enabled_switch_title">ការសង្ខេបអំពីការប្រើប្រាស់ថ្ម</string>
+    <string name="battery_advance_info_error_action">បើក​នៅ​ក្នុង​ការកំណត់</string>
+    <string name="battery_advance_info_error_unavailable">មិនមានសេចក្ដីសង្ខេបទេ។ ពិនិត្យមើលនៅពេលក្រោយ។</string>
+    <string name="battery_advance_info_feedback_done">សូម​អរគុណ​ចំពោះមតិកែលម្អ</string>
+    <string name="battery_advance_info_feedback_hint">ចែករំលែកមតិកែលម្អរបស់អ្នកជាមួយយើង</string>
+    <string name="battery_advance_info_feedback_submit">ដាក់​បញ្ជូន</string>
+    <string name="battery_advance_info_feedback_title">ហេតុអ្វីបានជាអ្នកជ្រើសរើសការវាយតម្លៃនេះ?</string>
+    <string name="battery_advance_info_feedback_type_other">ផ្សេងៗ</string>
+    <string name="battery_advance_info_learn_more_description">ស្វែងយល់បន្ថែមអំពីខ្លឹមសារដែលបង្កើតដោយ AI</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano កំពុងដំឡើងកំណែ...
+សេចក្ដីសង្ខេបនឹងមានក្នុងពេលបន្តិចទៀត"</string>
+    <string name="battery_advance_info_negative_feedback_description">មតិកែលម្អអវិជ្ជមាន</string>
+    <string name="battery_advance_info_negative_feedback_type_1">មិនត្រឹមត្រូវ</string>
+    <string name="battery_advance_info_negative_feedback_type_2">មិនស៊ីជម្រៅ</string>
+    <string name="battery_advance_info_negative_feedback_type_3">ពិបាកយល់</string>
+    <string name="battery_advance_info_negative_feedback_type_4">សកម្មភាពមិនល្អ</string>
+    <string name="battery_advance_info_negative_feedback_type_5">បាត់​ព័ត៌មាន</string>
+    <string name="battery_advance_info_no_response_error">%1$s មិនឆ្លើយតបទេ។ សូមត្រឡប់មកមើលវិញ​នៅពេលក្រោយ។</string>
+    <string name="battery_advance_info_positive_feedback_description">មតិកែលម្អវិជ្ជមាន</string>
+    <string name="battery_advance_info_positive_feedback_type_1">ត្រឹមត្រូវ</string>
+    <string name="battery_advance_info_positive_feedback_type_2">ស៊ីជម្រៅ</string>
+    <string name="battery_advance_info_positive_feedback_type_3">ងាយស្រួលយល់</string>
+    <string name="battery_advance_info_positive_feedback_type_4">សកម្មភាពមានប្រយោជន៍</string>
+    <string name="battery_advance_info_settings_footer">"រយៈពេលប្រើប្រាស់កម្រិតថាមពលថ្មត្រូវបានគណនាដោយផ្អែកលើសកម្មភាព 14 ថ្ងៃចុងក្រោយរបស់អ្នក។
+កម្មវិធីប្រព័ន្ធ គឺជាកម្មវិធីដែលសំខាន់សម្រាប់ Pixel របស់អ្នក និងមិនអាចបិទបានទេ។ ដើម្បីឱ្យកាន់តែសាមញ្ញ សេចក្ដីសង្ខេបរួមបញ្ចូលតែកម្មវិធីដែលអ្នកប្រើប្រាស់យ៉ាងសកម្មប៉ុណ្ណោះ។"</string>
+    <string name="battery_advance_info_since_last_full_charge">សេចក្ដីសង្ខេបចាប់តាំងពីសាកថ្មពេញលើកចុងក្រោយ</string>
+    <string name="battery_advance_info_update_action">ដំឡើងកំណែនៅក្នុង Google Play Store</string>
+    <string name="battery_advance_info_version_error">ដំឡើងកំណែកម្មវិធី %1$s ដើម្បីមើលសេចក្ដីសង្ខេប</string>
+    <string name="battery_advance_info_wifi_error">ភ្ជាប់ទៅ Wi-Fi ដើម្បីដំឡើងកំណែ Gemini Nano និងមើលសេចក្ដីសង្ខេប</string>
     <string name="battery_saver_reminder_category">ការរំលឹក</string>
     <string name="battery_saver_reminder_switch_summary">ទទួលការរំលឹក នៅពេលថ្មនៅសល់តិច</string>
     <string name="battery_saver_reminder_switch_title">ការរំលឹកពី​មុខងារសន្សំថ្ម</string>
@@ -47,7 +80,7 @@
     <string name="battery_schedule_title">កាលវិភាគ និងការរំលឹក</string>
 
     <string name="battery_tip_battery_health_learn_more_description">ស្វែងយល់បន្ថែមអំពី​គុណភាពថ្ម</string>
-    <string name="battery_tip_battery_health_reduced_title">កាប៉ាស៊ីតេបន្ទុករបស់ថ្មថយចុះ</string>
+    <string name="battery_tip_battery_health_reduced_title">សមត្ថភាពថ្មថយចុះ</string>
     <string name="battery_tip_battery_health_unknown_title">មិនអាចចាប់ដឹងគុណភាព​ថ្មបានទេ</string>
     <string name="battery_tip_dock_defender_active_title">កំពុងផ្អាកការសាកថ្ម ដើម្បីការពារថ្ម</string>
     <string name="battery_tip_dock_defender_button_learn_more">ស្វែងយល់បន្ថែម</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">ដើម្បីធ្វើឱ្យការដោះសោកាន់តែ​ងាយស្រួល សូមប្រើការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃរួមជាមួយការដោះ​សោ​ដោយស្កេន​មុខ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">រៀបចំការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">រៀបចំការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃសម្រាប់ការងារ</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">ដើម្បីធ្វើឱ្យការដោះសោកាន់តែ​ងាយស្រួល សូមរៀបចំការដោះ​សោ​ដោយស្កេន​មុខ</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">ដើម្បីធ្វើឱ្យការដោះសោកាន់តែ​ងាយស្រួល សូមរៀបចំការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">បោះបង់</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">ការ​កំណត់ឧបករណ៍</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">ដំណើរការ​ការវិភាគ</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">សាកថ្មពេញត្រឹមម៉ោង %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">ការសាកថ្មឥតខ្សែពេញ •</string>
     <string name="charging_optimization_wireless_remaining_time_label">ការសាកថ្មឥតខ្សែពេញត្រឹមម៉ោង %1$s •</string>
+    <string name="charging_string_battery_charging">ការសាកថ្មលឿនខ្លាំង</string>
+    <string name="charging_string_battery_charging_summary">%1$s • ការសាកថ្មលឿនខ្លាំង</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - ការសាកថ្មលឿនខ្លាំង - ពេញនៅត្រឹមម៉ោង %2$s</string>
+    <string name="charging_string_battery_charging_with_time">ការសាកថ្មលឿនខ្លាំង • ពេញនៅត្រឹមម៉ោង %1$s</string>
     <string name="clear_calling_footer">"ដើម្បីការពារភាពឯកជនរបស់អ្នក សំឡេងឮច្បាស់មិនផ្ញើសំឡេង ឬការសន្ទនាទៅ Google ទេ។
 
 សំឡេងឮច្បាស់ដំណើរការនៅលើការហៅតាម Wi-Fi និងបណ្តាញភាគច្រើន មិនមានសម្រាប់បណ្តាញ 3G ទេ។"</string>
@@ -177,6 +216,16 @@
     <string name="connectivity_helper_d2d_summary">ជូនដំណឹង​ដល់បុគ្គលម្ខាងទៀត នៅពេលដែល​ទូរសព្ទរបស់អ្នក​មានបញ្ហានៃ​ការតភ្ជាប់ អំឡុងពេល​ហៅទូរសព្ទ</string>
     <string name="connectivity_helper_d2d_title">ចែករំលែក​ព័ត៌មានអំពី​ការតភ្ជាប់</string>
     <string name="connectivity_helper_footnote">អ្នកអាច​ចែករំលែក​ព័ត៌មានអំពី​ការតភ្ជាប់បាន នៅពេលអ្នកហៅទូរសព្ទ​ម្ខាងទៀត​កំពុងប្រើប្រាស់​បណ្ដាញ និង​ឧបករណ៍​ដែលស្គាល់</string>
+    <string name="contextual_cursor_dashboard_summary">ចង្អុល និងជ្រើសរើសវត្ថុនៅលើអេក្រង់របស់អ្នក ដើម្បីសួរ ប្រៀបធៀប ឬបង្កើតដោយប្រើ Gemini</string>
+    <string name="contextual_cursor_footer_text">ដើម្បីប្រើព្រួញវេទមន្ត សូមរៀបចំកម្មវិធី Google ជា<annotation key="url">កម្មវិធីជំនួយលំនាំដើម</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">មិនអាចប្រើព្រួញវេទមន្តសម្រាប់គណនីដែលមានអាយុក្រោម 13 ឆ្នាំបានទេ។ <annotation key="url">ស្វែងយល់បន្ថែមអំពីព្រួញវេទមន្ត</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">អង្រួនទស្សន៍ទ្រនិច​របស់អ្នក ដើម្បីចាប់ផ្ដើមព្រួញវេទមន្ត</string>
+    <string name="contextual_cursor_preferences_category">ចំណូល​ចិត្ត</string>
+    <string name="contextual_cursor_shortcut_title">ផ្លូវកាត់​ក្ដារ​ចុច</string>
+    <string name="contextual_cursor_speed_summary">កែតម្រូវភាពងាយស្រួលដែលទស្សន៍ទ្រនិច​របស់អ្នកអង្រួន ដើម្បីចាប់ផ្ដើមព្រួញវេទមន្ត</string>
+    <string name="contextual_cursor_speed_title">កម្រិតរំញោចនៃការអង្រួនទស្សន៍ទ្រនិច</string>
+    <string name="contextual_cursor_summary">ចង្អុល និងជ្រើសរើសវត្ថុនៅលើអេក្រង់របស់អ្នក ដើម្បីសួរ ប្រៀបធៀប ឬបង្កើតដោយប្រើ Gemini។ LINK_BEGINស្វែងយល់បន្ថែមអំពីរបៀបដែលព្រួញវេទមន្តដំណើរការLINK_END</string>
+    <string name="contextual_cursor_title">ព្រួញវេទមន្ត</string>
     <string name="contextual_timeout_description">បិទអេក្រង់របស់អ្នកដោយស្វ័យប្រវត្តិ ប្រសិនបើអ្នកមិនកំពុងប្រើឧបករណ៍របស់អ្នកទេ</string>
     <string name="contextual_timeout_title">អស់ម៉ោងដែលមានភាពបត់បែន</string>
     <string name="debugging_data_title">ទិន្នន័យនៃការជួសជុល</string>
@@ -184,13 +233,12 @@
  "<li>ភ្ជាប់ Wi‑Fi</li>"
  "<li>បើកការហៅតាម Wi-Fi ម្ដងទៀត</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">ទូរសព្ទរបស់អ្នកនឹងព្យាយាមម្ដងទៀតនៅពេលក្រោយដោយស្វ័យប្រវត្តិ។</string>
+    <string name="desktop_os_version_title">កំណែ​កុំព្យូទ័រ</string>
     <string name="device_hub_summary">សូមប្រាកដថាឧបករណ៍របស់អ្នកកំពុងដំណើរការបានល្អបំផុត</string>
     <string name="device_hub_title">ជំនួយ និងស្ថានភាពឧបករណ៍</string>
     <string name="discover_tips_button">ស្វែងរកគន្លឹះ</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">កំពុងសាកថ្ម​ទូរសព្ទ</string>
-    <string name="double_tap_screen_to_sleep_summary">ចុចកន្លែងទំនេរពីរដងនៅលើអេក្រង់ចាក់សោ ដើម្បីបិទអេក្រង់។</string>
-    <string name="double_tap_screen_to_sleep_title">ចុចពីរដង ដើម្បីបិទអេក្រង់</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">ការចែករំលែកថ្ម សាកថ្មឥតខ្សែ​បញ្រ្ចាស</string>
     <string name="keywords_comfort_filters">ហ្វីលធើស្រួលមើល, មុខងារការពារភ្នែក, ទិដ្ឋភាពស្រួលមើល, ពន្លឺពេលយប់</string>
     <string name="keywords_contextual_screen_timeout">អេក្រង់, អស់ម៉ោង, បត់បែន, បរិបទ</string>
-    <string name="keywords_double_tap_screen_to_sleep">ចុចពីរដង ដើម្បីដាក់ឱ្យដេក អេក្រង់ចាក់សោ</string>
     <string name="keywords_hearing_devices">មានបញ្ហា​ក្នុងការស្ដាប់, ស្ដាប់មិនឮ, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, ការហៅទូរសព្ទ, ដំណឹង, ទំនាក់ទំនងដែលពេញចិត្ត</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, ពន្លឺ, បែបផែន, ភ្លឺ, ជំនួយ​ការ</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, ការហៅទូរសព្ទ, ដំណឹង</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, ពន្លឺ, បែបផែន, ភ្លឺ</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, ការហៅទូរសព្ទ, ដំណឹង, ទំនាក់ទំនងសំណព្វ</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, សារ, ការសន្ទនា, ដំណឹង, ទំនាក់ទំនងសំណព្វ</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ពន្លឺ, បែបផែន, ភ្លឺ, ជំនួយ​ការ</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, ការហៅទូរសព្ទ, ដំណឹង</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ពន្លឺ, បែបផែន, ភ្លឺ</string>
     <string name="keywords_limited_warranty">ការធានា, ការរ៉ាប់រង, ការធានាមានកំណត់, ការសន្យា, ការជួសជុល, ការអនុញ្ញាតឱ្យប្រគល់ទំនិញត្រឡប់វិញ, ការផ្លាស់ប្ដូរ</string>
     <string name="keywords_magnifier">ពង្រីកបង្រួម ការពង្រីក ខ្សោយភ្នែក ពង្រីក ធ្វើឱ្យកាន់តែធំ</string>
     <string name="keywords_notification_sound">សំឡេង, ប្រតិកម្មប៉ះ, រំញ័រ, ការ​ញ័រ, ការជូនដំណឹង, ជូន​ដំណឹង</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">ការប្រកាសអាសន្នតាមផ្កាយរណប ការប្រកាសអាសន្ន</string>
     <string name="keywords_touch_sensitivity">ការចុច កម្រិត​ឆ្លើយតប កញ្ចក់​ការពារ​អេក្រង់ ភាពយន្ត ការ​ឆ្លើយតប</string>
     <string name="keywords_touch_sensitivity_settings">ចុច, បត់បែន, កម្រិតរំញោច, រំញោច, កញ្ចក់​ការពារ​អេក្រង់, ហ្វីលការពារ, ឆ្លើយតប, ការឆ្លើយតប</string>
+    <string name="keywords_unlock_with_google_account">កំណត់ឡើងវិញ, ការស្ដារឡើងវិញ, ការដោះសោដោយប្រើគណនី google, ការស្ដារ lskf ឡើងវិញ, ការកំណត់ lskf ឡើងវិញ</string>
     <string name="language_picker_page">ទំព័រ​កម្មវិធី​ជ្រើសរើស​ភាសា</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">ស្វែងយល់បន្ថែម</a></string>
     <string name="led_preference_title">លំនាំ​សូចនាករ LED</string>
     <string name="legal_source_code_description">អាចរកឃើញព័ត៌មានលម្អិតអំពីកូដប្រភពសម្រាប់សមាសភាគដែលត្រូវបានផ្ដល់ជូនជាកូដចំហនៅមជ្ឈមណ្ឌលជំនួយ Pixel។</string>
     <string name="legal_source_code_title">កូដប្រភព</string>
+    <string name="light_animations_aria_color_blue">ខៀវ</string>
+    <string name="light_animations_aria_color_cyan">ពងក្រសា</string>
+    <string name="light_animations_aria_color_green">បៃតង</string>
+    <string name="light_animations_aria_color_orange">ទឹកក្រូច</string>
+    <string name="light_animations_aria_color_pink">ផ្កាឈូក</string>
+    <string name="light_animations_aria_color_purple">ស្វាយ</string>
+    <string name="light_animations_aria_color_red">ក្រហម</string>
+    <string name="light_animations_aria_color_soft_red">ក្រហមស្រទន់</string>
+    <string name="light_animations_aria_color_teal">កាប់ស្តាំង</string>
+    <string name="light_animations_aria_color_white">ស</string>
+    <string name="light_animations_aria_color_yellow">លឿង</string>
+    <string name="light_animations_aria_none">គ្មានពន្លឺ</string>
+    <string name="light_animations_btn_done">រួចរាល់</string>
+    <string name="light_animations_btn_preview">មើលសាកល្បង</string>
+    <string name="light_animations_calls_only">ការហៅទូរសព្ទតែប៉ុណ្ណោះ</string>
+    <string name="light_animations_calls_title">ការហៅទូរសព្ទ</string>
     <string name="light_animations_category_when_to_use">គ្រប់គ្រងបទពិសោធ</string>
-    <string name="light_animations_description">បន្តរីករាយជាមួយពេលវេលាដោយមិនខកខានដំណឹងសំខាន់ៗ។ [Pixel Glow] ប្រើពន្លឺ និងពណ៌ស្រទន់នៅផ្នែកខាងក្រោយនៃឧបករណ៍របស់អ្នក ដើម្បីប្រាប់អ្នកអំពីសកម្មភាពសំខាន់ នៅពេលវាដាក់ផ្កាប់។</string>
-    <string name="light_animations_favorite_calls_summary">ពន្លឺស្រទន់ នៅពេលទំនាក់ទំនងដែលអ្នកពេញចិត្តហៅទូរសព្ទទៅអ្នក</string>
+    <string name="light_animations_description">បន្តរីករាយជាមួយពេលវេលាដោយមិនខកខានដំណឹងសំខាន់ៗ។ HiLight ប្រើពន្លឺ និងពណ៌ស្រទន់នៅផ្នែកខាងក្រោយនៃឧបករណ៍របស់អ្នក ដើម្បីប្រាប់អ្នកអំពីសកម្មភាពសំខាន់ នៅពេលវាដាក់ផ្កាប់។</string>
+    <string name="light_animations_favorite_calls_summary">បញ្ចេញពន្លឺ នៅពេលទំនាក់ទំនងសំណព្វរបស់អ្នកហៅទូរសព្ទទៅអ្នក</string>
     <string name="light_animations_favorite_calls_title">ការហៅទូរសព្ទ​ពីសំណព្វ</string>
+    <string name="light_animations_favorite_message_summary">បញ្ចេញពន្លឺ នៅពេលទំនាក់ទំនងដែលអ្នកពេញចិត្តផ្ញើសារទៅអ្នក</string>
+    <string name="light_animations_favorite_message_title">សារពី​សំណព្វ</string>
     <string name="light_animations_feedback_summary">អន្តរកម្មដែលមិន​ប្រើ​ដៃដោយប្រើព័ត៌មានឆ្លើយតបជារូបភាព</string>
     <string name="light_animations_feedback_title">ការនិយាយជាមួយ Gemini</string>
-    <string name="light_animations_footer_note">ប្រើ Pixel Glow ដោយប្រុងប្រយ័ត្ន ប្រសិនបើអ្នកងាយភ្ញោចនឹងពន្លឺ។ ប្រសិនបើអ្នកបានបើកការជូនដំណឹងបាញ់ពន្លឺ អ្នកនឹងមិនឃើញ Pixel Glow សម្រាប់ការហៅចូលទេ។</string>
-    <string name="light_animations_illustration_content_description">រូបមានចលនាសម្រាប់មើល Pixel Glow សាកល្បង</string>
+    <string name="light_animations_footer_note">ប្រើ HiLight ដោយប្រុងប្រយ័ត្ន ប្រសិនបើអ្នកងាយភ្ញោចនឹងពន្លឺ។ ប្រសិនបើអ្នកបានបើកការជូនដំណឹងបាញ់ពន្លឺ អ្នកនឹងមិនឃើញ HiLight សម្រាប់ការហៅចូលទេ។</string>
+    <string name="light_animations_illustration_content_description">រូបមានចលនាសម្រាប់មើល HiLight សាកល្បង</string>
+    <string name="light_animations_messages_title">សារ</string>
+    <string name="light_animations_picker_subtitle">ជ្រើសរើសពណ៌សម្រាប់ %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">ជ្រើសរើស​ពណ៌</string>
+    <string name="light_animations_picker_title">HiLight សម្រាប់សំណព្វ</string>
+    <string name="light_animations_picker_title_contact">HiLight សម្រាប់ %1$s</string>
+    <string name="light_animations_preview_enabled">បានបើកផ្ទាំងមើលសាកល្បង</string>
     <string name="light_animations_summary">ប្រើពន្លឺ និងពណ៌ស្រទន់ ដើម្បីបន្តទទួលបានព័ត៌មានថ្មីៗ នៅពេលឧបករណ៍របស់អ្នកផ្កាប់</string>
-    <string name="light_animations_switch_title">ប្រើ Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">ប្រើ HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">បើក</string>
+    <string name="light_animations_turn_on_in_settings">បើកនៅក្នុងការកំណត់ HiLight ជាមុនសិន</string>
     <string name="limited_warranty_introduction">ចុចប្រទេសដែលទិញ ដើម្បីមើលការធានាសម្រាប់ឧបករណ៍នេះ។ ការធានាក៏មាននៅលើ g.co/devicewarranty ផងដែរ។</string>
     <string name="limited_warranty_title">ការធានាមានកំណត់</string>
     <string name="night_light_intensity_title">កម្រិត</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">សំឡេង​រោទ៍</string>
     <string name="play_application_detail_indication_summary">រកមើលកំណែថ្មី</string>
     <string name="play_application_update_entry_title">កំណែថ្មីរបស់កម្មវិធី</string>
+    <string name="power_usage_battery_category">ថ្ម</string>
+    <string name="power_usage_charging_category">ការសាកថ្ម</string>
     <string name="repair_mode_active_summary">ក្នុងមុខងារជួសជុល</string>
     <string name="repair_mode_summary">មជ្ឈដ្ឋានដែលមានសុវត្ថិភាពសម្រាប់ការជួលជុលឧបករណ៍</string>
     <string name="repair_mode_title">មុខងារជួសជុល</string>
     <string name="request_google_account_summary">បញ្ចូល​គណនី​ Google</string>
     <string name="reset_emoney_title">លុបទិន្នន័យសម្រាប់សេវាកម្ម Osaifu-keitai</string>
+    <string name="retail_demo_title">ការតាំងបង្ហាញក្នុងហាង</string>
     <string name="reverse_charging_auto_turn_on_title">បើកដោយស្វ័យប្រវត្តិ</string>
     <string name="reverse_charging_charging_wirelessly_message">មិនអាចប្រើ​បានទេ ដោយសារទូរសព្ទ​កំពុងសាកថ្ម​ឥតខ្សែ</string>
     <string name="reverse_charging_detail_charging_overheat_message">មិនអាចប្រើបានទេ ដោយសារតែសីតុណ្ហភាព។ សូមរង់ចាំឱ្យទូរសព្ទចុះត្រជាក់ រួចព្យាយាមម្ដងទៀត</string>
@@ -319,7 +397,7 @@
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">មិនអាចប្រើ​ការចែករំលែកថ្ម​បានទេ ដោយសារបើក​មុខងារសន្សំថ្ម</string>
     <string name="reverse_charging_detail_unplug_usb_cable_message">មិនអាចប្រើ​ការចែករំលែកថ្ម​បានទេ ដោយសារដោត​ឧបករណ៍ USB-C</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">មិនអាចធ្វើការចែករំលែកថ្មបានទេ ពេលកំពុងសាក</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">មិនអាចប្រើការចែករំលែកថ្មបានទេ ពេលកំពុងសាក</string>
 
     <string name="reverse_charging_instructions_title">"សាកថ្មឧបករណ៍​ផ្សេងទៀតជាមួយ Pixel របស់អ្នក។
 ត្រឡប់​ទូរសព្ទរបស់អ្នក ដើម្បីសាកល្បង។"</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">មិនអាច​បញ្ចប់​ការរៀបចំ​ការដោះ​សោ​ដោយស្កេន​មុខ​បានទេ ដោយសារ​ទូរសព្ទ​ក្ដៅពេក។ សូមព្យាយាម​ម្ដងទៀតពេលក្រោយ នៅពេល​ទូរសព្ទ​ត្រជាក់វិញ។</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">រំលង​ការដោះ​សោ​ដោយស្កេន​មុខ</string>
     <string name="security_settings_face_enroll_too_hot_title">ទូរសព្ទ​ក្ដៅ​ពេក</string>
+    <string name="security_settings_fingerprint_description_no_face">ស្នាមម្រាមដៃរបស់អ្នកត្រូវបានរក្សាទុកតែនៅលើឧបករណ៍ប៉ុណ្ណោះ និងពុំត្រូវបានផ្ញើទៅ Google ទេ។</string>
     <string name="security_settings_fingerprint_enroll_consent_message">ប្រើស្នាមម្រាមដៃកូន​របស់អ្នក ដើម្បីដោះសោទូរសព្ទ​របស់គាត់ ឬផ្ទៀងផ្ទាត់ថាជាគាត់នៅក្នុងកម្មវិធី</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">ស្នាមម្រាមដៃកូនរបស់អ្នកត្រូវបានរក្សាទុកតែនៅលើឧបករណ៍ប៉ុណ្ណោះ និងពុំត្រូវបានផ្ញើទៅ Google ទេ</string>
     <string name="setup_suggestion_summary">នៅសល់​តែពីរបី​ជំហាន​ទៀតប៉ុណ្ណោះ</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">ការបង្កើនល្បឿន Spectrum</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">ផ្ញើសារដោយប្រើសេវាសង្គ្រោះបន្ទាន់ នៅពេលអ្នកមិនអាចភ្ជាប់ទៅកាន់បណ្ដាញ Wi-Fi ឬឧបករណ៍​ចល័ត</string>
+    <string name="supervision_twa_warning">រាប់ជាពេលវេលាប្រើប្រាស់នៅលើ Chrome</string>
     <string name="suw_limited_warranty_title">ការធានាមានកំណត់</string>
     <string name="suw_warranty_next_button_text">បន្ទាប់</string>
     <string name="suw_warranty_ok_button_text">យល់ព្រម</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">មុខងារ​កញ្ចក់​ការពារ​អេក្រង់</string>
     <string name="touch_sensitivity_title_v2">កម្រិតរំញោចដែលបានបង្កើន</string>
     <string name="traffic_light_face_enrolling_title_accessibility">កាន់ទូរសព្ទ​ដាក់ចំ​ពីមុខ​អ្នក</string>
+    <string name="unlock_with_account_toggle_summary">ប្រសិនបើអ្នកភ្លេចកូដ PIN ឬពាក្យសម្ងាត់របស់អ្នក សូមដោះសោឧបករណ៍របស់អ្នកដោយប្រើគណនី Google ដែលអ្នកបានភ្ជាប់។</string>
+    <string name="unlock_with_account_toggle_title">ដោះសោដោយប្រើគណនី Google</string>
+    <string name="unsupported_language_both_message">មិនអាចប្រើមុខងារជ្រើសរើសដើម្បីអាន និង TalkBack ជាភាសា%1$sបានទេ។ ប្រសិនបើអ្នកជ្រើសរើសភាសានេះ មុខងារទាំងនោះនឹងត្រូវបានបិទ។</string>
+    <string name="unsupported_language_both_title">បិទកម្មវិធីអានអេក្រង់ឬ?</string>
+    <string name="unsupported_language_dialog_cancel">បោះបង់</string>
+    <string name="unsupported_language_dialog_turn_off">បិទ</string>
+    <string name="unsupported_language_select_to_speak_message">មិនអាចប្រើមុខងារជ្រើសរើសដើម្បីអានជាភាសា%1$sបានទេ។ ប្រសិនបើអ្នកជ្រើសរើសភាសានេះ មុខងារជ្រើសរើសដើម្បីអាននឹងត្រូវបានបិទ។</string>
+    <string name="unsupported_language_select_to_speak_title">បិទមុខងារជ្រើសរើសដើម្បីអានឬ?</string>
+    <string name="unsupported_language_talkback_message">មិនអាចប្រើ TalkBack ជាភាសា%1$sបានទេ។ ប្រសិនបើអ្នកជ្រើសរើសភាសានេះ TalkBack នឹងត្រូវបានបិទ។</string>
+    <string name="unsupported_language_talkback_title">បិទ TalkBack ឬ?</string>
+    <string name="use_contextual_cursor_title">ប្រើព្រួញវេទមន្ត</string>
     <string name="vpn_app_bypass">មិនរាប់បញ្ចូលកម្មវិធីដែលបានជ្រើសរើស</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">កម្មវិធីក្រុមហ៊ុន​សេវាទូរសព្ទបច្ចុប្បន្ន</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">មិនរួមបញ្ចូល​កម្មវិធីក្រុមហ៊ុនសេវាទូរសព្ទចំនួន %1$d ពី VPN ឬ?</string>

@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Эгер балаңыздын көздөрү жабылып турса, Жүзүнөн таанып ачуу функциясынын параметрлеринен планшеттин кулпусун ачууга же балаңызды таанууга тыюу салып койсоңуз болот.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">Жүзүнөн таанып ачуу функциясы сиз экениңизди ырастоо үчүн жүзүңүздүн өзгөчө үлгүсүн түзөт. Жүздүн үлгүсүн түзүү үчүн жүзүңүздү ар тараптан сүрөткө тартышыңыз керек.\n\nЖүзүнөн таанып ачуу функциясын колдонгонуңузда жүзүңүздүн үлгүсү сүрөттөр аркылуу жаңыртылат. Жүзүңүздүн үлгүсүн түзүү үчүн колдонулган сүрөттөр эч качан сакталбайт, ал эми жүздүн үлгүсү телефонуңузда гана сакталат. Сүрөттөр телефонуңузда гана иштетилет.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"Жүзүнөн таанып ачуу функциясы өзүңүз кирип жатканыңызды ырастоо үчүн жүзүңүздүн үлгүсүн түзөт. Ал үчүн жүзүңүздү ар тараптан сүрөткө тартышыңыз керек болот.
+
+Жүзүнөн таанып ачуу функциясын колдонгонуңузда жүзүңүздүн үлгүсү сүрөттөр менен жаңырып турат. Жүзүңүздүн үлгүсүн түзгөн сүрөттөр эч качан сакталбайт, ал эми үлгү телефонуңузда гана сакталат. Сүрөттөр телефонуңузда гана иштелет."</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Жүзүнөн таанып ачуу функциясы жүзүңүздүн үлгүсү аркылуу сизди тааныйт. Мындай үлгүнү алуу үчүн жүзүңүздү ар тараптан сүрөткө тартышыңыз керек.\n\nЖүзүнөн таанып ачуу функциясын колдонгон сайын алынган сүрөттөрдүн негизинде үлгүңүз жаңырып турат. Сүрөттөр эч качан сакталбайт, бирок жүзүңүздүн үлгүсү планшетиңизде гана сакталып жана иштелип, эч жакка жөнөтүлбөйт.</string>
 
@@ -72,7 +74,7 @@
     <string name="security_settings_face_footer_description_class3" product="default">Жүзүңүз менен телефонуңуздун кулпусун ачып же өзүңүздү ырастаңыз (мисалы, колдонмолорго кирүү же кандайдыр бир нерсени сатып алуу үчүн).\n\nКөңүл буруңуз:\nБир убакта бир гана жүздүн үлгүсүн кошо аласыз. Башка жүздүн үлгүсүн кошуу үчүн учурдагысын өчүрүңүз.\n\nЭкранды карап койсоңуз, түзмөгүңүздүн кулпусу ачылып калышы мүмкүн.\n\nТелефонуңуздун кулпусун сизге аябай окшош адам (мисалы, эгизиңиз) ачып алышы мүмкүн.\n</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">"Сиз Pixel Imprint'ти колдонгондо манжаңыздын изинин үлгүсү сүрөттөр боюнча жаңыртылат. Манжа изинин үлгүсүн түзүү үчүн колдонулган сүрөттөр эч качан сакталбайт, ал эми манжаңыздын изинин үлгүсү телефонуңузда гана сакталат. Сүрөттөр телефонуңузда гана иштетилет."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Түзмөгүңүздүн кулпусун Pixel Imprint менен ачып жатканда алынган сүрөттөр манжа изинин үлгүсүн жаңыртып турат. Сүрөттөр сакталбайт, бирок үлгү телефонуңузда сакталып кала берет. Сүрөттөр телефонуңузда гана иштелет</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="tablet">Манжа изинин үлгүсүн жаңыртуу үчүн Pixel Imprint функциясында алынган сүрөттөр колдонулат. Сүрөттөр менен үлгү планшетте гана иштетилет. Сүрөттөр сакталбайт, ал эми манжа изинин үлгүсү планшетиңизде гана сакталып, эч жакка жөнөтүлбөйт.</string>

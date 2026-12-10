@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">അക്കൗണ്ട് ചേർക്കുക</string>
     <string name="onboarding_add_location">ഒരു ലൊക്കേഷൻ ചേർക്കുക</string>
+    <string name="onboarding_add_specific_address_v2">ഒരു നിർദ്ദിഷ്ട വിലാസം ചേർക്കുക</string>
     <string name="onboarding_address_confirm_introduction">മുമ്പ് സംരക്ഷിച്ചവ ഉൾപ്പെടെ, നിങ്ങളുടെ വിലാസങ്ങൾ അപ് റ്റു ഡേറ്റും കൃത്യവുമാണെന്ന് സ്ഥിരീകരിക്കുക. നിങ്ങൾക്ക് ട്രാൻസിറ്റ് അപ്‌ഡേറ്റുകൾ നൽകാൻ ഇത് ആവശ്യമാണ്.</string>
     <string name="onboarding_address_error_dialog_message">വീട്ടിലോ ജോലിസ്ഥലത്തോ ആയിരിക്കുമ്പോൾ, നിങ്ങളുടെ പതിവ് യാത്രയെ കുറിച്ചുള്ള സമയബന്ധിത ട്രാൻസിറ്റ് അപ്‌ഡേറ്റുകൾ ലഭിക്കാൻ ഇത് നിങ്ങളെ അനുവദിക്കും</string>
     <string name="onboarding_address_error_dialog_title">തുടരുന്നതിന്, വീടിന്റെയും ജോലിസ്ഥലത്തിന്റെയും ലൊക്കേഷനുകൾ സജ്ജീകരിക്കുക</string>
     <string name="onboarding_address_introduction">നിങ്ങൾ വീട്ടിലോ ജോലിയിലോ ആയിരിക്കുമ്പോഴും നിങ്ങളുടെ പതിവ് യാത്രയെ കുറിച്ചുള്ള സമയബന്ധിത ട്രാൻസിറ്റ് അപ്‌ഡേറ്റുകൾ ലഭിക്കാൻ ഇത് അനുവദിക്കുന്നു.</string>
     <string name="onboarding_address_introduction_link">നിങ്ങളുടെ വീട്ടുവിലാസം, ജോലിസ്ഥല വിലാസം എന്നിവയെ കുറിച്ച് കൂടുതലറിയുക</string>
+    <string name="onboarding_address_introduction_v2">നിങ്ങൾ വീട്ടിലോ ജോലിസ്ഥലത്തോ ആയിരിക്കുമ്പോൾ സമയബന്ധിതമായ ട്രാൻസിറ്റ് അപ്‌ഡേറ്റുകൾ ലഭിക്കാൻ Maps-ലെ അതേ Google Account-ഉം ഒരു നിർദ്ദിഷ്ട വിലാസവും ഉപയോഗിക്കുക.</string>
     <string name="onboarding_allset_introduction">നിങ്ങളുടെ യാത്രാമാർഗ്ഗം മനസ്സിലാക്കുന്നതിനനുസരിച്ച് ലോക്ക് സ്ക്രീൻ അറിയിപ്പുകൾ കൂടുതൽ സഹായകരമാകും.</string>
+    <string name="onboarding_allset_introduction_detailed">നിങ്ങളുടെ യാത്രാമാർഗ്ഗം മനസ്സിലാക്കുന്നതിനനുസരിച്ച് ലോക്ക് സ്ക്രീൻ അറിയിപ്പുകൾ കൂടുതൽ സഹായകരമാകും. ക്രമീകരണം > മോഡുകൾ > ട്രാൻസിറ്റ് മോഡ് എന്നതിൽ നിങ്ങൾക്ക് ഈ ക്രമീകരണം എപ്പോൾ വേണമെങ്കിലും ക്രമീകരിക്കാം.</string>
     <string name="onboarding_allset_title">നിങ്ങൾ തയ്യാറായിക്കഴിഞ്ഞു!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ലൊക്കേഷൻ അനുമതികളെ കുറിച്ച് കൂടുതലറിയുക</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">നിങ്ങളുടെ ഉപകരണത്തിൽ ട്രാൻസിറ്റ് പതിവ് യാത്രാ അപ്‌ഡേറ്റുകൾ ലഭിക്കുന്നതിന്, Google Maps-ൽ പശ്ചാത്തലത്തിൽ ലൊക്കേഷൻ ആക്സസ് ചെയ്യൽ ക്രമീകരണം \"എല്ലാ സമയത്തും അനുവദിക്കുക\", \"കൃത്യമായ ലൊക്കേഷൻ ഉപയോഗിക്കുക\" എന്നതായി അപ്‌ഡേറ്റ് ചെയ്യുക.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">പശ്ചാത്തലത്തിൽ ലൊക്കേഷൻ ആക്സസ് ചെയ്യൽ ഓണാണ്</string>
     <string name="onboarding_background_location_positive_content">നിങ്ങൾ വീട്ടിലോ ജോലിസ്ഥലത്തോ ആയിരിക്കുമ്പോൾ, സമയബന്ധിതമായ ട്രാൻസിറ്റ് വിവരങ്ങൾ അയയ്ക്കാൻ Google-നെ അനുവദിക്കുന്നതിന് ക്രമീകരണം ഓണാക്കുക.</string>
     <string name="onboarding_background_location_positive_title">പശ്ചാത്തല ലൊക്കേഷൻ ഓഫാണ്</string>
+    <string name="onboarding_button_adjust_settings">ക്രമീകരണം അഡ്‌ജസ്റ്റ് ചെയ്യുക</string>
     <string name="onboarding_button_close">അടയ്ക്കുക</string>
     <string name="onboarding_button_done">പൂർത്തിയായി</string>
     <string name="onboarding_button_next">അടുത്തത്</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">ഒഴിവാക്കുക</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet-ലേക്ക് പോകുക</string>
     <string name="onboarding_choose_account">ഒരു അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക</string>
+    <string name="onboarding_choose_account_v2">അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക</string>
     <string name="onboarding_confirm_location">വീട്, ജോലിസ്ഥല ലൊക്കേഷനുകൾ സ്ഥിരീകരിക്കുക</string>
     <string name="onboarding_confirm_permissions">ലൊക്കേഷൻ ക്രമീകരണം സ്ഥിരീകരിക്കുക</string>
     <string name="onboarding_enable_location_dialog_message">നിങ്ങളുടെ ഉപകരണത്തിന്റെ ലൊക്കേഷൻ ഓഫാക്കി. Google-ന് നിങ്ങളുടെ പതിവ് യാത്രയെക്കുറിച്ചുള്ള വിശദാംശങ്ങൾ ആക്‌സസ് ചെയ്യാൻ കഴിയുന്നതിന് അത് ഓണാക്കുക.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">പ്രൊഫൈൽ സൃഷ്‌ടിക്കുന്നു</string>
     <string name="onboarding_get_started">ആരംഭിക്കുക</string>
     <string name="onboarding_home_address">വീട്ടുവിലാസം</string>
+    <string name="onboarding_home_location_v2">വീടിന്റെ ലൊക്കേഷൻ</string>
     <string name="onboarding_introduction_alternative_sentence_content">നിങ്ങളുടെ പതിവ് യാത്രയെ സംബന്ധിച്ച സമയബന്ധിതമായ ട്രാൻസിറ്റ് അപ്ഡേറ്റുകൾ ലഭിക്കുന്നതിന് വീടിന്റെയും ജോലിസ്ഥലത്തിന്റെയും ലൊക്കേഷനുകൾ സജ്ജീകരിക്കുക</string>
     <string name="onboarding_introduction_first_sentence_content">നിങ്ങളുടെ ഹോം, ലോക്ക് സ്‌ക്രീൻ എന്നിവയിലെ തത്സമയ അപ്‌ഡേറ്റുകൾ ഉപയോഗിച്ച് ട്രാൻസിറ്റ് അനുഭവം ഒപ്റ്റിമൈസ് ചെയ്യുക</string>
     <string name="onboarding_introduction_first_sentence_title">വേഗമേറിയതും തടസ്സരഹിതവും</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">വൈബ്രേറ്റ് മാത്രം</string>
     <string name="onboarding_transit_mode_volume_introduction">പബ്ലിക് ട്രാൻസിറ്റിൽ ആയിരിക്കുമ്പോൾ വോളിയം ക്രമീകരണം അഡ്‌ജസ്റ്റ് ചെയ്യുക</string>
     <string name="onboarding_work_address">ജോലിസ്ഥല വിലാസം</string>
+    <string name="onboarding_work_location_v2">ജോലിസ്ഥലത്തിന്റെ ലൊക്കേഷൻ</string>
     <string name="transit_mode_connectivity_settings_category">ട്രാൻസിറ്റ് സമയത്തെ കണക്റ്റിവിറ്റി</string>
     <string name="transit_mode_footer_introduction">പുറപ്പെടുന്ന സമയം, കാലതാമസം, മറ്റ് വഴികൾ എന്നിവയെക്കുറിച്ചുള്ള തത്സമയ അപ്‌ഡേറ്റുകൾ വഴി നിങ്ങളുടെ പതിവ് യാത്രകൾക്ക് പരമാവധി മെച്ചപ്പെടുത്തൂ.</string>
     <string name="transit_mode_footer_learn_more_text">പതിവ് യാത്ര സംബന്ധിച്ച അറിയിപ്പുകൾ സജ്ജീകരിക്കുക</string>

@@ -35,8 +35,41 @@
 ऐक्सेस हटाने पर, ऐप्लिकेशन को हर समस्या की शिकायत के लिए गड़बड़ी की रिपोर्ट को इकट्ठा करने और अपलोड करने के लिए आपसे अनुमति मांगनी होगी."</string>
     <string name="basic_battery_saver_summary">यह मोड, विज़ुअल इफ़ेक्ट के इस्तेमाल और बैकग्राउंड में होने वाली गतिविधि को कम करता है. अगर गहरे रंग वाली थीम पहले से चालू नहीं है, तो उसे भी चालू करता है.</string>
     <string name="basic_battery_saver_title">स्टैंडर्ड बैटरी सेवर</string>
+    <string name="battery_advance_info_battery_usage_data_error">बैटरी के हाल ही के डेटा में किसी समस्या की वजह से, खास जानकारी उपलब्ध नहीं है. बैटरी के इस्तेमाल की सामान्य जानकारी पाने के लिए यहां देखें.</string>
+    <string name="battery_advance_info_description">बैटरी लाइफ़ को बेहतर बनाने के लिए, अपने ऐप्लिकेशन और बैटरी खर्च की खास जानकारी देखें. आपका डेटा निजी रहता है और आपके डिवाइस से बाहर कहीं शेयर नहीं किया जाता.</string>
+    <string name="battery_advance_info_disabled_error">खास जानकारी देखने के लिए, %1$s ऐप्लिकेशन को चालू करें</string>
+    <string name="battery_advance_info_enabled_main_switch_title">बैटरी खर्च की खास जानकारी देने वाली सुविधा का इस्तेमाल करें</string>
+    <string name="battery_advance_info_enabled_switch_title">बैटरी खर्च की खास जानकारी</string>
+    <string name="battery_advance_info_error_action">सेटिंग में जाकर चालू करें</string>
+    <string name="battery_advance_info_error_unavailable">खास जानकारी उपलब्ध नहीं है. बाद में देखें.</string>
+    <string name="battery_advance_info_feedback_done">सुझाव/राय देने या शिकायत करने के लिए धन्यवाद</string>
+    <string name="battery_advance_info_feedback_hint">अपने सुझाव, शिकायत या राय हमारे साथ शेयर करें</string>
+    <string name="battery_advance_info_feedback_submit">सबमिट करें</string>
+    <string name="battery_advance_info_feedback_title">आपने यह रेटिंग क्यों दी?</string>
+    <string name="battery_advance_info_feedback_type_other">अन्य</string>
+    <string name="battery_advance_info_learn_more_description">एआई से बनाए गए कॉन्टेंट के बारे में ज़्यादा जानें</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano को अपडेट किया जा रहा है...
+खास जानकारी कुछ मिनट में उपलब्ध होगी"</string>
+    <string name="battery_advance_info_negative_feedback_description">पसंद नहीं आया</string>
+    <string name="battery_advance_info_negative_feedback_type_1">गलत जानकारी थी</string>
+    <string name="battery_advance_info_negative_feedback_type_2">अहम जानकारी नहीं थी</string>
+    <string name="battery_advance_info_negative_feedback_type_3">इसे समझना मुश्किल था</string>
+    <string name="battery_advance_info_negative_feedback_type_4">काम की कार्रवाइयां नहीं थीं</string>
+    <string name="battery_advance_info_negative_feedback_type_5">पूरी जानकारी मौजूद नहीं थी</string>
+    <string name="battery_advance_info_no_response_error">%1$s काम नहीं कर रहा है. बाद में कोशिश करें.</string>
+    <string name="battery_advance_info_positive_feedback_description">पसंद आया</string>
+    <string name="battery_advance_info_positive_feedback_type_1">सटीक जानकारी थी</string>
+    <string name="battery_advance_info_positive_feedback_type_2">अहम जानकारी थी</string>
+    <string name="battery_advance_info_positive_feedback_type_3">जानकारी समझने में आसान थी</string>
+    <string name="battery_advance_info_positive_feedback_type_4">काम की कार्रवाइयां थीं</string>
+    <string name="battery_advance_info_settings_footer">"सामान्य बैटरी लाइफ़ का आकलन आपके पिछले 14 दिनों की गतिविधि के आधार पर किया जाता है.
+आपके Pixel के लिए सिस्टम ऐप्लिकेशन ज़रूरी हैं, इसलिए इन्हें बंद नहीं किया जा सकता. आसान शब्दों में कहें, तो खास जानकारी में सिर्फ़ वही ऐप्लिकेशन शामिल किए जाते हैं जिन्हें लगातार इस्तेमाल किया जाता है."</string>
+    <string name="battery_advance_info_since_last_full_charge">पिछली बार पूरी तरह चार्ज होने के बाद से अब तक की खास जानकारी</string>
+    <string name="battery_advance_info_update_action">Google Play Store पर जाकर अपडेट करें</string>
+    <string name="battery_advance_info_version_error">खास जानकारी देखने के लिए, %1$s ऐप्लिकेशन को अपडेट करें</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano को अपडेट करने और खास जानकारी देखने के लिए, वाई-फ़ाई से कनेक्ट करें</string>
     <string name="battery_saver_reminder_category">रिमाइंडर</string>
-    <string name="battery_saver_reminder_switch_summary">फ़ोन की बैटरी कम होने पर रिमाइंडर पाएं</string>
+    <string name="battery_saver_reminder_switch_summary">डिवाइस की बैटरी कम होने पर रिमाइंडर पाएं</string>
     <string name="battery_saver_reminder_switch_title">बैटरी सेवर रिमाइंडर</string>
     <string name="battery_saver_schedule_category">शेड्यूल करें</string>
     <string name="battery_saver_schedule_switch_summary">सेट किए गए लेवल से कम बैटरी होने पर, बैटरी सेवर की सुविधा चालू हो जाएगी</string>
@@ -49,7 +82,7 @@
     <string name="battery_tip_battery_health_learn_more_description">बैटरी की परफ़ॉर्मेंस के बारे में ज़्यादा जानें</string>
     <string name="battery_tip_battery_health_reduced_title">बैटरी की क्षमता कम हो गई है</string>
     <string name="battery_tip_battery_health_unknown_title">बैटरी की परफ़ॉर्मेंस की जांच नहीं की जा सकती</string>
-    <string name="battery_tip_dock_defender_active_title">बैटरी को सुरक्षित रखने के लिए, फ़ोन को चार्ज होने से रोक दिया गया है</string>
+    <string name="battery_tip_dock_defender_active_title">बैटरी को सुरक्षित रखने के लिए, डिवाइस को चार्ज होने से रोक दिया गया है</string>
     <string name="battery_tip_dock_defender_button_learn_more">ज़्यादा जानें</string>
     <string name="battery_tip_dock_defender_button_override">बदलें</string>
     <string name="battery_tip_dock_defender_future_bypass_title">बैटरी 90% तक चार्ज की जा रही है</string>
@@ -58,7 +91,7 @@
     <string name="battery_tip_replacement_summary">बैटरी ज़्यादा गर्म होने की संभावित समस्या की वजह से, बैटरी की क्षमता और चार्जिंग परफ़ॉर्मेंस में गिरावट आ जाएगी. ऐसे में, हमारा सुझाव है कि आप बैटरी बदल लें. सहायता के विकल्प उपलब्ध हैं. ज़्यादा जानकारी के लिए, &lt;u>g.co/pixel/6abattery&lt;/u> पर जाएं.</string>
     <string name="battery_tip_replacement_title">डिवाइस की बैटरी बदलने की ज़रूरत है</string>
     <string name="biometric_safety_issue_add_more_action_title">और जोड़ें</string>
-    <string name="biometric_safety_issue_add_more_fingerprints_subtitle">फ़ोन को आसानी से अनलॉक करने के लिए, ज़्यादा फ़िंगरप्रिंट जोड़ें</string>
+    <string name="biometric_safety_issue_add_more_fingerprints_subtitle">डिवाइस को आसानी से अनलॉक करने के लिए, ज़्यादा फ़िंगरप्रिंट जोड़ें</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title">ज़्यादा फ़िंगरप्रिंट जोड़ें</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title_for_work">वर्क प्रोफ़ाइल के लिए और फ़िंगरप्रिंट जोड़ें</string>
     <string name="biometric_safety_issue_setup_face_unlock_subtitle">ज़्यादा आसानी से अनलॉक करने के लिए, फ़ेस अनलॉक के साथ फ़िंगरप्रिंट अनलॉक की सुविधा भी इस्तेमाल करें</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">ज़्यादा आसानी से अनलॉक करने के लिए, फ़िंगरप्रिंट अनलॉक के साथ फ़ेस अनलॉक की सुविधा इस्तेमाल करें</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">फ़िंगरप्रिंट अनलॉक की सुविधा सेट अप करें</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">वर्क प्रोफ़ाइल के लिए, फ़िंगरप्रिंट अनलॉक की सुविधा सेट अप करें</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">ज़्यादा आसानी से अनलॉक करने के लिए, फ़ेस अनलॉक की सुविधा सेट अप करें</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">ज़्यादा आसानी से अनलॉक करने के लिए, फ़िंगरप्रिंट अनलॉक की सुविधा सेट अप करें</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">अभी नहीं</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">डिवाइस की सेटिंग</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">गड़बड़ी की जांच करें</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$s तक बैटरी चार्ज हो जाएगी</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">तार के बिना चार्ज (वायरलेस चार्जिंग) पूरा हो गया है •</string>
     <string name="charging_optimization_wireless_remaining_time_label">%1$s तक तार के बिना चार्ज (वायरलेस चार्जिंग) पूरा हो जाएगा •</string>
+    <string name="charging_string_battery_charging">बहुत तेज़ी से चार्ज होने की सुविधा</string>
+    <string name="charging_string_battery_charging_summary">%1$s - बहुत तेज़ी से चार्ज हो रहा है</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - बैटरी बहुत तेज़ी से चार्ज हो रही है - %2$s तक पूरी चार्ज हो जाएगी</string>
+    <string name="charging_string_battery_charging_with_time">बैटरी बहुत तेज़ी से चार्ज हो रही है • %1$s तक पूरी चार्ज हो जाएगी</string>
     <string name="clear_calling_footer">"आपकी निजता की सुरक्षा के लिए, बैकग्राउंड के शोर को कम करने वाली सुविधा Google को कभी भी ऑडियो या बातचीत की रिकॉर्डिंग नहीं भेजती.
 
 यह सुविधा, वाई-फ़ाई कॉलिंग के साथ-साथ, ज़्यादातर नेटवर्क पर काम करती है. हालांकि, यह 3G नेटवर्क पर काम नहीं करती."</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">\'क्विक टैप\' आज़माएं</string>
     <string name="columbus_gesture_training_finished_text">अगर आप \'क्विक टैप\' का इस्तेमाल करने के लिए, टैप करने की ज़रूरी संख्या में बदलाव करना चाहते हैं, तो \'सेटिंग\' पर जाएं.</string>
     <string name="columbus_gesture_training_finished_title">आपने क्विक टैप की सुविधा सेट अप कर दी है</string>
-    <string name="columbus_gesture_training_intro_text_accidental">आपने अभी-अभी अपने डिवाइस के पीछे वाले हिस्से पर दो बार टैप किया है. ऐसा करके आप कभी भी, कहीं भी अपनी Assistant का इस्तेमाल कर सकते हैं. आप सेटिंग में जाकर, हाथ के इस जेस्चर (हाव-भाव) को अपनी पसंद के मुताबिक सेट कर सकते हैं.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">आपने अभी-अभी अपने डिवाइस के पीछे वाले हिस्से पर दो बार टैप किया है. ऐसा करके कभी भी, कहीं भी Assistant का इस्तेमाल किया जा सकता है. सेटिंग में जाकर, हाथ का यह जेस्चर अपनी पसंद के मुताबिक सेट किया जा सकता है.</string>
     <string name="columbus_gesture_training_intro_text_suw">दो बार टैप करके, स्क्रीनशॉट लें, सूचनाएं देखें या कोई दूसरा काम करें.</string>
     <string name="columbus_gesture_training_intro_title">तेज़ी से कार्रवाइयां करने के लिए \'क्विक टैप\'</string>
     <string name="columbus_gesture_training_launch_no_selection_error">कोई ऐप्लिकेशन चुनें</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">सूचनाएं पाएं</string>
     <string name="connectivity_helper_d2d_summary">कॉल के दौरान, आपके फ़ोन में कनेक्शन से जुड़ी कोई समस्या आने पर, कॉल में मौजूद दूसरे व्यक्ति को इसकी सूचना दें</string>
     <string name="connectivity_helper_d2d_title">कनेक्शन की जानकारी शेयर करें</string>
-    <string name="connectivity_helper_footnote">आप कनेक्शन से जुड़ी जानकारी शेयर कर सकते हैं, जब दूसरा कॉलर ऐसे डिवाइस और नेटवर्क का इस्तेमाल कर रहा हो जो इसके साथ काम करता हो</string>
+    <string name="connectivity_helper_footnote">कनेक्शन से जुड़ी जानकारी शेयर की जा सकती है. हालांकि, ऐसा तब किया जा सकता है, जब दूसरा कॉलर भी इस सुविधा के साथ काम करने वाला डिवाइस और नेटवर्क इस्तेमाल कर रहा हो</string>
+    <string name="contextual_cursor_dashboard_summary">स्क्रीन पर मौजूद ऑब्जेक्ट पर पॉइंट करें और उन्हें चुनें. इसके बाद, Gemini से सवाल पूछें, तुलना करें या कुछ नया बनाएं</string>
+    <string name="contextual_cursor_footer_text">मैजिक पॉइंटर का इस्तेमाल करने के लिए, Google ऐप्लिकेशन को <annotation key="url">डिफ़ॉल्ट सहायक ऐप्लिकेशन</annotation> के तौर पर सेट अप करें</string>
+    <string name="contextual_cursor_footer_u13_text">मैजिक पॉइंटर की सुविधा, 13 साल से कम उम्र के लोगों के खातों के लिए उपलब्ध नहीं है. <annotation key="url">मैजिक पॉइंटर के बारे में ज़्यादा जानें</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">मैजिक पॉइंटर की सुविधा चालू करने के लिए कर्सर को हिलाएं</string>
+    <string name="contextual_cursor_preferences_category">प्राथमिकताएं</string>
+    <string name="contextual_cursor_shortcut_title">कीबोर्ड शॉर्टकट</string>
+    <string name="contextual_cursor_speed_summary">मैजिक पॉइंटर की सुविधा चालू करने के लिए, कर्सर को कितना धीरे या तेज़ हिलाना होगा, इसे अडजस्ट करें</string>
+    <string name="contextual_cursor_speed_title">कर्सर को हिलाने की संवेदनशीलता</string>
+    <string name="contextual_cursor_summary">स्क्रीन पर मौजूद ऑब्जेक्ट पर पॉइंट करें और उन्हें चुनें. इसके बाद, Gemini से सवाल पूछें, तुलना करें या कुछ नया बनाएं. LINK_BEGINमैजिक पॉइंटर कैसे काम करता है, इस बारे में ज़्यादा जानेंLINK_END</string>
+    <string name="contextual_cursor_title">मैजिक पॉइंटर</string>
     <string name="contextual_timeout_description">डिवाइस का इस्तेमाल न करने पर, उसकी स्क्रीन अपने-आप बंद हो जाती है</string>
     <string name="contextual_timeout_title">अडैप्टिव टाइमआउट की सुविधा</string>
     <string name="debugging_data_title">डेटा डीबग करने की अनुमति</string>
@@ -184,13 +233,12 @@
  "<li>वाई-फ़ाई से कनेक्ट करें</li>"
  "<li>वाई-फ़ाई कॉलिंग की सुविधा फिर से चालू करें</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">आपका फ़ोन कुछ समय बाद, अपने-आप इसका इस्तेमाल करने की फिर से कोशिश करेगा.</string>
+    <string name="desktop_os_version_title">डेस्कटॉप का ओएस वर्शन</string>
     <string name="device_hub_summary">पक्का करें कि आपका डिवाइस बेहतरीन तरीके से काम कर रहा है</string>
-    <string name="device_hub_title">परफ़ॉर्मेंस और सहायता</string>
+    <string name="device_hub_title">डिवाइस की स्थिति और सहायता</string>
     <string name="discover_tips_button">सलाह पाएं</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">फ़ोन चार्ज हो रहा है</string>
-    <string name="double_tap_screen_to_sleep_summary">स्क्रीन बंद करने के लिए, लॉक स्क्रीन पर किसी खाली जगह पर दो बार टैप करें.</string>
-    <string name="double_tap_screen_to_sleep_title">स्क्रीन को बंद करने के लिए दो बार टैप करें</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -229,7 +277,7 @@
     <string name="fast_pair_device_not_found_other_device_description">इस डिवाइस को अपने Pixel फ़ोन के पास ले जाएं और फिर से कोशिश करें.</string>
     <string name="fast_pair_device_not_found_tws_headphone_description">ईयरबड केस खोलें और उसे Pixel फ़ोन के पास ले जाएं. इसके बाद, फिर से कोशिश करें.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">फ़िंगरप्रिंट सेट अप करें</string>
-    <string name="firmware_update_accessory_version_number_title">ऐक्सेसरी फ़र्मवेयर</string>
+    <string name="firmware_update_accessory_version_number_title">ऐक्सेसरी का फ़र्मवेयर</string>
     <string name="firmware_update_status_category">डिवाइस के फ़र्मवेयर का स्टेटस</string>
     <string name="firmware_update_status_title">फ़र्मवेयर का अपडेट उपलब्ध है</string>
     <string name="firmware_update_version_number_category">डिवाइस के फ़र्मवेयर का वर्शन</string>
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">बैटरी शेयर करने की सुविधा, बिना वायर के अपने डिवाइस से अन्य डिवाइस चार्ज करने की सुविधा (वायरलेस चार्जिंग)</string>
     <string name="keywords_comfort_filters">कंफ़र्ट फ़िल्टर, आई कंफ़र्ट, कंफ़र्ट व्यू, नाइट लाइट</string>
     <string name="keywords_contextual_screen_timeout">स्क्रीन, टाइम आउट, अडैप्टिव, कॉन्टेक्स्चुअल</string>
-    <string name="keywords_double_tap_screen_to_sleep">स्क्रीन को स्लीप मोड (कम बैटरी मोड) में डालने के लिए दो बार टैप करें, लॉक स्क्रीन</string>
     <string name="keywords_hearing_devices">कम सुनने वाला, सुनने में समस्या, पीएसएपी</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, लाइट, इफ़ेक्ट, चमक, सूचनाएं, कॉल, अलर्ट, पसंदीदा संपर्क</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, लाइट, इफ़ेक्ट, चमक, असिस्टेंट</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, लाइट, इफ़ेक्ट, चमक, सूचनाएं, कॉल, अलर्ट</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, लाइट, इफ़ेक्ट, चमक</string>
+    <string name="keywords_light_animations_favorite_calls">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइट, इफ़ेक्ट, ग्लो, सूचनाएं, कॉल, अलर्ट, पसंदीदा संपर्क</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइटें, इफ़ेक्ट, ग्लो, सूचनाएं, मैसेज, बातचीत, चेतावनी, पसंदीदा संपर्क</string>
+    <string name="keywords_light_animations_feedback">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, Gemini, लाइट, इफ़ेक्ट, ग्लो, असिस्टेंट</string>
+    <string name="keywords_light_animations_settings">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, Gemini, लाइट, इफ़ेक्ट, ग्लो, सूचनाएं, कॉल, अलर्ट</string>
+    <string name="keywords_light_animations_toggle">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइट, इफ़ेक्ट, ग्लो</string>
     <string name="keywords_limited_warranty">वारंटी, गारंटी, सीमित वारंटी, वादा, रिपेयर, आरएमए, रिप्लेसमेंट</string>
     <string name="keywords_magnifier">ज़ूम करना, ज़ूम करने की सुविधा, कम दृष्टि, बड़ा करना, साइज़ बढ़ाना</string>
     <string name="keywords_notification_sound">आवाज़, हैप्टिक, वाइब्रेट, वाइब्रेशन, सूचना, अलर्ट</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">सैटलाइट एसओएस और एसओएस</string>
     <string name="keywords_touch_sensitivity">टच, सेंसिटिविटी, सेंसिटिव, स्क्रीन प्रोटेक्टर, फ़िल्म, रिस्पॉन्सिव, रिस्पॉन्सिवनेस</string>
     <string name="keywords_touch_sensitivity_settings">टच, अडैप्टिव, सेंसिटिविटी, सेंसिटिव, स्क्रीन प्राेटेक्टर, फ़िल्म, रिस्पॉन्सिव, रिस्पॉन्सिवनेस</string>
+    <string name="keywords_unlock_with_google_account">रीसेट, रिकवरी, Google खाते से अनलॉक करना, एलएसकेएफ़ रिकवरी, एलएसकेएफ़ रीसेट</string>
     <string name="language_picker_page">\'भाषा चुनने की सुविधा\' पेज</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">ज़्यादा जानें</a></string>
     <string name="led_preference_title">एलईडी इंडिकेटर पैटर्न</string>
     <string name="legal_source_code_description">ओपन सोर्स के तौर पर उपलब्ध कॉम्पोनेंट के सोर्स कोड की जानकारी, Pixel के सहायता केंद्र पर पाएं.</string>
     <string name="legal_source_code_title">सोर्स कोड</string>
+    <string name="light_animations_aria_color_blue">नीला</string>
+    <string name="light_animations_aria_color_cyan">सायैन</string>
+    <string name="light_animations_aria_color_green">हरा</string>
+    <string name="light_animations_aria_color_orange">नारंगी</string>
+    <string name="light_animations_aria_color_pink">गुलाबी</string>
+    <string name="light_animations_aria_color_purple">बैंगनी</string>
+    <string name="light_animations_aria_color_red">लाल</string>
+    <string name="light_animations_aria_color_soft_red">हल्का लाल</string>
+    <string name="light_animations_aria_color_teal">हरा-नीला</string>
+    <string name="light_animations_aria_color_white">सफ़ेद</string>
+    <string name="light_animations_aria_color_yellow">पीला</string>
+    <string name="light_animations_aria_none">कोई लाइट नहीं है</string>
+    <string name="light_animations_btn_done">हो गया</string>
+    <string name="light_animations_btn_preview">झलक देखें</string>
+    <string name="light_animations_calls_only">सिर्फ़ कॉल के लिए</string>
+    <string name="light_animations_calls_title">फ़ोन कॉल</string>
     <string name="light_animations_category_when_to_use">अलग-अलग सेटिंग मैनेज करें</string>
-    <string name="light_animations_description">अहम सूचनाएं पाएं और अपने आस-पास की दुनिया से कनेक्ट रहें. [Pixel Glow] आपके डिवाइस के पीछे, हल्के रंग की रोशनी के ज़रिए सूचनाओं की जानकारी देता है. इससे आपको डिवाइस की स्क्रीन को नीचे की ओर करके रखने पर भी ज़रूरी जानकारी मिलती रहती है.</string>
-    <string name="light_animations_favorite_calls_summary">पसंदीदा संपर्कों के कॉल आने पर, आपको डिवाइस के पीछे हल्की रोशनी दिखेगी</string>
+    <string name="light_animations_description">ध्यान न भटके, इसके लिए लोग अक्सर अपने फोन को पलटकर रख देते हैं. हालांकि, इससे ज़रूरी कॉल या सूचना छूटने की संभावना रहती है. ऐसे में, HiLight आपके फ़ोन के पीछे हल्की लाइट और अलग-अलग रंगों के ज़रिए, उन ज़रूरी सूचनाओं की जानकारी देता रहता है.</string>
+    <string name="light_animations_favorite_calls_summary">पसंदीदा संपर्कों के कॉल आने पर, आपको डिवाइस के पीछे रोशनी दिखेगी</string>
     <string name="light_animations_favorite_calls_title">पसंदीदा संपर्कों के कॉल</string>
+    <string name="light_animations_favorite_message_summary">पसंदीदा संपर्कों के मैसेज आने पर, आपको डिवाइस के पीछे रोशनी दिखेगी</string>
+    <string name="light_animations_favorite_message_title">पसंदीदा संपर्कों से मिले मैसेज</string>
     <string name="light_animations_feedback_summary">विज़ुअल फ़ीडबैक के ज़रिए, बोलकर इस्तेमाल करने की सुविधा</string>
-    <string name="light_animations_feedback_title">Gemini से बातचीत की जा रही है</string>
-    <string name="light_animations_footer_note">अगर आपको रोशनी से दिक्कत होती है, तो Pixel Glow का इस्तेमाल सावधानी से करें. अगर आपने फ़्लैश के साथ मिलने वाली सूचनाओं की सुविधा चालू की है, तो आपको आने वाले कॉल के लिए Pixel Glow की सुविधा नहीं दिखेगा.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow की झलक वाला ऐनिमेशन</string>
-    <string name="light_animations_summary">डिवाइस की स्क्रीन को नीचे की ओर करके रखने पर सूचना पाने के लिए, हल्की रोशनी और रंग का इस्तेमाल करें</string>
-    <string name="light_animations_switch_title">Pixel Glow का इस्तेमाल करें</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_feedback_title">Gemini से बातचीत के दौरान</string>
+    <string name="light_animations_footer_note">अगर आपको रोशनी से दिक्कत होती है, तो HiLight का इस्तेमाल सावधानी से करें. अगर आपने फ़्लैश के साथ मिलने वाली सूचनाओं की सुविधा चालू की है, तो आने वाले कॉल के लिए HiLight की सुविधा काम नहीं करेगी.</string>
+    <string name="light_animations_illustration_content_description">हाइलाइट की झलक वाला ऐनिमेशन</string>
+    <string name="light_animations_messages_title">मैसेज</string>
+    <string name="light_animations_picker_subtitle">%1$s के लिए कोई रंग चुनें</string>
+    <string name="light_animations_picker_subtitle_no_contact">कोई रंग चुनें</string>
+    <string name="light_animations_picker_title">"पसंदीदा संपर्कों के लिए 'हाइलाइट'"</string>
+    <string name="light_animations_picker_title_contact">%1$s के लिए HiLight</string>
+    <string name="light_animations_preview_enabled">झलक देखने की सुविधा चालू है</string>
+    <string name="light_animations_summary">डिवाइस की स्क्रीन को पलटकर रखने पर सूचना पाने के लिए, हल्की रोशनी और रंग का इस्तेमाल करें</string>
+    <string name="light_animations_switch_title">HiLight का इस्तेमाल करें</string>
+    <string name="light_animations_title">हाइलाइट</string>
+    <string name="light_animations_turn_on">चालू करें</string>
+    <string name="light_animations_turn_on_in_settings">सबसे पहले, HiLight की सेटिंग में जाकर इसे चालू करें</string>
     <string name="limited_warranty_introduction">डिवाइस की वारंटी देखने के लिए, उस देश पर टैप करें जहां से आपने इसे खरीदा है. आपको वारंटी की जानकारी, g.co/devicewarranty पर भी मिलेगी</string>
     <string name="limited_warranty_title">सीमित वारंटी</string>
     <string name="night_light_intensity_title">इंटेंसिटी</string>
@@ -292,7 +367,7 @@
     <string name="night_light_shedule_title">शेड्यूल करें</string>
     <string name="night_light_switch_title">नाइट लाइट</string>
     <string name="notification_dismissal_sync_summary">आपके Pixel फ़ोन या टैबलेट पर खारिज की जाने वाली सूचनाएं, दोनों ही डिवाइसों से हट जाएंगी</string>
-    <string name="notification_dismissal_sync_title">लिंक किए गए डिवाइसों से सूचनाएं हटाने की सेटिंग</string>
+    <string name="notification_dismissal_sync_title">सूचना खारिज करने की कार्रवाई सिंक होने की सुविधा</string>
     <string name="overrided_google_settings_summary">Google की सेवाएं और प्राथमिकताएं</string>
     <string name="overrided_google_settings_title">साइन इन करें</string>
     <string name="permit_debugging_data">गड़बड़ी की रिपोर्ट ऐक्सेस करने की अनुमति दें</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">रिंगटोन</string>
     <string name="play_application_detail_indication_summary">देखें कि क्या कोई अपडेट उपलब्ध है</string>
     <string name="play_application_update_entry_title">ऐप्लिकेशन के अपडेट</string>
+    <string name="power_usage_battery_category">बैटरी</string>
+    <string name="power_usage_charging_category">चार्जिंग</string>
     <string name="repair_mode_active_summary">रिपेयर मोड में</string>
     <string name="repair_mode_summary">डिवाइस रिपेयर करने के लिए सुरक्षित मोड</string>
     <string name="repair_mode_title">रिपेयर मोड</string>
     <string name="request_google_account_summary">Google खाता जोड़ें</string>
     <string name="reset_emoney_title">Osaifu-keitai सेवाओं का डेटा हमेशा के लिए मिटाएं</string>
+    <string name="retail_demo_title">रीटेल डेमो</string>
     <string name="reverse_charging_auto_turn_on_title">अपने-आप चालू हो जाए</string>
     <string name="reverse_charging_charging_wirelessly_message">यह सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि फ़ोन को वायरलेस तरीके से चार्ज किया जा रहा है</string>
     <string name="reverse_charging_detail_charging_overheat_message">फ़ोन के गर्म होने की वजह से, रिवर्स चार्जिंग की सुविधा इस्तेमाल नहीं की जा सकती. फ़ोन के सामान्य तापमान में हो जाने तक इंतज़ार करें और फिर से कोशिश करें</string>
@@ -318,8 +396,8 @@
 बैटरी शेयर करने की सुविधा का इस्तेमाल करने से, आपके फ़ोन की बैटरी जल्दी खत्म हो जाती है. कोई डिवाइस कनेक्ट न करने पर, बैटरी शेयर करने की सुविधा कुछ मिनटों में अपने-आप बंद हो जाती है. बेहतर तरीके से चार्ज करने के लिए, अपने फ़ोन का केस और रुकावट डालने वाली दूसरी चीज़ें हटाएं, जैसे कि मेटल का कोई सामान"</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">बैटरी शेयर करने की सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि बैटरी सेवर मोड चालू है</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">बैटरी शेयर करने की सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि फ़ोन से यूएसबी-सी वाला कोई डिवाइस जुड़ा है</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">फ़ोन चार्ज होने के दौरान, बैटरी शेयर की सुविधा का इस्तेमाल नहीं किया जा सकता</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">बैटरी शेयर करने की सुविधा का इस्तेमाल नहीं किया जा सकता, क्योंकि डिवाइस से यूएसबी-सी वाला कोई डिवाइस जुड़ा है</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">डिवाइस चार्ज होने के दौरान, बैटरी शेयर करने की सुविधा का इस्तेमाल नहीं किया जा सकता</string>
 
     <string name="reverse_charging_instructions_title">"अपने Pixel फ़ोन से दूसरे डिवाइस चार्ज करें.
 यह सुविधा आज़माने के लिए, अपने फ़ोन को उलटें और दूसरे डिवाइस को उसके ऊपर रखें."</string>
@@ -330,11 +408,11 @@
     <string name="reverse_charging_is_on_summary">चालू है / दूसरे डिवाइस चार्ज करें</string>
     <string name="reverse_charging_main_switch">बैटरी शेयर करने की सुविधा इस्तेमाल करें</string>
     <string name="reverse_charging_power_save_mode_is_on_message">यह सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि बैटरी सेवर मोड चालू है</string>
-    <string name="reverse_charging_sharing_level_message">बैटरी शेयर करने की सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि बैटरी, शेयर करने के लेवल से कम है</string>
+    <string name="reverse_charging_sharing_level_message">इस सुविधा का इस्तेमाल नहीं किया जा सकता, क्योंकि बैटरी का लेवल शेयर करने के लिए तय सीमा से कम है</string>
     <string name="reverse_charging_switch_title">अन्य डिवाइसों को अपने Pixel के पिछले हिस्से पर रखकर चार्ज करें</string>
     <string name="reverse_charging_title">बैटरी शेयर</string>
-    <string name="reverse_charging_unplug_usb_cable_message">बैटरी शेयर करने की सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि फ़ोन से यूएसबी-सी वाला कोई डिवाइस जुड़ा है</string>
-    <string name="reverse_charging_warning_summary">बैटरी शेयर करने की सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि बैटरी %1$s से कम है</string>
+    <string name="reverse_charging_unplug_usb_cable_message">इस सुविधा का इस्तेमाल नहीं किया जा सकता, क्योंकि डिवाइस से यूएसबी-सी वाला कोई डिवाइस जुड़ा है</string>
+    <string name="reverse_charging_warning_summary">इस सुविधा का इस्तेमाल नहीं किया जा सकता, क्योंकि बैटरी %1$s से कम है</string>
     <string name="reverse_charging_warning_title">बैटरी शेयर करने की सुविधा इस्तेमाल नहीं की जा सकती, क्योंकि बैटरी %1$s से कम है</string>
     <string name="robust_open_close_detection_description">इससे आपका Pixel Fold यह सटीक जानकारी दे पाता है कि वह फ़ोल्ड है या अनफ़ोल्ड. इसमें बैटरी ज़्यादा खर्च होती है.</string>
     <string name="robust_open_close_detection_title">खुलने/बंद होने का पता लगाने की सुविधा</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">फ़ोन के ज़्यादा गर्म होने की वजह से, फ़ेस अनलॉक की सुविधा सेटअप नहीं की जा सकी. फ़ोन ठंडा हो जाने पर, फिर से कोशिश करें.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">फ़ेस अनलॉक का सेटअप छोड़ें</string>
     <string name="security_settings_face_enroll_too_hot_title">फ़ोन बहुत गर्म है</string>
+    <string name="security_settings_fingerprint_description_no_face">आपके फ़िंगरप्रिंट, डिवाइस में ही सेव किए जाते हैं. उन्हें कभी भी Google को नहीं भेजा जाता.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">अपने बच्चे के फ़िंगरप्रिंट से उसका फ़ोन अनलॉक करें या ऐप्लिकेशन में उसकी पहचान की पुष्टि करें</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">आपके बच्चे के फ़िंगरप्रिंट सिर्फ़ डिवाइस पर सेव किए जाते हैं. उसे कभी भी Google को नहीं भेजा जाता</string>
     <string name="setup_suggestion_summary">बस कुछ ही चरण बाकी हैं</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">मोबाइल या वाई-फ़ाई नेटवर्क से कनेक्ट न होने पर, आपातकालीन सेवाओं को मैसेज भेजा जाता है</string>
+    <string name="supervision_twa_warning">इसे Chrome पर बिताए गए समय के तौर पर गिना जाता है</string>
     <string name="suw_limited_warranty_title">सीमित वारंटी</string>
     <string name="suw_warranty_next_button_text">आगे बढ़ें</string>
     <string name="suw_warranty_ok_button_text">ठीक है</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">स्क्रीन प्राेटेक्टर मोड</string>
     <string name="touch_sensitivity_title_v2">ज़्यादा सेंसिटिविटी</string>
     <string name="traffic_light_face_enrolling_title_accessibility">फ़ोन को अपने चेहरे के सामने रखें</string>
+    <string name="unlock_with_account_toggle_summary">अगर आपको अपना पिन या पासवर्ड याद नहीं है, तो लिंक किए गए Google खाते का इस्तेमाल करके अपना डिवाइस अनलॉक करें.</string>
+    <string name="unlock_with_account_toggle_title">Google खाते का इस्तेमाल करके अनलॉक करें</string>
+    <string name="unsupported_language_both_message">"%1$s में, TalkBack और 'चुनें और सुनें' सुविधा उपलब्ध नहीं है. इस भाषा को चुनने पर, ये सुविधाएं बंद हो जाएंगी."</string>
+    <string name="unsupported_language_both_title">क्या आपको स्क्रीन रीडर बंद करना है?</string>
+    <string name="unsupported_language_dialog_cancel">रद्द करें</string>
+    <string name="unsupported_language_dialog_turn_off">बंद करें</string>
+    <string name="unsupported_language_select_to_speak_message">"'चुनें और सुनें' सुविधा %1$s में उपलब्ध नहीं है. इस भाषा को चुनने पर, 'चुनें और सुनें' सुविधा बंद हो जाएगी."</string>
+    <string name="unsupported_language_select_to_speak_title">"क्या आपको 'चुनें और सुनें' सुविधा बंद करनी है?"</string>
+    <string name="unsupported_language_talkback_message">%1$s में TalkBack की सुविधा उपलब्ध नहीं है. इस भाषा को चुनने पर, TalkBack की सुविधा बंद हो जाएगी.</string>
+    <string name="unsupported_language_talkback_title">क्या आपको TalkBack की सुविधा बंद करनी है?</string>
+    <string name="use_contextual_cursor_title">मैजिक पॉइंटर का इस्तेमाल करें</string>
     <string name="vpn_app_bypass">चुने गए ऐप्लिकेशन के लिए इस्तेमाल न करें</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">मोबाइल और इंटरनेट सेवा देने वाली मौजूदा कंपनी के ऐप्लिकेशन</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">क्या आपको मोबाइल और इंटरनेट सेवा देने वाली कंपनी के %1$d ऐप्लिकेशन को वीपीएन इस्तेमाल करने से रोकना है?</string>
@@ -422,7 +513,7 @@
     <string name="vpn_bypass_carrier_app_toggle_description">मोबाइल और इंटरनेट सेवा देने वाली कंपनी के ऐप्लिकेशन पर, वीपीएन का इस्तेमाल करने से रोकने की सेटिंग चालू या बंद करें</string>
     <string name="vpn_bypass_carrier_description">मोबाइल और इंटरनेट सेवा देने वाली कंपनी के ऐप्लिकेशन को वीपीएन इस्तेमाल करने से रोकें</string>
     <string name="vpn_bypass_category_title">वीपीएन इस्तेमाल करने से रोके गए ऐप्लिकेशन</string>
-    <string name="vpn_bypass_description">वीपीएन इस्तेमाल करने से रोके गए ऐप्लिकेशन, वीपीएन इस्तेमाल नहीं करेंगे. मोबाइल और इंटरनेट सेवा देने वाली कुछ कंपनी के ऐप्लिकेशन, सिर्फ़ अपने नेटवर्क पर काम करते हैं.</string>
+    <string name="vpn_bypass_description">वीपीएन इस्तेमाल करने से रोके गए ऐप्लिकेशन, वीपीएन इस्तेमाल नहीं कर सकेंगे. मोबाइल और इंटरनेट सेवा देने वाली कुछ कंपनी के ऐप्लिकेशन, बिना वीपीएन के सिर्फ़ अपने नेटवर्क पर काम करते हैं.</string>
     <string name="vpn_bypass_exclude">इस्तेमाल न करें</string>
     <string name="vpn_exclude_ntf_content">आपके डिवाइस में मोबाइल और इंटरनेट सेवा देने वाली कंपनी के इंस्टॉल किए गए नए ऐप्लिकेशन हैं, जो वीपीएन के साथ काम नहीं करते</string>
     <string name="vpn_exclude_ntf_title">क्या नए ऐप्लिकेशन को वीपीएन इस्तेमाल करने से रोकना है?</string>

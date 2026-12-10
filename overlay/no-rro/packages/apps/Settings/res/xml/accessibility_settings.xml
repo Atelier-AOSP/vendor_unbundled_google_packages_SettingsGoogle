@@ -22,6 +22,20 @@
         android:title="@string/screen_reader_category_title"/>
 
     <PreferenceCategory
+        android:key="camera_category"
+        android:persistent="false"
+        android:title="@string/camera_category_title">
+
+        <Preference
+            android:key="magnifier_preference"
+            android:icon="@drawable/ic_magnifier"
+            android:persistent="false"
+            android:title="@string/accessibility_screen_magnifier_title"
+            settings:keywords="@string/keywords_magnifier"
+            settings:controller="com.google.android.settings.accessibility.MagnifierPreferenceController"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="display_category"
         android:persistent="false"
         android:title="@string/display_category_title">
@@ -60,14 +74,6 @@
             android:title="@string/accessibility_screen_magnification_title"
             settings:keywords="@string/keywords_magnification"
             settings:controller="com.android.settings.accessibility.MagnificationPreferenceController"/>
-
-        <Preference
-            android:key="magnifier_preference"
-            android:icon="@drawable/ic_magnifier"
-            android:persistent="false"
-            android:title="@string/accessibility_screen_magnifier_title"
-            settings:keywords="@string/keywords_magnifier"
-            settings:controller="com.google.android.settings.accessibility.MagnifierPreferenceController"/>
 
         <SwitchPreferenceCompat
             android:key="high_emission_frequency"

@@ -6,10 +6,12 @@ package com.google.android.settings.biometrics.udfps.factory
 
 import android.app.Application
 import android.util.Log
+import android.view.accessibility.AccessibilityManager
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.CreationExtras
 import com.android.settings.SettingsApplication
+import com.google.android.settings.biometrics.combination.interactor.AccessibilityInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.data.datasource.FingerprintManagerDataSource
 import com.google.android.settings.biometrics.fingerprint.data.repository.FingerprintsRepositoryImpl
 import com.google.android.settings.biometrics.fingerprint.factory.FingerprintDataSourceFactory
@@ -69,7 +71,9 @@ class UdfpsViewModelFactory : FingerprintViewModelFactory() {
                             )
                         ),
                         biometricsEnvironment.orientationInteractor,
-                        biometricsEnvironment.createAccessibilityInteractor(),
+                        AccessibilityInteractorImpl(
+                            application.getSystemService(AccessibilityManager::class.java)!!
+                        ),
                         biometricsEnvironment.createFingerprintEnrollInteractor(),
                         biometricsEnvironment.createFingerprintsEnrolledInteractor(),
                         biometricsEnvironment.createCanEnrollFingerprintsInteractor(),

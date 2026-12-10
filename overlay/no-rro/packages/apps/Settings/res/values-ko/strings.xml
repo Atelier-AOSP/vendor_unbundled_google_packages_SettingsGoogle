@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">음성, 음성 제어, 거동, 손, 마이크, 받아쓰기, 말하기, 제어</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">배터리 및 충전</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">요약</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s 요약</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI 생성 콘텐츠</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">배터리 사용량 요약</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"휴대전화가 충전 중일 때는 배터리 사용량과 기기 사용 시간이 측정되지 않습니다.
+일반적인 배터리 수명은 지난 14일간의 활동을 기준으로 계산됩니다.
+시스템 앱은 Pixel에 필수적인 소프트웨어이므로 사용 중지할 수 없습니다. 요약에는 사용자가 직접 사용하는 앱만 포함됩니다."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">배터리 자동 조절을 사용 설정하세요</string>
 

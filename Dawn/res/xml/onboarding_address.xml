@@ -21,6 +21,7 @@
 
     <PreferenceCategory
         android:key="onboarding_location_category"
+        android:layout="@layout/dawn_preference_category_small_padding"
         settings:selectable="false">
 
         <Preference

@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">新增帳戶</string>
     <string name="onboarding_add_location">新增地點</string>
+    <string name="onboarding_add_specific_address_v2">新增特定地址</string>
     <string name="onboarding_address_confirm_introduction">請確認你的地址 (包括先前儲存的地址) 為目前的確實地址，系統才能提供公共交通工具最新資訊。</string>
     <string name="onboarding_address_error_dialog_message">這讓你仍在家中或公司時，就能取得最新的日常往返路線公共交通工具資訊。</string>
     <string name="onboarding_address_error_dialog_title">設定居住和工作地點以繼續</string>
     <string name="onboarding_address_introduction">這讓你仍在家中或公司時，就能取得最新的日常往返路線公共交通工具資訊。</string>
     <string name="onboarding_address_introduction_link">進一步瞭解住宅和公司地址</string>
+    <string name="onboarding_address_introduction_v2">使用與「地圖」相同的 Google 帳戶和特定地址，讓你仍在家中或公司時，就能取得最新的公共交通工具資訊。</string>
     <string name="onboarding_allset_introduction">上鎖畫面通知會隨著系統瞭解你的日常往返資料而變得更實用。</string>
+    <string name="onboarding_allset_introduction_detailed">上鎖畫面通知會隨著系統瞭解你的日常往返資料而變得更實用。你可隨時前往「設定」> [模式] > [公共交通模式] 調整這些設定。</string>
     <string name="onboarding_allset_title">大功告成！</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">進一步瞭解位置權限</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">如要在裝置上接收公共交通工具日常往返的最新資訊，請將「Google 地圖」背景位置資訊設定更新至「一律允許」和「使用精確位置」。</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">背景位置資訊已開啟</string>
     <string name="onboarding_background_location_positive_content">前往「設定」開啟此功能，以便 Google 在你在家或上班時，適時提供公共交通工具資訊。</string>
     <string name="onboarding_background_location_positive_title">背景位置資訊已關閉</string>
+    <string name="onboarding_button_adjust_settings">調整設定</string>
     <string name="onboarding_button_close">關閉</string>
     <string name="onboarding_button_done">完成</string>
     <string name="onboarding_button_next">下一步</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">略過</string>
     <string name="onboarding_button_to_google_wallet">前往「Google 錢包」</string>
     <string name="onboarding_choose_account">選擇帳戶</string>
+    <string name="onboarding_choose_account_v2">選擇帳戶</string>
     <string name="onboarding_confirm_location">確認住宅和工作地點</string>
     <string name="onboarding_confirm_permissions">確認位置設定</string>
     <string name="onboarding_enable_location_dialog_message">裝置位置已關閉。請開啟此功能，允許 Google 存取你的日常往返詳細資料。</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">正在建立個人檔案</string>
     <string name="onboarding_get_started">開始使用</string>
     <string name="onboarding_home_address">住宅地址</string>
+    <string name="onboarding_home_location_v2">住宅位置</string>
     <string name="onboarding_introduction_alternative_sentence_content">設定居住和工作地點，以取得最新的日常往返路線公共交通工具資訊</string>
     <string name="onboarding_introduction_first_sentence_content">在主畫面和上鎖畫面顯示即時資訊，助你優化公共交通體驗</string>
     <string name="onboarding_introduction_first_sentence_title">快速流暢</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">只震動</string>
     <string name="onboarding_transit_mode_volume_introduction">調整乘搭公共交通工具時的音量設定</string>
     <string name="onboarding_work_address">公司地址</string>
+    <string name="onboarding_work_location_v2">工作地點</string>
     <string name="transit_mode_connectivity_settings_category">在乘搭公共交通工具時的連線設定</string>
     <string name="transit_mode_footer_introduction">取得有關出發時間、延誤和其他路線的即時最新資訊，及早掌握日常出行路線的交通情況。</string>
     <string name="transit_mode_footer_learn_more_text">設定日常出行通知</string>

@@ -29,7 +29,7 @@
     <string name="face_enrolling_posture_changed_message">Чтобы настроить фейсконтроль, телефон должен оставаться сложенным или разложенным.</string>
     <string name="face_enrolling_sensor_dirty">Протрите верхнюю часть экрана (в том числе черную панель).</string>
     <string name="face_enrolling_stay_still">Не двигайтесь в течение нескольких секунд</string>
-    <string name="face_enrolling_tilt_head_down">Опустите голову</string>
+    <string name="face_enrolling_tilt_head_down">Наклоните голову вниз</string>
     <string name="face_enrolling_tilt_head_to_arrow">Поверните голову в направлении стрелки</string>
     <string name="face_enrolling_tilt_head_up">Поднимите голову</string>
     <string name="face_enrolling_title_accessibility">Держите телефон напротив лица</string>
@@ -41,4 +41,5 @@
     <string name="face_enrolling_too_left">Переместите телефон правее</string>
     <string name="face_enrolling_too_low">Переместите телефон выше</string>
     <string name="face_enrolling_too_right">Переместите телефон левее</string>
+    <string name="restore_snackbar_msg_during_face_unlock_enrolling">Вернитесь, когда завершите настройку фейсконтроля.</string>
 </resources>

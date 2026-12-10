@@ -16,7 +16,7 @@
         android:key="onboarding_allset_transit_card_intro"
         android:title="@string/onboarding_finish_set_transit_card_introduction"/>
 
-    <com.google.android.settings.dawn.CustomizedThemeIllustrationPreference
+    <com.google.android.settings.dawn.CustomizedThemeIllustrationPreference24Dp
         android:key="onboarding_allset_preview"
         settings:dynamicColor="true"
         settings:lottie_rawRes="@raw/dawn_all_set"/>

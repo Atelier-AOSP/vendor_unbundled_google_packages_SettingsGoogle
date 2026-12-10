@@ -15,7 +15,7 @@
     <string name="adaptive_charging_main_switch_title">Používat adaptivní nabíjení</string>
     <string name="adaptive_charging_time_estimate"><b>Adaptivní nabíjení</b> • Plně nabito za %1$s</string>
     <string name="adaptive_charging_title">Adaptivní nabíjení</string>
-    <string name="adaptive_touch_sensitivity_summary">Automaticky přizpůsobovat citlivost na dotyk prostředí, aktivitám a ochraně displeje</string>
+    <string name="adaptive_touch_sensitivity_summary">Citlivost na dotyk automaticky přizpůsobovat prostředí, aktivitám a ochraně displeje</string>
     <string name="adaptive_touch_sensitivity_title">Adaptivní dotyk</string>
     <string name="adaptive_vibration_footer">K určení hlasitosti zvuku a prostředí se používají mikrofon a další senzory zařízení. Veškerý zvuk z mikrofonu se zpracovává přímo na zařízení a vzápětí se maže.</string>
     <string name="adaptive_vibration_settings_summary">Vibrace telefonu je možné automaticky přizpůsobovat prostředí (například když máte telefon v kapse nebo na hlučném místě).</string>
@@ -35,6 +35,39 @@ Udělením přístupu této aplikaci umožníte "<b>automaticky shromažďovat a
 Pokud přístup zrušíte, bude vás aplikace muset požádat o povolení k vytvoření a nahrání zprávy o chybě u každého jednotlivého hlášení o problému."</string>
     <string name="basic_battery_saver_summary">Omezuje vizuální efekty a aktivitu na pozadí. Zapne tmavý motiv, pokud už není zapnutý.</string>
     <string name="basic_battery_saver_title">Standardní spořič baterie</string>
+    <string name="battery_advance_info_battery_usage_data_error">Souhrn není k dispozici kvůli problému s vašimi nedávnými daty o baterii. Obecný přehled využití najdete níže.</string>
+    <string name="battery_advance_info_description">Zobrazte si souhrn využití aplikací a baterie, který vám pomůže zlepšit výdrž baterie. Vaše data zůstávají soukromá a nikdy neopustí vaše zařízení.</string>
+    <string name="battery_advance_info_disabled_error">Pokud chcete zobrazit souhrn, povolte aplikaci %1$s</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Používat souhrny využití baterie</string>
+    <string name="battery_advance_info_enabled_switch_title">Souhrny využití baterie</string>
+    <string name="battery_advance_info_error_action">Povolit v nastavení</string>
+    <string name="battery_advance_info_error_unavailable">Souhrn není k dispozici. Zkuste to později.</string>
+    <string name="battery_advance_info_feedback_done">Děkujeme za vaši zpětnou vazbu</string>
+    <string name="battery_advance_info_feedback_hint">Sdělte nám svůj názor</string>
+    <string name="battery_advance_info_feedback_submit">Odeslat</string>
+    <string name="battery_advance_info_feedback_title">Proč jste zvolili toto hodnocení?</string>
+    <string name="battery_advance_info_feedback_type_other">Jiné</string>
+    <string name="battery_advance_info_learn_more_description">Další informace o obsahu generovaném umělou inteligencí</string>
+    <string name="battery_advance_info_model_download_content">"Aktualizace Gemini Nano…
+Souhrn bude k dispozici za pár minut"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negativní zpětná vazba</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Nepřesné</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Nepřínosné</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Obtížně srozumitelné</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Neužitečné akce</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Chyběly informace</string>
+    <string name="battery_advance_info_no_response_error">Aplikace %1$s nereaguje. Zkuste to znovu později.</string>
+    <string name="battery_advance_info_positive_feedback_description">Pozitivní zpětná vazba</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Přesné</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Informativní</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Snadno srozumitelné</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Užitečné akce</string>
+    <string name="battery_advance_info_settings_footer">"Obvyklá výdrž baterie se počítá na základě vaší aktivity za posledních 14 dní.
+Systémové aplikace jsou pro telefon Pixel nezbytné a nelze je vypnout. Pro zjednodušení souhrny berou v potaz pouze aplikace, které aktivně používáte."</string>
+    <string name="battery_advance_info_since_last_full_charge">Souhrn od posledního úplného nabití</string>
+    <string name="battery_advance_info_update_action">Aktualizovat v Obchodě Google Play</string>
+    <string name="battery_advance_info_version_error">Pokud chcete zobrazit souhrn, aktualizujte aplikaci %1$s</string>
+    <string name="battery_advance_info_wifi_error">Pokud chcete aktualizovat Gemini Nano a zobrazit souhrn, připojte se k Wi-Fi</string>
     <string name="battery_saver_reminder_category">Připomenutí</string>
     <string name="battery_saver_reminder_switch_summary">Dostávat připomenutí, když je baterie téměř vybitá</string>
     <string name="battery_saver_reminder_switch_title">Připomenutí spořiče baterie</string>
@@ -70,6 +103,8 @@ Pokud přístup zrušíte, bude vás aplikace muset požádat o povolení k vy
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Aby bylo odemykání pohodlnější, používejte spolu s otisky prstů také odemknutí obličejem</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Nastavení odemknutí otiskem prstu</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Nastavte odemknutí otiskem prstu pro práci</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Aby bylo odemykání pohodlnější, nastavte si odemknutí obličejem</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Aby bylo odemykání pohodlnější, nastavte si odemknutí otiskem prstu</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Zrušit</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Nastavení zařízení</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Spustit diagnostiku</string>
@@ -88,6 +123,10 @@ Pokud přístup zrušíte, bude vás aplikace muset požádat o povolení k vy
     <string name="charging_optimization_remaining_time_label">Nabíjení bude hotovo do %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Bezdrátové nabíjení je dokončeno •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Bezdrátové nabíjení bude dokončeno do %1$s •</string>
+    <string name="charging_string_battery_charging">Extrémní nabíjení</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Extrémní nabíjení</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Extrémní nabíjení – Plně nabito do %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Extrémní nabíjení • Plně nabito do %1$s</string>
     <string name="clear_calling_footer">"Z důvodu ochrany vašeho soukromí funkce Čistý zvuk volání neodesílá zvuk ani konverzace do Googlu.
 
 Funkce Čistý zvuk volání funguje při volání přes Wi-Fi a ve většině sítí, pro 3G sítě dostupná není."</string>
@@ -177,6 +216,16 @@ Funkce Čistý zvuk volání funguje při volání přes Wi-Fi a ve většině 
     <string name="connectivity_helper_d2d_summary">Oznámit během hovoru druhé straně, že váš telefon má problémy s připojením</string>
     <string name="connectivity_helper_d2d_title">Sdílet údaje o připojení</string>
     <string name="connectivity_helper_footnote">Když druhá strana používá podporované zařízení a síť, můžete s ní sdílet údaje o připojení</string>
+    <string name="contextual_cursor_dashboard_summary">Ukažte na objekty na obrazovce a vyberte je, ať se na ně můžete Gemini zeptat, porovnat je nebo s nimi něco vytvořit</string>
+    <string name="contextual_cursor_footer_text">Pokud chcete používat Magický kurzor, nastavte aplikaci Google jako <annotation key="url">výchozí asistenční aplikaci</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Kouzelný kurzor není k dispozici pro účty uživatelů mladších 13 let. <annotation key="url">Další informace o Kouzelném kurzoru</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Spouštět Kouzelný kurzor zahýbáním kurzorem</string>
+    <string name="contextual_cursor_preferences_category">Předvolby</string>
+    <string name="contextual_cursor_shortcut_title">Klávesová zkratka</string>
+    <string name="contextual_cursor_speed_summary">Upravte, jak snadno se má Kouzelný kurzor aktivovat pohybem kurzoru</string>
+    <string name="contextual_cursor_speed_title">Citlivost pohybu kurzoru</string>
+    <string name="contextual_cursor_summary">Ukažte na objekty na obrazovce a vyberte je, ať se na ně můžete Gemini zeptat, porovnat je nebo s nimi něco vytvořit. LINK_BEGINDalší informace o tom, jak Kouzelný kurzor fungujeLINK_END</string>
+    <string name="contextual_cursor_title">Kouzelný kurzor</string>
     <string name="contextual_timeout_description">Pokud zařízení nepoužíváte, automaticky vypne obrazovku</string>
     <string name="contextual_timeout_title">Adaptivní časový limit</string>
     <string name="debugging_data_title">Ladicí data</string>
@@ -184,13 +233,12 @@ Funkce Čistý zvuk volání funguje při volání přes Wi-Fi a ve většině 
  "<li>Připojte se k Wi-Fi</li>"
  "<li>Znovu zapněte volání přes Wi-Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefon to automaticky zkusí později.</string>
+    <string name="desktop_os_version_title">Verze pro počítač</string>
     <string name="device_hub_summary">Zajistěte, ať zařízení běží co nejlépe</string>
     <string name="device_hub_title">Stav zařízení a podpora</string>
     <string name="discover_tips_button">Prozkoumejte tipy</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Nabíjení telefonu</string>
-    <string name="double_tap_screen_to_sleep_summary">Dvojitým klepnutím na prázdné místo na obrazovce uzamčení vypnout obrazovku.</string>
-    <string name="double_tap_screen_to_sleep_title">Dvojitým klepnutím vypnout obrazovku</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Funkce Čistý zvuk volání funguje při volání přes Wi-Fi a ve většině 
     <string name="keywords_battery_share_settings">sdílení baterie, reverzní bezdrátové nabíjení</string>
     <string name="keywords_comfort_filters">Filtry pro komfort, pohodlí pro oči, komfortní zobrazení, noční režim</string>
     <string name="keywords_contextual_screen_timeout">obrazovka, časový limit, adaptivní, kontextová</string>
-    <string name="keywords_double_tap_screen_to_sleep">přepnutí do režimu spánku dvojitým klepnutím, obrazovka uzamčení</string>
     <string name="keywords_hearing_devices">nedoslýchavost, ztráta sluchu, osobní zesilovač zvuku</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, světla, efekty, záře, oznámení, hovory, upozornění, oblíbené kontakty</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, světla, efekty, záře, asistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, světla, efekty, záře, oznámení, hovory, upozornění</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, světla, efekty, záře</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, světla, efekty, záře, oznámení, hovory, upozornění, oblíbené kontakty</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Glowbar, zářivý proužek, světelný proužek, Lightbar, světla, efekty, záře, oznámení, zprávy, konverzace, upozornění, oblíbené kontakty</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, světla, efekty, záře, asistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, světla, efekty, záře, oznámení, hovory, upozornění</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, světla, efekty, záře</string>
     <string name="keywords_limited_warranty">záruka, omezená záruka, oprava, rma, výměna</string>
     <string name="keywords_magnifier">zoom, zvětšení, slabozrakost, zvětšit</string>
     <string name="keywords_notification_sound">zvuk, hmatová odezva, vibrace, oznámení, upozornění</string>
@@ -258,22 +306,49 @@ Funkce Čistý zvuk volání funguje při volání přes Wi-Fi a ve většině 
     <string name="keywords_satellite_sos">sos přes satelit, sos</string>
     <string name="keywords_touch_sensitivity">dotyk, citlivost, citlivý, ochrana displeje, fólie, responzivní, responzivita</string>
     <string name="keywords_touch_sensitivity_settings">dotyk, adaptivní, citlivost, citlivý, ochrana displeje, fólie, responzivní, responzivita</string>
+    <string name="keywords_unlock_with_google_account">reset, obnovení, odemknutí pomocí účtu Google, obnovení lskf, reset lskf</string>
     <string name="language_picker_page">Stránka pro výběr jazyka</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Další informace</a></string>
     <string name="led_preference_title">Vzory kontrolky LED</string>
     <string name="legal_source_code_description">Podrobnosti o zdrojovém kódu komponent, který byl zpřístupněn jako open source, naleznete v centru nápovědy k telefonům Pixel.</string>
     <string name="legal_source_code_title">Zdrojový kód</string>
+    <string name="light_animations_aria_color_blue">Modrá</string>
+    <string name="light_animations_aria_color_cyan">Azurová</string>
+    <string name="light_animations_aria_color_green">Zelená</string>
+    <string name="light_animations_aria_color_orange">Oranžová</string>
+    <string name="light_animations_aria_color_pink">Růžová</string>
+    <string name="light_animations_aria_color_purple">Nachová</string>
+    <string name="light_animations_aria_color_red">Červená</string>
+    <string name="light_animations_aria_color_soft_red">Jemně červená</string>
+    <string name="light_animations_aria_color_teal">Modrozelená</string>
+    <string name="light_animations_aria_color_white">Bílá</string>
+    <string name="light_animations_aria_color_yellow">Žlutá</string>
+    <string name="light_animations_aria_none">Žádné světlo</string>
+    <string name="light_animations_btn_done">Hotovo</string>
+    <string name="light_animations_btn_preview">Zobrazit náhled</string>
+    <string name="light_animations_calls_only">Pouze volání</string>
+    <string name="light_animations_calls_title">Telefonní hovory</string>
     <string name="light_animations_category_when_to_use">Spravovat</string>
-    <string name="light_animations_description">Užívejte si přítomnost, aniž by vám uniklo něco důležitého. [Pixel Glow] vás jemným světlem a barvou na zadní straně zařízení informuje o důležité aktivitě, když je zařízení položené displejem dolů.</string>
-    <string name="light_animations_favorite_calls_summary">Jemná světla, když vám volají oblíbené kontakty</string>
+    <string name="light_animations_description">Užívejte si přítomnost, aniž by vám uniklo něco důležitého. HiLight vás jemným světlem a barvou na zadní straně zařízení informuje o důležité aktivitě, když je zařízení položené displejem dolů.</string>
+    <string name="light_animations_favorite_calls_summary">Rozsvítí se, když vám zavolají oblíbené kontakty</string>
     <string name="light_animations_favorite_calls_title">Volání od oblíbených kontaktů</string>
+    <string name="light_animations_favorite_message_summary">Rozsvítí se, když vám oblíbené kontakty pošlou zprávu</string>
+    <string name="light_animations_favorite_message_title">Zprávy od oblíbených kontaktů</string>
     <string name="light_animations_feedback_summary">Handsfree interakce s využitím vizuální zpětné vazby</string>
     <string name="light_animations_feedback_title">Mluvení s Gemini</string>
-    <string name="light_animations_footer_note">Pokud jste citliví na světlo, používejte funkci Pixel Glow opatrně. Pokud máte zapnutá světelná oznámení, neuvidíte u příchozích hovorů Pixel Glow.</string>
-    <string name="light_animations_illustration_content_description">Náhledová animace Pixel Glow</string>
-    <string name="light_animations_summary">Když je zařízení displejem dolů, budete informováni pomocí jemného světla a barev</string>
-    <string name="light_animations_switch_title">Použít Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_footer_note">Pokud jste citliví na světlo, používejte funkci HiLight opatrně. Pokud máte zapnutá světelná oznámení, neuvidíte u příchozích hovorů HiLight.</string>
+    <string name="light_animations_illustration_content_description">Náhledová animace HiLight</string>
+    <string name="light_animations_messages_title">Zprávy</string>
+    <string name="light_animations_picker_subtitle">Vyberte barvu pro %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Vyberte barvu</string>
+    <string name="light_animations_picker_title">HiLight pro oblíbené</string>
+    <string name="light_animations_picker_title_contact">HiLight pro %1$s</string>
+    <string name="light_animations_preview_enabled">Náhled je zapnutý</string>
+    <string name="light_animations_summary">Když je zařízení displejem dolů, budete informováni pomocí jemného světla a barev.</string>
+    <string name="light_animations_switch_title">Používat HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Zapnout</string>
+    <string name="light_animations_turn_on_in_settings">Nejdřív zapněte v nastavení HiLight</string>
     <string name="limited_warranty_introduction">Klepnutím na zemi, ve které jste toto zařízení zakoupili, zobrazíte záruku. Záruka je také k dispozici na adrese g.co/devicewarranty.</string>
     <string name="limited_warranty_title">Omezená záruka</string>
     <string name="night_light_intensity_title">Intenzita</string>
@@ -302,11 +377,14 @@ Funkce Čistý zvuk volání funguje při volání přes Wi-Fi a ve většině 
     <string name="phone_ringtone_title">Vyzvánění</string>
     <string name="play_application_detail_indication_summary">Kontrola dostupnosti aktualizací</string>
     <string name="play_application_update_entry_title">Aktualizace aplikací</string>
+    <string name="power_usage_battery_category">Baterie</string>
+    <string name="power_usage_charging_category">Nabíjení</string>
     <string name="repair_mode_active_summary">V režimu opravy</string>
     <string name="repair_mode_summary">Bezpečné prostředí pro opravu zařízení</string>
     <string name="repair_mode_title">Režim opravy</string>
     <string name="request_google_account_summary">Přidat účet Google</string>
     <string name="reset_emoney_title">Vymazat data služeb Osaifu-keitai</string>
+    <string name="retail_demo_title">Prodejní ukázka</string>
     <string name="reverse_charging_auto_turn_on_title">Zapínat automaticky</string>
     <string name="reverse_charging_charging_wirelessly_message">Nedostupné, protože se telefon bezdrátově nabíjí</string>
     <string name="reverse_charging_detail_charging_overheat_message">Není k dispozici kvůli teplotě. Počkejte, až se telefon zchladí, a zkuste to znovu</string>
@@ -358,6 +436,7 @@ Otočte telefon a zkuste to."</string>
     <string name="security_settings_face_enroll_too_hot_message">Nastavení odemknutí obličejem nelze dokončit, protože je telefon příliš zahřátý. Zkuste to později, až telefon zchladne.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Přeskočit odemknutí obličejem</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefon je příliš zahřátý</string>
+    <string name="security_settings_fingerprint_description_no_face">Otisky prstů se ukládají jen v zařízení a nikdy se neposílají do Googlu.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Používejte otisk prstu dítěte k odemykání telefonu a ověřování totožnosti v aplikacích</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Otisky prstů dítěte se ukládají jen na zařízení a nikdy se neodesílají do Googlu</string>
     <string name="setup_suggestion_summary">Ještě pár kroků</string>
@@ -382,7 +461,7 @@ Otočte telefon a zkuste to."</string>
     <string name="software_update_up_to_date_summary">Aktuální</string>
     <string name="software_update_up_to_specific_date_summary">Aktualizováno %1$s</string>
     <string name="software_update_update_available_summary">K dispozici je aktualizace</string>
-    <string name="sound_vibration_patterns_category_title">Zvukové a vibrační vzorce</string>
+    <string name="sound_vibration_patterns_category_title">Zvuky a vibrace</string>
     <string name="spatial_audio_head_tracking_available">Sledování hlavy je k dispozici</string>
     <string name="spatial_audio_head_tracking_unavailable">Sledování hlavy není k dispozici</string>
     <string name="speed_boost_summary_off">Vypnuto</string>
@@ -390,6 +469,7 @@ Otočte telefon a zkuste to."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Komunikujte pomocí zpráv s tísňovými linkami, i když se nemůžete připojit k mobilní síti ani k Wi-Fi</string>
+    <string name="supervision_twa_warning">Počítá se jako čas v Chromu</string>
     <string name="suw_limited_warranty_title">Omezená záruka</string>
     <string name="suw_warranty_next_button_text">Další</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Otočte telefon a zkuste to."</string>
     <string name="touch_sensitivity_title">Režim ochrany displeje</string>
     <string name="touch_sensitivity_title_v2">Zvýšená citlivost</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Podržte si telefon před obličejem</string>
+    <string name="unlock_with_account_toggle_summary">Pokud zapomenete PIN nebo heslo, odemkněte zařízení pomocí propojeného účtu Google.</string>
+    <string name="unlock_with_account_toggle_title">Odemknout pomocí účtu Google</string>
+    <string name="unsupported_language_both_message">Funkce TalkBack a Poslech vybraného textu nejsou v jazyce %1$s k dispozici. Pokud vyberete tento jazyk, vypnou se.</string>
+    <string name="unsupported_language_both_title">Vypnout čtečku obrazovky?</string>
+    <string name="unsupported_language_dialog_cancel">Zrušit</string>
+    <string name="unsupported_language_dialog_turn_off">Vypnout</string>
+    <string name="unsupported_language_select_to_speak_message">Poslech vybraného textu není v jazyce %1$s k dispozici. Pokud vyberete tento jazyk, Poslech vybraného textu se vypne.</string>
+    <string name="unsupported_language_select_to_speak_title">Vypnout Poslech vybraného textu?</string>
+    <string name="unsupported_language_talkback_message">Funkce TalkBack není v jazyce %1$s k dispozici. Pokud vyberete tento jazyk, TalkBack se vypne.</string>
+    <string name="unsupported_language_talkback_title">Vypnout TalkBack?</string>
+    <string name="use_contextual_cursor_title">Používat Kouzelný kurzor</string>
     <string name="vpn_app_bypass">Vyloučit vybrané aplikace</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Aktuální aplikace operátora</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Vyloučit aplikace operátora (celkem %1$d) z VPN?</string>

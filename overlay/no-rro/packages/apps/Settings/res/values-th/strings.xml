@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">ในหน้าจอถัดไป ให้หมุนศีรษะเพื่อจับภาพใบหน้าทุกมุม</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">ตั้งค่าสำหรับการมองหรือการขยับศีรษะที่จำกัด</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">ตั้งค่าสำหรับผู้มีข้อจำกัดด้านการมองเห็นหรือการขยับศีรษะ</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">ต้องลืมตา</string>
@@ -137,6 +137,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">เสียง, การควบคุมด้วยเสียง, การเคลื่อนไหว, มือ, ไมค์, ไมโครโฟน, การพิมพ์ตามคำบอก, พูดคุย, ควบคุม</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">แบตเตอรี่และการชาร์จ</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">สรุป</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">ข้อมูลสรุปสำหรับ %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">เนื้อหาที่ AI สร้างขึ้น</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ข้อมูลสรุปการใช้งานแบตเตอรี่</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ระบบจะไม่วัดการใช้งานแบตเตอรี่และเวลาอยู่หน้าจอขณะที่กำลังชาร์จโทรศัพท์
+ระยะเวลาการใช้งานแบตเตอรี่ปกติจะคำนวณโดยอิงตามกิจกรรมในช่วง 14 วันที่ผ่านมา
+แอปของระบบเป็นซอฟต์แวร์สำคัญสำหรับ Pixel และปิดไม่ได้ เพื่อให้เข้าใจง่าย สรุปจึงรวมเฉพาะแอปที่คุณใช้งานอยู่"</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">เปิดแบตเตอรี่แบบปรับอัตโนมัติ</string>

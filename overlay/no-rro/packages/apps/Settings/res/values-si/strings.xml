@@ -144,6 +144,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">හඬ, හඬ පාලනය, මෝටරය, අත, මයික්, මයික්‍රෆෝනය, අනුලේඛනය, කතාව, පාලනය</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">බැටරිය සහ ආරෝපණය</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">සාරාංශය</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s සඳහා සාරාංශය</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-ජනනය කළ අන්තර්ගතය</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">බැටරි භාවිත සාරාංශ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"දුරකථනය ආරෝපණය වන අතරතුර බැටරි භාවිතය සහ තිර කාලය මනිනු නොලැබේ.
+සාමාන්‍ය බැටරි ආයු කාලය ඔබේ අවසන් දින 14 තුළ ක්‍රියාකාරකම් මත පදනම්ව ගණනය කරනු ලැබේ.
+පද්ධති යෙදුම් ඔබේ Pixel සඳහා අත්‍යවශ්‍ය මෘදුකාංග වන අතර ක්‍රියා විරහිත කළ නොහැකි ය. පහසු කිරීමට, සාරාංශවලට ඔබ සක්‍රියව භාවිතා කරන යෙදුම් පමණක් ඇතුළත් වේ."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">අනුවර්තනීය බැටරිය ක්‍රියාත්මක කරන්න</string>
 

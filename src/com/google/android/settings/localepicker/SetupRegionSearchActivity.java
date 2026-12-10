@@ -9,13 +9,11 @@ import android.app.settings.SettingsEnums;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.Editable;
-import android.text.TextUtils;
 import android.text.TextWatcher;
 import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewTreeObserver;
-import android.widget.Filter;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
@@ -25,7 +23,6 @@ import androidx.appcompat.widget.AppCompatImageView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.internal.app.LocaleHelper;
 import com.android.internal.app.LocaleStore;
 import com.android.settings.overlay.FeatureFactory;
 
@@ -38,11 +35,6 @@ import com.google.android.setupdesign.template.FloatingBackButtonMixin;
 import com.google.android.setupdesign.template.HeaderMixin;
 import com.google.android.setupdesign.util.ThemeHelper;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Locale;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
 
 public class SetupRegionSearchActivity extends Activity implements TextWatcher {
     private static final String TAG = "SetupRegionSearchActivity";
@@ -53,13 +45,9 @@ public class SetupRegionSearchActivity extends Activity implements TextWatcher {
     private AppCompatImageView mClearSearchQueryButton;
     private boolean mIsNumberingMode;
     private LocaleStore.LocaleInfo mLocaleInfo;
-    private List<LocaleStore.LocaleInfo> mLocaleOptions;
-    private List<LocaleStore.LocaleInfo> mOriginalLocaleInfos;
-    private CharSequence mPrefix;
     private RecyclerView mRecyclerView;
     private AppCompatEditText mSearchActionBarText;
     private SetupLocalePickerListController mSetupLocalePickerListController;
-    private SearchFilter mSearchFilter = null;
     private ViewTreeObserver.OnGlobalFocusChangeListener mFocusChangeListener = null;
 
     @Override
@@ -273,77 +261,15 @@ public class SetupRegionSearchActivity extends Activity implements TextWatcher {
         mSetupLocalePickerListController.setLocaleSelectedListener(localeSelectedListener);
         mSetupLocalePickerListController.displayScreen(mAdapter);
         if (mSetupLocalePickerListController != null) {
-            mOriginalLocaleInfos = mSetupLocalePickerListController.getSupportedLocaleList();
-            mOriginalLocaleInfos.addAll(mSetupLocalePickerListController.getSuggestedLocaleList());
+            mSetupLocalePickerListController.initializeSearchData();
         }
     }
 
     private void filterSearch(String query) {
-        if (mSearchFilter == null) {
-            mSearchFilter = new SearchFilter();
-        }
-        if (mOriginalLocaleInfos == null) {
-            Log.w(TAG, "Locales haven't loaded completely yet, so nothing can be filtered");
+        if (mSetupLocalePickerListController == null) {
+            Log.w(TAG, "SetupLocalePickerListController is null, so nothing can be filtered");
         } else {
-            mSearchFilter.filter(query);
-        }
-    }
-
-    class SearchFilter extends Filter {
-        @Override
-        protected FilterResults performFiltering(CharSequence prefix) {
-            FilterResults results = new FilterResults();
-            mPrefix = prefix;
-            if (TextUtils.isEmpty(prefix)) {
-                results.values = mOriginalLocaleInfos;
-                results.count = mOriginalLocaleInfos.size();
-                return results;
-            }
-            List<LocaleStore.LocaleInfo> newList = new ArrayList<>(mOriginalLocaleInfos);
-            Locale locale = Locale.getDefault();
-            String prefixString = LocaleHelper.normalizeForSearch(prefix.toString(), locale);
-            final ArrayList<LocaleStore.LocaleInfo> newValues = new ArrayList<>();
-            final int count = newList.size();
-            for (int i = 0; i < count; i++) {
-                final LocaleStore.LocaleInfo value = newList.get(i);
-                final String nameToCheck =
-                        LocaleHelper.normalizeForSearch(value.getFullNameInUiLanguage(), locale);
-                final String nativeNameToCheck =
-                        LocaleHelper.normalizeForSearch(value.getFullNameNative(), locale);
-                if (wordMatches(nativeNameToCheck, prefixString)
-                        || wordMatches(nameToCheck, prefixString)) {
-                    if (!newValues.contains(value)) {
-                        newValues.add(value);
-                    }
-                }
-            }
-            results.values = newValues;
-            results.count = newValues.size();
-            return results;
-        }
-
-        @Override
-        protected void publishResults(CharSequence constraint, FilterResults results) {
-            if (mSetupLocalePickerListController == null) {
-                Log.d(TAG, "publishResults(), can not get item.");
-                return;
-            }
-            mLocaleOptions = (List<LocaleStore.LocaleInfo>) results.values;
-            mSetupLocalePickerListController.onSearchListChanged(mLocaleOptions, mPrefix);
-        }
-
-        private boolean wordMatches(String valueText, String prefixString) {
-            if (valueText == null) {
-                return false;
-            }
-            if (valueText.startsWith(prefixString)) {
-                return true;
-            }
-            Matcher matcher = Pattern.compile("^.*?\\((.*)").matcher(valueText);
-            if (matcher.find()) {
-                return matcher.group(1).startsWith(prefixString);
-            }
-            return false;
+            mSetupLocalePickerListController.getFilter().filter(query);
         }
     }
 

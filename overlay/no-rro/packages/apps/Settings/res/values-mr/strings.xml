@@ -144,6 +144,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">व्हॉइस, व्हॉइस नियंत्रण, मोटर, हात, माइक, मायक्रोफोन, डिक्टेशन, बोलणे, नियंत्रण</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">बॅटरी आणि चार्जिंग</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">सारांश</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s साठी सारांश</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI द्वारे जनरेट केलेला आशय</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">बॅटरी वापराचे सारांश</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"फोन चार्ज होत असताना बॅटरी वापर आणि स्क्रीन वेळ मोजला जात नाही.
+तुमच्या मागील १४ दिवसांतील अ‍ॅक्टिव्हिटीनुसार बॅटरी लाइफ मोजले जाते.
+तुमच्या Pixel साठी सिस्टीम ॲप्स आवश्यक सॉफ्टवेअर असतात आणि ती बंद करता येत नाहीत. सोप्या भाषेत सांगायचे, तर सारांशामध्ये फक्त तुम्ही सक्रियपणे वापरत असलेल्या ॲप्सचाच समावेश असतो."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ॲडॅप्टिव्ह बॅटरी सुरू करा</string>
 
@@ -177,7 +194,7 @@
     <string name="keywords_gesture">जेश्चर, हालचाली</string>
 
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="sound_dashboard_summary">व्हॉल्यूम आणि हॅप्टिक</string>
+    <string name="sound_dashboard_summary">व्हॉल्यूम आणि हॅप्टिक्स</string>
 
     <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
     <string name="permissions_usage_summary">ॲप आणि AI असिस्टंट ॲक्टिव्हिटी</string>

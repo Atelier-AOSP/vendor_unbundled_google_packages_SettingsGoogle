@@ -30,6 +30,7 @@ import androidx.fragment.app.FragmentActivity;
 
 import com.android.settings.SetupWizardUtils;
 import com.android.settings.Utils;
+import com.android.settings.biometrics.BiometricsOnboardingProto.Modality;
 import com.android.settings.biometrics.BiometricsOnboardingProto.OnboardingAction;
 import com.android.settings.biometrics.BiometricsOnboardingProto.OnboardingScreen;
 import com.android.settings.biometrics.face.FaceAttentionController;
@@ -131,11 +132,16 @@ public class FaceEnrollConfirmation extends FragmentActivity implements OnBackIn
                 FeatureFactory.getFeatureFactory()
                         .getBiometricsFeatureProvider()
                         .getBiometricsLogger();
-        if (mOnboardingEvent == null && mBiometricsLogger != null) {
-            OnboardingEvent onboardingEventFromIntent = getOnboardingEventFromIntent(getIntent());
-            mOnboardingEvent = onboardingEventFromIntent;
-            if (onboardingEventFromIntent != null) {
-                onboardingEventFromIntent.setEnrolledCount(enrolledCount);
+        if (mBiometricsLogger != null) {
+            mBiometricsLogger.logEnrollmentSuccess(
+                    Modality.MODALITY_FACE_VALUE, mUserId, enrolledCount);
+            if (mOnboardingEvent == null) {
+                OnboardingEvent onboardingEventFromIntent =
+                        getOnboardingEventFromIntent(getIntent());
+                mOnboardingEvent = onboardingEventFromIntent;
+                if (onboardingEventFromIntent != null) {
+                    onboardingEventFromIntent.setEnrolledCount(enrolledCount);
+                }
             }
         }
         if (BiometricsLogger.LOGGABLE) {
@@ -273,8 +279,15 @@ public class FaceEnrollConfirmation extends FragmentActivity implements OnBackIn
     }
 
     private void applyIllustrationLottieThemeColor() {
+        if (isDesktopColorsFaceConfirmationEnabled(getApplicationContext())) {
+            LottieColorUtils.applyIlloColors(getApplicationContext(), mLockScreenBypassLottie);
+            return;
+        }
         ArrayList<String> colorPalette = new ArrayList<>();
-        Collections.addAll(colorPalette, getResources().getStringArray(R.array.face_unlock_bypass));
+        Collections.addAll(
+                colorPalette,
+                getResources()
+                        .getStringArray(com.android.settings.R.array.face_education_illustration));
         LottieAnimationHelper.get()
                 .applyColor(getApplicationContext(), mLockScreenBypassLottie, colorPalette);
     }
@@ -570,5 +583,10 @@ public class FaceEnrollConfirmation extends FragmentActivity implements OnBackIn
                             + mOnboardingEvent.getScreenInfos());
         }
         mActions.clear();
+    }
+
+    public static boolean isDesktopColorsFaceConfirmationEnabled(Context context) {
+        return context.getResources()
+                .getBoolean(R.bool.config_enable_desktop_colors_face_confirmation);
     }
 }

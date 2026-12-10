@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">голос, голосове керування, автоматично, рука, мікрофон, диктування, голос, керування</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Акумулятор і заряджання</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Підсумок</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Підсумок за %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Контент, створений ШІ</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Зведені дані щодо використання заряду акумулятора</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Коли телефон заряджається, дані про використання заряду акумулятора й час використання пристрою не збираються.
+Час роботи акумулятора у звичайному режимі обчислюється на основі даних про вашу активність за останні 14 днів.
+Системні додатки важливі для роботи пристрою Pixel, тому їх не можна вимкнути. Для спрощення у зведених даних указано лише додатки, які ви активно використовуєте."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Увімкніть адаптивне енергоспоживання</string>
 
@@ -185,7 +202,7 @@
     <string name="usb_use_file_transfers">Передавання файлів/Android Auto</string>
 
     <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="display_dashboard_summary">Темна тема, розмір шрифту, сенсорний ввід</string>
+    <string name="display_dashboard_summary">Темна тема, розмір шрифту, сенсорне введення</string>
 
     <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
     <string name="automatic_storage_manager_settings">Розумна пам’ять</string>

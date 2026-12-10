@@ -14,7 +14,7 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.preferenceHierarchy
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.google.android.settings.R
 import kotlinx.coroutines.CoroutineScope
 
@@ -41,6 +41,9 @@ class TouchSensitivityScreen : PreferenceScreenMixin, PreferenceAvailabilityProv
     override val availabilityDescription: String =
         "The device must support showing the touch sensitivity settings."
 
+    override val indexable: Boolean
+        get() = true
+
     override fun getMetricsCategory(): Int = SettingsEnums.TOUCH_SENSITIVITY_SETTINGS
 
     override fun isFlagEnabled(context: Context): Boolean = true
@@ -50,8 +53,8 @@ class TouchSensitivityScreen : PreferenceScreenMixin, PreferenceAvailabilityProv
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent =
         makeLaunchIntent(context, TouchSensitivitySettingsActivity::class.java, metadata?.key)
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability(): Stability =
+        Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         context.resources.getBoolean(R.bool.config_show_touch_sensitivity)

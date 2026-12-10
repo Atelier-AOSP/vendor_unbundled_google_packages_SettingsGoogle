@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Engade unha conta</string>
     <string name="onboarding_add_location">Engade unha localización</string>
+    <string name="onboarding_add_specific_address_v2">Engade un enderezo específico</string>
     <string name="onboarding_address_confirm_introduction">Confirma se os teus enderezos son os correctos, incluídos os que gardases anteriormente. É necesario que o fagas para poder proporcionarche información actualizada sobre o transporte público.</string>
     <string name="onboarding_address_error_dialog_message">Deste xeito, poderás recibir con tempo información actualizada acerca dos teus percorridos diarios cando esteas no traballo ou na casa</string>
     <string name="onboarding_address_error_dialog_title">Define o lugar de traballo e a casa para continuar</string>
     <string name="onboarding_address_introduction">Deste xeito, poderás recibir con tempo información actualizada acerca dos teus percorridos diarios cando esteas no traballo ou na casa.</string>
     <string name="onboarding_address_introduction_link">Máis información sobre os enderezos particulares e do traballo</string>
+    <string name="onboarding_address_introduction_v2">Usa a mesma Conta de Google que Maps e un enderezo específico para recibir información actualizada sobre o transporte público cando esteas na casa ou no traballo.</string>
     <string name="onboarding_allset_introduction">As notificacións da pantalla de bloqueo serán máis útiles a medida que aprendan o teu percorrido diario.</string>
+    <string name="onboarding_allset_introduction_detailed">As notificacións da pantalla de bloqueo serán máis útiles a medida que aprendan o teu percorrido diario. Podes axustar estas opcións de configuración en calquera momento en Configuración > Modos > Modo de transporte público.</string>
     <string name="onboarding_allset_title">Xa está todo listo</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Máis información sobre os permisos de localización</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Para recibir no dispositivo información actualizada sobre os teus percorridos diarios en transporte público, actualiza a configuración da localización en segundo plano en Google Maps e cámbiaa a Permitir sempre e Usar a localización precisa.</string>
@@ -27,6 +30,7 @@ O cambio desta opción pode afectar outras funcións de Maps."</string>
     <string name="onboarding_background_location_negative_title">A localización en segundo plano está activada</string>
     <string name="onboarding_background_location_positive_content">Activa esta opción en Configuración para que Google che poida enviar información actualizada sobre o transporte público cando esteas na casa ou no traballo.</string>
     <string name="onboarding_background_location_positive_title">A localización en segundo plano está desactivada</string>
+    <string name="onboarding_button_adjust_settings">Axustar configuración</string>
     <string name="onboarding_button_close">Pechar</string>
     <string name="onboarding_button_done">Feito</string>
     <string name="onboarding_button_next">Seguinte</string>
@@ -34,6 +38,7 @@ O cambio desta opción pode afectar outras funcións de Maps."</string>
     <string name="onboarding_button_skip">Omitir</string>
     <string name="onboarding_button_to_google_wallet">Ir a Google Wallet</string>
     <string name="onboarding_choose_account">Escolle unha conta</string>
+    <string name="onboarding_choose_account_v2">Seleccionar unha conta</string>
     <string name="onboarding_confirm_location">Confirma a localización da casa e a do traballo</string>
     <string name="onboarding_confirm_permissions">Confirma a configuración de localización</string>
     <string name="onboarding_enable_location_dialog_message">Tes a localización do dispositivo desactivada. Actívaa para que Google poida acceder aos detalles dos teus percorridos diarios.</string>
@@ -47,6 +52,7 @@ O cambio desta opción pode afectar outras funcións de Maps."</string>
     <string name="onboarding_finish_title">Estase creando o perfil</string>
     <string name="onboarding_get_started">Comezar</string>
     <string name="onboarding_home_address">Enderezo da casa</string>
+    <string name="onboarding_home_location_v2">Localización da casa</string>
     <string name="onboarding_introduction_alternative_sentence_content">Define o lugar de traballo e a casa para recibir con tempo información actualizada relacionada cos teus percorridos diarios</string>
     <string name="onboarding_introduction_first_sentence_content">Optimiza a túa experiencia no transporte público grazas á información actualizada que recibirás na pantalla de inicio e a de bloqueo</string>
     <string name="onboarding_introduction_first_sentence_title">Rápido e sinxelo</string>
@@ -85,6 +91,7 @@ Poida que se trate dun problema temporal. Téntao de novo ou conéctate a outra 
     <string name="onboarding_transit_mode_vibrate_only">Só vibración</string>
     <string name="onboarding_transit_mode_volume_introduction">Axusta a configuración do volume mentres estás no transporte público</string>
     <string name="onboarding_work_address">Enderezo do traballo</string>
+    <string name="onboarding_work_location_v2">Localización do traballo</string>
     <string name="transit_mode_connectivity_settings_category">Conectividade no transporte público</string>
     <string name="transit_mode_footer_introduction">Mantente ao corrente do relacionado cos teus percorridos diarios grazas á información actualizada en tempo real referente aos horarios de saída, atrasos e rutas alternativas.</string>
     <string name="transit_mode_footer_learn_more_text">Configurar as notificacións sobre percorridos diarios</string>

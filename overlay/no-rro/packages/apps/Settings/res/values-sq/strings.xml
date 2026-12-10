@@ -144,6 +144,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">zëri, kontrolli zanor, aftësitë motorike, dora, mikrofoni, mikrofon, diktim, flas, kontrolloj</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Bateria dhe karikimi</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Përmbledhja</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Përmbledhja për ditën %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Përmbajtje e gjeneruar nga IA-ja</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Përmbledhjet e përdorimit të baterisë</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Përdorimi i baterisë dhe koha para ekranit nuk maten ndërsa telefoni është në karikim.
+Kohëzgjatja e zakonshme e baterisë llogaritet bazuar në 14 ditët e fundit të aktivitetit tënd.
+Aplikacionet e sistemit janë softuerë thelbësorë për pajisjen tënde Pixel dhe nuk mund të çaktivizohen. Për ta thjeshtuar, përmbledhjet përfshijnë vetëm aplikacionet që përdor në mënyrë aktive."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aktivizo \"Baterinë me përshtatje\"</string>
 

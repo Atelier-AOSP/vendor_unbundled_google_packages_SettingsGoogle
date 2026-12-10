@@ -7,7 +7,7 @@
     <string name="delete_all_fps_dialog_delete_button">Қазір реттеу</string>
     <string name="delete_all_fps_dialog_title">Саусақ ізімен ашу функциясын орнату керек пе?</string>
     <string name="fingerprint_enroll_finish_footer_button_add">Тағы бір саусақ ізін қосу</string>
-    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Саусақ ізімен ашу функциясын неғұрлым көп пайдалансаңыз, соғұрлым жақсарады. Одан да көп саусақ ізін енгізе аласыз.</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Саусақ ізімен ашу функциясын неғұрлым көп пайдалансаңыз, оның жұмысы соғұрлым жақсарады. Ыңғайыңыз үшін басқа саусақтарды да енгізе аласыз.</string>
     <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Саусақ ізімен ашу функциясын неғұрлым көп пайдалансаңыз, оның жұмысы соғұрлым жақсарады. Ыңғайыңыз үшін басқа саусақтарды да енгізе аласыз.</string>
     <string name="fingerprint_enroll_finish_title">Жақсы!</string>
     <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">1 саусақ ізі сақталды</string>
@@ -27,6 +27,7 @@
     <string name="frr_notification_set_face_unlock_description">Саусақтарыңыз дымқыл болып, саусақ ізі танылмаған кезде, бет тану функциясын пайдаланыңыз.</string>
     <string name="frr_notification_set_face_unlock_title">Бет тану функциясын реттеу</string>
     <string name="frr_notification_title">Саусақ ізімен ашу функциясына қатысты мәселе шықты ма?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Саусақ ізімен ашу функциясын реттеуді аяқтағаннан кейін, қайта тексеріп көріңіз.</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt; веб-бетінен толық ақпарат алыңыз.</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Бетіңіздің үлгісі тек құрылғыда сақталады және ешқашан Google-ға жіберілмейді.</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Барынша тиімді пайдалану үшін саусақ ізімен ашу функциясымен қатар бет тану функциясын да реттеңіз.</string>
@@ -35,6 +36,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Саусағыңыздың іздері тек құрылғыда сақталады және ешқашан Google-ға жіберілмейді.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Барынша тиімді пайдалану үшін 2 немесе одан да көп саусақ ізін қосып, бет тану функциясын реттеңіз.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Толық ақпарат: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Барынша тиімді пайдалану үшін 2 немесе одан да көп саусақ ізін қосыңыз.</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Орындалу жолағы. %2$s үшін екі рет түртіңіз.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Саусағыңызды сканерде ұстап тұрып, діріл сезілгенде жіберіңіз. Әр жолы тек 1 саусақты қоса аласыз.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Орындалу жолағы толғанша, саусағыңызды сканерде ұстап тұрыңыз. Әр жолы тек 1 саусақты қоса аласыз.</string>

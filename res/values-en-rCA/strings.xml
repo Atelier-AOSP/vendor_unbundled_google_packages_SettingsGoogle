@@ -35,6 +35,39 @@ Granting access will allow this app to "<b>automatically collect and upload bug 
 Revoking access will require the app to request your permission to collect and upload a bug report for each individual issue report."</string>
     <string name="basic_battery_saver_summary">Limits visual effects and background activity. Turns on dark theme, if not already on.</string>
     <string name="basic_battery_saver_title">Standard Battery Saver</string>
+    <string name="battery_advance_info_battery_usage_data_error">Summary unavailable because of an issue with your recent battery data. See below for a general overview of your usage.</string>
+    <string name="battery_advance_info_description">See a summary of your app and battery usage to help improve your battery life. Your data stays private and never leaves your device.</string>
+    <string name="battery_advance_info_disabled_error">Enable %1$s app to see summary</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Use battery usage summaries</string>
+    <string name="battery_advance_info_enabled_switch_title">Battery usage summaries</string>
+    <string name="battery_advance_info_error_action">Enable in settings</string>
+    <string name="battery_advance_info_error_unavailable">Summary not available. Check later.</string>
+    <string name="battery_advance_info_feedback_done">Thanks for the feedback</string>
+    <string name="battery_advance_info_feedback_hint">Share your feedback with us</string>
+    <string name="battery_advance_info_feedback_submit">Submit</string>
+    <string name="battery_advance_info_feedback_title">Why did you choose this rating?</string>
+    <string name="battery_advance_info_feedback_type_other">Other</string>
+    <string name="battery_advance_info_learn_more_description">Learn more about AI generated content</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano updating...
+Summary will be available in a few minutes"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negative feedback</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Inaccurate</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Not insightful</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Hard to understand</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Poor actions</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Missing information</string>
+    <string name="battery_advance_info_no_response_error">%1$s not responding. Check back later.</string>
+    <string name="battery_advance_info_positive_feedback_description">Positive feedback</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Accurate</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Insightful</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Easy to understand</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Useful actions</string>
+    <string name="battery_advance_info_settings_footer">"Usual battery life is calculated based on your last 14 days of activity.
+System apps are essential software for your Pixel and can’t be turned off. To simplify, summaries only include the apps you actively use."</string>
+    <string name="battery_advance_info_since_last_full_charge">Summary since last full charge</string>
+    <string name="battery_advance_info_update_action">Update in Google Play Store</string>
+    <string name="battery_advance_info_version_error">Update %1$s app to see summary</string>
+    <string name="battery_advance_info_wifi_error">Connect to Wi-Fi to update Gemini Nano and see summary</string>
     <string name="battery_saver_reminder_category">Reminders</string>
     <string name="battery_saver_reminder_switch_summary">Get reminders when battery is low</string>
     <string name="battery_saver_reminder_switch_title">Battery Saver reminders</string>
@@ -70,6 +103,8 @@ Revoking access will require the app to request your permission to collect and u
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">To make unlocking more convenient, use Fingerprint Unlock along with Face Unlock</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Set up Fingerprint Unlock</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Set up Fingerprint Unlock for work</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">To make unlocking more convenient, set up Face Unlock</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">To make unlocking more convenient, set up Fingerprint Unlock</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Cancel</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Device settings</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Run diagnostics</string>
@@ -88,6 +123,10 @@ Revoking access will require the app to request your permission to collect and u
     <string name="charging_optimization_remaining_time_label">Done charging by %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Done wirelessly charging •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Done wirelessly charging by %1$s •</string>
+    <string name="charging_string_battery_charging">Extreme Charging</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Extreme Charging</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Extreme Charging - Full by %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Extreme Charging • Full by %1$s</string>
     <string name="clear_calling_footer">"To protect your privacy, Clear Calling does not send audio or conversations to Google.
 
 Clear Calling works on Wi‑Fi calling and most networks, not available for 3G networks."</string>
@@ -177,6 +216,16 @@ Clear Calling works on Wi‑Fi calling and most networks, not available for 3G n
     <string name="connectivity_helper_d2d_summary">Notify the other person when your phone has connection issues during calls</string>
     <string name="connectivity_helper_d2d_title">Share connection info</string>
     <string name="connectivity_helper_footnote">You can share connection info when the other caller is using a supported device and network</string>
+    <string name="contextual_cursor_dashboard_summary">Point at and select objects on your screen to ask, compare, or create with Gemini</string>
+    <string name="contextual_cursor_footer_text">To use Magic Pointer, set up the Google app as the <annotation key="url">default assist app</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">"Magic Pointer isn't available for accounts under 13 years old. "<annotation key="url">Learn more about Magic Pointer</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Wiggle your cursor to start Magic Pointer</string>
+    <string name="contextual_cursor_preferences_category">Preferences</string>
+    <string name="contextual_cursor_shortcut_title">Keyboard shortcut</string>
+    <string name="contextual_cursor_speed_summary">Adjust how easily your cursor wiggles to start Magic Pointer</string>
+    <string name="contextual_cursor_speed_title">Cursor wiggling sensitivity</string>
+    <string name="contextual_cursor_summary">Point at and select objects on your screen to ask, compare, or create with Gemini. LINK_BEGINLearn more about how Magic Pointer worksLINK_END</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">Automatically turns off your screen if you’re not using your device</string>
     <string name="contextual_timeout_title">Adaptive timeout</string>
     <string name="debugging_data_title">Debugging data</string>
@@ -184,13 +233,12 @@ Clear Calling works on Wi‑Fi calling and most networks, not available for 3G n
  "<li>Connect to Wi‑Fi</li>"
  "<li>Turn on Wi‑Fi calling again</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Your phone will automatically try it again later.</string>
+    <string name="desktop_os_version_title">Desktop version</string>
     <string name="device_hub_summary">Make sure your device is running at its best</string>
     <string name="device_hub_title">Device health &amp; support</string>
     <string name="discover_tips_button">Discover tips</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Charging phone</string>
-    <string name="double_tap_screen_to_sleep_summary">Double tap an empty space on the lock screen to turn off the screen.</string>
-    <string name="double_tap_screen_to_sleep_title">Double tap to turn off screen</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Clear Calling works on Wi‑Fi calling and most networks, not available for 3G n
     <string name="keywords_battery_share_settings">battery share, reverse wireless charging</string>
     <string name="keywords_comfort_filters">Comfort filters, Eye Comfort, Comfort View, Night Light</string>
     <string name="keywords_contextual_screen_timeout">screen, timeout, adaptive, contextual</string>
-    <string name="keywords_double_tap_screen_to_sleep">double tap to sleep, lock screen</string>
     <string name="keywords_hearing_devices">hard of hearing, hearing loss, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, lights, effects, glow, notifications, calls, alerts, favorite contacts</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, lights, effects, glow, assistant</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, lights, effects, glow, notifications, calls, alerts</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, lights, effects, glow</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow, notifications, calls, alerts, favorite contacts</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow, notifications, messages, conversations, alerts, favorite contacts</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lights, effects, glow, assistant</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lights, effects, glow, notifications, calls, alerts</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow</string>
     <string name="keywords_limited_warranty">warranty, guarantee, limited warranty, promise, repair, rma, replacement</string>
     <string name="keywords_magnifier">Zoom, Magnification, Low vision, Enlarge, make bigger</string>
     <string name="keywords_notification_sound">sound, haptics, vibrate, vibration, notification, alert</string>
@@ -258,22 +306,49 @@ Clear Calling works on Wi‑Fi calling and most networks, not available for 3G n
     <string name="keywords_satellite_sos">satellite sos, sos</string>
     <string name="keywords_touch_sensitivity">touch, sensitivity, sensitive, screen protector, film, responsive, responsiveness</string>
     <string name="keywords_touch_sensitivity_settings">touch, adaptive, sensitivity, sensitive, screen protector, film, responsive, responsiveness</string>
+    <string name="keywords_unlock_with_google_account">reset, recovery, unlock with google account, lskf recovery, lskf reset</string>
     <string name="language_picker_page">Language picker page</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Learn More</a></string>
     <string name="led_preference_title">LED indicator patterns</string>
     <string name="legal_source_code_description">Details about the source code for components made available as open source can be found at the Pixel help center.</string>
     <string name="legal_source_code_title">Source code</string>
+    <string name="light_animations_aria_color_blue">Blue</string>
+    <string name="light_animations_aria_color_cyan">Cyan</string>
+    <string name="light_animations_aria_color_green">Green</string>
+    <string name="light_animations_aria_color_orange">Orange</string>
+    <string name="light_animations_aria_color_pink">Pink</string>
+    <string name="light_animations_aria_color_purple">Purple</string>
+    <string name="light_animations_aria_color_red">Red</string>
+    <string name="light_animations_aria_color_soft_red">Soft red</string>
+    <string name="light_animations_aria_color_teal">Teal</string>
+    <string name="light_animations_aria_color_white">White</string>
+    <string name="light_animations_aria_color_yellow">Yellow</string>
+    <string name="light_animations_aria_none">No light</string>
+    <string name="light_animations_btn_done">Done</string>
+    <string name="light_animations_btn_preview">Preview</string>
+    <string name="light_animations_calls_only">Calls only</string>
+    <string name="light_animations_calls_title">Phone calls</string>
     <string name="light_animations_category_when_to_use">Manage experiences</string>
-    <string name="light_animations_description">Stay in the moment without losing touch. [Pixel Glow] uses subtle light and color on the back of your device to inform you of important activity when it’s face down.</string>
-    <string name="light_animations_favorite_calls_summary">Subtle lights when your favorite contacts call you</string>
+    <string name="light_animations_description">Stay in the moment without losing touch. HiLight uses subtle light and color on the back of your device to inform you of important activity when it’s face down.</string>
+    <string name="light_animations_favorite_calls_summary">Glows when your favorite contacts call you</string>
     <string name="light_animations_favorite_calls_title">Calls from favorites</string>
+    <string name="light_animations_favorite_message_summary">Glows when your favorite contacts send you messages</string>
+    <string name="light_animations_favorite_message_title">Messages from favorites</string>
     <string name="light_animations_feedback_summary">Hands-free interactions using visual feedback</string>
     <string name="light_animations_feedback_title">Speaking with Gemini</string>
-    <string name="light_animations_footer_note">Use Pixel Glow with caution if you’re light sensitive. If you have flash notifications turned on, you won’t see Pixel Glow for incoming calls.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow preview animation</string>
+    <string name="light_animations_footer_note">Use HiLight with caution if you’re light sensitive. If you have flash notifications turned on, you won’t see HiLight for incoming calls.</string>
+    <string name="light_animations_illustration_content_description">HiLight preview animation</string>
+    <string name="light_animations_messages_title">Messages</string>
+    <string name="light_animations_picker_subtitle">Select a color for %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Select a color</string>
+    <string name="light_animations_picker_title">HiLight for favorites</string>
+    <string name="light_animations_picker_title_contact">HiLight for %1$s</string>
+    <string name="light_animations_preview_enabled">Preview is Enabled</string>
     <string name="light_animations_summary">Use subtle light and color to stay informed when your device is face down</string>
-    <string name="light_animations_switch_title">Use Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Use HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Turn on</string>
+    <string name="light_animations_turn_on_in_settings">Turn on in HiLight settings first</string>
     <string name="limited_warranty_introduction">Tap the country of purchase to view the warranty for this device. The warranty is also available at g.co/devicewarranty</string>
     <string name="limited_warranty_title">Limited Warranty</string>
     <string name="night_light_intensity_title">Intensity</string>
@@ -302,11 +377,14 @@ Clear Calling works on Wi‑Fi calling and most networks, not available for 3G n
     <string name="phone_ringtone_title">Ringtone</string>
     <string name="play_application_detail_indication_summary">Check for updates</string>
     <string name="play_application_update_entry_title">App updates</string>
+    <string name="power_usage_battery_category">Battery</string>
+    <string name="power_usage_charging_category">Charging</string>
     <string name="repair_mode_active_summary">In repair mode</string>
     <string name="repair_mode_summary">Secure environment for device repair</string>
     <string name="repair_mode_title">Repair mode</string>
     <string name="request_google_account_summary">Add a Google account</string>
     <string name="reset_emoney_title">Erase data for Osaifu-keitai services</string>
+    <string name="retail_demo_title">Retail demo</string>
     <string name="reverse_charging_auto_turn_on_title">Turn on automatically</string>
     <string name="reverse_charging_charging_wirelessly_message">Unavailable because phone charging wirelessly</string>
     <string name="reverse_charging_detail_charging_overheat_message">Unavailable due to temperature. Wait for phone to cool down and try again</string>
@@ -358,6 +436,7 @@ Flip your phone over to try."</string>
     <string name="security_settings_face_enroll_too_hot_message">Face Unlock setup can’t be completed because the phone is too hot. Try again later when the phone cools down.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Skip Face Unlock</string>
     <string name="security_settings_face_enroll_too_hot_title">Phone is too hot</string>
+    <string name="security_settings_fingerprint_description_no_face">Your fingerprints are only stored on device and never sent to Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Use your child’s fingerprint to unlock their phone or verify it’s them in apps</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Your child’s fingerprints are only stored on device and never sent to Google</string>
     <string name="setup_suggestion_summary">Just a few more steps</string>
@@ -390,6 +469,7 @@ Flip your phone over to try."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Message with emergency services when you can’t connect to a mobile or Wi‑Fi network</string>
+    <string name="supervision_twa_warning">Counts as time on Chrome</string>
     <string name="suw_limited_warranty_title">Limited warranty</string>
     <string name="suw_warranty_next_button_text">Next</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Flip your phone over to try."</string>
     <string name="touch_sensitivity_title">Screen protector mode</string>
     <string name="touch_sensitivity_title_v2">Increased sensitivity</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Hold phone in front of your face</string>
+    <string name="unlock_with_account_toggle_summary">If you forget your PIN or password, unlock your device using your linked Google account.</string>
+    <string name="unlock_with_account_toggle_title">Unlock with Google Account</string>
+    <string name="unsupported_language_both_message">"TalkBack and Select to Speak aren't available in %1$s. If you select this language, they will be turned off."</string>
+    <string name="unsupported_language_both_title">Turn off screen reader?</string>
+    <string name="unsupported_language_dialog_cancel">Cancel</string>
+    <string name="unsupported_language_dialog_turn_off">Turn off</string>
+    <string name="unsupported_language_select_to_speak_message">"Select to Speak isn't available in %1$s. If you select this language, Select to Speak will be turned off."</string>
+    <string name="unsupported_language_select_to_speak_title">Turn off Select to Speak?</string>
+    <string name="unsupported_language_talkback_message">"TalkBack isn't available in %1$s. If you select this language, TalkBack will be turned off."</string>
+    <string name="unsupported_language_talkback_title">Turn off TalkBack?</string>
+    <string name="use_contextual_cursor_title">Use Magic Pointer</string>
     <string name="vpn_app_bypass">Exclude selected apps</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Current carrier apps</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Exclude %1$d carrier apps from VPN?</string>

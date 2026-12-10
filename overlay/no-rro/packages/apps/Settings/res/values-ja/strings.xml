@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">音声, 音声 操作, 運動, 手, マイク, マイクロフォン, 音声入力, 読み上げ, コントロール</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">バッテリーと充電</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">概要</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%sの概要</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI 生成コンテンツ</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">バッテリー使用量の概要</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"スマートフォンの充電中はバッテリー使用量と利用時間が測定されません。
+通常のバッテリー駆動時間は、過去 14 日間のアクティビティに基づいて計算されます。
+システムアプリは Google Pixel に不可欠なソフトウェアで、OFF にすることはできません。視認性を考慮して、概要には実際によく利用されたアプリのみが表示されます。"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">自動調整バッテリーを ON にしてください</string>
 
@@ -185,7 +202,7 @@
     <string name="usb_use_file_transfers">ファイル転送 / Android Auto</string>
 
     <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="display_dashboard_summary">ダークモード、フォントサイズ、タップ</string>
+    <string name="display_dashboard_summary">ダークモード、フォントサイズ、タッチ</string>
 
     <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
     <string name="automatic_storage_manager_settings">スマート ストレージ</string>

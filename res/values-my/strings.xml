@@ -35,8 +35,41 @@
 သုံးခွင့်ရုပ်သိမ်းခြင်းဖြင့် ပြဿနာအစီရင်ခံစာတစ်ခုစီအတွက် ချွတ်ယွင်းချက် အစီရင်ခံစာ စုဆောင်းရန်နှင့် အပ်လုဒ်လုပ်ရန် အက်ပ်က သင့်ထံမှ ခွင့်ပြုချက်တောင်းရန် လိုအပ်သည်။"</string>
     <string name="basic_battery_saver_summary">ပြသမှုဆိုင်ရာ အထူးပြုလုပ်ချက်၊ နောက်ခံလုပ်ဆောင်ချက်တို့ကို ကန့်သတ်သည်။ အမှောင်အပြင်အဆင် မဖွင့်ရသေးပါက ဖွင့်ပေးသည်။</string>
     <string name="basic_battery_saver_title">ပုံမှန် ဘက်ထရီအားထိန်း</string>
+    <string name="battery_advance_info_battery_usage_data_error">လတ်တလော ဘက်ထရီဒေတာတွင် ပြဿနာရှိသဖြင့် အနှစ်ချုပ်ကို မရနိုင်ပါ။ အသုံးပြုမှု၏ အထွေထွေအနှစ်ချုပ်ကို အောက်တွင်ကြည့်ပါ။</string>
+    <string name="battery_advance_info_description">ဘက်ထရီသက်တမ်း ပိုကောင်းစေရန် သင့်အက်ပ်နှင့် ဘက်ထရီ အသုံးပြုမှု အနှစ်ချုပ်ကို ကြည့်နိုင်သည်။ သင့်ဒေတာသည် သီးသန့်ဖြစ်ပြီး သင့်စက်အတွင်းမှာပင် ရှိနေပါမည်။</string>
+    <string name="battery_advance_info_disabled_error">အနှစ်ချုပ်ကြည့်ရန် %1$s အက်ပ်ကို ဖွင့်ပါ</string>
+    <string name="battery_advance_info_enabled_main_switch_title">ဘက်ထရီအသုံးပြုမှု အနှစ်ချုပ်များ သုံးရန်</string>
+    <string name="battery_advance_info_enabled_switch_title">ဘက်ထရီအသုံးပြုမှု အနှစ်ချုပ်များ</string>
+    <string name="battery_advance_info_error_action">ဆက်တင်များတွင် ဖွင့်ရန်</string>
+    <string name="battery_advance_info_error_unavailable">အကျဉ်းချုပ်ကို မရနိုင်ပါ။ နောက်မှ ကြည့်ပါ။</string>
+    <string name="battery_advance_info_feedback_done">အကြံပြုချက်အတွက် ကျေးဇူးတင်ပါသည်</string>
+    <string name="battery_advance_info_feedback_hint">ကျွန်ုပ်တို့နှင့် အကြံပြုချက်မျှဝေပါ</string>
+    <string name="battery_advance_info_feedback_submit">ပို့ရန်</string>
+    <string name="battery_advance_info_feedback_title">ဤအဆင့်သတ်မှတ်ချက်ကို ဘာကြောင့်ရွေးသလဲ</string>
+    <string name="battery_advance_info_feedback_type_other">အခြား</string>
+    <string name="battery_advance_info_learn_more_description">AI-ထုတ်လုပ်သော အကြောင်းအရာအကြောင်း ပိုလေ့လာရန်</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano ကို အပ်ဒိတ်လုပ်နေသည်…
+အကျဉ်းချုပ်ကို မိနစ်အနည်းငယ်အတွင်း ရရှိပါမည်"</string>
+    <string name="battery_advance_info_negative_feedback_description">အဆိုးမြင် တုံ့ပြန်ချက်</string>
+    <string name="battery_advance_info_negative_feedback_type_1">မမှန်ပါ</string>
+    <string name="battery_advance_info_negative_feedback_type_2">သိကောင်းစရာမရှိပါ</string>
+    <string name="battery_advance_info_negative_feedback_type_3">နားလည်ရန်ခက်ခဲသည်</string>
+    <string name="battery_advance_info_negative_feedback_type_4">လုပ်ဆောင်ချက်များ မကောင်းပါ</string>
+    <string name="battery_advance_info_negative_feedback_type_5">အချက်အလက် လိုနေသည်</string>
+    <string name="battery_advance_info_no_response_error">%1$s သည် တုံ့ပြန်မှုမရှိပါ။ နောက်မှ ပြန်လာကြည့်ပါ။</string>
+    <string name="battery_advance_info_positive_feedback_description">အကောင်းမြင် တုံ့ပြန်ချက်</string>
+    <string name="battery_advance_info_positive_feedback_type_1">တိကျမှုရှိသည်</string>
+    <string name="battery_advance_info_positive_feedback_type_2">သိကောင်းစရာများပေးသည်</string>
+    <string name="battery_advance_info_positive_feedback_type_3">နားလည်ရလွယ်သည်</string>
+    <string name="battery_advance_info_positive_feedback_type_4">လုပ်ဆောင်ချက်များ အသုံးဝင်သည်</string>
+    <string name="battery_advance_info_settings_footer">"ပုံမှန်ဘက်ထရီသက်တမ်းကို သင်၏ နောက်ဆုံး ၁၄ ရက်တာ လုပ်ဆောင်ချက်ပေါ် အခြေခံ၍ တွက်ချက်သည်။
+စနစ်အက်ပ်များသည် သင့် Pixel အတွက် မရှိမဖြစ်လိုအပ်သော ဆော့ဖ်ဝဲဖြစ်ပြီး ပိတ်၍မရပါ။ ရိုးရှင်းစေရန် အနှစ်ချုပ်များတွင် သင်သုံးလေ့ရှိသော အက်ပ်များသာ ပါဝင်သည်။"</string>
+    <string name="battery_advance_info_since_last_full_charge">နောက်ဆုံးအကြိမ် အားအပြည့်သွင်းပြီးနောက် အနှစ်ချုပ်</string>
+    <string name="battery_advance_info_update_action">Google Play Store တွင် အပ်ဒိတ်လုပ်ရန်</string>
+    <string name="battery_advance_info_version_error">အနှစ်ချုပ်ကြည့်ရန် %1$s အက်ပ်ကို အပ်ဒိတ်လုပ်ပါ</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano အပ်ဒိတ်လုပ်ပြီး အနှစ်ချုပ်ကြည့်ရန် Wi-Fi နှင့် ချိတ်ဆက်ပါ</string>
     <string name="battery_saver_reminder_category">သတိပေးချက်များ</string>
-    <string name="battery_saver_reminder_switch_summary">ဘက်ထရီအားနည်းသောအခါ သတိပေးချက်ရယူရန်</string>
+    <string name="battery_saver_reminder_switch_summary">ဘက်ထရီအားနည်းသောအခါ သတိပေးချက်ရယူနိုင်သည်</string>
     <string name="battery_saver_reminder_switch_title">ဘက်ထရီအားထိန်း သတိပေးချက်</string>
     <string name="battery_saver_schedule_category">အချိန်ဇယား</string>
     <string name="battery_saver_schedule_switch_summary">ဘက်ထရီသည် သင်သတ်မှတ်ထားသည့် ပမာဏသို့ ကျရောက်သွားသောအခါ ‘ဘက်ထရီ အားထိန်း’ ကို ဖွင့်သည်</string>
@@ -46,7 +79,7 @@
     <!-- Battery Saver Schedule and Reminders -->
     <string name="battery_schedule_title">အချိန်ဇယားနှင့် သတိပေးချက်များ</string>
 
-    <string name="battery_tip_battery_health_learn_more_description">ဘက်ထရီအခြေအနေအကြောင်း ပိုမိုလေ့လာရန်</string>
+    <string name="battery_tip_battery_health_learn_more_description">ဘက်ထရီအခြေအနေအကြောင်း ပိုလေ့လာရန်</string>
     <string name="battery_tip_battery_health_reduced_title">ဘက်ထရီသိုလှောင်နိုင်မှု ပမာဏ လျှော့ထားသည်</string>
     <string name="battery_tip_battery_health_unknown_title">ဘက်ထရီအခြေအနေကို မသိရပါ</string>
     <string name="battery_tip_dock_defender_active_title">ဘက်ထရီကာကွယ်ရန် အားသွင်းခြင်းကို ခဏရပ်ထားသည်</string>
@@ -70,14 +103,16 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် ‘မျက်နှာပြလော့ခ်ဖွင့်ခြင်း’ နှင့်အတူ ‘လက်ဗွေသုံးလော့ခ်ဖွင့်ခြင်း’ သုံးပါ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">အလုပ်အတွက် ‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် ‘မျက်နှာပြလော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် ‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">မလုပ်တော့</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">စက်ဆက်တင်များ</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">အမှားရှာဖွေမှုများကို လုပ်ဆောင်ရန်</string>
     <string name="bluetooth_diagnosis_can_not_connect_alert_dialog_message">နောက်ထပ်အသေးစိတ်သိရန် စက်ဆင်တင်များသို့ သွားပါ</string>
     <string name="bluetooth_diagnosis_can_not_connect_alert_dialog_title">%1$s နှင့် ချိတ်ဆက်၍မရပါ</string>
-    <string name="bluetooth_diagnosis_can_not_find_alert_dialog_message">သင့်စက်ချိတ်ဆက်မှုကို စစ်ဆေးရန် စမ်းသပ်မှု လုပ်ဆောင်ပါ</string>
+    <string name="bluetooth_diagnosis_can_not_find_alert_dialog_message">စက်ပစ္စည်းချိတ်ဆက်မှုကို စမ်းသပ်စစ်ဆေးပါ</string>
     <string name="bluetooth_diagnosis_can_not_find_alert_dialog_title">သင့်စက်ကို ရှာမတွေ့ပါ</string>
-    <string name="bluetooth_diagnosis_can_not_pair_alert_dialog_message">သင့်စက်ချိတ်ဆက်မှုကို စစ်ဆေးရန် စမ်းသပ်မှု လုပ်ဆောင်ပါ</string>
+    <string name="bluetooth_diagnosis_can_not_pair_alert_dialog_message">စက်ပစ္စည်းချိတ်ဆက်မှုကို စမ်းသပ်စစ်ဆေးပါ</string>
     <string name="bluetooth_diagnosis_can_not_pair_alert_dialog_title">%1$s နှင့် တွဲချိတ်၍မရပါ</string>
     <string name="category_wfc_assistance_recovery_instruction">ဖြစ်နိုင်ခြေရှိသော ဖြေရှင်းမှု</string>
     <string name="charge_cycle_count">အားသွင်းခြင်းသံသရာ အကြိမ်ရေ</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$s တွင် အားသွင်းမှုပြီးမည်</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">ကြိုးမဲ့အားသွင်းခြင်း ပြီးပါပြီ •</string>
     <string name="charging_optimization_wireless_remaining_time_label">%1$s တွင် ကြိုးမဲ့အားသွင်းခြင်း ပြီးပါမည် •</string>
+    <string name="charging_string_battery_charging">အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းစနစ်</string>
+    <string name="charging_string_battery_charging_summary">%1$s - အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းနေသည်</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းနေသည် - %2$s တွင် အားပြည့်မည်</string>
+    <string name="charging_string_battery_charging_with_time">အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းနေသည် • %1$s တွင် အားပြည့်မည်</string>
     <string name="clear_calling_footer">"သင့်ကိုယ်ရေးအချက်အလက်လုံခြုံမှုကို ကာကွယ်ရန် ‘ဖုန်းဆူညံသံဖျောက်ခြင်း’ သည် အသံ (သို့) စကားဝိုင်းများကို Google သို့မပို့ပါ။
 
 ‘ဖုန်းဆူညံသံဖျောက်ခြင်း’ သည် Wi-Fi ခေါ်ဆိုမှုနှင့် ကွန်ရက်အများစုတွင် လုပ်ဆောင်ပြီး ၎င်းကို 3G ကွန်ရက်များအတွက် မရနိုင်ပါ။"</string>
@@ -146,7 +185,7 @@
     <string name="comfort_filters_comfort_view_preference_adaptive_summary">အလိုက်သင့်</string>
     <string name="comfort_filters_comfort_view_preference_manual_summary">ကိုယ်တိုင်</string>
     <string name="comfort_filters_comfort_view_preference_title">ညရှုမုဒ်</string>
-    <string name="comfort_filters_entry_title">သက်သောင့်သက်သာရှိသော ဖီလ်တာ</string>
+    <string name="comfort_filters_entry_title">သက်သောင့်သက်သာ ဖီလ်တာများ</string>
     <string name="comfort_filters_night_light_on_summary">ညအလင်းရောင် ဖွင့်ထားသည်</string>
     <string name="comfort_filters_night_light_preference_custom_summary">စိတ်ကြိုက်</string>
     <string name="comfort_filters_night_light_preference_no_schedule_summary">မရှိ</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">အကြောင်းကြားချက်များ ရယူရန်</string>
     <string name="connectivity_helper_d2d_summary">ခေါ်ဆိုမှုများအတွင်း သင့်ဖုန်းတွင် ချိတ်ဆက်မှု ပြဿနာများရှိနေပါက တစ်ဖက်လူကို အသိပေးနိုင်သည်</string>
     <string name="connectivity_helper_d2d_title">ချိတ်ဆက်မှုအချက်အလက် မျှဝေခြင်း</string>
-    <string name="connectivity_helper_footnote">အခြားတစ်ဖက်မှခေါ်ဆိုသူက ပံ့ပိုးထားသည့် စက်နှင့်ကွန်ရက်ကို သုံးသည့်အခါ ချိတ်ဆက်မှု အချက်အလက်ကို မျှဝေနိုင်သည်</string>
+    <string name="connectivity_helper_footnote">အခြားခေါ်ဆိုသူက ပံ့ပိုးထားသည့် စက်နှင့်ကွန်ရက်ကို သုံးသည့်အခါ ချိတ်ဆက်မှုအချက်အလက်ကို မျှဝေနိုင်သည်</string>
+    <string name="contextual_cursor_dashboard_summary">Gemini ဖြင့် မေးရန်၊ နှိုင်းယှဉ်ရန် (သို့) ဖန်တီးရန် သင့်စခရင်ပေါ်ရှိ အရာဝတ္ထုများကို ညွှန်ပြပြီး ရွေးနိုင်သည်</string>
+    <string name="contextual_cursor_footer_text">Magic Pointer သုံးရန် Google အက်ပ်ကို <annotation key="url">မူရင်း အကူအညီ အက်ပ်</annotation> အဖြစ် စနစ်ထည့်သွင်းပါ</string>
+    <string name="contextual_cursor_footer_u13_text">Magic Pointer ကို အသက် ၁၃ နှစ်အောက် အကောင့်များအတွက် မရနိုင်ပါ။ <annotation key="url">Magic Pointer အကြောင်း ပိုလေ့လာရန်</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Magic Pointer စတင်ရန် ကာဆာကို လှုပ်ခါပါ</string>
+    <string name="contextual_cursor_preferences_category">သတ်မှတ်ချက်များ</string>
+    <string name="contextual_cursor_shortcut_title">လက်ကွက်ဖြတ်လမ်းများ</string>
+    <string name="contextual_cursor_speed_summary">Magic Pointer စတင်ရန် သင့်ကာဆာအား အလွယ်လှုပ်ခါနိုင်ပုံကို ချိန်ညှိနိုင်သည်</string>
+    <string name="contextual_cursor_speed_title">ကာဆာလှုပ်ခါမှု အာရုံခံနိုင်စွမ်း</string>
+    <string name="contextual_cursor_summary">Gemini ဖြင့် မေးရန်၊ နှိုင်းယှဉ်ရန် (သို့) ဖန်တီးရန် သင့်စခရင်ပေါ်ရှိ အရာဝတ္ထုများကို ညွှန်ပြပြီး ရွေးနိုင်သည်။ LINK_BEGINMagic Pointer အလုပ်လုပ်ပုံအကြောင်း ပိုလေ့လာရန်LINK_END</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">သင့်စက်ကို သုံးမနေပါက စခရင်ကို အလိုအလျောက်ပိတ်ပေးသည်</string>
     <string name="contextual_timeout_title">အလိုက်သင့် အချိန်ကုန်သွားခြင်း</string>
     <string name="debugging_data_title">အမှားရှာပြင်ခြင်း ဒေတာ</string>
@@ -184,13 +233,12 @@
  "<li>Wi‑Fi ချိတ်ဆက်ပါ</li>"
  "<li>Wi-Fi ခေါ်ဆိုမှုကို ပြန်ဖွင့်ပါ</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">သင့်ဖုန်းက နောက်မှ အလိုအလျောက် ထပ်စမ်းကြည့်ပါမည်။</string>
+    <string name="desktop_os_version_title">ဒက်စ်တော့ဗားရှင်း</string>
     <string name="device_hub_summary">သင့်စက်သည် အကောင်းဆုံးလုပ်ဆောင်နေကြောင်း သေချာပါစေ</string>
     <string name="device_hub_title">စက်လည်ပတ်နိုင်မှု၊ အကူအညီ</string>
     <string name="discover_tips_button">အကြံပြုချက်များ ရှာရန်</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">ဖုန်းအားသွင်းနေသည်</string>
-    <string name="double_tap_screen_to_sleep_summary">စခရင်ပိတ်ရန် လော့ခ်မျက်နှာပြင်ရှိ နေရာလွတ်ကို နှစ်ချက်တို့နိုင်သည်။</string>
-    <string name="double_tap_screen_to_sleep_title">စခရင်ပိတ်ရန် နှစ်ချက်တို့ပါ</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">ဘက်ထရီမျှဝေခြင်း၊ ပြောင်းပြန် ကြိုးမဲ့ဖုန်းအားသွင်းခြင်း</string>
     <string name="keywords_comfort_filters">သက်သောင့်သက်သာရှိသော ဖီလ်တာ၊ မျက်လုံး သက်သောင့်သက်သာရှိခြင်း၊ သက်သောင့်သက်သာရှိသော မြင်ကွင်း၊ ညအလင်းရောင်</string>
     <string name="keywords_contextual_screen_timeout">ဖန်သားပြင်၊ အချိန်ကုန်သွားခြင်း၊ အလိုက်သင့်၊ ဆက်စပ်</string>
-    <string name="keywords_double_tap_screen_to_sleep">နားချိန်အတွက် နှစ်ချက်တို့ပါ။ စခရင် လော့ခ်ချပါ</string>
     <string name="keywords_hearing_devices">နားလေးခြင်း၊ နားမကြားခြင်း၊ PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ ခေါ်ဆိုမှုများ၊ သတိပေးချက်များ၊ အကြိုက်ဆုံးအဆက်အသွယ်များ</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow၊ Gemini၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အထောက်အကူ</string>
-    <string name="keywords_light_animations_settings">Pixel Glow၊ Gemini၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ ဖုန်းခေါ်ဆိုမှုများ၊ သတိပေးချက်များ</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ ခေါ်ဆိုမှုများ၊ သတိပေးချက်များ၊ အကြိုက်ဆုံးအဆက်အသွယ်များ</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ မက်ဆေ့ဂျ်များ၊ စကားဝိုင်းများ၊ သတိပေးချက်များ၊ အကြိုက်ဆုံးအဆက်အသွယ်များ</string>
+    <string name="keywords_light_animations_feedback">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ Gemini၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အထောက်အကူ</string>
+    <string name="keywords_light_animations_settings">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ Gemini၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ ဖုန်းခေါ်ဆိုမှုများ၊ သတိပေးချက်များ</string>
+    <string name="keywords_light_animations_toggle">HiLight၊Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု</string>
     <string name="keywords_limited_warranty">အာမခံ၊ အာမခံချက်၊ ကန့်သတ်အာမခံ၊ ကတိ၊ ပြင်ဆင်မှု၊ rma၊ အစားထိုးခြင်း</string>
     <string name="keywords_magnifier">ဇူးမ်၊ ချဲ့ခြင်း၊ အမြင်အာရုံချို့တဲ့ခြင်း၊ ပုံကြီးချဲ့ခြင်း၊ ပိုကြီးအောင်လုပ်ခြင်း</string>
     <string name="keywords_notification_sound">အသံ၊ ထိတွေ့တုံ့ပြန်မှု၊ တုန်ခါခြင်း၊ တုန်ခါမှု၊ အကြောင်းကြားချက်၊ သတိပေးချက်</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">Satellite SOS၊ SOS</string>
     <string name="keywords_touch_sensitivity">ထိတွေ့မှု၊ အာရုံခံနိုင်စွမ်း၊ အထိမခံသော၊ ဖန်သားပြင် အကာအကွယ်၊ အလွှာပါး၊ တုံ့ပြန်မှု လျင်မြန်သော၊ တုံ့ပြန်မှု လျင်မြန်ခြင်း</string>
     <string name="keywords_touch_sensitivity_settings">ထိတွေ့မှု၊ လိုက်လျောညီထွေရှိသော၊ အာရုံခံနိုင်စွမ်း၊ သတိထားသင့်သော၊ ဖန်သားပြင်အကာအကွယ်၊ အလွှာပါး၊ အလိုက်သင့်တုံ့ပြန်သော၊ အလိုက်သင့်တုံ့ပြန်မှု</string>
+    <string name="keywords_unlock_with_google_account">ပြင်ဆင်သတ်မှတ်ရန်၊ ပြန်လည်ရယူရန်၊ Google အကောင့်ဖြင့် လော့ခ်ဖွင့်ရန်၊ lskf ပြန်လည်ရယူရန်၊ lskf ပြင်ဆင်သတ်မှတ်ရန်</string>
     <string name="language_picker_page">ဘာသာစကား ရွေးချယ်စနစ် စာမျက်နှာ</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">ပိုမိုလေ့လာရန်</a></string>
     <string name="led_preference_title">LED သင်္ကေတ ပုံစံများ</string>
     <string name="legal_source_code_description">အခမဲ့ရင်းမြစ်ကို Pixel ကူညီရေးဌာနတွင် တွေ့နိုင်ပြီး အစိတ်အပိုင်းများအတွက် ရင်းမြစ်ကုဒ်အကြောင်း အချက်အလက်များကို ရယူနိုင်သည်။</string>
     <string name="legal_source_code_title">ရင်းမြစ်ကုဒ်</string>
+    <string name="light_animations_aria_color_blue">အပြာ</string>
+    <string name="light_animations_aria_color_cyan">စိမ်းပြာ</string>
+    <string name="light_animations_aria_color_green">အစိမ်း</string>
+    <string name="light_animations_aria_color_orange">လိမ္မော်</string>
+    <string name="light_animations_aria_color_pink">ပန်းရောင်</string>
+    <string name="light_animations_aria_color_purple">ခရမ်း</string>
+    <string name="light_animations_aria_color_red">အနီ</string>
+    <string name="light_animations_aria_color_soft_red">အနီဖျော့</string>
+    <string name="light_animations_aria_color_teal">စိမ်းပြာ</string>
+    <string name="light_animations_aria_color_white">အဖြူ</string>
+    <string name="light_animations_aria_color_yellow">အဝါ</string>
+    <string name="light_animations_aria_none">မီးမရှိပါ</string>
+    <string name="light_animations_btn_done">ပြီးပြီ</string>
+    <string name="light_animations_btn_preview">အစမ်းကြည့်ရန်</string>
+    <string name="light_animations_calls_only">ခေါ်ဆိုမှုသီးသန့်</string>
+    <string name="light_animations_calls_title">ဖုန်းခေါ်ဆိုမှုများ</string>
     <string name="light_animations_category_when_to_use">အသုံးပြုမှုများ စီမံရန်</string>
-    <string name="light_animations_description">အဆက်အသွယ်မပြတ်ဘဲ လက်ရှိအခိုက်အတန့်တွင် အာရုံစိုက်ထားလိုက်ပါ။ [Pixel Glow] သည် သင့်စက်ကို မှောက်ထားသည့်အခါ အရေးကြီးသော လုပ်ဆောင်ချက်ကို အသိပေးရန် စက်၏နောက်ဘက်တွင် မီးရောင်ဖျော့ဖျော့နှင့် အရောင်ကို သုံးသည်။</string>
-    <string name="light_animations_favorite_calls_summary">သင့်အကြိုက်ဆုံး အဆက်အသွယ်များက သင့်ကိုဖုန်းခေါ်သောအခါ မီးရောင်ဖျော့ဖျော့လင်းသည်</string>
+    <string name="light_animations_description">အဆက်အသွယ်မပြတ်စေဘဲ လက်ရှိလုပ်ဆောင်ချက်အပေါ် အာရုံစိုက်ထားနိုင်ပါသည်။ သင့်စက်ကို မှောက်ထားသည့်အခါ အရေးကြီးသော လုပ်ဆောင်ချက်ကို အသိပေးရန် HiLight သည် စက်၏နောက်ဘက်တွင် မီးရောင်ဖျော့ဖျော့နှင့် အရောင်ကို သုံးသည်။</string>
+    <string name="light_animations_favorite_calls_summary">သင်အကြိုက်ဆုံးအဆက်အသွယ်များက သင့်ထံ ဖုန်းခေါ်သောအခါ မီးလင်းသည်</string>
     <string name="light_animations_favorite_calls_title">အကြိုက်ဆုံးများမှ ခေါ်ဆိုမှုများ</string>
+    <string name="light_animations_favorite_message_summary">သင်အကြိုက်ဆုံးအဆက်အသွယ်များက သင့်ထံ မက်ဆေ့ဂျ်ပို့သောအခါ မီးလင်းသည်</string>
+    <string name="light_animations_favorite_message_title">အကြိုက်ဆုံးများထံမှ မက်ဆေ့ဂျ်များ</string>
     <string name="light_animations_feedback_summary">အမြင်ဖြင့် တုံ့ပြန်ချက်သုံး၍ လက်လွတ် ပြန်လှန်တုံ့ပြန်မှုများ</string>
     <string name="light_animations_feedback_title">Gemini နှင့် စကားပြောခြင်း</string>
-    <string name="light_animations_footer_note">သင်သည် အလင်းဒဏ် မခံနိုင်သူဖြစ်ပါက Pixel Glow ကို သတိထား၍ သုံးပါ။ အလင်းရောင်ဖြင့် အကြောင်းကြားချက်များ ဖွင့်ထားပါက အဝင်ခေါ်ဆိုမှုများအတွက် Pixel Glow ကို မြင်ရမည်မဟုတ်ပါ။</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow အစမ်းပြကွက် လှုပ်ရှားသက်ဝင်ပုံ</string>
+    <string name="light_animations_footer_note">သင်သည် အလင်းဒဏ် မခံနိုင်သူဖြစ်ပါက HiLight ကို သတိထား၍ သုံးပါ။ အလင်းရောင်ဖြင့် အကြောင်းကြားချက်များ ဖွင့်ထားပါက အဝင်ခေါ်ဆိုမှုများအတွက် HiLight ကို မြင်ရမည်မဟုတ်ပါ။</string>
+    <string name="light_animations_illustration_content_description">HiLight အစမ်းပြကွက် လှုပ်ရှားသက်ဝင်ပုံ</string>
+    <string name="light_animations_messages_title">မက်ဆေ့ဂျ်များ</string>
+    <string name="light_animations_picker_subtitle">%1$s အတွက် အရောင်ရွေးပါ</string>
+    <string name="light_animations_picker_subtitle_no_contact">အရောင်ရွေးရန်</string>
+    <string name="light_animations_picker_title">အကြိုက်ဆုံးများအတွက် HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s အတွက် HiLight</string>
+    <string name="light_animations_preview_enabled">အစမ်းပြကွက်ကို ဖွင့်ထားသည်</string>
     <string name="light_animations_summary">သင့်စက်ကို မှောက်ထားသည့်အခါ အချက်အလက်ရရှိနေစေရန် မီးရောင်ဖျော့ဖျော့နှင့် အရောင်ကို သုံးပါ</string>
-    <string name="light_animations_switch_title">Pixel Glow သုံးရန်</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight သုံးရန်</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">ဖွင့်ရန်</string>
+    <string name="light_animations_turn_on_in_settings">HiLight ဆက်တင်များတွင် ဦးစွာဖွင့်ပါ</string>
     <string name="limited_warranty_introduction">ဤစက်အာမခံကို ကြည့်ရန် ဝယ်ယူခဲ့သောတိုင်းပြည်ကို တို့ပါ။ ဤအာမခံကို g.co/devicewarranty တွင်လည်း ရရှိနိုင်သည်</string>
     <string name="limited_warranty_title">ကန့်သတ်အာမခံ</string>
     <string name="night_light_intensity_title">တောက်ပမှုပြင်းအား</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">ဖုန်းမြည်သံ</string>
     <string name="play_application_detail_indication_summary">အပ်ဒိတ်ရှာရန်</string>
     <string name="play_application_update_entry_title">အက်ပ်အပ်ဒိတ်များ</string>
+    <string name="power_usage_battery_category">ဘက်ထရီ</string>
+    <string name="power_usage_charging_category">အားသွင်းနေသည်</string>
     <string name="repair_mode_active_summary">ပြုပြင်မုဒ်တွင်</string>
     <string name="repair_mode_summary">စက်ပြုပြင်ရေးအတွက် လုံခြုံသော ပတ်ဝန်းကျင်</string>
     <string name="repair_mode_title">ပြုပြင်မုဒ်</string>
     <string name="request_google_account_summary">Google အကောင့် ထည့်နိုင်သည်</string>
     <string name="reset_emoney_title">Osaifu-keitai ဝန်ဆောင်မှုများအတွက် ဒေတာကို ဖျက်ရန်</string>
+    <string name="retail_demo_title">လက်လီအရောင်းဆိုင် သရုပ်ပြမှု</string>
     <string name="reverse_charging_auto_turn_on_title">အလိုအလျောက်ဖွင့်ရန်</string>
     <string name="reverse_charging_charging_wirelessly_message">ဖုန်းကို ကြိုးမဲ့စနစ်ဖြင့် အားသွင်းနေသောကြောင့် မရနိုင်ပါ</string>
     <string name="reverse_charging_detail_charging_overheat_message">အပူချိန်ကြောင့် မရနိုင်ပါ။ ဖုန်းအေးသွားစေရန်စောင့်ပြီး ထပ်စမ်းကြည့်ပါ</string>
@@ -318,7 +396,7 @@
 ဤဝန်ဆောင်မှုကိုသုံးပါက သင့်ဖုန်းဘက်ထရီအကုန်မြန်ပါမည်။ 'ဘက်ထရီမျှဝေခြင်း' သည် အခြားစက်တစ်ခုကို မတွေ့ရှိပါက မိနစ်အနည်းငယ်ကြာပြီးနောက် အလိုအလျောက်ပိတ်သွားမည်။ ပိုမိုကောင်းမွန်စွာ အားသွင်းနိုင်ရန် သင့်ဖုန်း၏ ဘူးနှင့် သတ္တုကဲ့သို့ ကာဆီးထားနိုင်သည့် အရာများကို ဖယ်ရှားပါ။"</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">"'ဘက်ထရီ အားထိန်း' ဖွင့်ထားသောကြောင့် 'ဘက်ထရီမျှဝေခြင်း' ကို မရနိုင်ပါ"</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">"USB-C စက်ကို ပလတ်တပ်ထားသောကြောင့် 'ဘက်ထရီမျှဝေခြင်း'ကို မရနိုင်ပါ"</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C စက်ကို ပလတ်တပ်ထားသောကြောင့် ‘ဘက်ထရီမျှဝေခြင်း’ ကို မရနိုင်ပါ</string>
     <string name="reverse_charging_detail_unsupported_charger_message">အားသွင်းနေစဉ် ‘ဘက်ထရီမျှဝေခြင်း’ ကို အသုံးမပြုနိုင်ပါ</string>
 
     <string name="reverse_charging_instructions_title">"သင်၏ Pixel ဖြင့် အခြားစက်များကို အားသွင်းနိုင်သည်။
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">ဖုန်းအလွန်ပူနေသောကြောင့် မျက်နှာပြလော့ခ်ဖွင့်ခြင်းကို ထည့်သွင်း၍မရပါ။ ဖုန်းအေးသွားသည့်အခါ ထပ်စမ်းကြည့်ပါ။</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">မျက်နှာပြလော့ခ်ဖွင့်ခြင်း ကျော်ရန်</string>
     <string name="security_settings_face_enroll_too_hot_title">ဖုန်း အလွန်ပူနေသည်</string>
+    <string name="security_settings_fingerprint_description_no_face">သင့်လက်ဗွေများကို စက်ပေါ်တွင်သာ သိမ်းထားပြီး Google သို့ ဘယ်တော့မှ မပို့ပါ။</string>
     <string name="security_settings_fingerprint_enroll_consent_message">သင့်ကလေး၏ဖုန်းကို ဖွင့်ရန် (သို့) သူဖြစ်ကြောင်း အက်ပ်များတွင် အတည်ပြုရန် သူ၏လက်ဗွေကို သုံးပါ</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">သင့်ကလေး၏လက်ဗွေများကို စက်ပေါ်တွင်သာ သိမ်းထားပြီး Google သို့ ဘယ်တော့မှ မပို့ပါ</string>
     <string name="setup_suggestion_summary">နောက်ထပ်အဆင့်အနည်းငယ်သာ ကျန်သည်</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">အသံလှိုင်းစဉ် မြန်နှုန်းမြှင့်တင်ရန်</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">မိုဘိုင်း (သို့) Wi-Fi ကွန်ရက်နှင့် ချိတ်ဆက်၍မရသောအခါ အရေးပေါ်ဝန်ဆောင်မှုများဖြင့် မက်ဆေ့ဂျ်ပို့နိုင်သည်</string>
+    <string name="supervision_twa_warning">Chrome အသုံးပြုချိန်အဖြစ် ထည့်တွက်သည်</string>
     <string name="suw_limited_warranty_title">ကန့်သတ်အာမခံ</string>
     <string name="suw_warranty_next_button_text">ရှေ့သို့</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -400,13 +480,24 @@
     <string name="title_wfc_assistance_state_is_temporarily_unavailable">Wi-Fi ခေါ်ဆိုမှုကို လောလောဆယ် မရနိုင်ပါ။</string>
     <string name="title_wfc_assistance_state_is_unavailable">Wi-Fi ခေါ်ဆိုမှု မရနိုင်ပါ</string>
     <string name="touch_category_title">တို့ထိခြင်း</string>
-    <string name="touch_sensitivity_settings_summary">တို့ထိ မျက်နှာပြင် အာရုံခံနိုင်စွမ်း ပြင်ရန်</string>
+    <string name="touch_sensitivity_settings_summary">တို့ထိ မျက်နှာပြင် အာရုံခံနိုင်စွမ်း ပြင်သည်</string>
     <string name="touch_sensitivity_settings_title">တို့ထိမှု အာရုံခံနိုင်စွမ်း</string>
     <string name="touch_sensitivity_summary">ဖန်သားပြင် အကာအကွယ်ကို သုံးချိန်တွင် ထိတွေ့မှုအာရုံခံနိုင်စွမ်း မြင့်စေသည်</string>
     <string name="touch_sensitivity_summary_v2">သင့်စခရင်အား ပိုပေါ့ပါးသော ထိတွေ့မှုများကို ပိုမိုအလိုက်သင့်တုံ့ပြန်နိုင်စေသည်</string>
     <string name="touch_sensitivity_title">ဖန်သားပြင် အကာအကွယ်မုဒ်</string>
     <string name="touch_sensitivity_title_v2">တိုးမြှင့်ထားသော အာရုံခံနိုင်စွမ်း</string>
     <string name="traffic_light_face_enrolling_title_accessibility">ဖုန်းကို သင့်မျက်နှာရှေ့တွင် ကိုင်ထားပါ</string>
+    <string name="unlock_with_account_toggle_summary">သင်၏ပင်နံပါတ် (သို့) စကားဝှက်မေ့သွားပါက လင့်ခ်ချိတ်ထားသော Google အကောင့်သုံး၍ စက်ကို လော့ခ်ဖွင့်ပါ။</string>
+    <string name="unlock_with_account_toggle_title">Google Account ဖြင့် လော့ခ်ဖွင့်ခြင်း</string>
+    <string name="unsupported_language_both_message">%1$s တွင် TalkBack နှင့် ‘စကားပြောရွေးခြင်း’ တို့ကို အသုံးပြု၍မရနိုင်ပါ။ ဤဘာသာစကားကို ရွေးချယ်ပါက ၎င်းတို့ကို ပိတ်ပါမည်။</string>
+    <string name="unsupported_language_both_title">ဖန်သားပြင်ဖတ်အက်ပ်ကို ပိတ်မလား</string>
+    <string name="unsupported_language_dialog_cancel">မလုပ်တော့</string>
+    <string name="unsupported_language_dialog_turn_off">ပိတ်ရန်</string>
+    <string name="unsupported_language_select_to_speak_message">%1$s တွင် ‘စကားပြောရွေးခြင်း’ ကို အသုံးပြု၍မရနိုင်ပါ။ ဤဘာသာစကားကို ရွေးချယ်ပါက ‘စကားပြောရွေးခြင်း’ ကို ပိတ်ပါမည်။</string>
+    <string name="unsupported_language_select_to_speak_title">‘စကားပြောရွေးခြင်း’ ကို ပိတ်မလား</string>
+    <string name="unsupported_language_talkback_message">%1$s တွင် TalkBack ကို အသုံးပြု၍မရနိုင်ပါ။ ဤဘာသာစကားကို ရွေးချယ်ပါက TalkBack ကို ပိတ်ပါမည်။</string>
+    <string name="unsupported_language_talkback_title">TalkBack ကို ပိတ်မလား</string>
+    <string name="use_contextual_cursor_title">Magic Pointer သုံးရန်</string>
     <string name="vpn_app_bypass">ရွေးထားသောအက်ပ်များကို ချန်လှပ်ရန်</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">လက်ရှိ မိုဘိုင်းဖုန်းကုမ္ပဏီအက်ပ်များ</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">မိုဘိုင်းဖုန်းကုမ္ပဏီအက်ပ် %1$d ခုကို VPN မှ ဖယ်ထုတ်မလား။</string>
@@ -420,9 +511,9 @@
     <string name="vpn_bypass_carrier_app_bottom_sheet_description">VPN လျစ်လျူရှုပြီး သင့်ဖုန်း၏ ပုံမှန်ကွန်ရက်ချိတ်ဆက်မှုသုံးရန် မိုဘိုင်းဖုန်းကုမ္ပဏီအက်ပ်များကို ခွင့်ပြုခြင်းဖြင့် ၎င်းတို့ လုပ်ဆောင်ချက်ချွတ်ယွင်းမှုကို ကာကွယ်နိုင်သည်။</string>
     <string name="vpn_bypass_carrier_app_suggestion_text">အသစ်ထည့်သွင်းထားသော မိုဘိုင်းဖုန်းကုမ္ပဏီအက်ပ်များကို ကြည့်ပါ</string>
     <string name="vpn_bypass_carrier_app_toggle_description">ဖုန်းကုမ္ပဏီအက်ပ်များ ဖယ်ထုတ်ခြင်းကို ဖွင့်သည်/ပိတ်သည်</string>
-    <string name="vpn_bypass_carrier_description">မိုဘိုင်းဖုန်းကုမ္ပဏီ အက်ပ်များကို ချန်လှပ်ခြင်း</string>
-    <string name="vpn_bypass_category_title">VPN မှ ဖယ်ထုတ်ထားသော အက်ပ်များ</string>
-    <string name="vpn_bypass_description">ဖယ်ထုတ်ထားသော အက်ပ်များသည် VPN သုံးမည်မဟုတ်ပါ။ မိုဘိုင်းဖုန်းကုမ္ပဏီအချို့၏ အက်ပ်များသည် ၎င်းတို့ကိုယ်ပိုင်ကွန်ရက်များတွင်သာ VPN မပါဘဲ အလုပ်လုပ်သည်။</string>
+    <string name="vpn_bypass_carrier_description">မိုဘိုင်းဖုန်းကုမ္ပဏီ အက်ပ်များကို ချန်လှပ်ရန်</string>
+    <string name="vpn_bypass_category_title">VPN မှ ချန်လှပ်ထားသော အက်ပ်များ</string>
+    <string name="vpn_bypass_description">ချန်လှပ်ထားသော အက်ပ်များသည် VPN သုံးမည်မဟုတ်ပါ။ မိုဘိုင်းဖုန်းကုမ္ပဏီအချို့၏ အက်ပ်များသည် ၎င်းတို့ကိုယ်ပိုင်ကွန်ရက်များတွင်သာ VPN မပါဘဲ အလုပ်လုပ်သည်။</string>
     <string name="vpn_bypass_exclude">ဖယ်ထုတ်ရန်</string>
     <string name="vpn_exclude_ntf_content">သင့်တွင် VPN နှင့် အလုပ်မလုပ်သည့် အသစ်ထည့်သွင်းထားသော မိုဘိုင်းဖုန်းကုမ္ပဏီအက်ပ်များ ရှိသည်</string>
     <string name="vpn_exclude_ntf_title">အက်ပ်အသစ်များကို VPN မှ ဖယ်ထုတ်မလား။</string>

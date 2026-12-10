@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">קול, שליטה באמצעות הקול, מוטורי, יד, מיקרופון, הכתבה, דיבור, שליטה</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">סוללה וטעינה</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">סיכום</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">סיכום %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more">‏<a href="https://policies.google.com/terms/generative-ai">תוכן שנוצר על ידי AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">סיכומים של השימוש בסוללה</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"‏נתוני השימוש בסוללה וזמן המסך לא נמדדים כשהטלפון בטעינה.
+חיי הסוללה הרגילים מחושבים על סמך הפעילות שלך ב-14 הימים האחרונים.
+אפליקציות המערכת חיוניות ל-Pixel שלך ואי אפשר להשבית אותן. כדי לפשט את המידע, הסיכומים כוללים רק את האפליקציות שבהן השתמשת באופן פעיל."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">הפעלת אופטימיזציה של ניצול הסוללה</string>
 
@@ -263,7 +280,7 @@
     <string name="safety_center_app_security_summary">‏הסריקה של Play Protect מופעלת</string>
 
     <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
-    <string name="safety_center_app_security_footer">‏שירות Play Protect מחפש כל הזמן התנהגות חשודה באפליקציות ובמכשיר שלך ומעדכן אותך על סיכוני אבטחה שמתגלים.</string>
+    <string name="safety_center_app_security_footer">‏שירות Play Protect מחפש כל הזמן התנהגות חשודה באפליקציות ובמכשיר שלך ומעדכן אותך אם הוא מוצא סיכוני אבטחה.</string>
 
     <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
     <string name="safety_center_app_security_search_terms">‏אבטחת אפליקציות, Play Protect, ‏Google Play Protect, בטיחות אפליקציות</string>

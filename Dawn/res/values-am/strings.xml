@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">መለያ ያክሉ</string>
     <string name="onboarding_add_location">አካባቢ ያክሉ</string>
+    <string name="onboarding_add_specific_address_v2">የተወሰነ አድራሻ ያክሉ</string>
     <string name="onboarding_address_confirm_introduction">ከዚህ ቀደም የተቀመጡትን ጨምሮ አድራሻዎችዎ የአሁን እና ትክክለኛ መሆናቸውን ያረጋግጡ። የመጓጓዣ ዝማኔዎችን ለእርስዎ ለመስጠት ይህ ያስፈልጋል።</string>
     <string name="onboarding_address_error_dialog_message">ይህ ገና ቤት ወይም ሥራ እያሉ ስለ ጉዞዎ ጊዜያቸውን የጠበቁ የመጓጓዣ ዝማኔዎችን እንዲያገኙ ያስችልዎታል</string>
     <string name="onboarding_address_error_dialog_title">ለመቀጠል የቤት እና የሥራ አካባቢዎችን ያቀናብሩ</string>
     <string name="onboarding_address_introduction">ይህ ገና ቤት ወይም ሥራ እያሉ ስለ ጉዞዎ ጊዜያቸውን የጠበቁ የመጓጓዣ ዝማኔዎችን እንዲያገኙ ያስችልዎታል።</string>
     <string name="onboarding_address_introduction_link">ስለ የቤት እና የሥራ አድራሻዎችዎ የበለጠ ይወቁ</string>
+    <string name="onboarding_address_introduction_v2">ቤት ወይም ሥራ ላይ ሲሆኑ ወቅታዊ የመጓጓዣ ዝማኔዎችን ለማግኘት እንደ ካርታዎች እና የተወሰነ አድራሻ ያለ ተመሳሳይ የGoogle መለያ ይጠቀሙ።</string>
     <string name="onboarding_allset_introduction">የማያ ገጽ ቁልፍ ማሳወቂያዎች መጓጓዣዎን ሲማሩ የበለጠ አጋዥ ይሆናሉ።</string>
+    <string name="onboarding_allset_introduction_detailed">የማያ ገጽ ቁልፍ ማሳወቂያዎች መጓጓዣህን ሲማሩ የበለጠ አጋዥ ይሆናሉ። እነዚህን ቅንብሮች በማንኛውም ጊዜ በቅንብሮች > ሁነታዎች > የመጓጓዣ ሁነታ ውስጥ ማስተካከል ይችላሉ።</string>
     <string name="onboarding_allset_title">ጨርሰዋል!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ስለ የአካባቢ ፈቃዶች የበለጠ ይወቁ</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">በመሣሪያዎ ላይ የመጓጓዣ መጓዝ ዝማኔዎች ለማግኘት የGoogle ካርታዎች የዳራ የአካባቢ ቅንብሮችዎን ወደ «ሁልጊዜ ፍቀድ» እና «ትክክለኛ አካባቢ ተጠቀም» ያዘምኑ።</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">የዳራ አካባቢ በርቷል</string>
     <string name="onboarding_background_location_positive_content">ቤት ወይም ሥራ ሲሆኑ Google ጊዜያዊ መጓጓዣ መረጃን እንዲልክ ለመፍቀድ ቅንብሮች ውስጥ ያብሩ።</string>
     <string name="onboarding_background_location_positive_title">የዳራ አካባቢ ጠፍቷል</string>
+    <string name="onboarding_button_adjust_settings">ቅንብሮችን አስተካክል</string>
     <string name="onboarding_button_close">ዝጋ</string>
     <string name="onboarding_button_done">ተከናውኗል</string>
     <string name="onboarding_button_next">ቀጣይ</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">ዝለል</string>
     <string name="onboarding_button_to_google_wallet">ወደ Google Wallet ሂድ</string>
     <string name="onboarding_choose_account">መለያ ይምረጡ</string>
+    <string name="onboarding_choose_account_v2">መለያ ይምረጡ</string>
     <string name="onboarding_confirm_location">የቤት ወይም ሥራ አካባቢዎችን ያረጋግጡ</string>
     <string name="onboarding_confirm_permissions">የአካባቢ ቅንብሮችን ያረጋግጡ</string>
     <string name="onboarding_enable_location_dialog_message">የመሣሪያዎ አካባቢ ጠፍቷል። Google የመጓዝ ዝርዝሮችዎን መድረስ እንዲችል ያብሩት።</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">መገለጫን በመፍጠር ላይ</string>
     <string name="onboarding_get_started">ጀምር</string>
     <string name="onboarding_home_address">የቤት አድራሻ</string>
+    <string name="onboarding_home_location_v2">የቤት አካባቢ</string>
     <string name="onboarding_introduction_alternative_sentence_content">ስለ ጉዞዎ ጊዜያቸውን የጠበቁ የመጓጓዣ ዝማኔዎችን ለማግኘት የቤት እና የሥራ አካባቢዎችን ያቀናብሩ</string>
     <string name="onboarding_introduction_first_sentence_content">ቤትዎ እና ማያ ገፅ ቁልፍዎ ላይ በእውነተኛ ጊዜ ዝማኔዎች የእርስዎን የመጓጓዣ ተሞክሮ ያመቻቹ</string>
     <string name="onboarding_introduction_first_sentence_title">ፈጣን እና እንከን የለሽ</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">ንዝረት ብቻ</string>
     <string name="onboarding_transit_mode_volume_introduction">በይፋዊ መጓጓዣ ውስጥ ሲሆኑ የድምፅ መጠን ቅንብሮችን ያስተካክሉ</string>
     <string name="onboarding_work_address">የሥራ አድራሻ</string>
+    <string name="onboarding_work_location_v2">የሥራ አካባቢ</string>
     <string name="transit_mode_connectivity_settings_category">በመጓጓዣ ወቅት ግንኙነት</string>
     <string name="transit_mode_footer_introduction">በእውነተኛ ጊዜ ዝማኔዎች መነሻ ጊዜያት፣ መዘግየቶች እና ተለዋጭ አቅጣጫዎች ላይ ከመጓዝዎ ፊት ሆነው ይቆዩ።</string>
     <string name="transit_mode_footer_learn_more_text">የመጓዝ ማሳወቂያዎችን ያዋቅሩ</string>

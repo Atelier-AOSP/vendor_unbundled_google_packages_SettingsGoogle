@@ -19,22 +19,26 @@
     <string name="frr_notification_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Få flere oplysninger&lt;/a&gt;</string>
     <string name="frr_notification_non_mfg_sp_description">Brug en skærmbeskytter, der er Made For Google-certificeret. Andre skærmbeskyttere kan forstyrre sensoren og forhindre, at den fungerer korrekt.</string>
     <string name="frr_notification_non_mfg_sp_title">Brug en certificeret skærmbeskytter</string>
-    <string name="frr_notification_reset_fingerprint_button">Slet og konfigurer fingeroplåsning</string>
+    <string name="frr_notification_reset_fingerprint_button">Slet og konfigurer Fingeroplåsning</string>
     <string name="frr_notification_reset_fingerprint_description">Dette kan nogle gange løse problemer, især hvis du for nylig har tilføjet eller fjernet en skærmbeskytter</string>
-    <string name="frr_notification_reset_fingerprint_title">Konfigurer fingeroplåsning igen</string>
+    <string name="frr_notification_reset_fingerprint_title">Konfigurer Fingeroplåsning igen</string>
     <string name="frr_notification_screen_protector_description">Den kan påvirke genkendelsen af fingeraftryk. Brug en skærmbeskytter, der er Made For Google-certificeret. Andre skærmbeskyttere kan forstyrre sensoren og forhindre, at den fungerer korrekt.</string>
     <string name="frr_notification_screen_protector_title">Hvis du bruger en skærmbeskytter…</string>
     <string name="frr_notification_set_face_unlock_description">Brug Ansigtsoplåsning, hvis dit fingeraftryk ikke genkendes, f.eks. når du har våde fingre</string>
     <string name="frr_notification_set_face_unlock_title">Konfigurer Ansigtsoplåsning</string>
     <string name="frr_notification_title">Har du problemer med fingeroplåsning?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Vend tilbage, når du er færdig med at konfigurere Fingeroplåsning</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Få flere oplysninger på &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Dit ansigt gemmes kun på enheden og sendes aldrig til Google</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Du får den bedste brugeroplevelse ved at konfigurere ansigtsoplåsning sammen med fingeroplåsning</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Sikker og nyttig</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Hvis du har en skærmbeskytter, skal du anvende den, før du konfigurerer dit fingeraftryk, så du kan opnå den bedste effektivitet.\n\nDu får de bedste resultater ved at bruge en skærmbeskytter, der er Made For Google-certificeret. Dit fingeraftryk fungerer muligvis ikke sammen med andre skærmbeskyttere.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">"Hvis du har en skærmbeskytter, skal du sætte den på, før du konfigurerer dit fingeraftryk. Dette giver dig de bedste forudsætninger for oplåsningen.
+
+Du får de bedste resultater ved at bruge en skærmbeskytter, der er Made For Google-certificeret. Dit fingeraftryk fungerer muligvis ikke sammen med andre skærmbeskyttere."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Dine fingeraftryk gemmes kun på enheden og sendes aldrig til Google</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Du får den bedste brugeroplevelse ved at tilføje 2 eller flere fingeraftryk og konfigurere ansigtsoplåsning</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Få flere oplysninger på &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Du får den bedste brugeroplevelse ved at tilføje 2 eller flere fingeraftryk</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Statuslinje. Tryk to gange for at %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Tryk fingeren helt ned på sensoren, indtil du mærker en vibration. Konfigurer kun 1 finger ad gangen.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Hold fingeren helt ned på sensoren, indtil statuslinjen er udfyldt. Konfigurer kun 1 finger ad gangen.</string>

@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">Hurrengo pantailan, biratu burua aurpegiaren angelu guztiak hauteman daitezen</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Konfiguratu ikusmena mugatuta edo buruaren mugimendua murriztuta daukatenentzat</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">Konfiguratu ikusmena edo buruaren mugimendua mugatuta daukatenentzat</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">Begiak irekita eduki behar dituzu</string>
@@ -131,6 +131,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ahotsa, ahots bidezko kontrola, motorra, eskua, mikrofonoa, diktaketa, hitz egin, kontrolatu</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Bateria eta kargatzea</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Laburpena</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Tarte honetako laburpena: %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AA bidezko edukia</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Bateria-kontsumoari buruzko laburpenak</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Bateria-kontsumoa eta erabilera-denbora ez dira neurtzen telefonoa kargatzen ari den bitartean.
+Azken 14 egunetako jardueretan oinarrituta kalkulatzen da bateriaren ohiko iraupena.
+Sistemaren aplikazioak ezinbesteko softwarea dira Pixel-erako eta ezin dira desaktibatu. Hitz gutxitan, aktiboki erabiltzen dituzun aplikazioak soilik sartzen dira laburpenetan."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aktibatu Bateria egokitua</string>

@@ -40,7 +40,9 @@
     <string name="security_settings_face_enroll_finish_title">Det ser fint ud</string>
 
     <!-- Description shown on face settings page. -->
-    <string name="security_settings_face_description">Konfigurer fingeroplåsning som et alternativ for at gøre oplåsning nemmere, hvis du er iført en maske eller befinder dig et mørkt sted.\n\nDit ansigt gemmes kun på enheden og sendes aldrig til Google.</string>
+    <string name="security_settings_face_description">"Konfigurer Fingeroplåsning som et alternativ for at gøre oplåsning nemmere, hvis du er iført en maske eller befinder dig et mørkt sted.
+
+Dit ansigt gemmes kun på enheden og sendes aldrig til Google."</string>
 
     <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
     <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
@@ -131,6 +133,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">stemme, stemmestyring, motorik, hånd, mikrofon, diktering, tale, styring</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batteri og opladning</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Oversigt</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Oversigt over %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-genereret indhold</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Oversigter over batteriforbrug</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Batteriforbrug og skærmtid måles ikke, mens telefonen oplades.
+Den sædvanlige batteritid beregnes ud fra din aktivitet i de seneste 14 dage.
+Systemapps er vigtig software for din Pixel og kan ikke deaktiveres. For at forenkle oversigterne indeholder de kun de apps, du aktivt bruger."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aktivér Adaptivt batteri</string>

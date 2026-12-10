@@ -27,6 +27,7 @@ public class CollapsingToolbar extends FrameLayout {
     private View mContentContainer;
     private FrameLayout mContentFrameLayout;
     private View mContentSpacer;
+    private View mProgressIndicator;
     private Toolbar mToolbar;
 
     public CollapsingToolbar(Context context) {
@@ -60,6 +61,7 @@ public class CollapsingToolbar extends FrameLayout {
         mToolbar = view.findViewById(R.id.action_bar);
         mContentContainer = view.findViewById(R.id.content_container);
         mContentSpacer = view.findViewById(R.id.content_spacer);
+        mProgressIndicator = view.findViewById(R.id.progress_indicator);
         mCollapsingToolbarLayout.setLineSpacingMultiplier(TOOLBAR_LINE_SPACING_MULTIPLIER);
         mCollapsingToolbarLayout.setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NORMAL_FAST);
         mCollapsingToolbarLayout.setStaticLayoutBuilderConfigurer(builder ->
@@ -91,5 +93,17 @@ public class CollapsingToolbar extends FrameLayout {
 
     public int getContentContainerHeight() {
         return mContentContainer.getHeight();
+    }
+
+    public void setProgressVisible(boolean visible) {
+        Log.d(
+                TAG,
+                "setProgressVisible: "
+                        + visible
+                        + ", mProgressIndicator is null: "
+                        + (mProgressIndicator == null));
+        if (mProgressIndicator != null) {
+            mProgressIndicator.setVisibility(visible ? View.VISIBLE : View.GONE);
+        }
     }
 }

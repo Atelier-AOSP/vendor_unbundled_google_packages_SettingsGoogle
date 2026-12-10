@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Agregar cuenta</string>
     <string name="onboarding_add_location">Agregar una ubicación</string>
+    <string name="onboarding_add_specific_address_v2">Agregar una dirección específica</string>
     <string name="onboarding_address_confirm_introduction">Confirma que tus direcciones sean correctas y estén actualizadas, incluidas las que guardaste anteriormente. Esto es necesario para brindarte actualizaciones de transporte público.</string>
     <string name="onboarding_address_error_dialog_message">Así podrás recibir actualizaciones oportunas sobre el transporte público para tu trayecto diario cuando aún estés en casa o en el trabajo</string>
     <string name="onboarding_address_error_dialog_title">Establece las ubicaciones de tu casa y trabajo para continuar</string>
     <string name="onboarding_address_introduction">Así podrás recibir actualizaciones oportunas sobre el transporte público para tus viajes diarios cuando aún estés en casa o en el trabajo.</string>
     <string name="onboarding_address_introduction_link">Más información sobre las direcciones de casa y del trabajo</string>
+    <string name="onboarding_address_introduction_v2">Usa la misma Cuenta de Google que en Maps y una dirección específica para recibir actualizaciones de transporte público oportunas cuando estés en casa o en el trabajo.</string>
     <string name="onboarding_allset_introduction">Las notificaciones de la pantalla de bloqueo serán más útiles a medida que aprendan sobre tus viajes diarios.</string>
+    <string name="onboarding_allset_introduction_detailed">Las notificaciones de la pantalla de bloqueo serán más útiles a medida que aprendan sobre tus viajes diarios. Puedes ajustar estos parámetros en cualquier momento en Configuración > Modos > Modo Transporte público.</string>
     <string name="onboarding_allset_title">Todo listo</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Más información sobre los permisos de ubicación</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Para recibir actualizaciones de viajes en transporte público en tu dispositivo, actualiza la configuración de ubicación en segundo plano de Google Maps a \"Permitir todo el tiempo\" y \"Usar la ubicación precisa\".</string>
@@ -27,6 +30,7 @@ Cambiar este parámetro de configuración puede afectar otras funciones de Maps.
     <string name="onboarding_background_location_negative_title">La ubicación en segundo plano está activada</string>
     <string name="onboarding_background_location_positive_content">Activa este parámetro en Configuración para permitir que Google te envíe información de transporte público en el momento oportuno cuando estés en casa o en el trabajo.</string>
     <string name="onboarding_background_location_positive_title">La ubicación en segundo plano está desactivada</string>
+    <string name="onboarding_button_adjust_settings">Ajustar configuración</string>
     <string name="onboarding_button_close">Cerrar</string>
     <string name="onboarding_button_done">Listo</string>
     <string name="onboarding_button_next">Siguiente</string>
@@ -34,19 +38,21 @@ Cambiar este parámetro de configuración puede afectar otras funciones de Maps.
     <string name="onboarding_button_skip">Omitir</string>
     <string name="onboarding_button_to_google_wallet">Ir a la Billetera de Google</string>
     <string name="onboarding_choose_account">Elige una cuenta</string>
+    <string name="onboarding_choose_account_v2">Selecciona una cuenta</string>
     <string name="onboarding_confirm_location">Confirmar ubicaciones de casa y trabajo</string>
     <string name="onboarding_confirm_permissions">Confirma la configuración de ubicación</string>
     <string name="onboarding_enable_location_dialog_message">La ubicación de tu dispositivo está desactivada. Actívala para que Google pueda acceder a los detalles de tus viajes diarios.</string>
     <string name="onboarding_enable_location_dialog_positive">Continuar</string>
     <string name="onboarding_enable_location_dialog_title">¿Quieres activar la ubicación del dispositivo?</string>
-    <string name="onboarding_exit_confirmation_dialog_message">Puedes reiniciar el flujo en cualquier momento. Para ello, abre la app de Mi Pixel y ve a “Herramientas de uso diario”</string>
+    <string name="onboarding_exit_confirmation_dialog_message">Puedes reiniciar el proceso en cualquier momento abriendo la app de Mi Pixel y accediendo a “Herramientas de uso diario”</string>
     <string name="onboarding_exit_confirmation_dialog_positive">Salir</string>
     <string name="onboarding_exit_confirmation_dialog_title">¿Quieres salir ahora?</string>
     <string name="onboarding_finish_introduction">Ya está todo listo. Las actualizaciones de transporte público se adaptarán a tus viajes diarios. Google tardará algunas semanas en aprender tus horarios.</string>
     <string name="onboarding_finish_set_transit_card_introduction">También puedes agregar o administrar pases de transporte público en la Billetera de Google.</string>
-    <string name="onboarding_finish_title">Creando perfil</string>
+    <string name="onboarding_finish_title">Creando tu perfil</string>
     <string name="onboarding_get_started">Comenzar</string>
     <string name="onboarding_home_address">Dirección de casa</string>
+    <string name="onboarding_home_location_v2">Ubicación de la casa</string>
     <string name="onboarding_introduction_alternative_sentence_content">Establece las ubicaciones de tu casa y tu trabajo para recibir actualizaciones oportunas sobre el transporte público para tus viajes diarios</string>
     <string name="onboarding_introduction_first_sentence_content">Optimiza tu experiencia en el transporte público con actualizaciones en tiempo real en la pantalla principal y de bloqueo</string>
     <string name="onboarding_introduction_first_sentence_title">Rápido y sin interrupciones</string>
@@ -85,6 +91,7 @@ Podría ser un problema temporal. Inténtalo de nuevo o conéctate a otra red Wi
     <string name="onboarding_transit_mode_vibrate_only">Solo vibrar</string>
     <string name="onboarding_transit_mode_volume_introduction">Ajusta la configuración de volumen para tus viajes en transporte público</string>
     <string name="onboarding_work_address">Dirección del trabajo</string>
+    <string name="onboarding_work_location_v2">Ubicación del trabajo</string>
     <string name="transit_mode_connectivity_settings_category">Conectividad cuando se viaja en transporte público</string>
     <string name="transit_mode_footer_introduction">Anticípate a cualquier imprevisto en tus viajes diarios con actualizaciones en tiempo real sobre horarios de salida, retrasos y rutas alternativas.</string>
     <string name="transit_mode_footer_learn_more_text">Configurar las notificaciones de viajes diarios</string>

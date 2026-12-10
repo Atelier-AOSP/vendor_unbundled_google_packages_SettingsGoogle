@@ -35,6 +35,39 @@ Með því að veita aðgang fær þetta forrit leyfi til að "<b>safna og hlað
 Ef samþykki er afturkallað þarf forritið að biðja þig um heimild til að safna og hlaða upp villutilkynningu fyrir hverja tilkynningu um vandamál."</string>
     <string name="basic_battery_saver_summary">Takmarkar myndáhrif og bakgrunnsvirkni. Kveikir á dökku þema, ef ekki er þegar kveikt á því.</string>
     <string name="basic_battery_saver_title">Venjulegur rafhlöðusparnaður</string>
+    <string name="battery_advance_info_battery_usage_data_error">Samantekt er ekki tiltæk vegna vandamáls með nýleg rafhlöðugögn. Sjáðu almennt yfirlit yfir notkun þína hér að neðan.</string>
+    <string name="battery_advance_info_description">Sjáðu samantekt á forrita- og rafhlöðunotkun þinni til að bæta rafhlöðuendingu. Gögnin þín eru áfram lokuð og fara aldrei úr tækinu þínu.</string>
+    <string name="battery_advance_info_disabled_error">Kveiktu á %1$s-forritinu til að sjá samantekt</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Nota samantektir á rafhlöðunotkun</string>
+    <string name="battery_advance_info_enabled_switch_title">Samantektir á rafhlöðunotkun</string>
+    <string name="battery_advance_info_error_action">Virkja í stillingum</string>
+    <string name="battery_advance_info_error_unavailable">Samantekt ekki í boði. Athugaðu aftur seinna.</string>
+    <string name="battery_advance_info_feedback_done">Takk fyrir ábendinguna</string>
+    <string name="battery_advance_info_feedback_hint">Deildu ábendingum þínum með okkur</string>
+    <string name="battery_advance_info_feedback_submit">Senda</string>
+    <string name="battery_advance_info_feedback_title">Hvers vegna valdirðu þessa einkunn?</string>
+    <string name="battery_advance_info_feedback_type_other">Annað</string>
+    <string name="battery_advance_info_learn_more_description">Nánar um efni sem búið er til með gervigreind</string>
+    <string name="battery_advance_info_model_download_content">"Uppfærir Gemini Nano...
+Samantekt verður tiltæk eftir nokkrar mínútur"</string>
+    <string name="battery_advance_info_negative_feedback_description">Neikvæð umsögn</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Rangt</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Veitir ekki innsýn</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Erfitt að skilja</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Lélegar aðgerðir</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Upplýsingar vantar</string>
+    <string name="battery_advance_info_no_response_error">%1$s svarar ekki. Kíktu aftur seinna.</string>
+    <string name="battery_advance_info_positive_feedback_description">Jákvæð umsögn</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Nákvæmt</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Veitir innsýn</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Skiljanlegt</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Gagnlegar aðgerðir</string>
+    <string name="battery_advance_info_settings_footer">"Venjuleg rafhlöðuending er reiknuð út frá virkni þinni síðustu 14 daga.
+Kerfisforrit eru nauðsynlegur hugbúnaður fyrir Pixel-tækið þitt og ekki er hægt að slökkva á þeim. Til einföldunar innihalda samantektir aðeins forrit sem þú notar í raun og veru."</string>
+    <string name="battery_advance_info_since_last_full_charge">Samantekt frá síðustu fullu hleðslu</string>
+    <string name="battery_advance_info_update_action">Uppfæra í Google Play Store</string>
+    <string name="battery_advance_info_version_error">Uppfærðu %1$s-forritið til að sjá samantekt</string>
+    <string name="battery_advance_info_wifi_error">Tengstu Wi-Fi til að uppfæra Gemini Nano og sjá samantekt</string>
     <string name="battery_saver_reminder_category">Áminningar</string>
     <string name="battery_saver_reminder_switch_summary">Fá áminningar þegar rafhleðslan er lítil</string>
     <string name="battery_saver_reminder_switch_title">Áminningar um rafhlöðusparnað</string>
@@ -70,6 +103,8 @@ Ef samþykki er afturkallað þarf forritið að biðja þig um heimild til að 
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Notaðu fingrafarskenni ásamt andlitskenni til að auðvelda þér opnun enn frekar</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Setja upp fingrafarskenni</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Settu upp fingrafarskenni fyrir vinnuna</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Settu upp andlitskenni til að auðvelda þér að taka úr lás</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Settu upp fingrafarskenni til að auðvelda þér að taka úr lás</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Hætta við</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Stillingar tækis</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Keyra greiningu</string>
@@ -88,6 +123,10 @@ Ef samþykki er afturkallað þarf forritið að biðja þig um heimild til að 
     <string name="charging_optimization_remaining_time_label">Hleðslu lýkur fyrir %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Þráðlausri hleðslu lokið •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Þráðlausri hleðslu lokið kl. %1$s •</string>
+    <string name="charging_string_battery_charging">Ofurhraðhleðsla</string>
+    <string name="charging_string_battery_charging_summary">%1$s • Ofurhraðhleðsla</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s • Ofurhraðhleðsla • Full hleðsla kl. %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Ofurhraðhleðsla • Full hleðsla kl. %1$s</string>
     <string name="clear_calling_footer">"Til að gæta persónuverndar sendir Skýrt símtal aldrei hljóð eða samtöl til Google.
 
 Skýrt símtal virkar í WiFi-símtölum og á flestum netkerfum en er ekki í boði fyrir 3G-net."</string>
@@ -177,6 +216,16 @@ Skýrt símtal virkar í WiFi-símtölum og á flestum netkerfum en er ekki í b
     <string name="connectivity_helper_d2d_summary">Láttu hinn aðilann vita þegar tengingarvandamál koma upp í símanum á meðan símtali stendur</string>
     <string name="connectivity_helper_d2d_title">Deila tengingarupplýsingum</string>
     <string name="connectivity_helper_footnote">Þú getur deilt tengingarupplýsingum þegar hinn hringjandinn notar stutt tæki og netkerfi</string>
+    <string name="contextual_cursor_dashboard_summary">Bentu á og veldu hluti á skjánum til að spyrja, bera saman eða búa til með Gemini</string>
+    <string name="contextual_cursor_footer_text">Til að nota töfrabendil skaltu stilla Google-forritið sem <annotation key="url">sjálfgefið aðstoðarforrit</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Töfrabendill er ekki í boði fyrir reikninga þeirra sem eru yngri en 13 ára. <annotation key="url">Nánar um töfrabendil</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Hreyfðu bendilinn til að ræsa töfrabendil</string>
+    <string name="contextual_cursor_preferences_category">Kjörstillingar</string>
+    <string name="contextual_cursor_shortcut_title">Flýtilykill</string>
+    <string name="contextual_cursor_speed_summary">Stilltu hversu auðvelt það er að hreyfa bendilinn til að ræsa töfrabendilinn</string>
+    <string name="contextual_cursor_speed_title">Næmi fyrir hreyfingu bendils</string>
+    <string name="contextual_cursor_summary">Bentu á og veldu hluti á skjánum til að spyrja, bera saman eða búa til með Gemini. LINK_BEGINNánar um hvernig töfrabendill virkarLINK_END</string>
+    <string name="contextual_cursor_title">Töfrabendill</string>
     <string name="contextual_timeout_description">Slekkur sjálfkrafa á skjánum ef þú ert ekki að nota tækið</string>
     <string name="contextual_timeout_title">Aðlögunarhæf tímamörk</string>
     <string name="debugging_data_title">Villuleitargögn</string>
@@ -184,13 +233,12 @@ Skýrt símtal virkar í WiFi-símtölum og á flestum netkerfum en er ekki í b
  "<li>Tengdu við Wi‑Fi</li>"
  "<li>Kveiktu aftur á Turn on WiFi-símtölum</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Síminn mun sjálfkrafa reyna að kveikja á eiginleikanum aftur síðar.</string>
+    <string name="desktop_os_version_title">Tölvuútgáfa</string>
     <string name="device_hub_summary">Gakktu úr skugga um að tækið þitt sé í góðu standi</string>
     <string name="device_hub_title">Ástand tækis og aðstoð</string>
     <string name="discover_tips_button">Uppgötvaðu ábendingar</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Hleður síma</string>
-    <string name="double_tap_screen_to_sleep_summary">Ýttu tvisvar á autt rými á lásskjánum til að slökkva á skjánum.</string>
-    <string name="double_tap_screen_to_sleep_title">Ýttu tvisvar til að slökkva á skjánum</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Skýrt símtal virkar í WiFi-símtölum og á flestum netkerfum en er ekki í b
     <string name="keywords_battery_share_settings">deiling rafhlöðu, öfug þráðlaus hleðsla</string>
     <string name="keywords_comfort_filters">Þægindasíur, sjónþægindi, þægindasýn, næturljós</string>
     <string name="keywords_contextual_screen_timeout">skjár, tímamörk, aðlögunarhæft, samhengismiðað</string>
-    <string name="keywords_double_tap_screen_to_sleep">ýttu tvisvar til að sofa og læsa skjánum</string>
     <string name="keywords_hearing_devices">heyrnarskerðing, heyrnartap, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, ljós, brellur, ljómi, tilkynningar, símtöl, viðvaranir, uppáhaldstengiliðir</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, ljós, brellur, ljómi, hjálpari</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ljós, brellur, ljómi, tilkynningar, símtöl, viðvaranir</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, ljós, brellur, ljómi</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, ljós, brellur, ljómi, tilkynningar, símtöl, viðvaranir, uppáhalds tengiliðir</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, ljós, brellur, ljómi, tilkynningar, skilaboð, samtöl, viðvaranir, uppáhaldstengiliðir</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, Gemini, ljós, brellur, ljómi, hjálpari</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, Gemini, ljós, brellur, ljómi, tilkynningar, símtöl, viðvaranir</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, ljósastika, ljós, brellur, ljómi</string>
     <string name="keywords_limited_warranty">ábyrgð, trygging, takmörkuð ábyrgð, loforð, viðgerð, heimild fyrir vöruskilum, skipti</string>
     <string name="keywords_magnifier">Stækka/minnka, Stækkun, Sjónskerðing, Stækka, Gera stærra</string>
     <string name="keywords_notification_sound">hljóð, snertisvörun, titra, titringur, tilkynning, viðvörun</string>
@@ -258,22 +306,49 @@ Skýrt símtal virkar í WiFi-símtölum og á flestum netkerfum en er ekki í b
     <string name="keywords_satellite_sos">gervihnattar-sos, sos</string>
     <string name="keywords_touch_sensitivity">snerting, næmi, næm, næmur, skjáhlíf, filma, mikil svörun, svörun</string>
     <string name="keywords_touch_sensitivity_settings">snerting, breytileg, næmi, næm, næmur, skjávörn, filma, aðlögunarhæf, aðlögunarhæfni</string>
+    <string name="keywords_unlock_with_google_account">endurstilla, endurheimta, opna með Google-reikningi, lskf endurheimt, lskf endurstilla</string>
     <string name="language_picker_page">Síða tungumálavals</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Nánar</a></string>
     <string name="led_preference_title">Mynstur LED-ljósa</string>
     <string name="legal_source_code_description">Í hjálparmiðstöð Pixel má finna upplýsingar um upprunakóða íhluta sem er tiltækur sem opinn kóði.</string>
     <string name="legal_source_code_title">Upprunakóði</string>
+    <string name="light_animations_aria_color_blue">Blár</string>
+    <string name="light_animations_aria_color_cyan">Ljósblár</string>
+    <string name="light_animations_aria_color_green">Grænn</string>
+    <string name="light_animations_aria_color_orange">Appelsínugulur</string>
+    <string name="light_animations_aria_color_pink">Bleikur</string>
+    <string name="light_animations_aria_color_purple">Fjólublár</string>
+    <string name="light_animations_aria_color_red">Rauður</string>
+    <string name="light_animations_aria_color_soft_red">Mjúkrauður</string>
+    <string name="light_animations_aria_color_teal">Blágrænn</string>
+    <string name="light_animations_aria_color_white">Hvítur</string>
+    <string name="light_animations_aria_color_yellow">Gulur</string>
+    <string name="light_animations_aria_none">Ekkert ljós</string>
+    <string name="light_animations_btn_done">Lokið</string>
+    <string name="light_animations_btn_preview">Forskoða</string>
+    <string name="light_animations_calls_only">Aðeins símtöl</string>
+    <string name="light_animations_calls_title">Símtöl</string>
     <string name="light_animations_category_when_to_use">Stjórna upplifunum</string>
-    <string name="light_animations_description">Vertu í núinu án þess að vera alveg „utan þjónustusvæðis“. [Pixel Glow] notar lágstemmt ljós og lit á bakhlið tækisins til að láta þig vita um mikilvæga virkni þegar það er á hvolfi.</string>
-    <string name="light_animations_favorite_calls_summary">Lágstemmt ljós þegar uppáhaldstengiliðirnir þínir hringja í þig</string>
+    <string name="light_animations_description">Vertu í núinu án þess að vera alveg „utan þjónustusvæðis“. HiLight notar lágstemmt ljós og lit á bakhlið tækisins til að láta þig vita um mikilvæga virkni þegar það er á hvolfi.</string>
+    <string name="light_animations_favorite_calls_summary">Ljómar þegar uppáhaldstengiliðirnir þínir hringja í þig</string>
     <string name="light_animations_favorite_calls_title">Símtöl frá uppáhalds</string>
+    <string name="light_animations_favorite_message_summary">Ljómar þegar uppáhaldstengiliðirnir þínir senda þér skilaboð</string>
+    <string name="light_animations_favorite_message_title">Skilaboð frá uppáhalds</string>
     <string name="light_animations_feedback_summary">Handfrjáls samskipti með sjónrænum vísbendingum</string>
     <string name="light_animations_feedback_title">Talað við Gemini</string>
-    <string name="light_animations_footer_note">Sýndu aðgát við notkun Pixel Glow ef þú ert viðkvæm(ur) fyrir ljósi. Ef þú hefur kveikt á flass-tilkynningum sérðu ekki Pixel Glow fyrir móttekin símtöl.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow-forskoðunarhreyfimynd</string>
+    <string name="light_animations_footer_note">Sýndu aðgát við notkun HiLight ef þú ert viðkvæm(ur) fyrir ljósi. Ef þú hefur kveikt á flass-tilkynningum sérðu ekki HiLight fyrir móttekin símtöl.</string>
+    <string name="light_animations_illustration_content_description">Forskoðunarhreyfimynd HiLight</string>
+    <string name="light_animations_messages_title">Skilaboð</string>
+    <string name="light_animations_picker_subtitle">Veldu lit fyrir %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Veldu lit</string>
+    <string name="light_animations_picker_title">HiLight fyrir uppáhald</string>
+    <string name="light_animations_picker_title_contact">HiLight fyrir %1$s</string>
+    <string name="light_animations_preview_enabled">Kveikt er á forskoðun</string>
     <string name="light_animations_summary">Notaðu lágstemmt ljós og lit til að fá upplýsingar þegar tækið er á hvolfi</string>
-    <string name="light_animations_switch_title">Nota Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Nota HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Kveikja</string>
+    <string name="light_animations_turn_on_in_settings">Kveiktu fyrst á þessu í stillingum HiLight</string>
     <string name="limited_warranty_introduction">Ýttu á landið þar sem tækið var keypt til að sjá ábyrgðina sem gildir. Ábyrgðina má einnig sjá á g.co/devicewarranty</string>
     <string name="limited_warranty_title">Takmörkuð ábyrgð</string>
     <string name="night_light_intensity_title">Styrkur</string>
@@ -302,11 +377,14 @@ Skýrt símtal virkar í WiFi-símtölum og á flestum netkerfum en er ekki í b
     <string name="phone_ringtone_title">Hringitónn</string>
     <string name="play_application_detail_indication_summary">Leita að uppfærslum</string>
     <string name="play_application_update_entry_title">Forritauppfærslur</string>
+    <string name="power_usage_battery_category">Rafhlaða</string>
+    <string name="power_usage_charging_category">Hleðsla</string>
     <string name="repair_mode_active_summary">Í viðgerðarstillingu</string>
     <string name="repair_mode_summary">Öruggt umhverfi fyrir viðgerð á tæki</string>
     <string name="repair_mode_title">Viðgerðarstilling</string>
     <string name="request_google_account_summary">Bættu við Google-reikningi</string>
     <string name="reset_emoney_title">Eyða gögnum úr Osaifu-Keitai-þjónustum</string>
+    <string name="retail_demo_title">Kynningarútgáfa fyrir verslanir</string>
     <string name="reverse_charging_auto_turn_on_title">Kveikja sjálfkrafa</string>
     <string name="reverse_charging_charging_wirelessly_message">Ekki í boði vegna þess að síminn er í þráðlausri hleðslu</string>
     <string name="reverse_charging_detail_charging_overheat_message">Ótiltæk vegna hitastigs. Bíddu þar til síminn kólnar og reyndu aftur</string>
@@ -358,6 +436,7 @@ Settu símann á hvolf til að prófa."</string>
     <string name="security_settings_face_enroll_too_hot_message">Ekki er hægt að ljúka við uppsetningu á andlitskenni vegna þess að síminn er of heitur. Reyndu aftur síðar þegar síminn hefur kólnað.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Sleppa andlitskenni</string>
     <string name="security_settings_face_enroll_too_hot_title">Síminn er of heitur</string>
+    <string name="security_settings_fingerprint_description_no_face">Fingraförin þín eru eingöngu vistuð í tækinu og verða aldrei send til Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Leyfðu barninu þínu að nota fingrafarið sitt til að taka símann sinn úr lás eða sannvotta sig í forritum</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Fingrafarslíkan barnsins er eingöngu vistað í tækinu og aldrei sent til Google</string>
     <string name="setup_suggestion_summary">Aðeins nokkur skref í viðbót</string>
@@ -390,6 +469,7 @@ Settu símann á hvolf til að prófa."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WiFi-orkuskot</string>
     <string name="summary_for_satellite_sos_entry">Sendu neyðarþjónustu skilaboð, jafnvel þótt þú náir ekki að tengjast farsímakerfi eða WiFi-neti.</string>
+    <string name="supervision_twa_warning">Telst sem tími í Chrome</string>
     <string name="suw_limited_warranty_title">Takmörkuð ábyrgð</string>
     <string name="suw_warranty_next_button_text">Áfram</string>
     <string name="suw_warranty_ok_button_text">Í lagi</string>
@@ -407,6 +487,17 @@ Settu símann á hvolf til að prófa."</string>
     <string name="touch_sensitivity_title">Skjávarnarstilling</string>
     <string name="touch_sensitivity_title_v2">Aukið næmi</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Haltu símanum fyrir framan andlitið þitt</string>
+    <string name="unlock_with_account_toggle_summary">Ef þú gleymir PIN-númerinu eða aðgangsorðinu skaltu opna tækið með tengda Google-reikningnum þínum.</string>
+    <string name="unlock_with_account_toggle_title">Opna með Google-reikningi</string>
+    <string name="unsupported_language_both_message">TalkBack og textaupplestur eru ekki í boði á: %1$s. Ef þú velur þetta tungumál verður slökkt á þessum eiginleikum.</string>
+    <string name="unsupported_language_both_title">Viltu slökkva á skjálesara?</string>
+    <string name="unsupported_language_dialog_cancel">Hætta við</string>
+    <string name="unsupported_language_dialog_turn_off">Slökkva</string>
+    <string name="unsupported_language_select_to_speak_message">Textaupplestur er ekki í boði á: %1$s. Ef þú velur þetta tungumál verður slökkt á textaupplestri.</string>
+    <string name="unsupported_language_select_to_speak_title">Viltu slökkva á textaupplestri?</string>
+    <string name="unsupported_language_talkback_message">TalkBack er ekki í boði á: %1$s. Ef þú velur þetta tungumál verður slökkt á TalkBack.</string>
+    <string name="unsupported_language_talkback_title">Viltu slökkva á Talkback?</string>
+    <string name="use_contextual_cursor_title">Nota töfrabendil</string>
     <string name="vpn_app_bypass">Undanskilja valin forrit</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Núverandi forrit símafyrirtækja</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Undanskilja %1$d forrit símafyrirtækja frá VPN?</string>

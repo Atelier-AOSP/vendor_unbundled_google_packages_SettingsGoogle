@@ -32,6 +32,7 @@ import com.google.android.settings.fuelgauge.PowerUsageFeatureProviderGoogleImpl
 import com.google.android.settings.i18n.RegionalCustomizationProviderGoogleImpl
 import com.google.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeatureProviderGoogleImpl
 import com.google.android.settings.onboarding.OnboardingProviderGoogleImpl
+import com.google.android.settings.password.LockSettingsFeatureProviderGoogleImpl
 import com.google.android.settings.privatespace.PrivateSpaceLoginFeatureProviderGoogleImpl
 import com.google.android.settings.search.SearchFeatureProviderGoogleImpl
 import com.google.android.settings.support.SupportFeatureProviderImpl
@@ -116,6 +117,8 @@ abstract class FeatureFactoryImpl : com.android.settings.overlay.FeatureFactoryI
     override val audioSharingFeatureProvider by lazy { AudioSharingFeatureProviderGoogleImpl() }
 
     override val threadNetworkFeatureProvider by lazy { ThreadNetworkFeatureProviderGoogleImpl() }
+
+    override val lockSettingsFeatureProvider by lazy { LockSettingsFeatureProviderGoogleImpl() }
 
     override val syncAcrossDevicesFeatureProvider by lazy {
         SyncAcrossDevicesFeatureProviderGoogleImpl()

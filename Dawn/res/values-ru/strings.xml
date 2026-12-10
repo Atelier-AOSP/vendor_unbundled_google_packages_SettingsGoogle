@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Добавить аккаунт</string>
     <string name="onboarding_add_location">Добавить местоположение</string>
+    <string name="onboarding_add_specific_address_v2">Добавьте точный адрес.</string>
     <string name="onboarding_address_confirm_introduction">Убедитесь в правильности написания и действительности адресов, в том числе ранее сохраненных. Без этого получать информацию о движении общественного транспорта не получится.</string>
     <string name="onboarding_address_error_dialog_message">Вы сможете своевременно узнавать о движении общественного транспорта по регулярному маршруту, пока находитесь дома или на работе.</string>
     <string name="onboarding_address_error_dialog_title">Чтобы продолжить, укажите домашний и рабочий адреса</string>
     <string name="onboarding_address_introduction">Вы сможете своевременно узнавать о движении общественного транспорта по регулярному маршруту, пока находитесь дома или на работе.</string>
     <string name="onboarding_address_introduction_link">Подробнее о домашнем и рабочем адресах…</string>
+    <string name="onboarding_address_introduction_v2">Чтобы своевременно узнавать о движении общественного транспорта, пока вы дома или на работе, используйте тот же аккаунт Google, что и в Картах, и укажите адрес.</string>
     <string name="onboarding_allset_introduction">Изучая ваши регулярные маршруты, уведомления на заблокированном экране будут становиться полезнее.</string>
+    <string name="onboarding_allset_introduction_detailed">Благодаря данным о ваших регулярных маршрутах уведомления на заблокированном экране будут становиться полезнее. Изменить эти параметры можно в любое время в разделе \"Настройки > Режимы > Общественным транспортом\".</string>
     <string name="onboarding_allset_title">Готово!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Подробнее о доступе к данным о местоположении…</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Чтобы получать на устройстве информацию о движении общественного транспорта, которым вы регулярно пользуетесь, измените настройки доступа к данным о местоположении в фоновом режиме для Google Карт. Выберите \"Разрешить в любом режиме\" и \"Точное местоположение\".</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Доступ к данным о местоположении в фоновом режиме включен</string>
     <string name="onboarding_background_location_positive_content">Включите этот параметр в настройках, чтобы своевременно получать от Google информацию о движении общественного транспорта, пока вы дома или на работе.</string>
     <string name="onboarding_background_location_positive_title">Доступ к данным о местоположении в фоновом режиме отключен</string>
+    <string name="onboarding_button_adjust_settings">Изменить настройки</string>
     <string name="onboarding_button_close">Закрыть</string>
     <string name="onboarding_button_done">Готово</string>
     <string name="onboarding_button_next">Далее</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Пропустить</string>
     <string name="onboarding_button_to_google_wallet">Открыть Google Кошелек</string>
     <string name="onboarding_choose_account">Выберите аккаунт</string>
+    <string name="onboarding_choose_account_v2">Выберите аккаунт</string>
     <string name="onboarding_confirm_location">Подтвердите домашний и рабочий адрес</string>
     <string name="onboarding_confirm_permissions">Подтвердите настройки геолокации</string>
     <string name="onboarding_enable_location_dialog_message">Местоположение устройства не определяется. Включите этот параметр, чтобы у Google был доступ к сведениям о ваших регулярных маршрутах.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Создание профиля</string>
     <string name="onboarding_get_started">Начать</string>
     <string name="onboarding_home_address">Домашний адрес</string>
+    <string name="onboarding_home_location_v2">Домашний адрес</string>
     <string name="onboarding_introduction_alternative_sentence_content">Чтобы своевременно получать информацию о движении общественного транспорта, которым вы регулярно пользуетесь, укажите домашний и рабочий адрес.</string>
     <string name="onboarding_introduction_first_sentence_content">Оптимизируйте ваши регулярные маршруты. Данные о движении общественного транспорта будут появляться в реальном времени на главном и заблокированном экранах.</string>
     <string name="onboarding_introduction_first_sentence_title">Скорость и простота</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Только вибрация</string>
     <string name="onboarding_transit_mode_volume_introduction">Задайте настройки громкости на устройстве, которые будут использоваться в поездках на общественном транспорте.</string>
     <string name="onboarding_work_address">Рабочий адрес</string>
+    <string name="onboarding_work_location_v2">Рабочий адрес</string>
     <string name="transit_mode_connectivity_settings_category">Функции связи при поездках на общественном транспорте</string>
     <string name="transit_mode_footer_introduction">Чтобы ваши регулярные поездки были удобнее, смотрите время отправления, задержки и альтернативные маршруты в реальном времени.</string>
     <string name="transit_mode_footer_learn_more_text">Настроить уведомления о регулярных маршрутах</string>

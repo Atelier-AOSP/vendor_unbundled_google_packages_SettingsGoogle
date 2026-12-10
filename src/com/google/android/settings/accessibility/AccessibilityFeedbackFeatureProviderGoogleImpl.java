@@ -32,6 +32,9 @@ public class AccessibilityFeedbackFeatureProviderGoogleImpl
                             SettingsEnums.ACCESSIBILITY_COLOR_INVERSION_SETTINGS,
                             "com.google.android.settings.intelligence.COLOR_INVERSION_COLORS_FEEDBACK_REQUEST")
                     .put(
+                            SettingsEnums.ACCESSIBILITY_COLOR_FILTER_SETTINGS,
+                            "com.google.android.settings.intelligence.COLOR_FILTER_FEEDBACK_REQUEST")
+                    .put(
                             SettingsEnums.DARK_UI_SETTINGS,
                             "com.google.android.settings.intelligence.DARK_UI_SETTINGS_FEEDBACK_REQUEST")
                     .put(
@@ -62,6 +65,7 @@ public class AccessibilityFeedbackFeatureProviderGoogleImpl
                     .put(
                             SettingsEnums.ACCESSIBILITY_COLOR_INVERSION_SETTINGS,
                             "a11y_color_inversion")
+                    .put(SettingsEnums.ACCESSIBILITY_COLOR_FILTER_SETTINGS, "a11y_color_filter")
                     .put(SettingsEnums.DARK_UI_SETTINGS, "a11y_dark_theme")
                     .put(SettingsEnums.ACCESSIBILITY_HEARING_AID_SETTINGS, "hearing_aids")
                     .put(

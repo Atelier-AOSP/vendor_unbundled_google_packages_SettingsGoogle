@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voix, commande vocale, motricité, main, micro, microphone, dictée, parler, contrôler</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Pile et recharge</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Résumé</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Résumé de %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Contenu généré par IA</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">"Résumés de l'utilisation de la pile"</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"L'utilisation de la pile et le temps d'écran ne sont pas mesurés pendant la recharge du téléphone.
+L'autonomie habituelle de la pile est calculée en fonction de votre activité des 14 derniers jours.
+Les applis système sont essentielles pour votre Pixel et ne peuvent pas être désactivées. Pour simplifier le processus, les résumés incluent uniquement les applis que vous utilisez activement."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activez le gestionnaire de pile adaptatif</string>
 
@@ -257,7 +274,7 @@
     <string name="safety_center_app_security_summary">L\'analyse Play Protect est activée</string>
 
     <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
-    <string name="safety_center_app_security_footer">Play Protect vérifie régulièrement que vos applis et votre appareil ne présentent aucun comportement nuisible. Nous vous informerons de tout risque de sécurité détecté.</string>
+    <string name="safety_center_app_security_footer">Play Protect vérifie régulièrement que vos applis et votre appareil ne présentent aucun comportement nuisible. Nous vous informerons de tout risque détecté pour la sécurité.</string>
 
     <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
     <string name="safety_center_app_security_search_terms">Sécurité des applis, Play Protect, Google Play Protect, Sûreté des applis</string>

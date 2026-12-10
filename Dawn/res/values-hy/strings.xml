@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Ավելացնել հաշիվ</string>
     <string name="onboarding_add_location">Ավելացնել վայր</string>
+    <string name="onboarding_add_specific_address_v2">Ավելացրեք որոշակի հասցե</string>
     <string name="onboarding_address_confirm_introduction">Համոզվեք, որ ձեր հասցեները, այդ թվում՝ նախկինում պահվածները, արդիական են և ճիշտ են գրված։ Առանց դրա հնարավոր չի լինի տրամադրել տեղեկություններ հասարակական տրանսպորտի տեղաշարժի մասին։</string>
     <string name="onboarding_address_error_dialog_message">Դուք կկարողանաք ժամանակին ստանալ տեղեկություններ հասարակական տրանսպորտի տեղաշարժերի մասին, երբ դեռ տանը կամ աշխատավայրում եք</string>
     <string name="onboarding_address_error_dialog_title">Շարունակելու համար նշեք տան և աշխատավայրի հասցեները</string>
     <string name="onboarding_address_introduction">Դուք կկարողանաք ժամանակին ստանալ տեղեկություններ հասարակական տրանսպորտի տեղաշարժերի մասին, երբ դեռ տանը կամ աշխատավայրում եք։</string>
     <string name="onboarding_address_introduction_link">Իմանալ ավելին տան և աշխատավայրի հասցեների մասին</string>
+    <string name="onboarding_address_introduction_v2">Օգտագործեք նույն Google հաշիվը, ինչ Քարտեզներում, և նշեք հասցե, որպեսզի ժամանակին ստանաք տեղեկություններ հասարակական տրանսպորտի տեղաշարժի մասին, երբ դեռ տանը կամ աշխատավայրում եք։</string>
     <string name="onboarding_allset_introduction">Կողպէկրանին ցուցադրվող ծանուցումներն ավելի օգտակար կդառնան, քանի որ դրանք կսովորեն ձեր մշտական երթուղին։</string>
+    <string name="onboarding_allset_introduction_detailed">Կողպէկրանին ցուցադրվող ծանուցումներն ավելի օգտակար կդառնան, քանի որ դրանք կսովորեն ձեր մշտական երթուղին։ Դուք ցանկացած ժամանակ կարող եք փոխել այս կարգավորումները՝ անցնելով Կարգավորումներ > Ռեժիմներ > Տրանսպորտի ռեժիմ։</string>
     <string name="onboarding_allset_title">Պատրա՛ստ է</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Իմանալ ավելին տեղորոշման թույլտվության մասին</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Հասարակական տրանսպորտի մշտական երթուղիների մասին թարմացումներ ստանալու համար թարմացրեք Google Քարտեզներում ֆոնային ռեժիմում տեղադրության տվյալների հասանելիության կարգավորումները՝ սահմանելով «Միշտ թույլատրել» և «Օգտագործել ճշգրիտ տեղադրությունը» պարամետրերը։</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Ֆոնային ռեժիմում տեղադրության տվյալների հասանելիությունը միացված է</string>
     <string name="onboarding_background_location_positive_content">Միացրեք այս թույլտվությունը կարգավորումներում, որպեսզի Google-ից ճիշտ ժամանակին ստանաք տեղեկություններ հասարակական տրանսպորտի տեղաշարժի մասին, երբ դեռ տանն եք կամ աշխատավայրում։</string>
     <string name="onboarding_background_location_positive_title">Ֆոնային ռեժիմում տեղադրության տվյալների հասանելիություն անջատված է</string>
+    <string name="onboarding_button_adjust_settings">Փոխել կարգավորումները</string>
     <string name="onboarding_button_close">Փակել</string>
     <string name="onboarding_button_done">Պատրաստ է</string>
     <string name="onboarding_button_next">Առաջ</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Բաց թողնել</string>
     <string name="onboarding_button_to_google_wallet">Անցնել Google Wallet</string>
     <string name="onboarding_choose_account">Ընտրեք հաշիվ</string>
+    <string name="onboarding_choose_account_v2">Ընտրեք հաշիվ</string>
     <string name="onboarding_confirm_location">Հաստատեք տան և աշխատավայրի հասցեները</string>
     <string name="onboarding_confirm_permissions">Հաստատեք տեղադրության կարգավորումները</string>
     <string name="onboarding_enable_location_dialog_message">Ձեր սարքի տեղորոշումն անջատված է։ Միացրեք այն, որպեսզի Google-ին հասանելի լինեն ձեր մշտական երթուղու մանրամասները։</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Պրոֆիլի ստեղծում</string>
     <string name="onboarding_get_started">Սկսել</string>
     <string name="onboarding_home_address">Տան հասցե</string>
+    <string name="onboarding_home_location_v2">Տան հասցե</string>
     <string name="onboarding_introduction_alternative_sentence_content">Նշեք տան և աշխատավայրի հասցեները՝ մշտական երթուղիների մասին ժամանակին տեղեկություններ ստանալու համար</string>
     <string name="onboarding_introduction_first_sentence_content">Օպտիմալացրեք հասարակական տրանսպորտի ձեր երթուղիները՝ միացնելով իրական ժամանակում ծանուցումները գլխավոր էկրանին և կողպէկրանին</string>
     <string name="onboarding_introduction_first_sentence_title">Արագ և հարմար</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Միայն թրթռոց</string>
     <string name="onboarding_transit_mode_volume_introduction">Կարգավորեք սարքի ձայնի ուժգնությունը, երբ հասարակական տրանսպորտում եք</string>
     <string name="onboarding_work_address">Աշխատավայրի հասցե</string>
+    <string name="onboarding_work_location_v2">Աշխատավայր</string>
     <string name="transit_mode_connectivity_settings_category">Կապ՝ հասարակական տրանսպորտից օգտվելիս</string>
     <string name="transit_mode_footer_introduction">Ստացեք իրական ժամանակում թարմացումներ ձեր մշտական երթուղիների մասին, այդ թվում՝ տրանսպորտի մեկնման ժամերի, ուշացումների և այլընտրանքային երթուղիների մասին։</string>
     <string name="transit_mode_footer_learn_more_text">Կարգավորել մշտական երթուղիների մասին ծանուցումներ</string>

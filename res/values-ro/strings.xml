@@ -35,6 +35,39 @@ Dacă acorzi accesul, această aplicație va putea să "<b>colecteze și să în
 În urma revocării accesului, aplicația va trebui să îți ceară permisiunea de a colecta și încărca un raport de eroare pentru fiecare raport individual privind problemele."</string>
     <string name="basic_battery_saver_summary">Limitează efectele vizuale și activitatea din fundal. Activează Tema întunecată dacă nu este deja activată.</string>
     <string name="basic_battery_saver_title">Economisirea bateriei standard</string>
+    <string name="battery_advance_info_battery_usage_data_error">Rezumatul nu este disponibil din cauza unei probleme cu datele recente despre baterie. Mai jos este o prezentare generală a utilizării.</string>
+    <string name="battery_advance_info_description">Vezi un rezumat al utilizării aplicațiilor și bateriei pentru a îmbunătăți autonomia. Datele tale rămân private și nu părăsesc niciodată dispozitivul.</string>
+    <string name="battery_advance_info_disabled_error">Activează aplicația %1$s pentru a vedea rezumatul</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Folosește rezumatele privind utilizarea bateriei</string>
+    <string name="battery_advance_info_enabled_switch_title">Rezumate privind utilizarea bateriei</string>
+    <string name="battery_advance_info_error_action">Activează în setări</string>
+    <string name="battery_advance_info_error_unavailable">Rezumatul nu este disponibil. Verifică mai târziu.</string>
+    <string name="battery_advance_info_feedback_done">Mulțumim pentru feedback</string>
+    <string name="battery_advance_info_feedback_hint">Spune-ne ce părere ai</string>
+    <string name="battery_advance_info_feedback_submit">Trimite</string>
+    <string name="battery_advance_info_feedback_title">De ce ai ales această evaluare?</string>
+    <string name="battery_advance_info_feedback_type_other">Altele</string>
+    <string name="battery_advance_info_learn_more_description">Află mai multe despre conținutul generat de AI</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano se actualizează…
+Rezumatul va fi disponibil în câteva minute"</string>
+    <string name="battery_advance_info_negative_feedback_description">Feedback negativ</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Incorecte</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Inutile</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Greu de înțeles</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Acțiuni inutile</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Informații lipsă</string>
+    <string name="battery_advance_info_no_response_error">%1$s nu răspunde. Revino mai târziu.</string>
+    <string name="battery_advance_info_positive_feedback_description">Feedback pozitiv</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Corecte</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Utile</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Ușor de înțeles</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Acțiuni utile</string>
+    <string name="battery_advance_info_settings_footer">"Autonomia obișnuită se calculează pe baza activității tale din ultimele 14 zile.
+Aplicațiile de sistem sunt programe software esențiale pentru dispozitivul Pixel și nu pot fi dezactivate. Pentru simplificare, rezumatele includ doar aplicațiile pe care le folosești în mod activ."</string>
+    <string name="battery_advance_info_since_last_full_charge">Rezumat de la ultima încărcare completă</string>
+    <string name="battery_advance_info_update_action">Actualizează în Magazinul Google Play</string>
+    <string name="battery_advance_info_version_error">Actualizează aplicația %1$s pentru a vedea rezumatul</string>
+    <string name="battery_advance_info_wifi_error">Conectează-te la Wi-Fi pentru a actualiza Gemini Nano și a vedea rezumatul</string>
     <string name="battery_saver_reminder_category">Mementouri</string>
     <string name="battery_saver_reminder_switch_summary">Primește mementouri când se descarcă bateria</string>
     <string name="battery_saver_reminder_switch_title">Mementouri Economisirea bateriei</string>
@@ -70,6 +103,8 @@ Dacă acorzi accesul, această aplicație va putea să "<b>colecteze și să în
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Pentru a face deblocarea mai convenabilă, folosește Deblocarea cu amprenta împreună cu Deblocarea facială</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Configurează Deblocarea cu amprenta</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Configurează Deblocarea cu amprenta pentru profilul de serviciu</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Pentru a face deblocarea mai convenabilă, configurează Deblocarea facială</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Pentru a face deblocarea mai convenabilă, configurează Deblocarea cu amprenta</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Anulează</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Setările dispozitivului</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Rulează diagnosticarea</string>
@@ -88,6 +123,10 @@ Dacă acorzi accesul, această aplicație va putea să "<b>colecteze și să în
     <string name="charging_optimization_remaining_time_label">Încărcarea se încheie la %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Încărcarea wireless s-a încheiat •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Încărcarea wireless se încheie la %1$s •</string>
+    <string name="charging_string_battery_charging">Încărcare extremă</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Încărcare extremă</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Încărcare extremă – Complet încărcat la %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Încărcare extremă • Complet încărcat la %1$s</string>
     <string name="clear_calling_footer">"Pentru a-ți proteja confidențialitatea, Apelarea cu sunet clar nu trimite niciodată conținut audio sau conversații la Google.
 
 Apelarea cu sunet clar este disponibilă în Apelarea prin Wi‑Fi și în majoritatea rețelelor, însă nu și în rețelele 3G."</string>
@@ -177,6 +216,16 @@ Apelarea cu sunet clar este disponibilă în Apelarea prin Wi‑Fi și în major
     <string name="connectivity_helper_d2d_summary">Notifică cealaltă persoană când telefonul tău are probleme de conexiune în timpul apelurilor</string>
     <string name="connectivity_helper_d2d_title">Trimite informații despre conexiune</string>
     <string name="connectivity_helper_footnote">Poți trimite informații despre conexiune când celălalt apelant folosește o rețea acceptată și un dispozitiv acceptat</string>
+    <string name="contextual_cursor_dashboard_summary">Indică spre obiecte și selectează-le pe ecran pentru a întreba, a compara sau a crea cu Gemini</string>
+    <string name="contextual_cursor_footer_text">Pentru a folosi cursorul magic, configurează aplicația Google drept <annotation key="url">aplicație asistent prestabilită</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Cursorul magic nu este disponibil pentru conturile utilizatorilor cu vârsta sub 13 ani. <annotation key="url">Află mai multe despre cursorul magic</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Mișcă-ți cursorul pentru a activa cursorul magic</string>
+    <string name="contextual_cursor_preferences_category">Preferințe</string>
+    <string name="contextual_cursor_shortcut_title">Comandă rapidă de la tastatură</string>
+    <string name="contextual_cursor_speed_summary">Ajustează ușurința de mișcare a cursorului pentru a porni cursorul magic</string>
+    <string name="contextual_cursor_speed_title">Sensibilitatea la mișcare a cursorului</string>
+    <string name="contextual_cursor_summary">Indică spre obiecte și selectează-le pe ecran pentru a întreba, a compara sau a crea cu Gemini. LINK_BEGINAflă mai multe despre cum funcționează cursorul magicLINK_END</string>
+    <string name="contextual_cursor_title">Cursor magic</string>
     <string name="contextual_timeout_description">Dezactivează automat ecranul dacă nu folosești dispozitivul</string>
     <string name="contextual_timeout_title">Oprire adaptabilă</string>
     <string name="debugging_data_title">Date despre remedierea erorilor</string>
@@ -184,13 +233,12 @@ Apelarea cu sunet clar este disponibilă în Apelarea prin Wi‑Fi și în major
  "<li>Conectează-te la Wi-Fi</li>"
  "<li>Activează din nou apelarea prin Wi-Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefonul va încerca din nou automat mai târziu.</string>
+    <string name="desktop_os_version_title">Versiunea pentru desktop</string>
     <string name="device_hub_summary">Asigură-te că dispozitivul funcționează la capacitate maximă</string>
     <string name="device_hub_title">Funcționare și asistență</string>
     <string name="discover_tips_button">Primește sfaturi</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Se încarcă telefonul</string>
-    <string name="double_tap_screen_to_sleep_summary">Atinge de două ori un spațiu gol de pe ecranul de blocare pentru a închide ecranul.</string>
-    <string name="double_tap_screen_to_sleep_title">Atinge de două ori pentru a închide ecranul</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Apelarea cu sunet clar este disponibilă în Apelarea prin Wi‑Fi și în major
     <string name="keywords_battery_share_settings">încărcare în comun, încărcare wireless inversă</string>
     <string name="keywords_comfort_filters">Filtre de confort, Confort pentru ochi, Comfort View, Lumină de noapte</string>
     <string name="keywords_contextual_screen_timeout">ecran, timp limită, adaptabil, contextual</string>
-    <string name="keywords_double_tap_screen_to_sleep">Atinge de două ori pentru a intra în modul de inactivitate, blochează ecranul</string>
     <string name="keywords_hearing_devices">persoană cu deficiențe de auz, pierderea auzului, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, lumini, efecte, strălucire, notificări, apeluri, alerte, persoane de contact preferate</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, lumini, efecte, strălucire, asistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, lumini, efecte, strălucire, notificări, apeluri, alerte</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, lumini, efecte, strălucire</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lumini, efecte, strălucire, notificări, apeluri, alerte, persoane de contact preferate</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lumini, efecte, strălucire, notificări, mesaje, conversații, alerte, persoane de contact preferate</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lumini, efecte, strălucire, asistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lumini, efecte, strălucire, notificări, apeluri, alerte</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lumini, efecte, strălucire</string>
     <string name="keywords_limited_warranty">garanție, garanții, garanție limitată, promisiune, reparare, rma, înlocuire</string>
     <string name="keywords_magnifier">zoom, mărire, vedere slabă, mărește, mai mare</string>
     <string name="keywords_notification_sound">sunet, feedback tactil, vibrații, vibrație, notificare, alertă</string>
@@ -258,22 +306,49 @@ Apelarea cu sunet clar este disponibilă în Apelarea prin Wi‑Fi și în major
     <string name="keywords_satellite_sos">sos prin satelit, sos</string>
     <string name="keywords_touch_sensitivity">atingere, sensibilitate, sensibil, protecție pentru ecran, peliculă, receptiv, receptivitate</string>
     <string name="keywords_touch_sensitivity_settings">atingere, sensibilitate, sensibilitate, protecție pentru ecran, peliculă, adaptabil, adaptabilitate</string>
+    <string name="keywords_unlock_with_google_account">resetare, recuperare, deblocare cu contul google, recuperare lskf, resetare lskf</string>
     <string name="language_picker_page">Pagina selectorului de limbă</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Află mai multe</a></string>
     <string name="led_preference_title">Tipare de indicatoare LED</string>
     <string name="legal_source_code_description">Detaliile despre codul sursă pentru componente disponibile ca open source sunt disponibile în centrul de ajutor Pixel.</string>
     <string name="legal_source_code_title">Cod sursă</string>
+    <string name="light_animations_aria_color_blue">Albastru</string>
+    <string name="light_animations_aria_color_cyan">Cyan</string>
+    <string name="light_animations_aria_color_green">Verde</string>
+    <string name="light_animations_aria_color_orange">Portocaliu</string>
+    <string name="light_animations_aria_color_pink">Roz</string>
+    <string name="light_animations_aria_color_purple">Violet</string>
+    <string name="light_animations_aria_color_red">Roșu</string>
+    <string name="light_animations_aria_color_soft_red">Roșu deschis</string>
+    <string name="light_animations_aria_color_teal">Turcoaz</string>
+    <string name="light_animations_aria_color_white">Alb</string>
+    <string name="light_animations_aria_color_yellow">Galben</string>
+    <string name="light_animations_aria_none">Fără lumini</string>
+    <string name="light_animations_btn_done">Gata</string>
+    <string name="light_animations_btn_preview">Previzualizează</string>
+    <string name="light_animations_calls_only">Numai apeluri</string>
+    <string name="light_animations_calls_title">Apeluri telefonice</string>
     <string name="light_animations_category_when_to_use">Gestionează experiențele</string>
-    <string name="light_animations_description">Trăiește clipa fără să pierzi contactul cu realitatea. [Pixel Glow] folosește lumină și culori discrete pe spatele dispozitivului pentru a te informa despre activitatea importantă când este cu fața în jos.</string>
-    <string name="light_animations_favorite_calls_summary">Lumini discrete când te apelează persoanele de contact preferate</string>
+    <string name="light_animations_description">Trăiește clipa fără să pierzi contactul cu realitatea. HiLight folosește lumină și culori discrete pe spatele dispozitivului pentru a te informa despre activitatea importantă când este cu fața în jos.</string>
+    <string name="light_animations_favorite_calls_summary">Se aprinde la apelurile persoanelor de contact preferate</string>
     <string name="light_animations_favorite_calls_title">Apeluri de la persoanele de contact preferate</string>
+    <string name="light_animations_favorite_message_summary">Se aprinde la mesajele persoanelor de contact preferate</string>
+    <string name="light_animations_favorite_message_title">Mesaje de la preferați</string>
     <string name="light_animations_feedback_summary">Interacțiuni hands-free folosind feedback vizual</string>
     <string name="light_animations_feedback_title">Vorbești cu Gemini</string>
-    <string name="light_animations_footer_note">Folosește Pixel Glow cu precauție dacă ai sensibilitate la lumină. Dacă ai activat notificările luminoase, nu vei vedea Pixel Glow pentru apelurile primite.</string>
-    <string name="light_animations_illustration_content_description">Animație de previzualizare Pixel Glow</string>
+    <string name="light_animations_footer_note">Folosește HiLight cu precauție dacă ai sensibilitate la lumină. Dacă ai activat notificările luminoase, nu vei vedea HiLight pentru apelurile primite.</string>
+    <string name="light_animations_illustration_content_description">Animație de previzualizare HiLight</string>
+    <string name="light_animations_messages_title">Mesaje</string>
+    <string name="light_animations_picker_subtitle">Selectează o culoare pentru %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Selectează o culoare</string>
+    <string name="light_animations_picker_title">HiLight pentru persoane de contact favorite</string>
+    <string name="light_animations_picker_title_contact">HiLight pentru %1$s</string>
+    <string name="light_animations_preview_enabled">Previzualizarea este activată</string>
     <string name="light_animations_summary">Folosește lumina și culorile discrete pentru a fi la curent când dispozitivul este cu fața în jos.</string>
-    <string name="light_animations_switch_title">Folosește Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Folosește HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Activează</string>
+    <string name="light_animations_turn_on_in_settings">Mai întâi, activează în setările HiLight</string>
     <string name="limited_warranty_introduction">Atinge țara de achiziție ca să vezi garanția pentru acest dispozitiv. Garanția este disponibilă și la g.co/devicewarranty</string>
     <string name="limited_warranty_title">Garanție limitată</string>
     <string name="night_light_intensity_title">Intensitate</string>
@@ -302,11 +377,14 @@ Apelarea cu sunet clar este disponibilă în Apelarea prin Wi‑Fi și în major
     <string name="phone_ringtone_title">Ton de apel</string>
     <string name="play_application_detail_indication_summary">Caută actualizări</string>
     <string name="play_application_update_entry_title">Actualizările aplicațiilor</string>
-    <string name="repair_mode_active_summary">În modul de remediere</string>
-    <string name="repair_mode_summary">Securizează mediul pentru repararea dispozitivului</string>
+    <string name="power_usage_battery_category">Baterie</string>
+    <string name="power_usage_charging_category">Încărcare</string>
+    <string name="repair_mode_active_summary">În modul de reparare</string>
+    <string name="repair_mode_summary">Mediu securizat pentru repararea dispozitivului</string>
     <string name="repair_mode_title">Modul de reparare</string>
     <string name="request_google_account_summary">Adaugă un Cont Google</string>
     <string name="reset_emoney_title">Șterge datele pentru serviciile Osaifu-keitai</string>
+    <string name="retail_demo_title">Demonstrație comercială</string>
     <string name="reverse_charging_auto_turn_on_title">Activează automat</string>
     <string name="reverse_charging_charging_wirelessly_message">Funcție indisponibilă, deoarece telefonul se încarcă wireless</string>
     <string name="reverse_charging_detail_charging_overheat_message">Indisponibil din cauza temperaturii. Așteaptă să se răcească telefonul și încearcă din nou</string>
@@ -358,6 +436,7 @@ Bateria telefonului se va descărca mai rapid dacă folosești această funcție
     <string name="security_settings_face_enroll_too_hot_message">Nu se poate finaliza configurarea Deblocării faciale, deoarece telefonul este prea fierbinte. Încearcă din nou când se mai răcește.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Omite Deblocarea facială</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefonul este prea fierbinte</string>
+    <string name="security_settings_fingerprint_description_no_face">Amprentele tale sunt stocate numai pe dispozitiv și nu sunt trimise niciodată la Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Folosește amprenta copilului tău pentru a-i debloca telefonul sau pentru a-i confirma identitatea în aplicații</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Amprentele copilului tău sunt stocate numai pe dispozitiv și nu sunt trimise niciodată la Google</string>
     <string name="setup_suggestion_summary">Mai ai doar câțiva pași</string>
@@ -390,6 +469,7 @@ Bateria telefonului se va descărca mai rapid dacă folosești această funcție
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Trimite mesaje serviciilor de urgență când nu te poți conecta la o rețea mobilă sau Wi‑Fi</string>
+    <string name="supervision_twa_warning">Se contorizează ca timp în Chrome</string>
     <string name="suw_limited_warranty_title">Garanție limitată</string>
     <string name="suw_warranty_next_button_text">Înainte</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Bateria telefonului se va descărca mai rapid dacă folosești această funcție
     <string name="touch_sensitivity_title">Modul protecție pentru ecran</string>
     <string name="touch_sensitivity_title_v2">Sensibilitate crescută</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Ține telefonul în fața ta</string>
+    <string name="unlock_with_account_toggle_summary">Dacă uiți codul PIN sau parola, deblochează dispozitivul folosind Contul Google conectat.</string>
+    <string name="unlock_with_account_toggle_title">Deblochează cu Contul Google</string>
+    <string name="unsupported_language_both_message">TalkBack și Selectează și ascultă nu sunt disponibile în %1$s. Dacă selectezi această limbă, vor fi dezactivate.</string>
+    <string name="unsupported_language_both_title">Dezactivezi cititorul de ecran?</string>
+    <string name="unsupported_language_dialog_cancel">Anulează</string>
+    <string name="unsupported_language_dialog_turn_off">Dezactivează</string>
+    <string name="unsupported_language_select_to_speak_message">Funcția Selectează și ascultă nu este disponibilă în %1$s. Dacă selectezi această limbă, funcția va fi dezactivată.</string>
+    <string name="unsupported_language_select_to_speak_title">Dezactivezi Selectează și ascultă?</string>
+    <string name="unsupported_language_talkback_message">TalkBack nu este disponibil în %1$s. Dacă selectezi această limbă, TalkBack va fi dezactivat.</string>
+    <string name="unsupported_language_talkback_title">Dezactivezi TalkBack?</string>
+    <string name="use_contextual_cursor_title">Folosește cursorul magic</string>
     <string name="vpn_app_bypass">Exclude aplicațiile selectate</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Aplicații de la operator actuale</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Excluzi %1$d aplicații de la operator din VPN?</string>

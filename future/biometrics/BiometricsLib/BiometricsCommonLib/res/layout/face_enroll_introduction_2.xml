@@ -7,6 +7,8 @@
     android:id="@+id/setup_wizard_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    app:sudAnimationIcon="@raw/icon_lock"
+    app:sudIsAnimatedIconDelayed="true"
     app:sudDescriptionText="@string/security_settings_face_enroll_introduction_message"
     style="?attr/face_layout_theme">
     <LinearLayout
@@ -139,15 +141,13 @@
                     android:layout_height="wrap_content"
                     style="@style/BiometricEnrollIntroMessage"/>
             </LinearLayout>
-            <Space
-                android:layout_width="wrap_content"
-                android:layout_height="16dp"/>
             <LinearLayout
                 android:orientation="horizontal"
                 android:id="@+id/info_row_less_secure"
                 android:visibility="gone"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
                 <ImageView
                     android:id="@+id/icon_less_secure"
                     android:background="@drawable/ic_info_outline_24dp"
@@ -168,7 +168,8 @@
                 android:id="@+id/info_row_require_eyes"
                 android:visibility="gone"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
                 <ImageView
                     android:id="@+id/icon_require_eyes"
                     android:background="@drawable/ic_settings_24dp"
@@ -183,6 +184,9 @@
                     android:layout_height="wrap_content"
                     style="@style/BiometricEnrollIntroMessage"/>
             </LinearLayout>
+            <Space
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"/>
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

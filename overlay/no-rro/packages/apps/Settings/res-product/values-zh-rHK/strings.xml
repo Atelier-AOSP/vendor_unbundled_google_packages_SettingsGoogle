@@ -49,9 +49,13 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">如果使用「面孔解鎖」功能，系統可能會要求子女睜開雙眼才能解鎖平板電腦或驗證身分。你和子女隨時可以前往「設定」開啟此選項。</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">「面孔解鎖」功能會建立獨一無二的面部模型以供你驗證身分時使用。如要在設定時建立此面部模型，你需要從不同角度拍攝面孔。\n\n系統會使用「面孔解鎖」時產生的圖片來更新面部模型，但不會儲存這些圖片。面部模型則會安全儲存在手機上，絕不會傳送到手機以外的地方。整個處理過程將會以安全的方式在手機上進行。</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"「面孔解鎖」功能會建立獨一無二的面部模型，用來驗證你的身分。在設定期間，你需要從不同角度拍攝面孔來建立此面部模型。
+
+系統會使用你進行「面孔解鎖」時產生的圖片來更新面部模型。建立面部模型所用的圖片一律不會儲存，面部模型則會安全儲存在手機上，絕不外洩。整個處理過程都會以安全的方式在手機上進行。"</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">「面孔解鎖」功能會建立獨一無二的面部模型以供你驗證身分時使用。如要在設定時建立此面部模型，你需要從不同角度拍攝面孔。\n\n系統會使用「面孔解鎖」時產生的圖片來更新面部模型，但不會儲存這些圖片。面部模型則會安全儲存在平板電腦上，絕不會傳送到平板電腦以外的地方。整個處理過程將會以安全的方式在平板電腦上進行。</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="tablet">"「面孔解鎖」功能會建立獨一無二的面部模型以供你驗證身分時使用。如要在設定時建立此面部模型，你需要從不同角度拍攝面孔。
+
+你使用「面孔解鎖」時產生的圖片會用來更新你的面部模型，但系統不會儲存這些圖片。面部模型則會安全儲存在平板電腦上，絕不會傳送到平板電腦以外的地方。整個處理過程將會以安全的方式在平板電腦上進行。"</string>
 
     <!-- Message on the face enrollment introduction page that explains how Face Unlock works when asking for parental consent. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_consent_message" product="default">「面孔解鎖」功能會為子女建立獨一無二的面部模型，以便系統驗證其身分。如要在設定過程中建立此面部模型，子女需要從不同角度拍攝面孔。\n\n子女使用「面孔解鎖」時產生的圖片會作為系統更新面部模型的依據。系統不會儲存子女用來建立面部模型的圖片，只會將面部模型以安全的方式存放在手機上，但絕不會傳送到手機以外的地方。整個處理過程都會以安全的方式在手機上進行。</string>

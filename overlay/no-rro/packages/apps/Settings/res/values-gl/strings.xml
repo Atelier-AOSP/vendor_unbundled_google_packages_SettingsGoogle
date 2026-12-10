@@ -97,7 +97,7 @@
     <string name="dark_ui_text_force_invert">Utiliza un fondo de pantalla escuro para que a visualización sexa máis cómoda e que se reduza o uso da batería. Se tes un horario programado, o tema cambiará cando a pantalla estea apagada.</string>
 
     <!-- Summary for the top level wallpapers settings [CHAR LIMIT=NONE]-->
-    <string name="wallpaper_dashboard_summary">Cores, temas das iconas, grade de aplicacións</string>
+    <string name="wallpaper_dashboard_summary">Cores, iconas temáticas, grade de aplicacións</string>
 
     <!-- Title of the communal settings under Settings > Communal [CHAR LIMIT=30] -->
     <string name="communal_settings_title">Modo Hub</string>
@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voz, control por voz, motor, modo manual, micrófono, ditado, fala, control</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batería e carga</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Resumo</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Resumo do %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Contido xerado por IA</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Resumos do uso da batería</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"O uso da batería e o tempo diante da pantalla non se miden mentres o teléfono está cargando.
+A duración habitual da batería calcúlase en función da túa actividade dos últimos 14 días.
+As aplicacións do sistema son software esencial para o teu Pixel e non se poden desactivar. Para facelo máis sinxelo, os resumos só inclúen as aplicacións que usas de forma activa."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activa a batería intelixente</string>
 
@@ -169,7 +186,7 @@
     <string name="fullbackup_data_summary">Realiza unha copia de seguranza automática dos datos do teu dispositivo (como os contrasinais das redes wifi e o historial de chamadas) e dos datos das aplicacións (como a configuración e os ficheiros almacenados polas aplicacións) en Google Drive.\n\nCando activas a copia de seguranza automática, os datos das aplicacións e do dispositivo gárdanse periodicamente nun cartafol privado en Google Drive. Os datos das aplicacións poden ser calquera tipo de datos que gardase unha aplicación, baseándose na configuración do programador, e incluíndo datos potencialmente sensibles, como os contactos, as mensaxes e as fotos.\n\nOs datos da copia de seguranza non contarán na cota de almacenamento de Drive. Non se realizará unha copia de seguranza dos ficheiros grandes nin dos que decidiron excluír do servizo os programadores.</string>
 
     <!-- Summary for Apps & Notification settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="app_and_notification_dashboard_summary">Asistente, aplicacións recentes, aplicacións predeterminadas</string>
+    <string name="app_and_notification_dashboard_summary">Asistente, aplicacións recentes e aplicacións predeterminadas</string>
 
     <string name="keywords_gesture">xestos, movementos</string>
 
@@ -185,7 +202,7 @@
     <string name="usb_use_file_transfers">Android Auto/Transferencia de ficheiros</string>
 
     <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="display_dashboard_summary">Tema escuro, tamaño de letra, toque</string>
+    <string name="display_dashboard_summary">Tema escuro, tamaño da letra, configuración táctil</string>
 
     <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
     <string name="automatic_storage_manager_settings">Almacenamento intelixente</string>

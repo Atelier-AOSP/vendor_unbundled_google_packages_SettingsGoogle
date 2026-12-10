@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Tambahkan akaun</string>
     <string name="onboarding_add_location">Tambahkan lokasi</string>
+    <string name="onboarding_add_specific_address_v2">Tambahkan alamat tertentu</string>
     <string name="onboarding_address_confirm_introduction">Sahkan bahawa alamat anda adalah terkini dan tepat, termasuk alamat yang telah disimpan sebelum ini. Langkah ini diperlukan untuk memberi anda kemaskinian transit.</string>
     <string name="onboarding_address_error_dialog_message">Langkah ini membolehkan anda mendapatkan kemaskinian transit tentang perjalanan ulang-alik anda tepat pada masanya ketika anda masih berada di rumah atau tempat kerja</string>
     <string name="onboarding_address_error_dialog_title">Tetapkan lokasi rumah dan tempat kerja untuk meneruskan proses</string>
     <string name="onboarding_address_introduction">Langkah ini membolehkan anda mendapatkan kemaskinian transit tentang perjalanan ulang-alik anda tepat pada masanya ketika anda masih berada di rumah atau tempat kerja.</string>
     <string name="onboarding_address_introduction_link">Ketahui perihal alamat rumah dan tempat kerja anda dengan lebih lanjut</string>
+    <string name="onboarding_address_introduction_v2">Gunakan Google Account yang sama dengan Maps dan alamat yang tertentu untuk mendapatkan kemaskinian transit tepat pada masanya apabila anda berada di rumah atau di tempat kerja.</string>
     <string name="onboarding_allset_introduction">Pemberitahuan skrin kunci akan menjadi lebih berguna apabila pemberitahuan tersebut mempelajari perjalanan ulang-alik anda.</string>
+    <string name="onboarding_allset_introduction_detailed">Pemberitahuan skrin kunci akan menjadi lebih berguna apabila pemberitahuan tersebut mempelajari perjalanan ulang-alik anda. Anda boleh melaraskan tetapan ini pada bila-bila masa dalam Tetapan > Mod > Mod transit.</string>
     <string name="onboarding_allset_title">Anda sudah sedia!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Ketahui perihal kebenaran lokasi dengan lebih lanjut</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Untuk mendapatkan kemaskinian perjalanan ulang-alik transit pada peranti anda, kemas kinikan tetapan lokasi latar Google Maps anda kepada \"Benarkan sepanjang masa\" dan \"Gunakan lokasi tepat\".</string>
@@ -27,6 +30,7 @@ Penukaran tetapan ini mungkin menjejaskan ciri Maps yang lain."</string>
     <string name="onboarding_background_location_negative_title">Lokasi latar dihidupkan</string>
     <string name="onboarding_background_location_positive_content">Hidupkan dalam Tetapan untuk membolehkan Google menghantar maklumat transit tepat pada masanya apabila anda berada di rumah atau di tempat kerja.</string>
     <string name="onboarding_background_location_positive_title">Lokasi latar dimatikan</string>
+    <string name="onboarding_button_adjust_settings">Laraskan tetapan</string>
     <string name="onboarding_button_close">Tutup</string>
     <string name="onboarding_button_done">Selesai</string>
     <string name="onboarding_button_next">Seterusnya</string>
@@ -34,6 +38,7 @@ Penukaran tetapan ini mungkin menjejaskan ciri Maps yang lain."</string>
     <string name="onboarding_button_skip">Langkau</string>
     <string name="onboarding_button_to_google_wallet">Akses Google Wallet</string>
     <string name="onboarding_choose_account">Pilih akaun</string>
+    <string name="onboarding_choose_account_v2">Pilih akaun</string>
     <string name="onboarding_confirm_location">Sahkan lokasi rumah &amp; tempat kerja</string>
     <string name="onboarding_confirm_permissions">Sahkan tetapan lokasi</string>
     <string name="onboarding_enable_location_dialog_message">Lokasi peranti anda dimatikan. Hidupkan ciri ini supaya Google boleh mengakses butiran perjalanan ulang-alik anda.</string>
@@ -47,6 +52,7 @@ Penukaran tetapan ini mungkin menjejaskan ciri Maps yang lain."</string>
     <string name="onboarding_finish_title">Membuat profil</string>
     <string name="onboarding_get_started">Bermula</string>
     <string name="onboarding_home_address">Alamat rumah</string>
+    <string name="onboarding_home_location_v2">Lokasi rumah</string>
     <string name="onboarding_introduction_alternative_sentence_content">Tetapkan lokasi rumah dan tempat kerja untuk mendapatkan kemaskinian transit yang tepat pada masanya tentang perjalanan ulang-alik anda</string>
     <string name="onboarding_introduction_first_sentence_content">Optimumkan pengalaman transit anda dengan kemaskinian masa nyata pada laman utama dan skrin kunci anda</string>
     <string name="onboarding_introduction_first_sentence_title">Pantas &amp; lancar</string>
@@ -85,6 +91,7 @@ Perkara ini mungkin masalah sementara. Cuba lagi atau sambungkan kepada rangkaia
     <string name="onboarding_transit_mode_vibrate_only">Getaran sahaja</string>
     <string name="onboarding_transit_mode_volume_introduction">Laraskan tetapan kelantangan semasa anda menggunakan transit awam</string>
     <string name="onboarding_work_address">Alamat tempat kerja</string>
+    <string name="onboarding_work_location_v2">Lokasi tempat kerja</string>
     <string name="transit_mode_connectivity_settings_category">Kesambungan semasa transit</string>
     <string name="transit_mode_footer_introduction">Ketahui perkembangan terkini perjalanan ulang-alik anda dengan kemaskinian masa nyata untuk waktu berlepas, kelewatan dan laluan alternatif.</string>
     <string name="transit_mode_footer_learn_more_text">Sediakan pemberitahuan perjalanan ulang-alik</string>

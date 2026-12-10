@@ -60,7 +60,7 @@ object EmoneyUtils {
             val uri =
                 Uri.Builder()
                     .scheme("content")
-                    .authority("com.google.android.countrydetectionservice.provider")
+                    .authority("com.google.android.apps.pixel.countrydetectionproxy")
                     .build()
             val result =
                 context.contentResolver.call(

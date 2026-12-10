@@ -9,7 +9,7 @@
     <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">अगली स्क्रीन पर जाकर, टैबलेट को अपनी आंखों के ठीक सामने रखें</string>
 
     <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">फ़ेस अनलॉक की सुविधा का इस्तेमाल करने के दौरान, आपका चेहरा फ़ोन के ठीक सामने होना चाहिए.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">"'फ़ेस अनलॉक' सुविधा का इस्तेमाल करने के दौरान, आपका चेहरा फ़ोन के ठीक सामने होना चाहिए."</string>
     <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
     <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">फ़ेस अनलॉक की सुविधा का इस्तेमाल करने के दौरान, आपका चेहरा टैबलेट के ठीक सामने होना चाहिए.</string>
 
@@ -19,7 +19,7 @@
     <string name="security_settings_face_enroll_introduction_message" product="tablet">अपने चेहरे का इस्तेमाल करके, टैबलेट को अनलॉक करें या किसी ऐप्लिकेशन में साइन इन करने और किसी खरीदारी की मंज़ूरी देने जैसे काम करने के दौरान, अपनी पहचान की पुष्टि करें.</string>
 
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_looking" product="default">फ़ोन को सामने से देखने पर, आपके न चाहते हुए भी फ़ोन अनलॉक हो सकता है. आपका फ़ोन ऐसा कोई भी व्यक्ति अनलॉक कर सकता है जिसका चेहरा आपसे बहुत मिलता-जुलता हो, जैसे कि जुड़वां भाई या बहन. इसके अलावा, कोई व्यक्ति फ़ोन को आपके चेहरे के सामने लाकर भी उसे अनलॉक कर सकता है.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">चेहरे के सामने लाने पर, आपके न चाहते हुए भी फ़ोन अनलॉक हो सकता है. इसे कोई ऐसा व्यक्ति भी अनलॉक कर सकता है जिसका चेहरा आपसे बहुत मिलता-जुलता हो, जैसे कि जुड़वां भाई या बहन. इसके अलावा, कोई व्यक्ति फ़ोन को आपके चेहरे के सामने लाकर भी अनलॉक कर सकता है.</string>
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">टैबलेट को सामने से देखने पर, आपके न चाहते हुए भी टैबलेट अनलॉक हो सकता है. आपका टैबलेट ऐसा कोई भी व्यक्ति अनलॉक कर सकता है जिसका चेहरा आपसे मिलता-जुलता हो, जैसे कि जुड़वां भाई या बहन. इसके अलावा, कोई भी व्यक्ति टैबलेट को आपके चेहरे के सामने लाकर भी अनलॉक कर सकता है.</string>
 
@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">फ़ेस अनलॉक की सुविधा का इस्तेमाल करते समय, आपके बच्चे की आंखों का खुला रहना ज़रूरी हो सकता है. ऐसा, टैबलेट अनलॉक करने या बच्चे की पहचान की पुष्टि करने के लिए ज़रूरी है. आपके और आपके बच्चे के पास किसी भी समय सेटिंग में जाकर, इस विकल्प को चालू करने की अनुमति है.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">फ़ेस अनलॉक की सुविधा के लिए, आपके चेहरे का यूनीक मॉडल बनाया जाता है. इससे आपके चेहरे की पहचान की पुष्टि करने में मदद मिलती है. फ़ेस अनलॉक की सुविधा सेटअप करते समय चेहरे का मॉडल बनाने के लिए, आपको अलग-अलग ऐंगल से अपने चेहरे की इमेज कैप्चर करनी होंगी.\n\nफ़ेस अनलॉक की सुविधा का इस्तेमाल करने पर, चेहरे के मॉडल को अपडेट करने के लिए ये इमेज इस्तेमाल की जाती हैं. आपके चेहरे का मॉडल बनाते समय इस्तेमाल की गई इमेज कभी भी सेव नहीं की जाती हैं. हालांकि, चेहरे का मॉडल आपके फ़ोन में सुरक्षित तरीके से सेव रहता है और इसे किसी के साथ शेयर नहीं किया जाता. पूरी प्रोसेस आपके फ़ोन में सुरक्षित तरीके से की जाती है.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"फ़ेस अनलॉक के लिए, चेहरे का यूनीक मॉडल बनाया जाता है. इससे आपकी पहचान की पुष्टि करने में मदद मिलती है. फ़ेस अनलॉक को सेटअप करते समय चेहरे का मॉडल बनाने के लिए, आपको अलग-अलग ऐंगल से चेहरे की इमेज कैप्चर करनी होंगी.
+
+फ़ेस अनलॉक इस्तेमाल करते समय, चेहरे के मॉडल को अपडेट करने के लिए ये इमेज इस्तेमाल की जाती हैं. चेहरे का मॉडल बनाते समय इस्तेमाल की गई इमेज कभी भी सेव नहीं की जातीं. हालांकि, चेहरे का मॉडल फ़ोन में सुरक्षित तरीके से सेव रहता है और इसे किसी के साथ शेयर नहीं किया जाता. पूरी प्रोसेस सुरक्षित तरीके से फ़ोन में ही की जाती है."</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">फ़ेस अनलॉक की सुविधा की मदद से, आपके चेहरे का एक यूनीक मॉडल बनाया जाता है. इससे, आपके चेहरे की पहचान की पुष्टि करने में मदद मिलती है. फ़ेस अनलॉक की सुविधा सेटअप करते समय चेहरे का यह मॉडल बनाने के लिए, आपको अलग-अलग ऐंगल से अपने चेहरे की इमेज कैप्चर करनी होंगी.\n\nजब फ़ेस अनलॉक की सुविधा का इस्तेमाल किया जाता है, तब चेहरे के मॉडल को अपडेट करने के लिए आपके चेहरे की इमेज इस्तेमाल की जाती हैं. आपके चेहरे का मॉडल बनाते समय इस्तेमाल की गई इमेज कभी भी सेव नहीं की जाती हैं. हालांकि, चेहरे का मॉडल आपके टैबलेट में सुरक्षित तरीके से सेव किया जाता है और इसे किसी के साथ शेयर नहीं किया जाता है. इसकी पूरी प्रोसेस, आपके टैबलेट में ही सुरक्षित तरीके से की जाती है.</string>
 
@@ -69,7 +71,15 @@
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">आपके और आपके बच्चे के पास किसी भी समय, सेटिंग में जाकर चेहरे के मॉडल को मिटाने या फ़ेस अनलॉक की सुविधा को बंद करने का विकल्प है. चेहरे के मॉडल, टैबलेट में तब तक सेव रहते हैं, जब तक उन्हें मिटाया नहीं जाता.&lt;br&gt;&lt;br&gt;ज़्यादा जानकारी के लिए, &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt; पर जाएं.</string>
 
     <!-- Footer description shown on face settings page. -->
-    <string name="security_settings_face_footer_description_class3" product="default">फ़ेस अनलॉक की सुविधा का इस्तेमाल करके, फ़ोन अनलॉक करें या ऐप्लिकेशन में साइन इन करने या किसी खरीदारी को मंज़ूरी देने जैसे काम करने के दौरान अपनी पहचान की पुष्टि करें.\n\nध्यान रखें:\nफ़ेस अनलॉक की सुविधा के लिए, एक समय में चेहरे का सिर्फ़ एक मॉडल सेट अप किया जा सकता है. चेहरे का दूसरा मॉडल जोड़ने के लिए, मौजूदा मॉडल मिटाएं.\n\nफ़ोन को सामने से देखने पर, आपके न चाहते हुए भी वह अनलॉक हो सकता है.\n\nआपका फ़ोन कोई ऐसा व्यक्ति भी अनलॉक कर सकता है जिसका चेहरा आपसे बहुत मिलता हो, जैसे कि जुड़वां भाई या बहन.\n</string>
+    <string name="security_settings_face_footer_description_class3" product="default">"फ़ेस अनलॉक इस्तेमाल करके, फ़ोन को अनलॉक करें. इसका इस्तेमाल ऐप्लिकेशन में साइन इन करने या किसी खरीदारी को मंज़ूरी देने जैसे काम करने के दौरान अपनी पहचान की पुष्टि करने के लिए भी किया जा सकता है.
+
+ध्यान रखें:
+फ़ेस अनलॉक के लिए, एक समय में चेहरे का सिर्फ़ एक मॉडल सेट अप किया जा सकता है. चेहरे का दूसरा मॉडल जोड़ने के लिए, मौजूदा मॉडल मिटाएं.
+
+फ़ोन को सामने से देखने पर, आपके न चाहते हुए भी वह अनलॉक हो सकता है.
+
+आपका फ़ोन कोई ऐसा व्यक्ति भी अनलॉक कर सकता है जिसका चेहरा आपसे बहुत मिलता हो, जैसे कि जुड़वां भाई या बहन.
+"</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">जब Pixel की फ़िंगरप्रिंट से पुष्टि करने की सुविधा का इस्तेमाल किया जाता है, तब आपके फ़िंगरप्रिंट के मॉडल को अपडेट करने के लिए, आपके फ़िंगरप्रिंट की इमेज इस्तेमाल की जाती हैं. आपके फ़िंगरप्रिंट का मॉडल बनाते समय इस्तेमाल की गई इमेज कभी भी सेव नहीं की जाती हैं. हालांकि, फ़िंगरप्रिंट के मॉडल को आपके फ़ोन में सुरक्षित तरीके से सेव किया जाता है और इसे किसी के साथ शेयर नहीं किया जाता है. इसकी पूरी प्रोसेस, आपके फ़ोन में सुरक्षित तरीके से होती है.</string>
@@ -108,7 +118,7 @@
     <string name="security_settings_face_enroll_introduction_title" product="default">फे़स अनलॉक की सुविधा सेट अप करें</string>
 
     <!-- Footer learn more description shown on face settings page. -->
-    <string name="security_settings_face_footer_learn_more_description" product="default">फ़ेस अनलॉक की सुविधा के बारे में ज़्यादा जानें</string>
+    <string name="security_settings_face_footer_learn_more_description" product="default">फ़ेस अनलॉक के बारे में ज़्यादा जानें</string>
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">ज़्यादा सुविधा के लिए, बैकअप के तौर पर फ़ेस अनलॉक की सुविधा सेट अप करें, ताकि उंगलियां गीली या ठंडी होने पर भी फ़ोन अनलॉक किया जा सके.\n\nआपके फ़िंगरप्रिंट का डेटा सिर्फ़ डिवाइस में सेव किया जाता है. इसे कभी भी Google को नहीं भेजा जाता है.</string>

@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">stem, stembeheer, motories, hand, mikrofoon, dikteer, praat, beheer</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Battery en laai</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Opsomming</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Opsomming vir %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">KI-gegenereerde inhoud</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Opsommings van batterygebruik</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Batterygebruik en skermtyd word nie gemeet terwyl die foon laai nie.
+Gewone batterylewe word bereken op grond van jou aktiwiteit oor die afgelope 14 dae.
+Stelselapps is noodsaaklike sagteware vir jou Pixel en kan nie afgeskakel word nie. Om dit te vereenvoudig, sluit opsommings net die apps in wat jy aktief gebruik."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Skakel Aanpasbare Battery aan</string>
 
@@ -188,7 +205,7 @@
     <string name="usb_use_file_transfers">Lêeroordrag/Android Auto</string>
 
     <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="display_dashboard_summary">Donkertema, lettertipegrootte, raak</string>
+    <string name="display_dashboard_summary">Donkertema, lettergrootte, raak</string>
 
     <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
     <string name="automatic_storage_manager_settings">Slimberging</string>
@@ -251,7 +268,7 @@
     <string name="identity_check_watch_promo_card_title">Identiteitkontrole en Pixel Watch</string>
 
     <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_promo_card_watch_summary">Opdaterings: &lt;ul&gt;&lt;li&gt;As jy ’n Pixel Watch 3 of nuwer koppel, kan jy óf biometrie óf jou PIN gebruik om toegang tot apps te kry wanneer jy nie op ’n vertroude plek is nie. &lt;/li&gt;&lt;li&gt;Identiteitkontrole kan met verloop van tyd nog maniere byvoeg om te verifieer dat dit jy is en apps op jou toestel te beveilig. &lt;a href=https://support.google.com/android?p=identity_check&gt;Kry meer inligting oor wanneer en waar jy beskerm word&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="identity_check_promo_card_watch_summary">Opdaterings: &lt;ul>&lt;li>As jy ’n Pixel Watch 3 of nuwer koppel, kan jy óf biometrie óf jou PIN gebruik om toegang tot apps te kry wanneer jy nie op ’n vertroude plek is nie. &lt;/li>&lt;li>Identiteitkontrole kan met verloop van tyd nog maniere byvoeg om te verifieer dat dit jy is en om apps op jou toestel te beveilig. &lt;a href=https://support.google.com/android?p=identity_check>Kry meer inligting oor wanneer en waar jy beskerm word&lt;/a>&lt;/li>&lt;/ul></string>
 
     <!-- Title for promo notification for Identity Check integration with watch ranging -->
     <string name="identity_check_watch_notification_title">Identiteitkontrole en jou Pixel Watch</string>

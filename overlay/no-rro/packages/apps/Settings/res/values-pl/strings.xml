@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">głos, sterowanie głosem, ruchowy, dłoń, mikrofon, dyktowanie, rozmowa, zarządzanie</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Bateria i ładowanie</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Podsumowanie</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Podsumowanie za: %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Treści generowane przez AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Podsumowania dotyczące wykorzystania baterii</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Wykorzystanie baterii i czas korzystania z urządzenia nie są mierzone podczas ładowania telefonu.
+Standardowy czas pracy na baterii jest obliczany na podstawie aktywności z ostatnich 14 dni.
+Aplikacje systemowe są oprogramowaniem niezbędnym do działania Pixela i nie można ich wyłączyć. Aby uprościć podsumowanie, uwzględniamy tylko aplikacje, których aktywnie używasz."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Włącz Baterię adaptacyjną</string>
 

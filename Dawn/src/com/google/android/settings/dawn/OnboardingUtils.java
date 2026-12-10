@@ -21,6 +21,9 @@ import androidx.core.content.pm.PackageInfoCompat;
 public abstract class OnboardingUtils {
     private static final String TAG = "OnboardingUtils";
     static final String ACCOUNT_TYPE_GOOGLE = "com.google";
+    static final String SETTINGS_INTELLIGENCE_PACKAGE = "com.google.android.settings.intelligence";
+    static final String ACTION_TRANSIT_ONBOARDING =
+            "com.google.android.settings.intelligence.action.TRANSIT_ONBOARDING";
     private static final String MAPS_PACKAGE = "com.google.android.apps.maps";
     private static final String WALLET_PACKAGE = "com.google.android.apps.walletnfcrel";
     private static final String WALLET_DEV_PACKAGE = "com.google.commerce.tapandpay.dev";
@@ -199,5 +202,21 @@ public abstract class OnboardingUtils {
         } catch (PackageManager.NameNotFoundException e) {
             return 0L;
         }
+    }
+
+    public static boolean isTransitOnboardingActivityAvailable(Context context) {
+        if (context == null) {
+            return false;
+        }
+        Intent intent = new Intent(ACTION_TRANSIT_ONBOARDING);
+        intent.setPackage(SETTINGS_INTELLIGENCE_PACKAGE);
+        return intent.resolveActivity(context.getPackageManager()) != null;
+    }
+
+    /**
+     * The refreshed (V2) onboarding is used when SettingsIntelligence can run the transit step.
+     */
+    public static boolean isUiRefreshV2Enabled(Context context) {
+        return isTransitOnboardingActivityAvailable(context);
     }
 }

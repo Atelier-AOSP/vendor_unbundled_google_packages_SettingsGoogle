@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">指が濡れている場合など、指紋が認識されないときに顔認証を使用できます</string>
     <string name="frr_notification_set_face_unlock_title">顔認証を設定します</string>
     <string name="frr_notification_title">指紋認証で問題が発生している場合</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">指紋認証の設定が完了したら、こちらで再度ご確認ください</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">詳細: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">顔の情報はデバイスにのみ保存され、Google に送信されることはありません</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">状況に応じて柔軟に対応できるように、指紋認証と顔認証の両方を設定してください</string>
-    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">安全で便利です</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">安全で便利</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">画面保護シートをお使いになる場合は、性能の低下を防ぐため、シートを装着してから指紋を追加してください。\n\n正常に動作するよう、Made For Google 認定の画面保護シートを使用してください。これ以外の製品を使うと、指紋が認識されないおそれがあります。</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">指紋はデバイスにのみ保存され、Google に送信されることはありません</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">状況に応じて柔軟に対応できるように、指紋を 2 つ以上追加し、顔認証も設定してください</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">詳細: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">状況に応じて柔軟に対応できるように、指紋を 2 つ以上登録してください</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s。進行状況バー。ダブルタップで%2$s。</string>
     <string name="security_settings_udfps_enroll_start_message_new">振動を感じるまでセンサーに指を平らに押し当てたままにします。一度に 1 本のみ登録してください。</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">進行状況バーが完了に達するまで、センサーに指を平らに押し当てたままにします。一度に 1 本のみ登録してください。</string>

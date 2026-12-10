@@ -35,8 +35,41 @@
 ການຖອດຖອນສິດເຂົ້າເຖິງຈະຕ້ອງໃຫ້ແອັບຮ້ອງຂໍການອະນຸຍາດຂອງທ່ານເພື່ອຮວບຮວມ ແລະ ອັບໂຫຼດລາຍງານຂໍ້ຜິດພາດສຳລັບລາຍງານບັນຫາແຕ່ລະອັນ."</string>
     <string name="basic_battery_saver_summary">ຈຳກັດເອັບເຟັກພາບ ແລະ ການເຄື່ອນໄຫວໃນພື້ນຫຼັງ. ເປີດໃຊ້ຮູບແບບສີສັນມືດ, ຫາກຍັງບໍ່ໄດ້ເປີດ.</string>
     <string name="basic_battery_saver_title">ຕົວປະຢັດແບັດເຕີຣີມາດຕະຖານ</string>
+    <string name="battery_advance_info_battery_usage_data_error">ຂໍ້ມູນສະຫຼຸບບໍ່ພ້ອມນຳໃຊ້ເນື່ອງຈາກຂໍ້ມູນແບັດເຕີຣີຫຼ້າສຸດຂອງທ່ານມີບັນຫາ. ເບິ່ງພາບຮວມທົ່ວໄປຂອງການນຳໃຊ້ຂອງທ່ານໄດ້ລຸ່ມນີ້.</string>
+    <string name="battery_advance_info_description">ເບິ່ງສະຫຼຸບການໃຊ້ແອັບ ແລະ ການໃຊ້ແບັດເຕີຣີຂອງທ່ານເພື່ອຊ່ວຍປັບປຸງອາຍຸແບັດເຕີຣີຂອງທ່ານ. ຂໍ້ມູນຂອງທ່ານຈະຍັງຄົງເປັນສ່ວນຕົວ ແລະ ບໍ່ອອກຈາກອຸປະກອນຂອງທ່ານ.</string>
+    <string name="battery_advance_info_disabled_error">ເປີດການນຳໃຊ້ແອັບ %1$s ເພື່ອເບິ່ງຂໍ້ມູນສະຫຼຸບ</string>
+    <string name="battery_advance_info_enabled_main_switch_title">ໃຊ້ຂໍ້ມູນສະຫຼຸບການໃຊ້ແບັດເຕີຣີ</string>
+    <string name="battery_advance_info_enabled_switch_title">ຂໍ້ມູນສະຫຼຸບການໃຊ້ແບັດເຕີຣີ</string>
+    <string name="battery_advance_info_error_action">ເປີດການນຳໃຊ້ໃນການຕັ້ງຄ່າ</string>
+    <string name="battery_advance_info_error_unavailable">ສະຫຼຸບບໍ່ພ້ອມນຳໃຊ້. ກະລຸນາກວດສອບໃນພາຍຫຼັງ.</string>
+    <string name="battery_advance_info_feedback_done">ຂໍຂອບໃຈສໍາລັບຄຳຕິຊົມ</string>
+    <string name="battery_advance_info_feedback_hint">ແບ່ງປັນຄຳຕິຊົມຂອງທ່ານໃຫ້ພວກເຮົາຮູ້</string>
+    <string name="battery_advance_info_feedback_submit">ສົ່ງຂໍ້ມູນ</string>
+    <string name="battery_advance_info_feedback_title">ເປັນຫຍັງທ່ານຈຶ່ງເລືອກລະດັບນີ້?</string>
+    <string name="battery_advance_info_feedback_type_other">ອື່ນໆ</string>
+    <string name="battery_advance_info_learn_more_description">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບເນື້ອຫາທີ່ສ້າງຂຶ້ນໂດຍ AI</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano ກຳລັງອັບເດດ...
+ຈະມີສະຫຼຸບໃຫ້ເບິ່ງໃນອີກສອງສາມນາທີ"</string>
+    <string name="battery_advance_info_negative_feedback_description">ຄຳຕິຊົມດ້ານລົບ</string>
+    <string name="battery_advance_info_negative_feedback_type_1">ບໍ່ຖືກຕ້ອງ</string>
+    <string name="battery_advance_info_negative_feedback_type_2">ບໍ່ມີຄວາມເຂົ້າໃຈ</string>
+    <string name="battery_advance_info_negative_feedback_type_3">ເຂົ້າໃຈຍາກ</string>
+    <string name="battery_advance_info_negative_feedback_type_4">ຄຳສັ່ງທີ່ບໍ່ດີ</string>
+    <string name="battery_advance_info_negative_feedback_type_5">ບໍ່ມີຂໍ້ມູນ</string>
+    <string name="battery_advance_info_no_response_error">%1$s ບໍ່ຕອບສະໜອງ. ກະລຸນາກັບມາກວດສອບໃນພາຍຫຼັງ.</string>
+    <string name="battery_advance_info_positive_feedback_description">ຄຳຕິຊົມດ້ານບວກ</string>
+    <string name="battery_advance_info_positive_feedback_type_1">ຖືກຕ້ອງ</string>
+    <string name="battery_advance_info_positive_feedback_type_2">ໃຫ້ຂໍ້ມູນແບບເຈາະເລິກ</string>
+    <string name="battery_advance_info_positive_feedback_type_3">ເຂົ້າໃຈງ່າຍ</string>
+    <string name="battery_advance_info_positive_feedback_type_4">ຄຳສັ່ງທີ່ມີປະໂຫຍດ</string>
+    <string name="battery_advance_info_settings_footer">"ລະບົບຈະຄິດໄລ່ອາຍຸແບັດເຕີຣີຕາມປົກກະຕິໂດຍອີງຕາມການເຄື່ອນໄຫວໃນໄລຍະ 14 ມື້ທີ່ຜ່ານມາຂອງທ່ານ.
+ແອັບຂອງລະບົບເປັນຊອບແວສຳຄັນສຳລັບ Pixel ຂອງທ່ານ ແລະ ບໍ່ສາມາດປິດໄດ້. ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍ, ສະຫຼຸບຈຶ່ງຮວມສະເພາະແອັບທີ່ທ່ານໃຊ້ຢູ່ເທົ່ານັ້ນ."</string>
+    <string name="battery_advance_info_since_last_full_charge">ສະຫຼຸບຕັ້ງແຕ່ສາກເຕັມເທື່ອຫຼ້າສຸດ</string>
+    <string name="battery_advance_info_update_action">ອັບເດດໃນ Google Play Store</string>
+    <string name="battery_advance_info_version_error">ອັບເດດແອັບ %1$s ເພື່ອເບິ່ງຂໍ້ມູນສະຫຼຸບ</string>
+    <string name="battery_advance_info_wifi_error">ເຊື່ອມຕໍ່ Wi-Fi ເພື່ອອັບເດດ Gemini Nano ແລະ ເບິ່ງຂໍ້ມູນສະຫຼຸບ</string>
     <string name="battery_saver_reminder_category">ການແຈ້ງເຕືອນ</string>
-    <string name="battery_saver_reminder_switch_summary">ຮັບການແຈ້ງເຕືອນເມື່ອແບັດເຕີຣີຕ່ຳ</string>
+    <string name="battery_saver_reminder_switch_summary">ຮັບການແຈ້ງເຕືອນເມື່ອແບັດເຕີຣີເຫຼືອໜ້ອຍ</string>
     <string name="battery_saver_reminder_switch_title">ການແຈ້ງເຕືອນຕົວປະຢັດແບັດເຕີຣີ</string>
     <string name="battery_saver_schedule_category">ກຳນົດເວລາ</string>
     <string name="battery_saver_schedule_switch_summary">ຕົວປະຢັດແບັດເຕີຣີຈະເປີດເມື່ອແບັດເຕີຣີຕົກຮອດລະດັບທີ່ທ່ານຕັ້ງໄວ້</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">ເພື່ອເຮັດໃຫ້ການປົດລັອກສະດວກຍິ່ງຂຶ້ນ, ໃຫ້ໃຊ້ການປົດລັອກດ້ວຍລາຍນິ້ວມືຄວບຄູ່ກັບການປົດລັອກດ້ວຍໜ້າ</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">ຕັ້ງຄ່າການປົດລັອກດ້ວຍລາຍນິ້ວມື</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">ຕັ້ງຄ່າການປົດລັອກດ້ວຍລາຍນິ້ວມືສຳລັບບ່ອນເຮັດວຽກ</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">ເພື່ອເຮັດໃຫ້ການປົດລັອກສະດວກຍິ່ງຂຶ້ນ, ໃຫ້ຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າ</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">ເພື່ອເຮັດໃຫ້ການປົດລັອກສະດວກຍິ່ງຂຶ້ນ, ໃຫ້ຕັ້ງຄ່າການປົດລັອກດ້ວຍລາຍນິ້ວມື</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">ຍົກເລີກ</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">ການຕັ້ງຄ່າອຸປະກອນ</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">ເອີ້ນໃຊ້ການວິນິໄສ</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">ຈະສາກໄຟເຕັມພາຍໃນ %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">ສາກໄຟໄຮ້ສາຍສຳເລັດແລ້ວ •</string>
     <string name="charging_optimization_wireless_remaining_time_label">ສາກໄຟໄຮ້ສາຍສຳເລັດພາຍໃນ %1$s •</string>
+    <string name="charging_string_battery_charging">ການສາກແບບໄວສຸດຂີດ</string>
+    <string name="charging_string_battery_charging_summary">%1$s - ກຳລັງສາກແບບໄວສຸດຂີດ</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - ກຳລັງສາກແບບໄວສຸດຂີດ - ຈະເຕັມພາຍໃນ %2$s</string>
+    <string name="charging_string_battery_charging_with_time">ກຳລັງສາກແບບໄວສຸດຂີດ • ຈະເຕັມພາຍໃນ %1$s</string>
     <string name="clear_calling_footer">"ເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ, ການໂທສຽງຈະແຈ້ງແມ່ນຈະບໍ່ສົ່ງສຽງ ຫຼື ການສົນທະນາໄປໃຫ້ Google.
 
 ການໂທສຽງຈະແຈ້ງໃຊ້ໄດ້ກັບການໂທ Wi-Fi ແລະ ເຄືອຂ່າຍສ່ວນໃຫຍ່, ແຕ່ບໍ່ສາມາດໃຊ້ໄດ້ກັບເຄືອຂ່າຍ 3G."</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">ລອງໃຊ້ການແຕະດ່ວນ</string>
     <string name="columbus_gesture_training_finished_text">ເພື່ອປ່ຽນຄວາມແຮງການແຕະທີ່ຈຳເປັນຕ້ອງໃຊ້ການແຕະດ່ວນ, ໃຫ້ເຂົ້າໄປຫາການຕັ້ງຄ່າ.</string>
     <string name="columbus_gesture_training_finished_title">ທ່ານຕັ້ງຄ່າການແຕະດ່ວນແລ້ວ</string>
-    <string name="columbus_gesture_training_intro_text_accidental">ທ່ານໄດ້ແຕະສອງເທື່ອໃສ່ທາງຫຼັງອຸປະກອນຂອງທ່ານແລ້ວ, ເຊິ່ງຈະເຮັດໃຫ້ທ່ານສາມາດໃຊ້ຜູ້ຊ່ວຍຂອງທ່ານໃນລະຫວ່າງເດີນທາງໄດ້. ທ່ານສາມາດປັບແຕ່ງທ່າທາງນີ້ໄດ້ໃນການຕັ້ງຄ່າ.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">ທ່ານຫາກໍແຕະສອງເທື່ອໃສ່ທາງຫຼັງອຸປະກອນຂອງທ່ານ, ເຊິ່ງເຮັດໃຫ້ທ່ານໃຊ້ຜູ້ຊ່ວຍຂອງທ່ານໄດ້ທຸກບ່ອນທຸກເວລາ. ທ່ານສາມາດປັບແຕ່ງທ່າທາງນີ້ໄດ້ໃນການຕັ້ງຄ່າ.</string>
     <string name="columbus_gesture_training_intro_text_suw">ຖ່າຍຮູບໜ້າຈໍ, ສະແດງການແຈ້ງເຕືອນ ຫຼື ເລີ່ມຄຳສັ່ງອື່ນໄດ້ດ້ວຍການແຕະສອງເທື່ອ.</string>
     <string name="columbus_gesture_training_intro_title">ການແຕະດ່ວນສຳລັບຄຳສັ່ງດ່ວນ</string>
     <string name="columbus_gesture_training_launch_no_selection_error">ກະລຸນາເລືອກແອັບເພື່ອເປີດ</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">ຮັບການແຈ້ງເຕືອນ</string>
     <string name="connectivity_helper_d2d_summary">ແຈ້ງເຕືອນຄົນອື່ນເມື່ອໂທລະສັບຂອງທ່ານມີບັນຫາການເຊື່ອມຕໍ່ໃນລະຫວ່າງການໂທ</string>
     <string name="connectivity_helper_d2d_title">ແບ່ງປັນຂໍ້ມູນການເຊື່ອມຕໍ່</string>
-    <string name="connectivity_helper_footnote">ທ່ານສາມາດແບ່ງປັນຂໍ້ມູນການເຊື່ອມຕໍ່ໄດ້ໃນເວລາທີ່ຜູ້ໂທອື່ນກຳລັງໃຊ້ອຸປະກອນ ແລະ ເຄືອຂ່າຍທີ່ຮອງຮັບ</string>
+    <string name="connectivity_helper_footnote">ທ່ານສາມາດແບ່ງປັນຂໍ້ມູນການເຊື່ອມຕໍ່ໄດ້ເມື່ອຜູ້ໂທອີກຝ່າຍກຳລັງໃຊ້ອຸປະກອນ ແລະ ເຄືອຂ່າຍທີ່ຮອງຮັບ</string>
+    <string name="contextual_cursor_dashboard_summary">ຊີ້ ແລະ ເລືອກວັດຖຸຢູ່ໜ້າຈໍຂອງທ່ານເພື່ອຖາມ, ປຽບທຽບ ຫຼື ສ້າງດ້ວຍ Gemini</string>
+    <string name="contextual_cursor_footer_text">ເພື່ອໃຊ້ Magic Pointer, ໃຫ້ຕັ້ງຄ່າແອັບ Google ເປັນ <annotation key="url">ແອັບຜູ້ຊ່ວຍເລີ່ມຕົ້ນ</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Magic Pointer ບໍ່ພ້ອມໃຫ້ບໍລິການສຳລັບບັນຊີຂອງຜູ້ທີ່ມີອາຍຸຕ່ຳກວ່າ 13 ປີ. <annotation key="url">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບ Magic Pointer</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">ຫຍັບເຄີເຊີຂອງທ່ານເພື່ອເລີ່ມ Magic Pointer</string>
+    <string name="contextual_cursor_preferences_category">ຄ່າກຳນົດ</string>
+    <string name="contextual_cursor_shortcut_title">ຄີລັດ</string>
+    <string name="contextual_cursor_speed_summary">ປັບຄວາມງ່າຍໃນການຫຍັບເຄີເຊີຂອງທ່ານເພື່ອເລີ່ມ Magic Pointer</string>
+    <string name="contextual_cursor_speed_title">ຄວາມໄວຂອງການຫຍັບເຄີເຊີ</string>
+    <string name="contextual_cursor_summary">ຊີ້ ແລະ ເລືອກວັດຖຸຢູ່ໜ້າຈໍຂອງທ່ານເພື່ອຖາມ, ປຽບທຽບ ຫຼື ສ້າງດ້ວຍ Gemini. LINK_BEGINສຶກສາເພີ່ມເຕີມກ່ຽວກັບວິທີການເຮັດວຽກຂອງ Magic PointerLINK_END</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">ປິດໜ້າຈໍຂອງທ່ານໂດຍອັດຕະໂນມັດຫາກທ່ານບໍ່ໄດ້ໃຊ້ອຸປະກອນຂອງທ່ານ</string>
     <string name="contextual_timeout_title">ການໝົດເວລາປັບປ່ຽນໄດ້</string>
     <string name="debugging_data_title">ຂໍ້ມູນການດີບັກ</string>
@@ -184,13 +233,12 @@
  "<li>ເຊື່ອມຕໍ່ຫາ Wi‑Fi</li>"
  "<li>ເປີດໃຊ້ການ​ໂທ Wi-Fi ອີກຄັ້ງ</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">ໂທລະສັບຂອງທ່ານຈະລອງໃໝ່ໂດຍອັດຕະໂນມັດໃນພາຍຫຼັງ.</string>
+    <string name="desktop_os_version_title">ເວີຊັນເດັສທັອບ</string>
     <string name="device_hub_summary">ກວດສອບວ່າອຸປະກອນຂອງທ່ານເຮັດວຽກໄດ້ຢ່າງເຕັມປະສິດທິພາບ</string>
     <string name="device_hub_title">ການເຮັດວຽກຂອງອຸປະກອນ ແລະ ການຊ່ວຍເຫຼືອ</string>
     <string name="discover_tips_button">ຄົ້ນພົບເຄັດລັບ</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">ກຳລັງສາກໄຟໂທລະສັບ</string>
-    <string name="double_tap_screen_to_sleep_summary">ແຕະ​ສອງ​ເທື່ອໃສ່ພື້ນທີ່ຫວ່າງເປົ່າຢູ່ໜ້າຈໍລັອກເພື່ອປິດໜ້າຈໍ.</string>
-    <string name="double_tap_screen_to_sleep_title">ແຕະ​ສອງ​ເທື່ອເພື່ອປິດໜ້າຈໍ</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">ການແບ່ງປັນແບັດເຕີຣີ, ການສາກໄຟໄຮ້ສາຍແບບຍ້ອນກັບ</string>
     <string name="keywords_comfort_filters">ຟິວເຕີຄວາມສະດວກສະບາຍ, ຄວາມສະບາຍຕາ, ທັດສະນະທີ່ສະດວກສະບາຍ, ແສງກາງຄືນ</string>
     <string name="keywords_contextual_screen_timeout">ໜ້າຈໍ, ໝົດເວລາ, ປັບປ່ຽນໄດ້, ຕາມບໍລິບົດ</string>
-    <string name="keywords_double_tap_screen_to_sleep">ແຕະ​ສອງ​ເທື່ອເພື່ອນອນ, ໜ້າຈໍລັອກ</string>
     <string name="keywords_hearing_devices">ການໄດ້ຍິນຍາກ, ສູນເສຍການໄດ້ຍິນ, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, ແສງໄຟ, ເອັບເຟັກ, ແສງ, ການແຈ້ງເຕືອນ, ການໂທ, ການແຈ້ງເຕືອນ, ລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ມັກ</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, ແສງ, ເອັບເຟັກ, ແສງ, ຜູ້ຊ່ວຍ</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ແສງໄຟ, ເອັບເຟັກ, ແສງ, ການແຈ້ງເຕືອນ, ການໂທ, ແຈ້ງເຕືອນ</string>
-    <string name="keywords_light_animations_toggle">ແສງພິກເຊວ, ແສງ, ເອັບເຟັກ, ແສງ</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ໄຟ, ເອັບເຟັກ, ແສງ, ການແຈ້ງເຕືອນ, ການໂທ, ແຈ້ງເຕືອນ, ລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ມັກ</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, ແຖບເຮືອງແສງ, ແຖບເຫຼື້ອມ, ແຖບໄຟ, ໄຟ, ແສງ, ເອັບເຟັກ, ເຫຼື້ອມ, ການແຈ້ງເຕືອນ, ຂໍ້ຄວາມ, ການສົນທະນາ, ແຈ້ງເຕືອນ, ລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ມັກ</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ໄຟ, ເອັບເຟັກ, ແສງ, ຜູ້ຊ່ວຍ</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ໄຟ, ເອັບເຟັກ, ແສງ, ການແຈ້ງເຕືອນ, ການໂທ, ແຈ້ງເຕືອນ</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ໄຟ, ເອັບເຟັກ, ແສງ</string>
     <string name="keywords_limited_warranty">ການຮັບປະກັນ, ຮັບປະກັນ, ການຮັບປະກັນແບບຈຳກັດ, ສັນຍາ, ສ້ອມແປງ, rma, ການປ່ຽນແທນ</string>
     <string name="keywords_magnifier">ຊູມ, ການຂະຫຍາຍ, ບັນຫາໃນການເບິ່ງ, ຂະຫຍາຍ, ເຮັດໃຫ້ໃຫຍ່ຂຶ້ນ</string>
     <string name="keywords_notification_sound">ສຽງ, ການສຳຜັດ, ສັ່ນເຕືອນ, ການສັ່ນເຕືອນ, ການແຈ້ງເຕືອນ, ແຈ້ງເຕືອນ</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">SOS ດາວທຽມ, SOS</string>
     <string name="keywords_touch_sensitivity">ສຳຜັດ, ຄວາມລະອຽດອ່ອນ, ລະອຽດອ່ອນ, ຕົວປົກປ້ອງໜ້າຈໍ, ຟີມ, ຕອບສະໜອງ, ການຕອບສະໜອງ</string>
     <string name="keywords_touch_sensitivity_settings">ສຳຜັດ, ປັບອັດຕະໂນມັດ, ຄວາມໄວ, ຕອບສະໜອງໄວ, ຕົວປົກປ້ອງໜ້າຈໍ, ຟີມ, ປັບປ່ຽນຕາມອຸປະກອນ, ການປັບປ່ຽນຕາມອຸປະກອນ</string>
+    <string name="keywords_unlock_with_google_account">ຣີເຊັດ, ການກູ້ຄືນ, ປົດລັອກດ້ວຍບັນຊີ Google, ການກູ້ຄືນ LSKF, ການຣີເຊັດ LSKF</string>
     <string name="language_picker_page">ໜ້າຕົວເລືອກພາສາ</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">ສຶກສາເພີ່ມເຕີມ</a></string>
     <string name="led_preference_title">ຮູບແບບຕົວວັດແທກ LED</string>
     <string name="legal_source_code_description">ລາຍລະອຽດກ່ຽວກັບຊອດໂຄດສຳລັບອົງປະກອບທີ່ມີໃຫ້ເປັນໂອເພນຊອດໃນສູນຊ່ວຍເຫຼືອຂອງ Pixel.</string>
     <string name="legal_source_code_title">ຊອດໂຄດ</string>
+    <string name="light_animations_aria_color_blue">ຟ້າ</string>
+    <string name="light_animations_aria_color_cyan">ຟ້າອົມຂຽວ</string>
+    <string name="light_animations_aria_color_green">ຂຽວ</string>
+    <string name="light_animations_aria_color_orange">ສົ້ມ</string>
+    <string name="light_animations_aria_color_pink">ບົວ</string>
+    <string name="light_animations_aria_color_purple">ມ່ວງ</string>
+    <string name="light_animations_aria_color_red">ແດງ</string>
+    <string name="light_animations_aria_color_soft_red">ແດງອ່ອນ</string>
+    <string name="light_animations_aria_color_teal">ຂຽວຫົວເປັດ</string>
+    <string name="light_animations_aria_color_white">ສີຂາວ</string>
+    <string name="light_animations_aria_color_yellow">ເຫຼືອງ</string>
+    <string name="light_animations_aria_none">ບໍ່ມີແສງໄຟ</string>
+    <string name="light_animations_btn_done">ແລ້ວໆ</string>
+    <string name="light_animations_btn_preview">ຕົວຢ່າງ</string>
+    <string name="light_animations_calls_only">ການໂທເທົ່ານັ້ນ</string>
+    <string name="light_animations_calls_title">ການໂທ</string>
     <string name="light_animations_category_when_to_use">ຈັດການປະສົບການນຳໃຊ້</string>
-    <string name="light_animations_description">ຈົດຈໍ່ກັບສິ່ງທີ່ຢູ່ຕໍ່ໜ້າໂດຍບໍ່ພາດການຕິດຕໍ່. [Pixel Glow] ໃຊ້ແສງ ແລະ ສີແບບນຸ້ມນວນຢູ່ທາງຫຼັງຂອງອຸປະກອນຂອງທ່ານເພື່ອແຈ້ງໃຫ້ທ່ານຮູ້ກ່ຽວກັບການເຄື່ອນໄຫວທີ່ສຳຄັນເມື່ອອຸປະກອນຂວ້ຳໜ້າລົງ.</string>
-    <string name="light_animations_favorite_calls_summary">ແສງທີ່ລະອຽດເມື່ອລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ທ່ານມັກໂທຫາທ່ານ</string>
+    <string name="light_animations_description">ຈົດຈໍ່ກັບສິ່ງທີ່ຢູ່ຕໍ່ໜ້າໂດຍບໍ່ພາດການຕິດຕໍ່. HiLight ໃຊ້ແສງ ແລະ ສີແບບນຸ້ມນວນຢູ່ທາງຫຼັງຂອງອຸປະກອນຂອງທ່ານເພື່ອແຈ້ງໃຫ້ທ່ານຮູ້ກ່ຽວກັບການເຄື່ອນໄຫວທີ່ສຳຄັນເມື່ອອຸປະກອນຂວ້ຳໜ້າລົງ.</string>
+    <string name="light_animations_favorite_calls_summary">ເຮືອງແສງເມື່ອລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ທ່ານມັກໂທຫາທ່ານ</string>
     <string name="light_animations_favorite_calls_title">ການໂທຈາກລາຍການທີ່ມັກ</string>
+    <string name="light_animations_favorite_message_summary">ເຮືອງແສງເມື່ອລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ທ່ານມັກສົ່ງຂໍ້ຄວາມຫາທ່ານ</string>
+    <string name="light_animations_favorite_message_title">ຂໍ້ຄວາມຈາກລາຍການທີ່ມັກ</string>
     <string name="light_animations_feedback_summary">ການໂຕ້ຕອບແບບແຮນຟຣີໂດຍໃຊ້ຄຳຕິຊົມແບບພາບ</string>
     <string name="light_animations_feedback_title">ການລົມກັບ Gemini</string>
-    <string name="light_animations_footer_note">ໃຊ້ Pixel Glow ດ້ວຍຄວາມລະມັດລະວັງຫາກທ່ານມີພາວະຕາໄວຕໍ່ແສງ. ຫາກທ່ານເປີດການແຈ້ງເຕືອນດ້ວຍແຟລດໄວ້, ທ່ານຈະບໍ່ເຫັນ Pixel Glow ສຳລັບສາຍໂທເຂົ້າ.</string>
-    <string name="light_animations_illustration_content_description">ພາບເຄື່ອນໄຫວຕົວຢ່າງ Pixel Glow</string>
+    <string name="light_animations_footer_note">ໃຊ້ HiLight ດ້ວຍຄວາມລະມັດລະວັງຫາກທ່ານມີພາວະຕາໄວຕໍ່ແສງ. ຫາກທ່ານເປີດການແຈ້ງເຕືອນດ້ວຍແຟລດໄວ້, ທ່ານຈະບໍ່ເຫັນ HiLight ສຳລັບສາຍໂທເຂົ້າ.</string>
+    <string name="light_animations_illustration_content_description">ພາບເຄື່ອນໄຫວຕົວຢ່າງຂອງ HiLight</string>
+    <string name="light_animations_messages_title">ຂໍ້ຄວາມ</string>
+    <string name="light_animations_picker_subtitle">ເລືອກສີສຳລັບ %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">ເລືອກສີ</string>
+    <string name="light_animations_picker_title">HiLight ສຳລັບລາຍການທີ່ມັກ</string>
+    <string name="light_animations_picker_title_contact">HiLight ສຳລັບ %1$s</string>
+    <string name="light_animations_preview_enabled">ເປີດການນຳໃຊ້ການສະແດງຕົວຢ່າງແລ້ວ</string>
     <string name="light_animations_summary">ໃຊ້ແສງ ແລະ ສີທີ່ລະອຽດອ່ອນເພື່ອຮັບຊາບຂໍ້ມູນເມື່ອອຸປະກອນຂອງທ່ານຂວ້ຳໜ້າລົງ</string>
-    <string name="light_animations_switch_title">ໃຊ້ Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">ໃຊ້ HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">ເປີດໃຊ້</string>
+    <string name="light_animations_turn_on_in_settings">ເປີດໃນການຕັ້ງຄ່າ HiLight ກ່ອນ</string>
     <string name="limited_warranty_introduction">ແຕະໃສ່ປະເທດທີ່ສັ່ງຊື້ເພື່ອເບິ່ງການຮັບປະກັນສຳລັບອຸປະກອນນີ້. ທ່ານສາມາດອ່ານຂໍ້ມູນການຮັບປະກັນໄດ້ຢູ່ g.co/devicewarranty ນຳ</string>
     <string name="limited_warranty_title">ການຮັບປະກັນແບບຈຳກັດ</string>
     <string name="night_light_intensity_title">ຄວາມເຂັ້ມຂຸ້ນ</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">ສຽງຣິງໂທນ</string>
     <string name="play_application_detail_indication_summary">ກວດເບິ່ງການອັບເດດ</string>
     <string name="play_application_update_entry_title">ອັບເດດແອັບ</string>
+    <string name="power_usage_battery_category">ແບັດເຕີຣີ</string>
+    <string name="power_usage_charging_category">ການສາກ</string>
     <string name="repair_mode_active_summary">ຢູ່ໃນໂໝດການສ້ອມແປງ</string>
     <string name="repair_mode_summary">ສະພາບແວດລ້ອມທີ່ປອດໄພສຳລັບການສ້ອມແປງອຸປະກອນ</string>
     <string name="repair_mode_title">ໂໝດສ້ອມແປງ</string>
     <string name="request_google_account_summary">ເພີ່ມບັນຊີ Google</string>
     <string name="reset_emoney_title">ລຶບຂໍ້ມູນສຳລັບບໍລິການ Osaifu-keitai</string>
+    <string name="retail_demo_title">ເດໂມສຳລັບຮ້ານຂາຍ</string>
     <string name="reverse_charging_auto_turn_on_title">ເປີດໃຊ້ອັດຕະໂນມັດ</string>
     <string name="reverse_charging_charging_wirelessly_message">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກກຳລັງສາກໄຟໂທລະສັບແບບໄຮ້ສາຍຢູ່</string>
     <string name="reverse_charging_detail_charging_overheat_message">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກມີອຸນຫະພູມສູງ. ກະລຸນາລໍຖ້າໃຫ້ໂທລະສັບເຢັນລົງກ່ອນ ແລ້ວຈຶ່ງລອງໃໝ່</string>
@@ -318,7 +396,7 @@
 ແບັດເຕີຣີຂອງໂທລະສັບທ່ານຈະໝົດໄວຂຶ້ນເມື່ອໃຊ້ຄຸນສົມບັດນີ້. ການແບ່ງປັນແບັດເຕີຣີຈະປິດເອງອັດຕະໂນມັດຫຼັງຈາກສອງສາມນາທີຫາກບໍ່ພົບອຸປະກອນອື່ນ. ເພື່ອສາກໄຟໃຫ້ໄດ້ດີຂຶ້ນ, ໃຫ້ຖອດເຄສຂອງໂທລະສັບທ່ານອອກ ຫຼື ອຸປະກອນອື່ນໆທີ່ອາດລົບກວນ ເຊັ່ນ: ວັດຖຸທີ່ເປັນໂລຫະ."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">ບໍ່ສາມາດແບ່ງປັນແບັດເຕີຣີໄດ້ເນື່ອງຈາກເປີດໃຊ້ຕົວປະຢັດແບັດເຕີຣີຢູ່</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">ບໍ່ສາມາດແບ່ງປັນແບັດເຕີຣີໄດ້ເນື່ອງຈາກສຽບອຸປະກອນ USB-C ຢູ່</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">ການແບ່ງປັນແບັດເຕີຣີບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກສຽບອຸປະກອນ USB-C ຢູ່</string>
     <string name="reverse_charging_detail_unsupported_charger_message">ການແບ່ງປັນແບັດເຕີຣີບໍ່ສາມາດໃຊ້ໄດ້ໃນລະຫວ່າງການສາກໄຟ</string>
 
     <string name="reverse_charging_instructions_title">"ສາກໄຟອຸປະກອນອື່ນດ້ວຍ Pixel ຂອງທ່ານ.
@@ -333,8 +411,8 @@
     <string name="reverse_charging_sharing_level_message">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກແບັດເຕີຣີເຫຼືອຕ່ຳກວ່າລະດັບການແບ່ງປັນ</string>
     <string name="reverse_charging_switch_title">ສາກອຸປະກອນອື່ນໂດຍການວາງພວກມັນໄວ້ທາງຫຼັງ Pixel ຂອງທ່ານ</string>
     <string name="reverse_charging_title">ການແບ່ງປັນແບັດເຕີຣີ</string>
-    <string name="reverse_charging_unplug_usb_cable_message">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກສຽບອຸປະກອນ USB-C ອື່ນໄວ້ຢູ່</string>
-    <string name="reverse_charging_warning_summary">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກແບັດເຕີຣີຕ່ຳກວ່າ %1$s</string>
+    <string name="reverse_charging_unplug_usb_cable_message">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກສຽບອຸປະກອນ USB-C ຢູ່</string>
+    <string name="reverse_charging_warning_summary">ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກແບັດເຕີຣີເຫຼືອໜ້ອຍກວ່າ %1$s</string>
     <string name="reverse_charging_warning_title">ບໍ່ສາມາດແບ່ງປັນແບັດເຕີຣີໄດ້ເນື່ອງຈາກແບັດເຕີຣີເຫຼືອຕ່ຳກວ່າ %1$s</string>
     <string name="robust_open_close_detection_description">ຊ່ວຍໃຫ້ Pixel Fold ຂອງທ່ານບອກໄດ້ວ່າມັນເປີດ ຫຼື ປິດຢູ່ໄດ້ຢ່າງຖືກຕ້ອງຍິ່ງຂຶ້ນ. ຈະໃຊ້ແບັດເຕີຣີຫຼາຍຂຶ້ນ.</string>
     <string name="robust_open_close_detection_title">ການກວດພົບການເປີດ/ປິດທີ່ເຂັ້ມແຂງ</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">ບໍ່ສາມາດຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າໃຫ້ສຳເລັດໄດ້ເນື່ອງຈາກໂທລະສັບຮ້ອນເກີນໄປ. ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງເມື່ອໂທລະສັບເຢັນລົງແລ້ວ.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">ຂ້າມການປົດລັອກດ້ວຍໜ້າ</string>
     <string name="security_settings_face_enroll_too_hot_title">ໂທລະສັບຮ້ອນເກີນໄປ</string>
+    <string name="security_settings_fingerprint_description_no_face">ລະບົບຈະຈັດເກັບລາຍນິ້ວມືຂອງທ່ານໄວ້ໃນອຸປະກອນເທົ່ານັ້ນ ແລະ ຈະບໍ່ສົ່ງໄປໃຫ້ Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">ໃຊ້ລາຍນິ້ວມືຂອງລູກຂອງທ່ານເພື່ອປົດລັອກໂທລະສັບຂອງເຂົາເຈົ້າ ຫຼື ຢັ້ງຢືນວ່າແມ່ນເຂົາເຈົ້າໃນແອັບ</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">ລະບົບຈະຈັດເກັບລາຍນິ້ວມືລູກຂອງທ່ານໄວ້ຢູ່ອຸປະກອນເທົ່ານັ້ນ ແລະ ຈະບໍ່ສົ່ງໄປໃຫ້ Google</string>
     <string name="setup_suggestion_summary">ອີກພຽງສອງສາມຂັ້ນຕອນ</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">ເພີ່ມຄວາມໄວສະເປັກຕຣຳ</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">ສົ່ງຂໍ້ຄວາມຫາບໍລິການສຸກເສີນເມື່ອທ່ານບໍ່ສາມາດເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍມືຖື ຫຼື Wi-Fi ໄດ້</string>
+    <string name="supervision_twa_warning">ນັບເປັນເວລາໃນ Chrome</string>
     <string name="suw_limited_warranty_title">ການຮັບປະກັນແບບຈຳກັດ</string>
     <string name="suw_warranty_next_button_text">ຕໍ່ໄປ</string>
     <string name="suw_warranty_ok_button_text">ຕົກລົງ</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">ໂໝດຕົວປົກປ້ອງໜ້າຈໍ</string>
     <string name="touch_sensitivity_title_v2">ຄວາມໄວທີ່ເພີ່ມຂຶ້ນ</string>
     <string name="traffic_light_face_enrolling_title_accessibility">ຖືໂທລະສັບໄວ້ທາງໜ້າຂອງທ່ານ</string>
+    <string name="unlock_with_account_toggle_summary">ຫາກທ່ານລືມ PIN ຫຼື ລະຫັດຜ່ານຂອງຕົນເອງ, ໃຫ້ປົດລັອກອຸປະກອນຂອງທ່ານໂດຍໃຊ້ບັນຊີ Google ທີ່ລິ້ງໄວ້ຂອງທ່ານ.</string>
+    <string name="unlock_with_account_toggle_title">ປົດລັອກດ້ວຍບັນຊີ Google</string>
+    <string name="unsupported_language_both_message">TalkBack ແລະ ຄຸນສົມບັດເລືອກເພື່ອເວົ້າບໍ່ພ້ອມໃຫ້ບໍລິການໃນພາສາ %1$s. ຫາກທ່ານເລືອກພາສານີ້, ລະບົບຈະປິດຄຸນສົມບັດດັ່ງກ່າວ.</string>
+    <string name="unsupported_language_both_title">ປິດໂປຣແກຣມອ່ານໜ້າຈໍບໍ?</string>
+    <string name="unsupported_language_dialog_cancel">ຍົກເລີກ</string>
+    <string name="unsupported_language_dialog_turn_off">ປິດ</string>
+    <string name="unsupported_language_select_to_speak_message">ຄຸນສົມບັດເລືອກເພື່ອເວົ້າບໍ່ພ້ອມໃຫ້ບໍລິການໃນພາສາ %1$s. ຫາກທ່ານເລືອກພາສານີ້, ລະບົບຈະປິດຄຸນສົມບັດເລືອກເພື່ອເວົ້າ.</string>
+    <string name="unsupported_language_select_to_speak_title">ປິດຄຸນສົມບັດເລືອກເພື່ອເວົ້າບໍ?</string>
+    <string name="unsupported_language_talkback_message">TalkBack ບໍ່ພ້ອມໃຫ້ບໍລິການໃນພາສາ %1$s. ຫາກທ່ານເລືອກພາສານີ້, ລະບົບຈະປິດ TalkBack.</string>
+    <string name="unsupported_language_talkback_title">ປິດ Talkback ບໍ?</string>
+    <string name="use_contextual_cursor_title">ໃຊ້ Magic Pointer</string>
     <string name="vpn_app_bypass">ຍົກເວັ້ນແອັບທີ່ເລືອກໄວ້</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">ແອັບຜູ້ໃຫ້ບໍລິການປັດຈຸບັນ</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">ຍົກເວັ້ນແອັບຂອງຜູ້ໃຫ້ບໍລິການຈຳນວນ %1$d ແອັບຈາກ VPN ບໍ?</string>

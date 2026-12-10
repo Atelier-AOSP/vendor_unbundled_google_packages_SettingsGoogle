@@ -8,12 +8,9 @@
     android:persistent="false"
     android:title="@string/onboarding_introduction_title">
 
-    <com.google.android.settings.dawn.CustomizedIllustrationPreference
+    <com.google.android.settings.dawn.CustomizedIllustrationPreference24Dp
         android:key="onboarding_introduction_preview"
+        android:visible="false"
         settings:dynamicColor="true"
         settings:lottie_rawRes="@drawable/dawn_introduction"/>
-
-    <PreferenceCategory
-        android:key="onboarding_introduction_category"
-        settings:selectable="false"/>
 </PreferenceScreen>

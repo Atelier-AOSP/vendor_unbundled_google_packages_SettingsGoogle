@@ -8,7 +8,6 @@ import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
 import android.os.RemoteException
-import android.os.ServiceManager
 import android.util.Log
 import androidx.fragment.app.FragmentManager
 import androidx.lifecycle.DefaultLifecycleObserver
@@ -174,26 +173,25 @@ class UdfpsEnrollCalibratorImpl(
     }
 
     companion object {
-        private const val TAG = "UdfpsEnrollCalibratorImpl"
+        private const val TAG = "CalibratorImpl"
         private const val CALIBRATION_DIALOG_TAG = "calibration-dialog"
         private const val KEY_UUID = "calibrator_uuid"
         private const val TIMEOUT_MILLIS = 5000L
         private const val ERROR_CALIBRATION_NEEDED = 4
         private const val INTERFACE_VERSION = 3
         private const val INTERFACE_HASH = "fb35cef863421d4bb91eb447fcaf7717460c5e6c"
-        private const val SERVICE_NAME =
-            "android.hardware.biometrics.fingerprint.IFingerprint/default"
 
         private val calibrators = ArrayList<UdfpsEnrollCalibratorImpl>(3)
 
         @JvmStatic
         fun getInstance(
+            fingerprintExtSupplier: Supplier<IFingerprintExt?>,
             handler: Handler,
             bundle: Bundle?,
             intent: Intent?,
         ): UdfpsEnrollCalibratorImpl? {
             return try {
-                val fingerprintExt = getFingerprintExtSupplier().get()
+                val fingerprintExt = fingerprintExtSupplier.get()
                 if (fingerprintExt != null) {
                     getInstance(handler, fingerprintExt, bundle, intent)
                 } else {
@@ -218,9 +216,13 @@ class UdfpsEnrollCalibratorImpl(
             return getInstance(handler, fingerprintExt, uuid)
         }
 
-        fun getInstance(handler: Handler, uuid: UUID?): UdfpsEnrollCalibratorImpl? {
+        fun getInstance(
+            fingerprintExtSupplier: Supplier<IFingerprintExt?>,
+            handler: Handler,
+            uuid: UUID?,
+        ): UdfpsEnrollCalibratorImpl? {
             return try {
-                val fingerprintExt = getFingerprintExtSupplier().get()
+                val fingerprintExt = fingerprintExtSupplier.get()
                 if (fingerprintExt != null) {
                     getInstance(handler, fingerprintExt, uuid)
                 } else {
@@ -257,20 +259,6 @@ class UdfpsEnrollCalibratorImpl(
                 if (calibrators.size > 2) {
                     calibrators.removeAt(calibrators.lastIndex)
                 }
-            }
-        }
-
-        private fun getFingerprintExtSupplier(): Supplier<IFingerprintExt?> = Supplier {
-            val binder = ServiceManager.waitForDeclaredService(SERVICE_NAME)
-            if (binder == null) {
-                Log.e(TAG, "Unable to get fingerprint service")
-                return@Supplier null
-            }
-            try {
-                IFingerprintExt.Stub.asInterface(binder.extension)
-            } catch (e: RemoteException) {
-                Log.e(TAG, "IFingerprintExt.Stub.asInterface RemoteException", e)
-                null
             }
         }
     }

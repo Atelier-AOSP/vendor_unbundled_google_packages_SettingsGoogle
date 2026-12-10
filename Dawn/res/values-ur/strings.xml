@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">اکاؤنٹ شامل کریں</string>
     <string name="onboarding_add_location">ایک مقام شامل کریں</string>
+    <string name="onboarding_add_specific_address_v2">ایک مخصوص پتہ شامل کریں</string>
     <string name="onboarding_address_confirm_introduction">تصدیق کریں کہ آپ کے پتے موجودہ اور درست ہیں، بشمول وہ پتے جو پہلے سے محفوظ ہیں۔ ٹرانزٹ اپ ڈیٹس دینے کیلئے آپ کو اس کی ضرورت پڑتی ہے۔</string>
     <string name="onboarding_address_error_dialog_message">اس سے آپ اپنے روزانہ کے سفر کے بارے میں بر وقت ٹرانزٹ اپ ڈیٹس حاصل کر سکیں گے چاہے آپ گھر پر ہوں یا کام پر ہوں</string>
     <string name="onboarding_address_error_dialog_title">جاری رکھنے کیلئے گھر اور دفتر کے مقامات سیٹ کریں</string>
     <string name="onboarding_address_introduction">یہ آپ کو اپنے سفر کے بارے میں بر وقت ٹرانزٹ اپ ڈیٹس حاصل کرنے کی اجازت دے گا جب آپ ابھی بھی گھر یا کام پر ہوں گے۔</string>
     <string name="onboarding_address_introduction_link">اپنے گھر اور دفتر کے پتوں کے بارے میں مزید جانیں</string>
+    <string name="onboarding_address_introduction_v2">‏جب آپ گھر یا دفتر میں ہوں تو بروقت ٹرانزٹ اپ ڈیٹس حاصل کرنے کے لیے Maps اور ایک مخصوص پتہ کے طور پر ایک ہی Google اکاؤنٹ استعمال کریں۔</string>
     <string name="onboarding_allset_introduction">مقفل اسکرین کی اطلاعات آپ کے روزانہ کے سفر کو جاننے کے ساتھ مزید مددگار ہو جائیں گی۔</string>
+    <string name="onboarding_allset_introduction_detailed">‏مقفل اسکرین کی اطلاعات آپ کے روزانہ کے سفر کو جاننے کے ساتھ مزید مددگار ہو جائیں گی۔ آپ ان ترتیبات کو کسی بھی وقت ترتیبات > موڈز > ٹرانزٹ وضع میں ایڈجسٹ کر سکتے ہیں۔</string>
     <string name="onboarding_allset_title">آپ پوری طرح سے تیار ہیں!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">مقام کی اجازتوں کے بارے میں مزید جانیں</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">‏اپنے آلے پر ٹرانزٹ کے سفر کی اپ ڈیٹس حاصل کرنے کیلئے، اپنے Google Maps کے پس منظر میں مقام کی ترتیبات کو \"ہر وقت اجازت دیں\" اور \"قطعی مقام کا استعمال کریں\" پر اپ ڈیٹ کریں۔</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">پس منظر میں مقام کا ڈیٹا آن ہے</string>
     <string name="onboarding_background_location_positive_content">‏ترتیبات میں اسے آن کریں تاکہ جب آپ گھر یا کام پر ہوں تو Google آپ کو بروقت ٹرانزٹ معلومات بھیج سکے۔</string>
     <string name="onboarding_background_location_positive_title">پس منظر کا مقام آف ہے</string>
+    <string name="onboarding_button_adjust_settings">ترتیبات کو موافق بنائیں</string>
     <string name="onboarding_button_close">بند کریں</string>
     <string name="onboarding_button_done">ہو گیا</string>
     <string name="onboarding_button_next">اگلا</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">نظر انداز کریں</string>
     <string name="onboarding_button_to_google_wallet">‏‫Google والٹ پر جائیں</string>
     <string name="onboarding_choose_account">ایک اکاؤنٹ منتخب کریں</string>
+    <string name="onboarding_choose_account_v2">اکاؤنٹ منتخب کریں</string>
     <string name="onboarding_confirm_location">گھر اور دفتر کے مقامات کی توثیق کریں</string>
     <string name="onboarding_confirm_permissions">مقام کی ترتیبات کی تصدیق کریں</string>
     <string name="onboarding_enable_location_dialog_message">‏آپ کے آلے کا مقام آف ہے۔ اسے آن کریں تاکہ Google آپ کے سفر کی تفصیلات تک رسائی حاصل کر سکے۔</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">پروفائل تخلیق ہو رہی ہے</string>
     <string name="onboarding_get_started">شروع کریں</string>
     <string name="onboarding_home_address">گھر کا پتہ</string>
+    <string name="onboarding_home_location_v2">گھر کا مقام</string>
     <string name="onboarding_introduction_alternative_sentence_content">اپنے روزانہ سفر کے بارے میں بروقت ٹرانزٹ اپ ڈیٹس حاصل کرنے کے لیے گھر اور کام کرنے کے مقامات کا تعین کریں</string>
     <string name="onboarding_introduction_first_sentence_content">اپنے گھر اور مقفل اسکرین پر ریئل ٹائم اپ ڈیٹس کے ساتھ اپنے ٹرانزٹ تجربے کو بہتر بنائیں</string>
     <string name="onboarding_introduction_first_sentence_title">تیز اور ہموار</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">صرف وائبریشن</string>
     <string name="onboarding_transit_mode_volume_introduction">جب آپ عوامی ٹرانزٹ پر ہوں تو والیوم کی ترتیبات کو ایڈجسٹ کریں</string>
     <string name="onboarding_work_address">دفتر کا پتہ</string>
+    <string name="onboarding_work_location_v2">کام کرنے کا مقام</string>
     <string name="transit_mode_connectivity_settings_category">ٹرانزٹ کے دوران کنیکٹیویٹی</string>
     <string name="transit_mode_footer_introduction">روانگی کے اوقات، تاخیر اور متبادل راستوں کے بارے میں رئیل ٹائم کی اپ ڈیٹس کے ساتھ اپنے روزانہ سفر سے آگاہ رہیں۔</string>
     <string name="transit_mode_footer_learn_more_text">روزانہ سفر کی اطلاعات سیٹ اپ کریں</string>

@@ -29,7 +29,7 @@
     <string name="face_enrolling_posture_changed_message">手機必須保持摺疊或展開狀態，才能設定人臉解鎖功能</string>
     <string name="face_enrolling_sensor_dirty">請清理螢幕頂端，包括黑色橫列。</string>
     <string name="face_enrolling_stay_still">保持不動幾秒鐘</string>
-    <string name="face_enrolling_tilt_head_down">請低頭</string>
+    <string name="face_enrolling_tilt_head_down">請低下頭</string>
     <string name="face_enrolling_tilt_head_to_arrow">將頭部朝箭頭方向傾斜</string>
     <string name="face_enrolling_tilt_head_up">請抬頭</string>
     <string name="face_enrolling_title_accessibility">請將手機放在面前</string>
@@ -41,4 +41,5 @@
     <string name="face_enrolling_too_left">請將手機向右移</string>
     <string name="face_enrolling_too_low">請將手機舉高一點</string>
     <string name="face_enrolling_too_right">請將手機向左移</string>
+    <string name="restore_snackbar_msg_during_face_unlock_enrolling">完成人臉解鎖設定後再回來查看</string>
 </resources>

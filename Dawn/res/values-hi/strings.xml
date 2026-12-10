@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">खाता जोड़ें</string>
     <string name="onboarding_add_location">जगह की जानकारी जोड़ें</string>
+    <string name="onboarding_add_specific_address_v2">कोई पता जोड़ें</string>
     <string name="onboarding_address_confirm_introduction">पक्का करें कि आपके मौजूदा पते सटीक और अप-टू-डेट हों. पहले सेव किए गए पते भी सटीक और अप-टू-डेट होने चाहिए. हमें इनकी ज़रूरत आपको बस, मेट्रो वगैरह के अपडेट देने के लिए होती है.</string>
     <string name="onboarding_address_error_dialog_message">इससे घर या ऑफ़िस में रहते हुए भी, आपको अपनी यात्रा के लिए बस, मेट्रो वगैरह की अपडेट की गई जानकारी समय पर मिल जाएगी</string>
     <string name="onboarding_address_error_dialog_title">जारी रखने के लिए, घर और ऑफ़िस के पते सेट करें</string>
     <string name="onboarding_address_introduction">इससे घर या ऑफ़िस में मौजूद रहने के दौरान भी, आपको अपनी यात्रा के लिए बस, मेट्रो वगैरह की अपडेट की गई जानकारी समय पर मिल जाएगी.</string>
     <string name="onboarding_address_introduction_link">अपने घर और ऑफ़िस के पते सेट करने के बारे में ज़्यादा जानें</string>
+    <string name="onboarding_address_introduction_v2">घर या ऑफ़िस में मौजूद रहने के दौरान, बस, मेट्रो वगैरह की जानकारी समय पर पाने के लिए, Maps वाले Google खाते का ही इस्तेमाल करके कोई पता सेट करें.</string>
     <string name="onboarding_allset_introduction">जैसे-जैसे आपकी यात्राओं की जानकारी मिलती रहेगी, आपकी लॉकस्क्रीन पर दिखने वाली सूचनाएं और मददगार होती जाएंगी.</string>
+    <string name="onboarding_allset_introduction_detailed">जैसे-जैसे सिस्टम को आपकी यात्राओं का पैटन समझ में आएगा, लॉक स्क्रीन पर और काम की सूचनाएं मिलने लगेंगी. इन सेटिंग में कभी भी बदलाव करने के लिए, सेटिंग > मोड > ट्रांज़िट मोड में जाएं.</string>
     <string name="onboarding_allset_title">आप पूरी तरह तैयार हैं!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">जगह की जानकारी की अनुमतियों के बारे में ज़्यादा जानें</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">अगर आपको अपने डिवाइस पर बस, मेट्रो वगैरह के अपडेट पाने हैं, तो Google Maps के लिए बैकग्राउंड में जगह की जानकारी ऐक्सेस करने से जुड़ी सेटिंग को \"हमेशा के लिए अनुमति दें\" और \"जगह की सटीक जानकारी का इस्तेमाल करें\" पर सेट करें.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">बैकग्राउंड में जगह की जानकारी ऐक्सेस करने की सुविधा चालू है</string>
     <string name="onboarding_background_location_positive_content">सेटिंग में इस सुविधा को चालू करें. इससे Google आपको घर या ऑफ़िस में मौजूद होने के दौरान बस, मेट्रो वगैरह की जानकारी समय पर भेज पाता है.</string>
     <string name="onboarding_background_location_positive_title">बैकग्राउंड में जगह की जानकारी ऐक्सेस करने की सुविधा बंद है</string>
+    <string name="onboarding_button_adjust_settings">सेटिंग में बदलाव करें</string>
     <string name="onboarding_button_close">बंद करें</string>
     <string name="onboarding_button_done">हो गया</string>
     <string name="onboarding_button_next">अगला</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">अभी नहीं</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet पर जाएं</string>
     <string name="onboarding_choose_account">कोई खाता चुनें</string>
+    <string name="onboarding_choose_account_v2">खाता चुनें</string>
     <string name="onboarding_confirm_location">घर और ऑफ़िस के पते की पुष्टि करें</string>
     <string name="onboarding_confirm_permissions">जगह से जुड़ी सेटिंग की पुष्टि करें</string>
     <string name="onboarding_enable_location_dialog_message">आपके डिवाइस में जगह की जानकारी की सेटिंग बंद है. इसे चालू करें, ताकि Google आपकी यात्रा की जानकारी ऐक्सेस कर सके.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">प्रोफ़ाइल बनाएं</string>
     <string name="onboarding_get_started">शुरू करें</string>
     <string name="onboarding_home_address">घर का पता</string>
+    <string name="onboarding_home_location_v2">घर की जगह की जानकारी</string>
     <string name="onboarding_introduction_alternative_sentence_content">घर से दफ़्तर के सफ़र के लिए समय पर बस, मेट्रो वगैरह के अपडेट पाएं. इसके लिए, घर और ऑफ़िस के पते सेट करें</string>
     <string name="onboarding_introduction_first_sentence_content">अपने डिवाइस की होम और लॉक स्क्रीन पर रीयल-टाइम अपडेट पाएं और बस, मेट्रो वगैरह की यात्रा के अनुभव को बेहतर बनाएं</string>
     <string name="onboarding_introduction_first_sentence_title">तेज़ और आसान</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">सिर्फ़ वाइब्रेशन</string>
     <string name="onboarding_transit_mode_volume_introduction">सार्वजनिक परिवहन का इस्तेमाल करते समय, आवाज़ की सेटिंग में बदलाव करें</string>
     <string name="onboarding_work_address">ऑफ़िस का पता</string>
+    <string name="onboarding_work_location_v2">ऑफ़िस की जगह की जानकारी</string>
     <string name="transit_mode_connectivity_settings_category">ट्रांज़िट के दौरान कनेक्टिविटी</string>
     <string name="transit_mode_footer_introduction">वाहन की रवानगी, उसमें होने वाली देरी, और वैकल्पिक रास्तों के बारे में रीयल-टाइम अपडेट के साथ अपनी यात्रा के बारे में जानकारी पाएं.</string>
     <string name="transit_mode_footer_learn_more_text">यात्रा से जुड़ी सूचनाएं पाने की सुविधा सेट अप करें</string>

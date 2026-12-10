@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">אחת האפשרויות בהגדרות של התכונה \'פתיחה ע\"י זיהוי הפנים\' היא לדרוש שהעיניים של הילד או הילדה יהיו פקוחות כדי שהנעילה של הטאבלט תתבטל או כדי שהזהות שלהם תאומת. גם ההורה וגם הילד או הילדה יכולים להפעיל את האפשרות הזו בכל שלב ב\'הגדרות\'.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">המערכת יוצרת תבנית ייחודית של הפנים ומשתמשת בה כדי לאמת את הזהות שלך. כדי ליצור את התבנית הזו בתהליך ההגדרה, עליך לצלם את הפנים שלך מזוויות שונות.\n\nהמערכת משתמשת בתמונות כדי לעדכן את התבנית, והתמונות האלה לא נשמרות. התבנית לזיהוי הפנים נשמרת באופן מאובטח בטלפון ואף פעם לא נשלחת או מועברת ממנו. כל פעולות העיבוד מתבצעות בטלפון באופן מאובטח.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"התכונה \"פתיחה בזיהוי פנים\" יוצרת תבנית ייחודית של הפנים ומשתמשת בה כדי לאמת את הזהות שלך. לשם כך, עליך לצלם את הפנים שלך מזוויות שונות.
+
+המערכת משתמשת בתמונות כדי לעדכן את התבנית, והתמונות האלה לא נשמרות. תבנית הפנים נשמרת באופן מאובטח בטלפון ואף פעם לא נשלחת או מועברת ממנו. כל פעולות העיבוד מתבצעות בטלפון באופן מאובטח."</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">כשמשתמשים בפתיחה בזיהוי פנים, המערכת יוצרת תבנית ייחודית של הפנים ומשתמשת בה כדי לאמת את הזהות. כדי ליצור את התבנית הזו לזיהוי הפנים בתהליך ההגדרה, עליך לצלם את הפנים שלך מזוויות שונות.\n\nהמערכת משתמשת בתמונות כדי לעדכן את התבנית לזיהוי הפנים. התמונות שמשמשות ליצירת התבנית לזיהוי הפנים לא נשמרות. התבנית לזיהוי הפנים נשמרת באופן מאובטח בטאבלט ואף פעם לא נשלחת או מועברת ממנו. כל פעולות העיבוד מתבצעות בטאבלט באופן מאובטח.</string>
 
@@ -108,7 +110,7 @@
     <string name="security_settings_face_enroll_consent_introduction_title" product="default">הרשאה להשתמש בתכונה \"פתיחה בזיהוי פנים\"</string>
 
     <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_title" product="default">הגדרת התכונה \"פתיחה בזיהוי פנים\"</string>
+    <string name="security_settings_face_enroll_introduction_title" product="default">הגדרת פתיחה בזיהוי פנים</string>
 
     <!-- Footer learn more description shown on face settings page. -->
     <string name="security_settings_face_footer_learn_more_description" product="default">מידע נוסף על התכונה \"פתיחה בזיהוי פנים\"</string>

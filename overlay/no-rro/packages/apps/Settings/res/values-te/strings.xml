@@ -73,7 +73,7 @@
     <string name="suggested_fingerprint_lock_settings_title">Pixel Imprintని ఉపయోగించండి</string>
 
     <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + ఆకృతి</string>
+    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + ప్యాటర్న్</string>
 
     <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
     <string name="fingerprint_unlock_set_unlock_pin">Nexus Imprint + పిన్</string>
@@ -134,6 +134,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">వాయిస్, వాయిస్ కంట్రోల్, మోటార్, చేయి, మైక్, మైక్రోఫోన్, డిక్టేషన్, టాక్, కంట్రోల్</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">బ్యాటరీ &amp; ఛార్జింగ్</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">సారాంశం</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s‌కి సంబంధించిన సారాంశం</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI జెనరేట్ చేసిన కంటెంట్</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">బ్యాటరీ వినియోగ సారాంశాలు</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ఫోన్ ఛార్జ్ అవుతున్నప్పుడు బ్యాటరీ వినియోగాన్ని, స్క్రీన్ టైమ్‌ను కొలవరు (లెక్కించరు).
+గత 14 రోజుల్లో మీ యాక్టివిటీ ఆధారంగా సాధారణ బ్యాటరీ లైఫ్‌ను లెక్కిస్తారు.
+సిస్టమ్ యాప్‌లనేవి మీ Pixelకు చాలా అవసరమైన సాఫ్ట్‌వేర్. వాటిని ఆఫ్ చేయడం సాధ్యం కాదు. సింప్లిఫై చేయడానికి, మీరు యాక్టివ్‌గా వాడే యాప్‌ల వివరాలను మాత్రమే ఈ సమ్మరీలు (సారాంశాలు) చూపిస్తాయి."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">అనుకూల బ్యాటరీని ఆన్ చేయండి</string>

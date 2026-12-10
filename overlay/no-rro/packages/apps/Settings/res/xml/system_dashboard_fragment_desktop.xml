@@ -61,6 +61,7 @@
             android:summary="@string/languages_setting_summary"
             android:icon="@drawable/ic_settings_languages"
             android:fragment="com.android.settings.language.LanguageAndRegionSettings"
+            settings:keywords="@string/keywords_language_and_region"
             settings:controller="com.android.settings.language.LanguageAndRegionPreferenceController"/>
     </PreferenceCategory>
 
@@ -89,6 +90,14 @@
             android:icon="@drawable/ic_settings_gestures"
             android:fragment="com.android.settings.gestures.GestureSettings"
             settings:controller="com.android.settings.gestures.GesturesSettingPreferenceController"/>
+
+        <Preference
+            android:key="contextual_cursor_settings"
+            android:title="@string/contextual_cursor_title"
+            android:summary="@string/contextual_cursor_dashboard_summary"
+            android:icon="@drawable/ic_contextual_cursor"
+            android:fragment="com.google.android.settings.contextualcursor.ContextualCursorSettings"
+            settings:controller="com.google.android.settings.contextualcursor.ContextualCursorSettingsController"/>
 
         <SwitchPreferenceCompat
             android:key="search_gesture_press_hold"

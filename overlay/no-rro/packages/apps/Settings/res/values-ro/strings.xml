@@ -144,6 +144,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voce, comenzi vocale, abilități motorii, mână, microfon, dictare, vorbire, control</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Baterie și încărcare</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Rezumat</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Rezumatul pentru %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Conținut generat de AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Rezumate privind utilizarea bateriei</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Utilizarea bateriei și durata de folosire a dispozitivului nu se măsoară în timp ce telefonul se încarcă.
+Autonomia obișnuită se calculează pe baza activității tale din ultimele 14 zile.
+Aplicațiile de sistem sunt programe software esențiale pentru dispozitivul Pixel și nu pot fi dezactivate. Pentru simplificare, rezumatele includ doar aplicațiile pe care le folosești în mod activ."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activează Adaptive Battery</string>
 
@@ -221,7 +238,7 @@
     <string name="my_device_info_account_preference_title">Cont Google</string>
 
     <!-- Title of the 'Content Capture' feature toggle in the Settings -> Privacy screen [CHAR LIMIT=none]-->
-    <string name="content_capture">Personalizarea utilizării datelor aplicației</string>
+    <string name="content_capture">Personalizează folosirea datelor aplicațiilor</string>
 
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title">Text în timp real (TTR)</string>

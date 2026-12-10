@@ -35,6 +35,39 @@ Ukunikeza ukufinyelela kuzovumela le app ukuthi "<b>iqoqe futhi ilayishe ngokuze
 Ukuhoxisa ukufinyelela kuzodinga i-app ukuthi icele imvume yakho ukuze iqoqe futhi ilayishe umbiko wesiphazamisi kumbiko wenkinga ngayinye."</string>
     <string name="basic_battery_saver_summary">Khawulela imithelela yokubukwayo nomsebenzi wangemuva. Ivula itimu emnyama, uma ingakavulwa.</string>
     <string name="basic_battery_saver_title">Isilondolozi Sebhethri Esijwayelekile</string>
+    <string name="battery_advance_info_battery_usage_data_error">Isifinyezo asitholakali ngenxa yenkinga ngedatha yakho yebhethri yakamuva. Bheka ngezansi ukuze uthole amazwibela ajwayelekile okusetshenziswa kwakho.</string>
+    <string name="battery_advance_info_description">Bona isifinyezo se-app yakho nokusetshenziswa kwebhethri ukuze usize uthuthukise impilo yebhethri yakho. Idatha yakho ihlala iyimfihlo futhi ayilokothi ishiye idivayisi yakho.</string>
+    <string name="battery_advance_info_disabled_error">Vula i-app ye-%1$s ukuze ubone isifinyezo</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Sebenzisa izifinyezo zokusetshenziswa kwebhethri</string>
+    <string name="battery_advance_info_enabled_switch_title">Izifinyezo zokusetshenziswa kwebhethri</string>
+    <string name="battery_advance_info_error_action">Kuvule kumasethingi</string>
+    <string name="battery_advance_info_error_unavailable">Isifinyezo asitholakali. Hlola kamuva.</string>
+    <string name="battery_advance_info_feedback_done">Siyabonga ngempendulo</string>
+    <string name="battery_advance_info_feedback_hint">Yabelana nathi ngempendulo yakho</string>
+    <string name="battery_advance_info_feedback_submit">Hambisa</string>
+    <string name="battery_advance_info_feedback_title">Kungani ukhethe lesi silinganiso?</string>
+    <string name="battery_advance_info_feedback_type_other">Okunye</string>
+    <string name="battery_advance_info_learn_more_description">Funda kabanzi mayelana nekhontenti ekhiqizwe yi-AI</string>
+    <string name="battery_advance_info_model_download_content">"IGemini nano iyabuyekeza...
+Isifinyezo sizotholakala emizuzwini embalwa"</string>
+    <string name="battery_advance_info_negative_feedback_description">Impendulo engeyinhle</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Akunganembile</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Akunakuqonda</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Kunzima ukukuqonda</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Izenzo ezimbi</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Ulwazi olungatholakali</string>
+    <string name="battery_advance_info_no_response_error">I-%1$s ayiphenduli Hlola futhi kamuva.</string>
+    <string name="battery_advance_info_positive_feedback_description">Impendulo enhle</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Kunembile</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Ulwazi olunzulu</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Iqondakala kalula</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Izenzo eziwusizo</string>
+    <string name="battery_advance_info_settings_footer">"Impilo yebhethri evamile ibalwa ngokusekelwe ezinsukwini zakho eziyi-14 zokugcina zomsebenzi.
+Ama-app esistimu abalulekile kuPixel yakho futhi awakwazi ukuvalwa. Ukuze kube lula, izifinyezo zifaka kuphela ama-app owasebenzisa ngokuqhubekayo."</string>
+    <string name="battery_advance_info_since_last_full_charge">Isifinyezo kusukela ekushajweni okugcwele kokugcina</string>
+    <string name="battery_advance_info_update_action">Buyekeza kuGoogle Play Store</string>
+    <string name="battery_advance_info_version_error">Buyekeza i-app ye-%1$s ukuze ubone isifinyezo</string>
+    <string name="battery_advance_info_wifi_error">Xhuma ku-Wi-Fi ukuze ubuyekeze iGemini Nano futhi ubone isifinyezo</string>
     <string name="battery_saver_reminder_category">Izikhumbuzi</string>
     <string name="battery_saver_reminder_switch_summary">Thola izikhumbuzi uma ibhethri liphansi</string>
     <string name="battery_saver_reminder_switch_title">Izikhumbuzi Zesilondolozi Sebhethri</string>
@@ -70,6 +103,8 @@ Ukuhoxisa ukufinyelela kuzodinga i-app ukuthi icele imvume yakho ukuze iqoqe fut
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Ukuze wenze ukuvula kube lula kakhudlwana, sebenzisa Isigxivizo Somunwe kanye Nokuvula kanye Nokuvula Ngobuso</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Setha Ukuvula Ngesigxivizo Somunwe</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Setha Ukuvula ngesigxivizo somunwe komsebenzi</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Ukuze wenze ukuvula kube lula kakhudlwana, setha Ukuvula Ngobuso</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Ukuze wenze ukuvula kube lula kakhudlwana, setha Ukuvula Ngesigxivizo Somunwe</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Khansela</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Amasethingi edivayisi</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Qalisa ezokuhlolisimo</string>
@@ -88,6 +123,10 @@ Ukuhoxisa ukufinyelela kuzodinga i-app ukuthi icele imvume yakho ukuze iqoqe fut
     <string name="charging_optimization_remaining_time_label">Iqedile ukushaja ngo-%1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Iqedile ukushaja okungenantambo •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Iqedile ukushaja okungenantambo ngo-%1$s •</string>
+    <string name="charging_string_battery_charging">Ukushaja Okuphuthumayo</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Ukushaja Okuphuthumayo</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Ukushaja Okuphuthumayo - Izogcwala ngo-%2$s</string>
+    <string name="charging_string_battery_charging_with_time">Ukushaja Okuphuthumayo • Izogcwala ngo-%1$s</string>
     <string name="clear_calling_footer">"Ukuze uvikele ubumfihlo bakho, Ukushaya Okucacile akuthumeli umsindo noma izingxoxo ku-Google. 
 
 Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi, awatholakali kumanethiwekhi e-3G."</string>
@@ -113,7 +152,7 @@ Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi,
     <string name="columbus_gesture_training_enrolling_title">Zama Ukuthepha Okusheshayo</string>
     <string name="columbus_gesture_training_finished_text">Ukuze ushintshe thepha amandla adingekayo wokusebenzisa Ukuthepha Okusheshayo, iya Kumasethingi.</string>
     <string name="columbus_gesture_training_finished_title">Usethelwe Ukuthepha Kkusheshayo</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Uthephe kabili ngemuva kwedivayisi yakho, okokuvumela ukuthi usebenzise Umsizi wakho usendleleni. Ungenza ngendlela oyifisayo lokhu kuthinta kumasethingi.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Uthephe kabili ngemuva kwedivayisi yakho, okukuvumela ukuthi usebenzise Umsizi wakho usendleleni. Ungenza ngendlela oyifisayo lokhu kunyakazisa umzimba kumasethingi.</string>
     <string name="columbus_gesture_training_intro_text_suw">Thatha isithombe-skrini , bonisa izaziso, noma qalisa esinye isenzo ngokuthepha kabili.</string>
     <string name="columbus_gesture_training_intro_title">Ukuthepha Okusheshayo kwezenzo ezisheshayo</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Sicela ukhethe i-app ozoyivula</string>
@@ -177,6 +216,16 @@ Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi,
     <string name="connectivity_helper_d2d_summary">Yazisa omunye umuntu uma ifoni yakho inezinkinga zokuxhuma phakathi namakholi</string>
     <string name="connectivity_helper_d2d_title">Yabelana ngolwazi loxhumo</string>
     <string name="connectivity_helper_footnote">Ungabelana ngolwazi loxhumo uma omunye oshayayo esebenzisa idivayisi esekelwayo nenethiwekhi</string>
+    <string name="contextual_cursor_dashboard_summary">Khomba futhi ukhethe izinto esikrinini sakho ukuze ubuze, uqhathanise, noma usungule ngeGemini</string>
+    <string name="contextual_cursor_footer_text">Ukuze usebenzise Isikhombi Somlingo, setha i-app yeGoogle <annotation key="url">njenge-app ekusiza ngokuzenzekelayo</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Isikhombi Somlingo asitholakali kuma-akhawunti angaphansi kweminyaka eyi-13 ubudala. <annotation key="url">Funda kabanzi mayelana Nesikhombi Somlingo</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Nyakazisa i-cursor yakho ukuze uqale Isikhombi Somlingo</string>
+    <string name="contextual_cursor_preferences_category">Okuncamelayo</string>
+    <string name="contextual_cursor_shortcut_title">Isinqamuleli sekhibhodi</string>
+    <string name="contextual_cursor_speed_summary">Lungisa indlela ikhesa yakho enyakaza kalula ngayo ukuze uqale Isikhombi Somlingo</string>
+    <string name="contextual_cursor_speed_title">Ukuzwela kokunyakazisa i-cursor</string>
+    <string name="contextual_cursor_summary">Khombisa bese ukhetha izinto esikrinini sakho ukuze ubuze, uqhathanise, noma usungule ngeGemini. LINK_BEGINFunda kabanzi mayelana nendlela Isikhombi Somlingo esisebenza ngayoLINK_END</string>
+    <string name="contextual_cursor_title">Isikhombi Somlingo</string>
     <string name="contextual_timeout_description">Ivala isikrini sakho ngokuzenzekelayo uma ungayisebenzisi idivayisi yakho</string>
     <string name="contextual_timeout_title">Isikhathi sokuvala esiguqukayo</string>
     <string name="debugging_data_title">Idatha yokususa iphutha</string>
@@ -184,13 +233,12 @@ Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi,
  "<li>Xhumeka ku-Wi-Fi</li>"
  "<li>Vula ukushaya kwe-Wi-Fi futhi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Ifoni yakho izoyizama ngokuzenzekelayo kamuva.</string>
+    <string name="desktop_os_version_title">Inguqulo yedeskithophu</string>
     <string name="device_hub_summary">Qinisekisa ukuthi idivayisi yakho isebenza kahle kakhulu</string>
     <string name="device_hub_title">Impilo yedivayisi nosekelo</string>
     <string name="discover_tips_button">Thola amathiphu</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Ukushaja ifoni</string>
-    <string name="double_tap_screen_to_sleep_summary">Thepha kabili indawo engenalutho ukhiye isikrini ukuze uvale isikrini.</string>
-    <string name="double_tap_screen_to_sleep_title">Thepha kabili ukuze uvale isikrini</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi,
     <string name="keywords_battery_share_settings">ukwabelana ngebhethri, ukushaja okungenantambo kwangemuva</string>
     <string name="keywords_comfort_filters">Izihlungi zokunethezeka, Iso Lokunethezeka, Ukubukeka Okunethezekile, Ukukhanya Kwasebusuku</string>
     <string name="keywords_contextual_screen_timeout">isiskrini, isikhathi sokuvala, esiguquguqukayo, ngokwezimo</string>
-    <string name="keywords_double_tap_screen_to_sleep">thepha kabili ukuze silale, ukhiye isikrini</string>
     <string name="keywords_hearing_devices">onenkinga yokuzwa, ukulahleka kokuzwa, i-PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">IPixel Glow, izibani, imithelela, ukukhanya, izaziso, ukufona, izexwayiso, oxhumana nabo abayintandokazi</string>
-    <string name="keywords_light_animations_feedback">IPixel Glow, iGemini, izibani, imithelela, ukukhanya, umsizi</string>
-    <string name="keywords_light_animations_settings">IPixel Glow, iGemini, izibani, imiphumela, ukukhanya, izaziso, amakholi, izexwayiso</string>
-    <string name="keywords_light_animations_toggle">IPixel Glow, izibani, imithelela, ukukhanya</string>
+    <string name="keywords_light_animations_favorite_calls">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, izibani, imithelela, ukukhanya, izaziso, amakholi, izexwayiso, oxhumana nabo abayintandokazi</string>
+    <string name="keywords_light_animations_favorite_messages">IHiLight,iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, izibani, izichibiyelo, ukukhanya, izaziso, imilayezo, izingxoxo, izexwayiso, oxhumana nabo abayintandokazi</string>
+    <string name="keywords_light_animations_feedback">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, iGemini, izibani, imithelela, ukukhanya, umsizi</string>
+    <string name="keywords_light_animations_settings">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, iGemini, izibani, imithelela, ukukhanya, izaziso, amakholi, izexwayiso</string>
+    <string name="keywords_light_animations_toggle">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, izibani, imithelela, ukukhanya</string>
     <string name="keywords_limited_warranty">isiqinisekiso, isiqinisekiso ngokusemthethweni, ukuqinisekiswa okukhawulelwe, isithembiso, ukulungisa, i-rma, ukushintshwa</string>
     <string name="keywords_magnifier">Sondeza, Ukukhuliswa, Amehlo aluvindi, Khulisa, yenza kube kukhulu</string>
     <string name="keywords_notification_sound">umsindo, amahaptic, dlidliza, ukudlidliza, isaziso, isexwayiso</string>
@@ -258,22 +306,49 @@ Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi,
     <string name="keywords_satellite_sos">isethelayithi yokuxhumana ngezimo eziphuthumayo, i-sos</string>
     <string name="keywords_touch_sensitivity">ukuthinta, ukuzwela, iyazwela, isivikeli sesikrini, ifilimu, iyaphendula, ukuphendula</string>
     <string name="keywords_touch_sensitivity_settings">ukuthinta, ukuvumelana nezimo, ukuzwela, kuyazwela, isivikeli sesikrini, ifilimu, kuyaphendula, ukuphendula</string>
+    <string name="keywords_unlock_with_google_account">setha kabusha, ukuthola, vula ngegoogle account, ukuthola i-lskf, ukusetha kabusha i-lskf</string>
     <string name="language_picker_page">Ikhasi lokukhetha ulimi</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Funda kabanzi</a></string>
     <string name="led_preference_title">Amaphatheni esikhombi se-LED</string>
     <string name="legal_source_code_description">Imininingwane mayelana nekhodi yomthombo yezingxenye ezenziwe zatholakala njengomthombo ovulekile ingatholwa esikhungweni sosizo se-Pixel.</string>
     <string name="legal_source_code_title">Ikhodi yomthombo</string>
+    <string name="light_animations_aria_color_blue">Okuluhlaza okwesibhakabhaka</string>
+    <string name="light_animations_aria_color_cyan">Cyan</string>
+    <string name="light_animations_aria_color_green">Okuluhlaza okotshani</string>
+    <string name="light_animations_aria_color_orange">Okuphuzi</string>
+    <string name="light_animations_aria_color_pink">Okuphinki</string>
+    <string name="light_animations_aria_color_purple">Okunsomi</string>
+    <string name="light_animations_aria_color_red">Okubomvu</string>
+    <string name="light_animations_aria_color_soft_red">Okubomvana</string>
+    <string name="light_animations_aria_color_teal">I-Teal</string>
+    <string name="light_animations_aria_color_white">Okumhlophe</string>
+    <string name="light_animations_aria_color_yellow">Okuphuzi</string>
+    <string name="light_animations_aria_none">Akukho ukukhanya</string>
+    <string name="light_animations_btn_done">Kwenziwe</string>
+    <string name="light_animations_btn_preview">Umbukisokuqala</string>
+    <string name="light_animations_calls_only">Fona kuphela</string>
+    <string name="light_animations_calls_title">Ukufona</string>
     <string name="light_animations_category_when_to_use">Lawula okwenzekayo</string>
-    <string name="light_animations_description">Gxila kulokho okwenza manje ngaphandle kokuphazamiseka [Pixel Glow] isebenzisa ukukhanya nombala ongagqamile kakhulu ngemuva kwedivayisi yakho ukuze ikwazise ngomsebenzi okubalulekile lapho ibheke phansi</string>
-    <string name="light_animations_favorite_calls_summary">Izibani zikhanya kancane uma oxhumana nabo abayintandokazi bekufonela</string>
+    <string name="light_animations_description">Gxila kulokho okwenza manje ngaphandle kokuphazamiseka. IHiLight isebenzisa ukukhanya okuncane nombala ongemuva kwedivayisi yakho ukukwazisa ngomsebenzi obalulekile uma ibheke phansi.</string>
+    <string name="light_animations_favorite_calls_summary">Ikhanya uma oxhumana nabo abayintandokazi bekufonela</string>
     <string name="light_animations_favorite_calls_title">Izingcingo eziyintandokazi</string>
+    <string name="light_animations_favorite_message_summary">Iyakhanya uma oxhumana nabo abayintandokazi bekuthumela imiyalezo</string>
+    <string name="light_animations_favorite_message_title">Imilayezo evela kuzintandokazi</string>
     <string name="light_animations_feedback_summary">Ukuxhumana kwe-handsfree kusebenzisa impendulo ebonakalayo</string>
     <string name="light_animations_feedback_title">Khuluma neGemini</string>
-    <string name="light_animations_footer_note">Sebenzisa iPixel Glow ngokucophelela uma kuzwela ukukhanya. Uma unezaziso ezisheshayo ezivuliwe, ngeke ubone iPixel Glow ezingcingweni ezingenayo.</string>
-    <string name="light_animations_illustration_content_description">Upopayi wombukisokuqala wePixel Glow</string>
+    <string name="light_animations_footer_note">Sebenzisa iHiLight ngokucophelela uma uzwela ukukhanya. Uma unezaziso ezisheshayo ezivuliwe, ngeke ubone iHiLight ezingcingweni ezingenayo.</string>
+    <string name="light_animations_illustration_content_description">Upopayi wombukisokuqala weHiLight</string>
+    <string name="light_animations_messages_title">Imiyalezo</string>
+    <string name="light_animations_picker_subtitle">Khetha umbala we-%1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Khetha umbala</string>
+    <string name="light_animations_picker_title">IHiLight yezintandokazi</string>
+    <string name="light_animations_picker_title_contact">IHiLight ka-%1$s</string>
+    <string name="light_animations_preview_enabled">Umbukisokuqala Uvuliwe</string>
     <string name="light_animations_summary">Sebenzisa izibani ezikhanya kancane nombala ukuze uhlale unolwazi lapho idivayisi yakho ibheke phansi</string>
-    <string name="light_animations_switch_title">Sebenzisa iPixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Sebenzisa iHiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Vula</string>
+    <string name="light_animations_turn_on_in_settings">Vula kumasethingi eHiLight kuqala</string>
     <string name="limited_warranty_introduction">Thepha izwe othenge kulo ukuze ubuke isiqinisekiso sale divayisi. Isiqinisekiso siyatholakala naku-g.co/devicewarranty</string>
     <string name="limited_warranty_title">Ukuqinisekisa Okukhawulelwe</string>
     <string name="night_light_intensity_title">Ukuqina</string>
@@ -302,11 +377,14 @@ Ukushaya Okucacile kusebenza ekushayeni kwe-Wi-Fi kanye namanethiwekhi amaningi,
     <string name="phone_ringtone_title">Ithoni yokukhala</string>
     <string name="play_application_detail_indication_summary">Hlolela izibuyekezo</string>
     <string name="play_application_update_entry_title">Izibuyekezo ze-app</string>
+    <string name="power_usage_battery_category">Ibhethri</string>
+    <string name="power_usage_charging_category">Iyashaja</string>
     <string name="repair_mode_active_summary">Kumodi yokulungisa</string>
     <string name="repair_mode_summary">Indawo evikelekile yokulungisa idivayisi</string>
     <string name="repair_mode_title">Imodi yokulungisa</string>
     <string name="request_google_account_summary">Faka i-akhawunti ye-Google</string>
     <string name="reset_emoney_title">Sula idatha yamasevisi ka-Osaifu-keitai</string>
+    <string name="retail_demo_title">Idemo yokuthenga</string>
     <string name="reverse_charging_auto_turn_on_title">Vula ngokuzenzakalela</string>
     <string name="reverse_charging_charging_wirelessly_message">Akutholakali ngoba ifoni ishaja ngokungenantambo</string>
     <string name="reverse_charging_detail_charging_overheat_message">Ayitholakali ngenxa yezinga lokushisa. Linda ifoni iphole bese uzama futhi</string>
@@ -358,6 +436,7 @@ Phenya ifoni yakho ukuzama."</string>
     <string name="security_settings_face_enroll_too_hot_message">Ukusetha Ukuvula ngobuso akukwazi ukuqedelwa ngoba ifoni ishisa kakhulu. Zama futhi kamuva uma ifoni isipholile.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Yeqa Ukuvula Ngobuso</string>
     <string name="security_settings_face_enroll_too_hot_title">Ifoni ishisa kakhulu</string>
+    <string name="security_settings_fingerprint_description_no_face">Izigxivizo zakho zeminwe zigcinwa kuphela kudivayisi futhi azithunyelwa kuGoogle.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Sebenzisa isigxivizo somunwe wengane yakho ukuvula ifoni yayo noma ukuqinisekisa ukuthi yiyo kuma-app</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Izigxivizo zomunwe wengane yakho zigcinwa kuphela kudivayisi futhi azithunyelwa kuGoogle</string>
     <string name="setup_suggestion_summary">Izinyathelo ezimbalwa nje ezengeziwe</string>
@@ -390,6 +469,7 @@ Phenya ifoni yakho ukuzama."</string>
     <string name="speed_boost_title">I-Boost ye-Spectrum Speed</string>
     <string name="speed_boost_title_xfinity">I-Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Thumela umlayezo ngamasevisi ezimo eziphuthumayo lapho ungakwazi ukuxhuma kuselula noma kunethiwekhi ye-Wi-Fi</string>
+    <string name="supervision_twa_warning">Kubalwa njengesikhathi kuChrome</string>
     <string name="suw_limited_warranty_title">Ukuqinisekisa okukhawulelwe</string>
     <string name="suw_warranty_next_button_text">Okulandelayo</string>
     <string name="suw_warranty_ok_button_text">KULUNGILE</string>
@@ -407,6 +487,17 @@ Phenya ifoni yakho ukuzama."</string>
     <string name="touch_sensitivity_title">Imodi yesivikeli sesikrini</string>
     <string name="touch_sensitivity_title_v2">Khuphula ukuzwela</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Bamba ifoni phambi kobuso bakho</string>
+    <string name="unlock_with_account_toggle_summary">Uma ukhohlwa Iphinikhodi yakho noma iphasiwedi, vula idivayisi yakho usebenzisa i-akhawunti yakho yeGoogle elinkiwe.</string>
+    <string name="unlock_with_account_toggle_title">Vula ngeGoogle Account</string>
+    <string name="unsupported_language_both_message">ITalkBack neSelect to Speak azitholakali ku-%1$s. Uma ukhetha lolu limi, zizovalwa.</string>
+    <string name="unsupported_language_both_title">Vala isifundi sesikrini?</string>
+    <string name="unsupported_language_dialog_cancel">Khansela</string>
+    <string name="unsupported_language_dialog_turn_off">Vala</string>
+    <string name="unsupported_language_select_to_speak_message">Okuthi Khetha ukuze Ukhulume akutholakali ku-%1$s. Uma ukhetha lolu limi, okuthi Khetha ukuze Ukhulume kuzovalwa.</string>
+    <string name="unsupported_language_select_to_speak_title">Vala okuthi Khetha ukuze Ukhulume?</string>
+    <string name="unsupported_language_talkback_message">ITalkBack ayitholakali ku-%1$s. Uma ukhetha lolu limi, iTalkBack izovalwa.</string>
+    <string name="unsupported_language_talkback_title">Vala iTalkBack?</string>
+    <string name="use_contextual_cursor_title">Sebenzisa Isikhombi Somlingo</string>
     <string name="vpn_app_bypass">Ayifaki ama-app akhethiwe</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Ama-app amanje enkampani yenethiwekhi</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Ungafaki ama-app enkampani angu-%1$d yenethiwekhi ku-VPN?</string>

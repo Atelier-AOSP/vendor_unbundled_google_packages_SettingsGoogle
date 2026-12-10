@@ -12,6 +12,7 @@ import android.content.Context;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.UserHandle;
 import android.text.TextUtils;
 import android.util.ArrayMap;
 import android.util.Log;
@@ -66,6 +67,10 @@ final class AiCoreProcessor {
             Map<Long, BatteryDiffData> batteryDiffDataMap,
             List<BatteryEvent> batteryEventList,
             boolean isFromPeriodJob) {
+        if (mContext.getUserId() != UserHandle.USER_SYSTEM) {
+            Log.i(TAG, "skip AiCoreProcessor for non-system user");
+            return;
+        }
         collectAndProcessData(
                 mBatteryReattributeDao, batteryDiffDataMap, isFromPeriodJob, batteryEventList);
     }

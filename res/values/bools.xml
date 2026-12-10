@@ -11,6 +11,7 @@
     <bool name="config_connectivity_helper_call_quality_default_value">true</bool>
     <bool name="config_connectivity_helper_d2d_default_value">false</bool>
     <bool name="config_early_screen_timeout_detector_enabled">false</bool>
+    <bool name="config_enable_desktop_colors_face_confirmation">false</bool>
     <bool name="config_face_enroll_confirmation_show_bypass_pref">false</bool>
     <bool name="config_face_enroll_confirmation_show_illustration">true</bool>
     <bool name="config_face_enroll_use_traffic_light">false</bool>
@@ -18,9 +19,11 @@
     <bool name="config_face_settings_should_manage_preview">true</bool>
     <bool name="config_fingerprint_enroll_calibration">false</bool>
     <bool name="config_force_portrait_layout">false</bool>
+    <bool name="config_inline_locale_search_enabled">false</bool>
     <bool name="config_screen_protector_notification_v2">false</bool>
     <bool name="config_show_connectivity_helper_call_quality">false</bool>
     <bool name="config_show_connectivity_helper_d2d">false</bool>
+    <bool name="config_show_contextual_cursor">false</bool>
     <bool name="config_show_reverse_charging">true</bool>
     <bool name="config_show_setuplocalepicker_region_searchbox">true</bool>
     <bool name="config_show_touch_sensitivity">true</bool>

@@ -59,6 +59,11 @@
         <item>com.google.research.projectrelate/com.google.speech.projectrelate.InitialActivity</item>
     </string-array>
 
+    <!-- List containing the component names of pre-installed camera services. -->
+    <string-array name="config_preinstalled_camera_services" translatable="false">
+        <item>com.google.android.apps.bard/com.google.android.apps.bard.shellapp.VisualInterpreterShortcutActivity</item>
+    </string-array>
+
     <!-- List containing the component names of pre-installed interaction control services. -->
     <string-array name="config_preinstalled_interaction_control_services" translatable="false">
         <item>com.google.android.marvin.talkback/com.google.android.accessibility.accessibilitymenu.AccessibilityMenuService</item>
@@ -100,7 +105,6 @@
         <item>color_and_motion</item>
         <item>reduce_bright_colors_preference</item>
         <item>magnification_preference_screen</item>
-        <item>magnifier_preference</item>
         <item>com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService</item>
     </string-array>
 
@@ -109,6 +113,14 @@
          correct behavior.-->
     <string-array name="config_order_speech_services" translatable="false">
         <item>com.google.research.projectrelate/com.google.speech.projectrelate.InitialActivity</item>
+    </string-array>
+
+    <!-- List containing the order of services in camera experience category by preference key or
+      {@link ComponentName}. All preference keys in a category need to be specified to guarantee
+      correct behavior.-->
+    <string-array name="config_order_camera_services" translatable="false">
+        <item>com.google.android.apps.bard/com.google.android.apps.bard.shellapp.VisualInterpreterShortcutActivity</item>
+        <item>magnifier_preference</item>
     </string-array>
 
     <!-- List containing the order of services in interaction control category by preference key or
@@ -193,6 +205,9 @@
 
     <!-- App intent -->
     <string name="config_account_intent_uri" translatable="false">intent:#Intent;action=com.android.settings.action.VIEW_ACCOUNT;category=android.intent.category.DEFAULT;launchFlags=0x8000;S.extra.callingPackageName=com.android.settings;end</string>
+
+    <!-- Whether to hide dream setting in demo mode -->
+    <bool name="config_hide_dream_setting_in_demo_mode">true</bool>
 
     <!-- BT Slice intent action. To support Settings 2 panel, BT slice can't use PendingIntent.send(). Therefore, here defines the Slice intent action. -->
     <string name="config_bt_slice_intent_action" translatable="false">com.google.android.gms.nearby.discovery.ACTION_LOG_SLICE_AND_LAUNCH_INTENT</string>
@@ -408,4 +423,10 @@
 
     <!-- The package and class name of the troubleshooting info provider app. -->
     <string name="config_connectivity_troubleshooting_service_name" translatable="false">com.google.android.apps.pixel.support/.connectivity.troublenotifier.TroubleshootingInfoProviderService</string>
+
+    <!-- Whether to hide Network & internet menu in retail demo mode. -->
+    <bool name="config_hide_network_and_internet_in_demo_mode">true</bool>
+
+    <!-- Whether Personal Context system settings are enabled on this device -->
+    <bool name="config_personalContextSystemSettings">false</bool>
 </resources>

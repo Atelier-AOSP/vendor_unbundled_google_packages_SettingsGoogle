@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">дуу хоолой, дуут хяналт, мотор, гар, мик, микрофон, дуу хоолойгоор бичих, ярих, хянах</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Батарей, цэнэглэх</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Хураангуй</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s-н хураангуй</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">ХОУ-аар үүсгэсэн контент</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Батарей ашиглалтын хураангуй</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Утсыг цэнэглэж байхад батарей ашиглалт, дэлгэцийн цагийг хэмждэггүй.
+Батарейн ердийн ажиллах хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.
+Системийн аппууд таны Pixel-д зайлшгүй шаардлагатай программ хангамж бөгөөд тэдгээрийг унтраах боломжгүй. Хялбаршуулахын тулд хураангуйд зөвхөн таны идэвхтэй ашигладаг аппуудыг оруулдаг."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Дасан зохицох батарейг асаах</string>
 
@@ -260,7 +277,7 @@
     <string name="safety_center_app_security_summary">Play Хамгаалалтын скан асаалттай байна</string>
 
     <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
-    <string name="safety_center_app_security_footer">Play Хамгаалалт нь таны апп, төхөөрөмжид аюултай ажиллагаа байгаа эсэхийг тогтмол шалгадаг. Танд аюулгүй байдалд нөлөөлөх эрсдэл олдсон тохиолдолд мэдэгдэнэ.</string>
+    <string name="safety_center_app_security_footer">Play Хамгаалалт нь таны апп, төхөөрөмжид аюултай ажиллагаа байгаа эсэхийг тогтмол шалгадаг. Танд аюулгүй байдалд нөлөөлөх эрсдэл илэрсэн тохиолдолд мэдэгдэнэ.</string>
 
     <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
     <string name="safety_center_app_security_search_terms">Аппын аюулгүй байдал, Play Хамгаалалт, Google Play Хамгаалалт, Аппын аюулгүй байдал</string>

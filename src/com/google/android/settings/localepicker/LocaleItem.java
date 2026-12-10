@@ -7,6 +7,7 @@ package com.google.android.settings.localepicker;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
+import android.widget.TextView;
 
 import com.android.internal.app.LocaleHelper;
 import com.android.internal.app.LocaleStore;
@@ -58,16 +59,24 @@ public class LocaleItem extends Item {
     public void onBindView(View view) {
         super.onBindView(view);
         if (mLocaleInfo != null) {
-            applyTalkBackPronunciationFix(view);
+            Locale locale = mLocaleInfo.getLocale();
+            applyLocaleToTextView(view, locale);
+            applyTalkBackPronunciationFix(view, locale);
         }
     }
 
-    private void applyTalkBackPronunciationFix(View view) {
-        view.setContentDescription(getTranslatedLocaleName());
+    private void applyLocaleToTextView(View view, Locale locale) {
+        TextView title = view.findViewById(com.google.android.setupdesign.R.id.sud_items_title);
+        if (title != null) {
+            title.setTextLocale(locale);
+        }
     }
 
-    private String getTranslatedLocaleName() {
-        Locale locale = mLocaleInfo.getLocale();
+    private void applyTalkBackPronunciationFix(View view, Locale locale) {
+        view.setContentDescription(getTranslatedLocaleName(locale));
+    }
+
+    private String getTranslatedLocaleName(Locale locale) {
         if (mIsCountryMode) {
             return LocaleHelper.getDisplayCountry(locale);
         }

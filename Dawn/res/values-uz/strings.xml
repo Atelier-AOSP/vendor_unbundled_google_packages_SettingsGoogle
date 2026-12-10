@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Hisob kiritish</string>
     <string name="onboarding_add_location">Ish joyingizni kiriting</string>
+    <string name="onboarding_add_specific_address_v2">Muayyan manzilni kiritish</string>
     <string name="onboarding_address_confirm_introduction">Joriy va amaldagi hamda avval saqlangan manzillaringizni tasdiqlang. Bu jamoat transporti yangilanishlarini taqdim etish uchun zarur.</string>
     <string name="onboarding_address_error_dialog_message">Bu sizga uyda yoki ishda ekaningizda qatnov haqida oʻz vaqtida xabar olish imkonini beradi</string>
     <string name="onboarding_address_error_dialog_title">Davom etish uchun uy va ishxona manzillarini bellgilang</string>
     <string name="onboarding_address_introduction">Bu sizga uyda yoki ishda ekaningizda qatnov haqida oʻz vaqtida xabar olish imkonini beradi.</string>
     <string name="onboarding_address_introduction_link">Uy va ish manzillaringiz haqida batafsil</string>
+    <string name="onboarding_address_introduction_v2">Uyda yoki ishda ekaningizda jamoat transporti haqida oʻz vaqtida xabar olish uchun Xaritalar va muayyan manzil bilan bir xil Google hisobidan foydalaning.</string>
     <string name="onboarding_allset_introduction">Ekran qulfidagi bildirishnomalar qatnovingizni oʻrganishi bilan yanada foyda keltiradi.</string>
+    <string name="onboarding_allset_introduction_detailed">Ekran qulfidagi bildirishnomalar qatnovingizni oʻrganishi bilan yanada foyda keltiradi. Bu sozlamalarni istalgan vaqtda Sozlamalar > Rejimlar > Jamoat transporti rejimi orqali sozlashingiz mumkin.</string>
     <string name="onboarding_allset_title">Hammasi tayyor!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Joylashuv ruxsatlari haqida batafsil</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Qurilmangizda jamoat transporti qatnoviga oid yangilanishlarni olish uchun Google Xaritalar joylashuv axborotidan fonda foydalanish sozlamalarini “Har doim ruxsat” va “Aniq joylashuvdan foydalanish” sifatida yangilang.</string>
@@ -27,6 +30,7 @@ Bu sozlama oʻzgartirilsa, Xaritalarning boshqa funksiyalariga taʼsir qilishi m
     <string name="onboarding_background_location_negative_title">Joylashuv axborotidan fonda foydalanish yoniq</string>
     <string name="onboarding_background_location_positive_content">Google uyda yoki ishda ekaningizda jamoat transporti axborotini oʻz vaqtida yuborishiga ruxsat berish uchun Sozlamalarda yoqing.</string>
     <string name="onboarding_background_location_positive_title">Fonda joylashuvni aniqlash yoqilmagan</string>
+    <string name="onboarding_button_adjust_settings">Sozlamalarni o‘zgartirish</string>
     <string name="onboarding_button_close">Yopish</string>
     <string name="onboarding_button_done">Tayyor</string>
     <string name="onboarding_button_next">Keyingisi</string>
@@ -34,6 +38,7 @@ Bu sozlama oʻzgartirilsa, Xaritalarning boshqa funksiyalariga taʼsir qilishi m
     <string name="onboarding_button_skip">Tashlab ketish</string>
     <string name="onboarding_button_to_google_wallet">Google Walletni oching</string>
     <string name="onboarding_choose_account">Hisobni tanlang</string>
+    <string name="onboarding_choose_account_v2">Hisobni tanlang</string>
     <string name="onboarding_confirm_location">Uy va ishxona manzillarini tasdiqlang</string>
     <string name="onboarding_confirm_permissions">Joylashuv sozlamalarini tasdiqlash</string>
     <string name="onboarding_enable_location_dialog_message">Qurilmangiz joylashuvi yoqilmagan. Google qatnov tafsilotlariga kira olishi uchun uni yoqing.</string>
@@ -47,6 +52,7 @@ Bu sozlama oʻzgartirilsa, Xaritalarning boshqa funksiyalariga taʼsir qilishi m
     <string name="onboarding_finish_title">Profil yaratilmoqda</string>
     <string name="onboarding_get_started">Boshlash</string>
     <string name="onboarding_home_address">Uy manzili</string>
+    <string name="onboarding_home_location_v2">Uy manzili</string>
     <string name="onboarding_introduction_alternative_sentence_content">Marshrut davomida transport xabarlarini oʻz vaqtida olish uchun uy va ishxona manzillarini belgilang</string>
     <string name="onboarding_introduction_first_sentence_content">Bosh ekran va ekran qulfida real vaqtdagi yangilanish bilan jamoat transporti tajribangizni optimallashtiring</string>
     <string name="onboarding_introduction_first_sentence_title">Tez va ravon</string>
@@ -85,6 +91,7 @@ Bu vaqtinchalik muammo boʻlishi mumkin. Qayta uruning yoki boshqa Wi-Fi tarmoqq
     <string name="onboarding_transit_mode_vibrate_only">Faqat tebranish</string>
     <string name="onboarding_transit_mode_volume_introduction">Jamoat transportida tovush balandligi sozlamalarini sozlang</string>
     <string name="onboarding_work_address">Ishxona manzili</string>
+    <string name="onboarding_work_location_v2">Ish manzili</string>
     <string name="transit_mode_connectivity_settings_category">Jamoat transportida aloqa funksiyasi</string>
     <string name="transit_mode_footer_introduction">Joʻnash vaqtlari, kechikishlar va muqobil marshrutlar haqidagi real vaqt yangilanishlari bilan qatnovda bir qadam oldinda boʻling.</string>
     <string name="transit_mode_footer_learn_more_text">Qatnovga oid bildirishnomalarni sozlang</string>

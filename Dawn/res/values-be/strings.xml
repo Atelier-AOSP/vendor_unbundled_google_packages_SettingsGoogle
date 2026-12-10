@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Дадаць уліковы запіс</string>
     <string name="onboarding_add_location">Дадаць месца</string>
+    <string name="onboarding_add_specific_address_v2">Дадайце канкрэтны адрас</string>
     <string name="onboarding_address_confirm_introduction">Пацвердзіце, што вашы адрасы актуальныя і дакладныя, у тым ліку раней захаваныя адрасы. Гэта неабходна для атрымання інфармацыі аб грамадскім транспарце.</string>
     <string name="onboarding_address_error_dialog_message">Вы зможаце своечасова атрымліваць актуальную інфармацыю пра неабходны вам грамадскі транспарт, пакуль знаходзіцеся дома або на рабоце</string>
     <string name="onboarding_address_error_dialog_title">Каб працягнуць, дадайце месцазнаходжанне дома і месца працы</string>
     <string name="onboarding_address_introduction">Вы зможаце своечасова атрымліваць актуальную інфармацыю пра неабходны вам грамадскі транспарт, пакуль знаходзіцеся дома або на рабоце.</string>
     <string name="onboarding_address_introduction_link">Даведацца больш пра хатні і працоўны адрасы</string>
+    <string name="onboarding_address_introduction_v2">Каб своечасова атрымліваць навіны пра грамадскі транспарт, калі вы дома ці на рабоце, выкарыстоўвайце той жа Уліковы запіс Google, што і ў Картах, і канкрэтны адрас.</string>
     <string name="onboarding_allset_introduction">Апавяшчэнні на экране блакіроўкі будуць станавіцца больш карыснымі, бо яны будуць вучыцца на вашых штодзённых паездках.</string>
+    <string name="onboarding_allset_introduction_detailed">Апавяшчэнні на экране блакіроўкі будуць станавіцца больш карыснымі, бо яны будуць вучыцца на вашых штодзённых паездках. Гэтыя налады можна ў любы час змяніць у раздзеле \"Налады > Рэжымы > Рэжым грамадскага транспарту\".</string>
     <string name="onboarding_allset_title">Усё гатова!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Даведацца больш пра дазвол на доступ да геаданых</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Каб атрымліваць на сваю прыладу актуальную інфармацыю пра штодзённыя паездкі на грамадскім транспарце, устанавіце наступныя налады доступу да фонавай геалакацыі ў Google Картах: \"Дазваляць заўсёды\" і \"Выкарыстоўваць дакладнае месцазнаходжанне\".</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Фонавая геалакацыя ўключана</string>
     <string name="onboarding_background_location_positive_content">Уключыце гэту функцыю ў наладах, каб дазволіць сэрвісам Google своечасова адпраўляць інфармацыю пра грамадскі транспарт, калі вы дома ці на працы.</string>
     <string name="onboarding_background_location_positive_title">Фонавая геалакацыя выключана</string>
+    <string name="onboarding_button_adjust_settings">Змяніць налады</string>
     <string name="onboarding_button_close">Закрыць</string>
     <string name="onboarding_button_done">Гатова</string>
     <string name="onboarding_button_next">Далей</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Прапусціць</string>
     <string name="onboarding_button_to_google_wallet">Перайсці ў Google Кашалёк</string>
     <string name="onboarding_choose_account">Выберыце ўліковы запіс</string>
+    <string name="onboarding_choose_account_v2">Выбар уліковага запісу</string>
     <string name="onboarding_confirm_location">Пацвердзіце хатні і працоўны адрасы</string>
     <string name="onboarding_confirm_permissions">Пацвердзіце налады месцазнаходжання</string>
     <string name="onboarding_enable_location_dialog_message">Вызначэнне месцазнаходжання прылады выключана. Каб даць доступ Google да звестак пра вашы штодзённыя паездкі, уключыце гэту наладу.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Стварэнне профілю</string>
     <string name="onboarding_get_started">Пачаць</string>
     <string name="onboarding_home_address">Хатні адрас</string>
+    <string name="onboarding_home_location_v2">Месцазнаходжанне дома</string>
     <string name="onboarding_introduction_alternative_sentence_content">Задайце месцазнаходжанне дома і месца працы, каб атрымліваць актуальную інфармацыю пра грамадскі транспарт, неабходны вам для штодзённых паездак</string>
     <string name="onboarding_introduction_first_sentence_content">Аптымізуйце штодзённыя паездкі на грамадскім транспарце дзякуючы актуальнай інфармацыі на галоўным экране і экране блакіроўкі</string>
     <string name="onboarding_introduction_first_sentence_title">Хутка і зручна</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Толькі вібрацыя</string>
     <string name="onboarding_transit_mode_volume_introduction">Вы можаце наладзіць гучнасць на час паездак грамадскім транспартам</string>
     <string name="onboarding_work_address">Працоўны адрас</string>
+    <string name="onboarding_work_location_v2">Месца працы</string>
     <string name="transit_mode_connectivity_settings_category">Функцыі падключэння падчас паездак</string>
     <string name="transit_mode_footer_introduction">Забяспечце камфорт штодзённых паездак – дзякуючы актуальнай інфармацыі аб адпраўленнях і затрымках транспарту, а таксама аб альтэрнатыўных маршрутах.</string>
     <string name="transit_mode_footer_learn_more_text">Наладзіць апавяшчэнні для штодзённых паездак</string>

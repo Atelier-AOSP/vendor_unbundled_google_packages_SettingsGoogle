@@ -108,13 +108,8 @@ public class ContextualTimeoutPreferenceController extends TogglePreferenceContr
     }
 
     public boolean isContextualTimeoutSupported() {
-        if (!mContext.getResources()
-                .getBoolean(R.bool.config_early_screen_timeout_detector_enabled)) {
-            return false;
-        }
-        // ??? Stock then reads a Supplier<Boolean> that R8 folded to true, most likely the
-        // read-only enable_early_screen_timeout_detector power flag.
-        return true;
+        return mContext.getResources()
+                .getBoolean(R.bool.config_early_screen_timeout_detector_enabled);
     }
 
     static void phenotypeEnable(Context context) {

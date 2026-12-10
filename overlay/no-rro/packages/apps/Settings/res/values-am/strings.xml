@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ድምፅ፣ የድምፅ ቁጥጥር፣ ሞተር፣ እጅ፣ ማይክሮፎን፣ ማይክሮፎን፣ መግለጫ፣ ይናገሩ፣ ቁጥጥር</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ባትሪ እና ኃይል መሙላት</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">ማጠቃለያ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">ለ%s ማጠቃለያ</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">በሰው ሠራሽ አስተውሎት-የመነጨ ይዘት</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">የባትሪ አጠቃቀም ማጠቃለያዎች</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ስልኩ ኃይል እየሞላ ሳለ የባትሪ አጠቃቀም እና የማያ ገጽ ጊዜ አይለኩም።
+የተለመደው የባትሪ ዕድሜ የሚሰላው ባለፉት 14 ቀናት እንቅስቃሴዎ ላይ በመመሥረት ነው።
+የሥርዓት መተግበሪያዎች ለPixelዎ አስፈላጊ ሶፍትዌር ናቸው እና ሊጠፉ አይችሉም። ለማቃለል ማጠቃለያዎች በንቃት የሚጠቀሙባቸውን መተግበሪያዎች ብቻ ያካትታሉ።"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ተለማማጅ ባትሪን ያብሩ</string>
 

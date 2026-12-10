@@ -9,7 +9,7 @@
     <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Sur l\'écran suivant, tenez votre tablette à hauteur des yeux</string>
 
     <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Le déverrouillage par reconnaissance faciale peut nécessiter que vous placiez votre visage plus directement face à votre téléphone.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="default">Lorsque vous utilisez le déverrouillage par reconnaissance faciale, il se peut que vous deviez placer votre visage plus directement face à votre téléphone.</string>
     <!-- Additional details shown when the accessibility toggle is expanded. [CHAR LIMIT=NONE]-->
     <string name="security_settings_face_enroll_introduction_accessibility_expanded" product="tablet">Lorsque vous utilisez le déverrouillage par reconnaissance faciale, il se peut que vous deviez placer votre visage plus directement en face de votre tablette.</string>
 
@@ -30,6 +30,8 @@
 
     <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">L\'utilisation du déverrouillage par reconnaissance faciale par votre enfant peut être moins sûre qu\'un schéma, un code ou un mot de passe sécurisés</string>
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">"L'utilisation du déverrouillage par reconnaissance faciale par votre enfant peut être moins sûre qu'un schéma, un code ou un mot de passe sécurisés"</string>
 
     <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">Le déverrouillage par reconnaissance faciale peut être moins sûr qu\'un schéma, un code ou un mot de passe sécurisés.</string>
@@ -47,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Le déverrouillage par reconnaissance faciale peut exiger que votre enfant ait les yeux ouverts pour déverrouiller la tablette ou valider son identité. Vous et votre enfant pouvez activer cette option à tout moment dans les paramètres.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">Le déverrouillage par reconnaissance faciale crée un modèle unique de votre visage pour valider votre identité. Pour générer cette empreinte faciale pendant la configuration, vous prendrez des photos de votre visage sous différents angles. \n\nLorsque vous faites appel au déverrouillage par reconnaissance faciale, les images sont utilisées pour mettre à jour le modèle de votre empreinte faciale. Les images qui servent à créer ce modèle ne sont jamais stockées. Le modèle est quant à lui enregistré de façon sécurisée sur votre téléphone et ne le quitte jamais. Toutes ces données sont traitées de manière sécurisée sur votre téléphone.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"Le déverrouillage par reconnaissance faciale crée un modèle unique de votre visage pour valider votre identité. Pour générer cette empreinte faciale pendant la configuration, vous prendrez des photos de votre visage sous différents angles. 
+
+Lorsque vous utilisez le déverrouillage par reconnaissance faciale, les images servent à mettre à jour votre empreinte faciale. Les images ayant permis de créer cette empreinte faciale ne sont jamais stockées. L'empreinte faciale est quant à elle enregistrée de façon sécurisée sur votre téléphone et ne le quitte jamais. Toutes ces données sont traitées de manière sécurisée sur votre téléphone."</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Le déverrouillage par reconnaissance faciale crée un modèle unique de votre visage pour valider votre identité. Pour générer cette empreinte faciale lors de la configuration, vous prendrez des photos de votre visage sous différents angles.\n\nLorsque vous vous servirez du déverrouillage par reconnaissance faciale, les images seront utilisées pour mettre à jour votre empreinte faciale. Les images utilisées pour créer votre empreinte faciale ne seront jamais stockées, contrairement à l\'empreinte faciale qui sera enregistrée de façon sécurisée sur votre tablette et ne la quittera jamais. Le traitement des données a lieu de manière sécurisée sur votre tablette.</string>
 
@@ -103,7 +107,7 @@
     <string name="display_settings" product="default">Écran et commandes tactiles</string>
 
     <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_title" product="default">Configurer le déverr. par reconn. faciale</string>
+    <string name="security_settings_face_enroll_introduction_title" product="default">Configurer le déverr. par reco. faciale</string>
 
     <!-- Footer learn more description shown on face settings page. -->
     <string name="security_settings_face_footer_learn_more_description" product="default">En savoir plus sur le déverrouillage par reconnaissance faciale</string>

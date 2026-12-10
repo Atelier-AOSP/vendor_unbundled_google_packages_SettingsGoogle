@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Legg til konto</string>
     <string name="onboarding_add_location">Legg til et sted</string>
+    <string name="onboarding_add_specific_address_v2">Legg til en bestemt adresse</string>
     <string name="onboarding_address_confirm_introduction">Bekreft at adressene dine er oppdaterte og nøyaktige, inkludert adresser du har lagret tidligere. Dette er nødvendig for å gi deg oppdateringer om kollektivtransport.</string>
     <string name="onboarding_address_error_dialog_message">Da kan du få oppdateringer om kollektivtransport til/fra jobb når du fortsatt er hjemme eller på jobb</string>
     <string name="onboarding_address_error_dialog_title">Angi hjem- og arbeidssted for å fortsette</string>
     <string name="onboarding_address_introduction">Da kan du få oppdateringer om kollektivtransport til/fra jobb når du fortsatt er hjemme eller på jobb.</string>
     <string name="onboarding_address_introduction_link">Finn ut mer om hjemme- og jobbadressene dine</string>
+    <string name="onboarding_address_introduction_v2">Bruk den samme Google-kontoen som Maps og en bestemt adresse for å få oppdateringer om kollektivtransport når du er hjemme eller på jobb.</string>
     <string name="onboarding_allset_introduction">Varsler på låseskjermen blir nyttigere etter hvert som de lærer seg reiseveien din.</string>
+    <string name="onboarding_allset_introduction_detailed">Varsler på låseskjermen blir nyttigere etter hvert som de lærer seg reiseveien din. Du kan justere disse innstillingene når som helst i Innstillinger > Moduser > Reisemodus.</string>
     <string name="onboarding_allset_title">Det var det!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Finn ut mer om posisjonstillatelser</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">For å få oppdateringer om kollektivtrafikk på enheten din, oppdater innstillingene for bakgrunnsposisjon for Google Maps til «Tillat hele tiden» og «Bruk nøyaktig posisjon».</string>
@@ -27,6 +30,7 @@ Hvis du endrer denne innstillingen, kan det påvirke andre Maps-funksjoner."</st
     <string name="onboarding_background_location_negative_title">Bakgrunnsposisjon er på</string>
     <string name="onboarding_background_location_positive_content">Slå på i innstillingene for å la Google sende deg informasjon om kollektivtransport når du er hjemme eller på jobb.</string>
     <string name="onboarding_background_location_positive_title">Bakgrunnsposisjon er av</string>
+    <string name="onboarding_button_adjust_settings">Juster innstillinger</string>
     <string name="onboarding_button_close">Lukk</string>
     <string name="onboarding_button_done">Ferdig</string>
     <string name="onboarding_button_next">Neste</string>
@@ -34,6 +38,7 @@ Hvis du endrer denne innstillingen, kan det påvirke andre Maps-funksjoner."</st
     <string name="onboarding_button_skip">Hopp over</string>
     <string name="onboarding_button_to_google_wallet">Gå til Google Wallet</string>
     <string name="onboarding_choose_account">Velg en konto</string>
+    <string name="onboarding_choose_account_v2">Velg konto</string>
     <string name="onboarding_confirm_location">Bekreft hjemme- og arbeidsstedet ditt</string>
     <string name="onboarding_confirm_permissions">Bekreft posisjonsinnstillingene</string>
     <string name="onboarding_enable_location_dialog_message">Enhetsposisjonen er av. Slå den på, slik at Google kan se informasjon om reiseveien din.</string>
@@ -47,6 +52,7 @@ Hvis du endrer denne innstillingen, kan det påvirke andre Maps-funksjoner."</st
     <string name="onboarding_finish_title">Oppretter profilen</string>
     <string name="onboarding_get_started">Kom i gang</string>
     <string name="onboarding_home_address">Hjemmeadresse</string>
+    <string name="onboarding_home_location_v2">Hjemsted</string>
     <string name="onboarding_introduction_alternative_sentence_content">Angi hjem- og arbeidsstedene dine for å få oppdateringer om kollektivtransport for reiseveien din</string>
     <string name="onboarding_introduction_first_sentence_content">Optimaliser opplevelsen av kollektivtransport med sanntidsoppdateringer på startskjermen og låseskjermen</string>
     <string name="onboarding_introduction_first_sentence_title">Raskt og effektivt</string>
@@ -85,6 +91,7 @@ Dette kan være et midlertidig problem. Prøv på nytt eller koble til et annet 
     <string name="onboarding_transit_mode_vibrate_only">Bare vibrering</string>
     <string name="onboarding_transit_mode_volume_introduction">Juster voluminnstillingene når du bruker kollektivtransport</string>
     <string name="onboarding_work_address">Jobbadresse</string>
+    <string name="onboarding_work_location_v2">Arbeidssted</string>
     <string name="transit_mode_connectivity_settings_category">Tilkobling under reisen</string>
     <string name="transit_mode_footer_introduction">Hold deg oppdatert om reiseveien din med sanntidsoppdateringer om avgangstider, forsinkelser og alternative ruter.</string>
     <string name="transit_mode_footer_learn_more_text">Konfigurer varsler for reiseveien</string>

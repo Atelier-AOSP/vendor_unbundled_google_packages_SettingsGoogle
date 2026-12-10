@@ -9,9 +9,14 @@ import android.database.ContentObserver
 import android.net.Uri
 import android.os.Bundle
 import android.util.Log
+import android.util.Pair
 import com.android.settingslib.datastore.AbstractKeyedDataObservable
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
+import java.util.concurrent.Callable
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.TimeoutException
 
 class BatterySaverModeDataStore(private val context: Context) :
     AbstractKeyedDataObservable<String>(), KeyValueStore {
@@ -85,7 +90,26 @@ class BatterySaverModeDataStore(private val context: Context) :
 
     fun refreshFlipendoStates(notify: Boolean) {
         if (isFlipendoInstalled) {
-            val flipendoState = FlipendoUtils.getFlipendoState(context)
+            val executor = Executors.newSingleThreadExecutor()
+            val future =
+                executor.submit(
+                    object : Callable<Pair<Boolean, Boolean>> {
+                        override fun call(): Pair<Boolean, Boolean> =
+                            FlipendoUtils.getFlipendoState(context)
+                    }
+                )
+            val flipendoState =
+                try {
+                    future.get(FLIPENDO_STATE_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+                } catch (e: TimeoutException) {
+                    Log.e(TAG, "Timeout waiting for Flipendo state", e)
+                    Pair(false, false)
+                } catch (e: Exception) {
+                    Log.e(TAG, "Error getting Flipendo state", e)
+                    Pair(false, false)
+                } finally {
+                    executor.shutdownNow()
+                }
             isFlipendoAggressiveMode = flipendoState.first
             isFlipendoEnabled = flipendoState.second
             Log.i(TAG, "Flipendo aggressive=$isFlipendoAggressiveMode, enabled=$isFlipendoEnabled")
@@ -97,5 +121,6 @@ class BatterySaverModeDataStore(private val context: Context) :
 
     companion object {
         private const val TAG = "BatterySaverModeDataStore"
+        private const val FLIPENDO_STATE_TIMEOUT_SECONDS = 15L
     }
 }

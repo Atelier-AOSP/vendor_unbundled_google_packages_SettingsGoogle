@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Dodajte račun</string>
     <string name="onboarding_add_location">Dodajte lokacijo</string>
+    <string name="onboarding_add_specific_address_v2">Dodajte točen naslov</string>
     <string name="onboarding_address_confirm_introduction">Potrdite, da so vaši naslovi ažurni in točni, vključno s tistimi, ki ste jih shranili prej. To je potrebno za obvestila o javnem prevozu.</string>
     <string name="onboarding_address_error_dialog_message">Tako boste prejemali pravočasna obvestila o javnem prevozu za svojo redno vožnjo, ko boste še doma ali v službi.</string>
     <string name="onboarding_address_error_dialog_title">Če želite nadaljevati, nastavite domačo in službeno lokacijo</string>
     <string name="onboarding_address_introduction">Tako boste prejemali pravočasna obvestila o javnem prevozu za svojo redno vožnjo, ko boste še doma ali v službi.</string>
     <string name="onboarding_address_introduction_link">Preberite več o domačem in službenem naslovu</string>
+    <string name="onboarding_address_introduction_v2">Uporabite isti račun Google kot za Zemljevide in točen naslov, da boste prejemali pravočasne posodobitve o javnem prevozu, ko ste doma ali v službi.</string>
     <string name="onboarding_allset_introduction">Obvestila na zaklenjenem zaslonu bodo postala uporabnejša s spoznavanjem vaše redne vožnje.</string>
+    <string name="onboarding_allset_introduction_detailed">Obvestila na zaklenjenem zaslonu bodo postala uporabnejša s spoznavanjem vaše redne vožnje. Te nastavitve lahko kadar koli prilagodite v meniju »Nastavitve« > »Načini« > »Način za javni prevoz«.</string>
     <string name="onboarding_allset_title">Vse je pripravljeno</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Več informacij o dovoljenjih za lokacijo</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Če želite v napravi prejemati obvestila o rednih vožnjah z javnim prevozom, v Google Zemljevidih posodobite nastavitve za dostop do lokacije v ozadju na »Vedno dovoli« in »Uporabi natančno lokacijo«.</string>
@@ -27,6 +30,7 @@ Sprememba te nastavitve lahko vpliva na druge funkcije Zemljevidov."</string>
     <string name="onboarding_background_location_negative_title">Dostop do lokacije v ozadju je vklopljen</string>
     <string name="onboarding_background_location_positive_content">Vklopite v nastavitvah, da bo Google lahko pošiljal pravočasne informacije o javnem prevozu, ko ste doma ali v službi.</string>
     <string name="onboarding_background_location_positive_title">Dostop do lokacije v ozadju je izklopljen</string>
+    <string name="onboarding_button_adjust_settings">Prilagodite nastavitve</string>
     <string name="onboarding_button_close">Zapri</string>
     <string name="onboarding_button_done">Končano</string>
     <string name="onboarding_button_next">Naprej</string>
@@ -34,6 +38,7 @@ Sprememba te nastavitve lahko vpliva na druge funkcije Zemljevidov."</string>
     <string name="onboarding_button_skip">Preskoči</string>
     <string name="onboarding_button_to_google_wallet">Odpri Google Denarnico</string>
     <string name="onboarding_choose_account">Izbira računa</string>
+    <string name="onboarding_choose_account_v2">Izbira računa</string>
     <string name="onboarding_confirm_location">Potrditev domače in službene lokacije</string>
     <string name="onboarding_confirm_permissions">Potrditev nastavitev lokacije</string>
     <string name="onboarding_enable_location_dialog_message">Lokacija naprave je izklopljena. Vklopite jo, da bo Google lahko dostopal do podrobnosti o redni vožnji.</string>
@@ -47,6 +52,7 @@ Sprememba te nastavitve lahko vpliva na druge funkcije Zemljevidov."</string>
     <string name="onboarding_finish_title">Ustvarjanje profila</string>
     <string name="onboarding_get_started">Začnite</string>
     <string name="onboarding_home_address">Domači naslov</string>
+    <string name="onboarding_home_location_v2">Domača lokacija</string>
     <string name="onboarding_introduction_alternative_sentence_content">Nastavite domačo in službeno lokacijo, da boste prejemali pravočasna obvestila o javnem prevozu za svojo redno vožnjo</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizirajte izkušnjo redne vožnje z javnim prevozom s sprotnimi obvestili na začetnem in zaklenjenem zaslonu</string>
     <string name="onboarding_introduction_first_sentence_title">Hitro in brezhibno</string>
@@ -85,6 +91,7 @@ Težava je morda začasna. Poskusite znova ali se povežite z drugim omrežjem W
     <string name="onboarding_transit_mode_vibrate_only">Samo vibriranje</string>
     <string name="onboarding_transit_mode_volume_introduction">Prilagajanje nastavitev glasnosti med vožnjo z javnim prevozom</string>
     <string name="onboarding_work_address">Službeni naslov</string>
+    <string name="onboarding_work_location_v2">Službena lokacija</string>
     <string name="transit_mode_connectivity_settings_category">Povezljivost med javnim prevozom</string>
     <string name="transit_mode_footer_introduction">Vedno imejte vse potrebne informacije o svoji redni vožnji s sprotnimi obvestili o odhodih, zamudah in nadomestnih poteh.</string>
     <string name="transit_mode_footer_learn_more_text">Nastavitev obvestil o redni vožnji</string>

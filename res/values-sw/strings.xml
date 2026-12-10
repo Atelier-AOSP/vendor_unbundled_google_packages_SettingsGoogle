@@ -35,6 +35,39 @@ Ukiruhusu ufikiaji, utaruhusu programu hii "<b>ikusanye na kupakia ripoti za hit
 Ukibatilisha ufikiaji, programu itahitaji kuomba ruhusa yako ili ikusanye na kupakia ripoti ya hitilafu kwa kila ripoti ya hitilafu mahususi."</string>
     <string name="basic_battery_saver_summary">Hupunguza madoido yanayoonekana, na shughuli za chinichini. Huwasha mandhari meusi, iwapo bado hayajawashwa.</string>
     <string name="basic_battery_saver_title">Kiokoa Betri cha Wastani</string>
+    <string name="battery_advance_info_battery_usage_data_error">Muhtasari haupatikani kwa sababu ya tatizo kwenye data yako ya hivi majuzi ya betri. Angalia hapa chini ili upate muhtasari wa jumla wa matumizi yako.</string>
+    <string name="battery_advance_info_description">Angalia muhtasari wa matumizi yako ya programu na betri ili kukusaidia kuboresha muda wa matumizi ya betri yako. Data yako husalia kuwa ya faragha na kwenye kifaa chako pekee.</string>
+    <string name="battery_advance_info_disabled_error">Washa programu ya %1$s ili uone muhtasari</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Tumia mihtasari ya matumizi ya betri</string>
+    <string name="battery_advance_info_enabled_switch_title">Mihtasari ya matumizi ya betri</string>
+    <string name="battery_advance_info_error_action">Washa katika mipangilio</string>
+    <string name="battery_advance_info_error_unavailable">Muhtasari haupatikani. Angalia baadaye.</string>
+    <string name="battery_advance_info_feedback_done">Asante kwa maoni</string>
+    <string name="battery_advance_info_feedback_hint">Tutumie maoni yako</string>
+    <string name="battery_advance_info_feedback_submit">Tuma</string>
+    <string name="battery_advance_info_feedback_title">Kwa nini ulichagua ukadiriaji huu?</string>
+    <string name="battery_advance_info_feedback_type_other">Nyingine</string>
+    <string name="battery_advance_info_learn_more_description">Pata maelezo zaidi kuhusu maudhui yaliyotayarishwa kwa AI</string>
+    <string name="battery_advance_info_model_download_content">"Inasasisha Gemini Nano...
+Muhtasari utapatikana baada ya dakika kadhaa"</string>
+    <string name="battery_advance_info_negative_feedback_description">Maoni mabaya</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Si sahihi</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Haina maarifa</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Ni ngumu kuelewa</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Vitendo visivyofaa</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Maelezo hayapo</string>
+    <string name="battery_advance_info_no_response_error">%1$s haiwaki. Angalia tena baadaye.</string>
+    <string name="battery_advance_info_positive_feedback_description">Maoni mazuri</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Sahihi</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Ina maarifa</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Ni rahisi kuelewa</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Vitendo muhimu</string>
+    <string name="battery_advance_info_settings_footer">"Muda wa kawaida wa matumizi ya betri hukokotolewa kulingana na shughuli zako za siku 14 zilizopita.
+Programu za mfumo ni muhimu kwenye Pixel yako na haziwezi kuzimwa. Kwa kifupi, mihtasari hujumuisha tu programu unazotumia mara kwa mara."</string>
+    <string name="battery_advance_info_since_last_full_charge">Muhtasari tangu ilipojaa chaji mara ya mwisho</string>
+    <string name="battery_advance_info_update_action">Sasisha katika Duka la Google Play</string>
+    <string name="battery_advance_info_version_error">Sasisha programu ya %1$s ili uone muhtasari</string>
+    <string name="battery_advance_info_wifi_error">Unganisha kwenye Wi-Fi ili usasishe Gemini Nano na uone muhtasari</string>
     <string name="battery_saver_reminder_category">Vikumbusho</string>
     <string name="battery_saver_reminder_switch_summary">Pata vikumbusho wakati chaji ya betri imepungua</string>
     <string name="battery_saver_reminder_switch_title">Vikumbusho vya Kiokoa Betri</string>
@@ -49,7 +82,7 @@ Ukibatilisha ufikiaji, programu itahitaji kuomba ruhusa yako ili ikusanye na kup
     <string name="battery_tip_battery_health_learn_more_description">Pata maelezo zaidi kuhusu kudumu kwa betri</string>
     <string name="battery_tip_battery_health_reduced_title">Uwezo wa betri umepungua</string>
     <string name="battery_tip_battery_health_unknown_title">Imeshindwa kutambua muda wa kudumu kwa betri</string>
-    <string name="battery_tip_dock_defender_active_title">Shughuli ya kuchaji imesitishwa ili kulinda betri</string>
+    <string name="battery_tip_dock_defender_active_title">Imesitisha kuchaji ili kulinda betri yako</string>
     <string name="battery_tip_dock_defender_button_learn_more">Pata maelezo zaidi</string>
     <string name="battery_tip_dock_defender_button_override">Batilisha</string>
     <string name="battery_tip_dock_defender_future_bypass_title">Inachaji hadi asilimia 90</string>
@@ -70,6 +103,8 @@ Ukibatilisha ufikiaji, programu itahitaji kuomba ruhusa yako ili ikusanye na kup
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Ili iwe rahisi zaidi kufungua kifaa, tumia kipengele cha Kufungua kwa alama ya Kidole pamoja na cha Kufungua kwa Uso</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Kuweka mipangilio ya Kufungua kwa Alama ya Kidole</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Kuweka mipangilio ya Kufungua kwa Alama ya Kidole katika wasifu wa kazini</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Ili iwe rahisi zaidi kufungua kifaa, weka mipangilio ya Kufungua kwa Uso</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Ili iwe rahisi zaidi kufungua kifaa, weka mipangilio ya Kufungua kwa Alama ya Kidole</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Acha</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Mipangilio kwenye kifaa</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Tekeleza uchunguzi</string>
@@ -88,6 +123,10 @@ Ukibatilisha ufikiaji, programu itahitaji kuomba ruhusa yako ili ikusanye na kup
     <string name="charging_optimization_remaining_time_label">Itamaliza kuchaji kufikia saa %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Imemaliza kuchaji bila kutumia waya •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Itamaliza kuchaji bila kutumia waya kufikia saa %1$s •</string>
+    <string name="charging_string_battery_charging">Kuchaji kwa Kasi ya Juu</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Kuchaji kwa Kasi ya Juu</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Inachaji kwa Kasi ya Juu - Itakamilisha kuchaji kufikia %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Inachaji kwa Kasi ya Juu • Itakamilisha kuchaji kufikia %1$s</string>
     <string name="clear_calling_footer">"Ili kulinda faragha yako, Kipengele cha Usikivu Murua hakitumi sauti au mazungumzo yako kwa Google.
 
 Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitandao mingi, hakitumiki kwa mitandao ya 3G."</string>
@@ -113,7 +152,7 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
     <string name="columbus_gesture_training_enrolling_title">Jaribu kipengele cha Kugusa Haraka</string>
     <string name="columbus_gesture_training_finished_text">Ili ubadilishe nguvu za kugusa zinazohitajika kutumia kipengele cha Kugusa Haraka, nenda kwenye Mipangilio.</string>
     <string name="columbus_gesture_training_finished_title">Umeweka mipangilio ya kipengele cha Kugusa Haraka</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Umegusa tu nyuma ya kifaa chako mara mbili, hali inayokuruhusu kutumia programu yako ya Mratibu popote ulipo. Unaweza kuweka mapendeleo ya ishara hii katika mipangilio.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Umegusa tu nyuma ya kifaa chako mara mbili, hali inayokuruhusu utumie Kiratibu chako popote ulipo. Unaweza kuweka mapendeleo ya ishara hii katika mipangilio.</string>
     <string name="columbus_gesture_training_intro_text_suw">Piga picha ya skrini, onyesha arifa au uanzishe kitendo kingine kwa kugusa mara mbili.</string>
     <string name="columbus_gesture_training_intro_title">Tumia kipengele cha Kugusa Haraka ili utekeleze vitendo vya haraka</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Tafadhali chagua programu ili ufungue</string>
@@ -176,7 +215,17 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
     <string name="connectivity_helper_call_quality_title">Pokea arifa</string>
     <string name="connectivity_helper_d2d_summary">Mwarifu unayezungumza naye simu yako inapokuwa na hitilafu za muunganisho wakati wa kupiga simu</string>
     <string name="connectivity_helper_d2d_title">Shiriki maelezo ya muunganisho</string>
-    <string name="connectivity_helper_footnote">Unaweza kushiriki maelezo ya muunganisho wakati anayekupigia anatumia kifaa na mtandao unaoweza kutumika</string>
+    <string name="connectivity_helper_footnote">Unaweza kutuma maelezo ya muunganisho wakati anayekupigia anatumia kifaa na mtandao unaoweza kutumika</string>
+    <string name="contextual_cursor_dashboard_summary">Elekeza na uchague vitu kwenye skrini yako ili uulize, ulinganishe au utayarishe ukitumia Gemini</string>
+    <string name="contextual_cursor_footer_text">Ili utumie Kiashiria Mahiri, weka programu ya Google iwe <annotation key="url">programu chaguomsingi ya usaidizi</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Kiashiria Mahiri hakipatikani kwenye akaunti za watumiaji walio na umri wa chini ya miaka 13. <annotation key="url">Pata maelezo zaidi kuhusu Kiashiria Mahiri</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Chezesha kiteuzi chako ili uwashe Kiashiria Mahiri</string>
+    <string name="contextual_cursor_preferences_category">Mapendeleo</string>
+    <string name="contextual_cursor_shortcut_title">Mikato ya kibodi</string>
+    <string name="contextual_cursor_speed_summary">Rekebisha urahisi wa kuchezesha kiteuzi chako ili uwashe Kiashiria Mahiri</string>
+    <string name="contextual_cursor_speed_title">Kiwango cha utambuzi wa kuchezesha kiteuzi</string>
+    <string name="contextual_cursor_summary">Bofya na uchague vitu kwenye skrini yako ili uulize, ulinganishe au utayarishe ukitumia Gemini. LINK_BEGINPata maelezo zaidi kuhusu utaratibu wa Kiashiria MahiriLINK_END</string>
+    <string name="contextual_cursor_title">Kiashiria Mahiri</string>
     <string name="contextual_timeout_description">Huzima skrini yako kiotomatiki wakati hutumii kifaa chako</string>
     <string name="contextual_timeout_title">Muda wa skrini kujizima unaojibadilisha</string>
     <string name="debugging_data_title">Data ya utatuzi</string>
@@ -184,13 +233,12 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
  "<li>Unganisha kwenye Wi-Fi</li>"
  "<li>Washa tena kipengele cha Kupiga simu kupitia Wi-Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Simu yako itajaribu kukitumia tena baadaye kiotomatiki.</string>
+    <string name="desktop_os_version_title">Toleo la kompyuta ya mezani</string>
     <string name="device_hub_summary">Hakikisha kifaa chako kinafanya kazi kwa njia bora zaidi</string>
     <string name="device_hub_title">Usaidizi na utendaji wa kifaa</string>
     <string name="discover_tips_button">Gundua vidokezo</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Inachaji simu</string>
-    <string name="double_tap_screen_to_sleep_summary">Gusa mara mbili nafasi tupu kwenye skrini iliyofungwa ili uzime skrini.</string>
-    <string name="double_tap_screen_to_sleep_title">Gusa mara mbili ili uzime skrini</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
     <string name="keywords_battery_share_settings">kushiriki betri, kutumia kifaa kilichochajiwa kuchaji vifaa vingine bila kutumia waya</string>
     <string name="keywords_comfort_filters">Vichujio vya Starehe, Starehe ya Macho, Mwonekano wa Starehe, Mwanga wa Usiku</string>
     <string name="keywords_contextual_screen_timeout">skrini, kujizima, inayojibadilisha, kimuktadha</string>
-    <string name="keywords_double_tap_screen_to_sleep">gusa mara mbili ili uweke katika hali tuli, funga skrini</string>
     <string name="keywords_hearing_devices">tatizo la kusikia, kupoteza uwezo wa kusikia, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, mwangaza, madoido, mweko, arifa, simu, tahadhari, watu unaowasiliana nao mara kwa mara</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, mwangaza, madoido, mweko, kiratibu</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, mwangaza, madoido, mweko, arifa, simu, tahadhari</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, mwangaza, madoido, mweko</string>
+    <string name="keywords_light_animations_favorite_calls">"HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mwangaza, madoido, mng'ao, arifa, simu, tahadhari, watu unaowasiliana nao mara kwa mara"</string>
+    <string name="keywords_light_animations_favorite_messages">"HiLight, Hi Light, Mng’ao, Upau wa Kung'aa, Upau wa Mwangaza, Upau wa mwanga, mwangaza, madoido, mwanga, arifa, ujumbe, mazungumzo, tahadhari, watu unaowasiliana nao mara kwa mara"</string>
+    <string name="keywords_light_animations_feedback">"HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mwangaza, madoido, mng'ao, kiratibu"</string>
+    <string name="keywords_light_animations_settings">"HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mwangaza, madoido, mng'ao, arifa, simu, tahadhari"</string>
+    <string name="keywords_light_animations_toggle">"HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mwangaza, madoido, mng'ao"</string>
     <string name="keywords_limited_warranty">dhima, dhamana, dhamana yenye kikomo, ahadi, rekebisha, rma, mbadala</string>
     <string name="keywords_magnifier">Kuza, Ukuzaji, Uwezo mdogo wa kuona, Vuta karibu, fanya iwe kubwa</string>
     <string name="keywords_notification_sound">sauti, miguso, kutetema, mtetemo, arifa</string>
@@ -258,22 +306,49 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
     <string name="keywords_satellite_sos">msaada kupitia setilaiti, sos</string>
     <string name="keywords_touch_sensitivity">kugusa, kiwango cha hisi, hisi, ulinzi wa skrini, utando, rahisi kufanya kazi, urahisi wa kufanya kazi</string>
     <string name="keywords_touch_sensitivity_settings">kugusa, inayojirekebisha, kiwango cha hisi, hisi, ulinzi wa skrini, utando,inayoweza kubadilika, inayoweza kubadilika</string>
+    <string name="keywords_unlock_with_google_account">weka upya, kurejesha, kufungua ukitumia akaunti ya google, kurejesha lskf, kuweka upya lskf</string>
     <string name="language_picker_page">Ukurasa wa kiteua lugha</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Pata Maelezo Zaidi</a></string>
     <string name="led_preference_title">Mitindo ya kiashirio cha LED</string>
     <string name="legal_source_code_description">Maelezo kuhusu misimbo chanzo ya vipengele vilivyopatikana kupitia programu huria yanaweza kupatikana kwenye kituo cha usaidizi cha Pixel.</string>
     <string name="legal_source_code_title">Msimbo chanzo</string>
+    <string name="light_animations_aria_color_blue">Samawati</string>
+    <string name="light_animations_aria_color_cyan">Samawati-Kijani</string>
+    <string name="light_animations_aria_color_green">Kijani</string>
+    <string name="light_animations_aria_color_orange">Chungwa</string>
+    <string name="light_animations_aria_color_pink">Waridi</string>
+    <string name="light_animations_aria_color_purple">Zambarau</string>
+    <string name="light_animations_aria_color_red">Nyekundu</string>
+    <string name="light_animations_aria_color_soft_red">Nyekundu isiyokolea</string>
+    <string name="light_animations_aria_color_teal">Samawati kijani</string>
+    <string name="light_animations_aria_color_white">Nyeupe</string>
+    <string name="light_animations_aria_color_yellow">Njano</string>
+    <string name="light_animations_aria_none">Hakuna mwangaza</string>
+    <string name="light_animations_btn_done">Nimemaliza</string>
+    <string name="light_animations_btn_preview">Kagua kwanza</string>
+    <string name="light_animations_calls_only">Simu pekee</string>
+    <string name="light_animations_calls_title">Simu</string>
     <string name="light_animations_category_when_to_use">Dhibiti hali za utumiaji</string>
-    <string name="light_animations_description">Furahia matukio bila kupoteza mawasiliano. [Pixel Glow] hutumia mwanga na rangi hafifu kwenye sehemu ya nyuma ya kifaa chako kukuarifu kuhusu shughuli muhimu kikiwa kimegeuzwa chini.</string>
-    <string name="light_animations_favorite_calls_summary">Mwanga hafifu watu unaowasiliana nao mara kwa mara wanapokupigia simu</string>
+    <string name="light_animations_description">Furahia matukio bila kupoteza mawasiliano. HiLight hutumia mwanga na rangi hafifu kwenye sehemu ya nyuma ya kifaa chako kukuarifu kuhusu shughuli muhimu kikiwa kimegeuzwa chini.</string>
+    <string name="light_animations_favorite_calls_summary">Humweka watu unaowasiliana nao mara kwa mara wanapokupigia simu</string>
     <string name="light_animations_favorite_calls_title">Simu kutoka kwa watu unaowasiliana nao mara kwa mara</string>
+    <string name="light_animations_favorite_message_summary">Humweka watu unaowasiliana nao mara kwa mara wanapokutumia ujumbe</string>
+    <string name="light_animations_favorite_message_title">Ujumbe kutoka kwa watu unaowasiliana nao mara kwa mara</string>
     <string name="light_animations_feedback_summary">Mitagusano bila kugusa kifaa kwa kutumia ishara za mwangaza</string>
     <string name="light_animations_feedback_title">Kuzungumza na Gemini</string>
-    <string name="light_animations_footer_note">Tumia Pixel Glow kwa tahadhari ikiwa unaathiriwa na mwangaza. Ikiwa umewasha arifa zenye mweko, hutaona Pixel Glow kwenye simu unazopigiwa.</string>
-    <string name="light_animations_illustration_content_description">Uhuishaji wa toleo la kukagua la Pixel Glow</string>
+    <string name="light_animations_footer_note">Tumia HiLight kwa tahadhari ikiwa unaathiriwa na mwangaza. Ikiwa umewasha arifa zenye mweko, hutaona HiLight kwenye simu unazopigiwa.</string>
+    <string name="light_animations_illustration_content_description">Uhuishaji wa toleo la kukagua la HiLight</string>
+    <string name="light_animations_messages_title">Ujumbe</string>
+    <string name="light_animations_picker_subtitle">Chagua rangi ya %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Chagua rangi</string>
+    <string name="light_animations_picker_title">HiLight ya vipendwa</string>
+    <string name="light_animations_picker_title_contact">HiLight kwa %1$s</string>
+    <string name="light_animations_preview_enabled">Umewasha kipengele cha Kukagua Kwanza</string>
     <string name="light_animations_summary">Tumia mwangaza na rangi hafifu ili upate arifa kifaa chako kikiwa kimegeuzwa chini</string>
-    <string name="light_animations_switch_title">Tumia Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Tumia HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Washa</string>
+    <string name="light_animations_turn_on_in_settings">Kwanza washa katika mipangilio ya HiLight</string>
     <string name="limited_warranty_introduction">Gusa nchi uliponunua kifaa ili uone dhamana ya kifaa hiki. Dhamana hiyo pia inapatikana katika g.co/devicewarranty</string>
     <string name="limited_warranty_title">Dhamana yenye Kikomo</string>
     <string name="night_light_intensity_title">Kiwango</string>
@@ -292,7 +367,7 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
     <string name="night_light_shedule_title">Ratiba</string>
     <string name="night_light_switch_title">Mwanga wa Usiku</string>
     <string name="notification_dismissal_sync_summary">Arifa zinazoondolewa kwenye Simu ya Pixel au kishikwambi chako hazitaonekana tena kwenye vifaa hivyo viwili</string>
-    <string name="notification_dismissal_sync_title">Usawazishaji wa mipangilio ya kuondoa arifa</string>
+    <string name="notification_dismissal_sync_title">Usawazishaji wa kuondoa arifa</string>
     <string name="overrided_google_settings_summary">Huduma na mapendeleo ya Google</string>
     <string name="overrided_google_settings_title">Ingia katika akaunti</string>
     <string name="permit_debugging_data">Ruhusu ufikiaji wa ripoti ya hitilafu</string>
@@ -302,11 +377,14 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
     <string name="phone_ringtone_title">Mlio wa simu</string>
     <string name="play_application_detail_indication_summary">Angalia masasisho</string>
     <string name="play_application_update_entry_title">Masasisho ya programu</string>
+    <string name="power_usage_battery_category">Betri</string>
+    <string name="power_usage_charging_category">Kuchaji</string>
     <string name="repair_mode_active_summary">Katika hali ya kurekebisha</string>
     <string name="repair_mode_summary">Mazingira salama ya kurekebisha kifaa</string>
     <string name="repair_mode_title">Hali ya kurekebisha</string>
     <string name="request_google_account_summary">Weka akaunti ya Google</string>
     <string name="reset_emoney_title">Futa data ya huduma za Osaifu-keitai</string>
+    <string name="retail_demo_title">Onyesho la duka la rejareja</string>
     <string name="reverse_charging_auto_turn_on_title">Washa kiotomatiki</string>
     <string name="reverse_charging_charging_wirelessly_message">Haipatikani kwa sababu simu inachaji bila kutumia waya</string>
     <string name="reverse_charging_detail_charging_overheat_message">Hakipatikani kwa sababu ya halijoto. Subiri simu ipoe kisha ujaribu tena</string>
@@ -318,8 +396,8 @@ Kipengele cha Usikivu Murua kinapatikana unapopiga simu kupitia Wi-Fi na mitanda
 Chaji ya betri ya simu yako itaisha haraka ukitumia kipengele hiki. Kipengele cha Kutumia Betri Pamoja huzima kiotomatiki baada ya dakika chache kifaa kingine kisipotambuliwa. Ili ichaji vizuri, ondoa kipochi cha simu yako na vipengee vingine vinavyoweza kutatiza, kama vile vifaa vya chuma."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">Kipengele cha Kutumia Betri Pamoja hakipatikani kwa sababu Kiokoa Betri kimewashwa</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">Kipengele cha Kushiriki Betri hakipatikani kwa sababu kifaa cha USB-C kimechomekwa</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">Kipengele cha Kutumia Betri Pamoja hakipatikani wakati inachaji</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">Kipengele cha Kutumia Betri Pamoja hakipatikani kwa sababu kifaa cha USB-C kimechomekwa</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">Kipengele cha Kutumia Betri Pamoja hakipatikani wakati kinachaji</string>
 
     <string name="reverse_charging_instructions_title">"Chaji vifaa vingine ukitumia Pixel yako.
 Geuza simu yako ili ujaribu."</string>
@@ -330,7 +408,7 @@ Geuza simu yako ili ujaribu."</string>
     <string name="reverse_charging_is_on_summary">Kimewashwa / Chaji vifaa vingine</string>
     <string name="reverse_charging_main_switch">Kutumia Betri Pamoja</string>
     <string name="reverse_charging_power_save_mode_is_on_message">Hakipatikani kwa sababu umewasha Kiokoa betri</string>
-    <string name="reverse_charging_sharing_level_message">Hakipatikani kwa sababu chaji ya betri iko chini ya kiwango cha kushiriki</string>
+    <string name="reverse_charging_sharing_level_message">Hakipatikani kwa sababu chaji ya betri iko chini ya kiwango cha kutuma</string>
     <string name="reverse_charging_switch_title">Chaji vifaa vingine kwa kuviweka kwenye sehemu ya nyuma ya Pixel yako</string>
     <string name="reverse_charging_title">Kutumia Betri Pamoja</string>
     <string name="reverse_charging_unplug_usb_cable_message">Hakipatikani kwa sababu kifaa cha USB-C kimechomekwa</string>
@@ -358,6 +436,7 @@ Geuza simu yako ili ujaribu."</string>
     <string name="security_settings_face_enroll_too_hot_message">Huwezi kuweka mipangilio ya kipengele cha Kufungua kwa Uso kwa sababu simu ina joto sana. Jaribu tena baadaye joto la simu litakapopungua.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Ruka hatua ya kuweka mipangilio ya kipengele cha Kufungua kwa Uso</string>
     <string name="security_settings_face_enroll_too_hot_title">Simu ina joto sana</string>
+    <string name="security_settings_fingerprint_description_no_face">Alama zako za vidole huhifadhiwa tu kwenye kifaa na hazitumwi kwa Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Tumia alama ya kidole ya mtoto wako kufungua simu yake au kuthibitisha kuwa ni yeye katika programu</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Alama za vidole za mtoto wako huhifadhiwa tu kwenye kifaa na hazitumwi kwa Google</string>
     <string name="setup_suggestion_summary">Zimesalia hatua chache</string>
@@ -390,6 +469,7 @@ Geuza simu yako ili ujaribu."</string>
     <string name="speed_boost_title">Kuongeza Kasi kwenye Spectrum</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Tumia huduma za dharura ujumbe ikiwa umeshindwa kuunganisha kwenye mtandao wa simu au wa Wi-Fi</string>
+    <string name="supervision_twa_warning">Huhesabiwa kama muda kwenye Chrome</string>
     <string name="suw_limited_warranty_title">Dhamana yenye mipaka</string>
     <string name="suw_warranty_next_button_text">Endelea</string>
     <string name="suw_warranty_ok_button_text">Sawa</string>
@@ -407,6 +487,17 @@ Geuza simu yako ili ujaribu."</string>
     <string name="touch_sensitivity_title">Hali ya ulinzi wa skrini</string>
     <string name="touch_sensitivity_title_v2">Hisi ya juu</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Shikilia simu mbele ya uso wako</string>
+    <string name="unlock_with_account_toggle_summary">Ukisahau PIN au nenosiri lako, fungua kifaa chako ukitumia akaunti uliyounganisha ya Google.</string>
+    <string name="unlock_with_account_toggle_title">Fungua ukitumia Akaunti ya Google</string>
+    <string name="unsupported_language_both_message">Vipengele vya TalkBack na Chagua ili Izungumze havipatikani katika %1$s. Ukichagua lugha hii, vitazimwa.</string>
+    <string name="unsupported_language_both_title">Ungependa kuzima kisoma skrini?</string>
+    <string name="unsupported_language_dialog_cancel">Katisha</string>
+    <string name="unsupported_language_dialog_turn_off">Zima</string>
+    <string name="unsupported_language_select_to_speak_message">Kipengele cha Chagua ili Izungumze hakipatikani katika %1$s. Ukichagua lugha hii, kipengele cha Chagua ili Izungumze kitazimwa.</string>
+    <string name="unsupported_language_select_to_speak_title">Ungependa kuzima kipengele cha Chagua ili Izungumze?</string>
+    <string name="unsupported_language_talkback_message">Kipengele cha TalkBack hakipatikani katika %1$s. Ukichagua lugha hii, TalkBack itazimwa.</string>
+    <string name="unsupported_language_talkback_title">Ungependa kuzima TalkBack?</string>
+    <string name="use_contextual_cursor_title">Tumia Kiashiria Mahiri</string>
     <string name="vpn_app_bypass">Usijumuishe programu ulizochagua</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Programu za sasa za mtoa huduma</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Ungependa kutojumuisha programu %1$d za mtoa huduma kwenye VPN?</string>

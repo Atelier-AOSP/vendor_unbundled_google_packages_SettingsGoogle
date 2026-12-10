@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">கணக்கைச் சேருங்கள்</string>
     <string name="onboarding_add_location">இருப்பிடத்தைச் சேருங்கள்</string>
+    <string name="onboarding_add_specific_address_v2">குறிப்பிட்ட முகவரியைச் சேருங்கள்</string>
     <string name="onboarding_address_confirm_introduction">உங்கள் முகவரிகள் தற்போதையவை, துல்லியமானவை என்பதை உறுதிசெய்யுங்கள் (முன்பு சேமிக்கப்பட்டவை உட்பட). உங்களுக்கு டிரான்ஸிட் அறிவிப்புகளை வழங்க இது தேவை.</string>
     <string name="onboarding_address_error_dialog_message">நீங்கள் வீடு/பணியிடத்தில் இருக்கும்போது உங்கள் வழக்கமான பயணம் தொடர்பான டிரான்ஸிட் அறிவிப்புகளை உரிய நேரத்தில் பெற இது உதவும்</string>
     <string name="onboarding_address_error_dialog_title">தொடர, வீட்டின் இருப்பிடத்தையும் பணி இடத்தையும் அமையுங்கள்</string>
     <string name="onboarding_address_introduction">நீங்கள் வீடு/பணியிடத்தில் இருக்கும்போது உங்கள் வழக்கமான பயணம் தொடர்பான டிரான்ஸிட் அறிவிப்புகளை உரிய நேரத்தில் பெற இது உதவும்.</string>
     <string name="onboarding_address_introduction_link">உங்கள் வீடு மற்றும் பணியிட முகவரிகள் குறித்து மேலும் அறிக</string>
+    <string name="onboarding_address_introduction_v2">நீங்கள் வீட்டிலோ பணியிலோ இருக்கும்போது டிரான்ஸிட் குறித்த அறிவிப்புகளை உரிய நேரத்தில் பெற, Mapsஸில் உள்ள அதே Google கணக்கையும் குறிப்பிட்ட முகவரியையும் பயன்படுத்துங்கள்.</string>
     <string name="onboarding_allset_introduction">உங்கள் வழக்கமான பயணத்தைத் தெரிந்துகொள்வதன் மூலம் பூட்டுத் திரை அறிவிப்புகள் இன்னும் பயனுள்ளதாக மாறும்.</string>
+    <string name="onboarding_allset_introduction_detailed">உங்கள் வழக்கமான பயணத்தைத் தெரிந்துகொள்வதன் மூலம் லாக் ஸ்கிரீன் அறிவிப்புகள் இன்னும் பயனுள்ளதாக மாறும். அமைப்புகள் > மோட்கள் > போக்குவரத்து மோட் என்பதற்கு எப்போது வேண்டுமானாலும் சென்று இந்த அமைப்புகளை மாற்றிக்கொள்ளலாம்.</string>
     <string name="onboarding_allset_title">எல்லாவற்றையும் அமைத்துவிட்டீர்கள்!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">இருப்பிட அனுமதிகள் பற்றி மேலும் அறிக</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">உங்கள் சாதனத்தில் டிரான்ஸிட் பயண அறிவிப்புகளைப் பெற, உங்கள் Google Maps பின்னணி இருப்பிட அமைப்புகளை \"எப்போதும் அனுமதி\" என்பதற்கும் \"துல்லியமான இருப்பிடத்தைப் பயன்படுத்து\" என்பதற்கும் மாற்றுங்கள்.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">பின்னணி இருப்பிடம் ஆன் செய்யப்பட்டுள்ளது</string>
     <string name="onboarding_background_location_positive_content">நீங்கள் வீடு/பணியிடத்தில் இருக்கும்போது Google உரிய நேரத்தில் டிரான்ஸிட் தகவலை அனுப்புவதை அனுமதிக்க, அமைப்புகளில் இதை ஆன் செய்யுங்கள்.</string>
     <string name="onboarding_background_location_positive_title">பின்னணி இருப்பிடம் ஆஃப் செய்யப்பட்டுள்ளது</string>
+    <string name="onboarding_button_adjust_settings">அமைப்புகளை மாற்று</string>
     <string name="onboarding_button_close">மூடு</string>
     <string name="onboarding_button_done">முடிந்தது</string>
     <string name="onboarding_button_next">அடுத்து</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">தவிர்</string>
     <string name="onboarding_button_to_google_wallet">Google Walletடுக்குச் செல்</string>
     <string name="onboarding_choose_account">கணக்கைத் தேர்ந்தெடுங்கள்</string>
+    <string name="onboarding_choose_account_v2">கணக்கைத் தேர்வுசெய்யுங்கள்</string>
     <string name="onboarding_confirm_location">வீடு &amp; பணியிட முகவரிகளை உறுதிசெய்தல்</string>
     <string name="onboarding_confirm_permissions">இருப்பிட அமைப்புகளை உறுதிசெய்தல்</string>
     <string name="onboarding_enable_location_dialog_message">உங்கள் சாதன இருப்பிடம் ஆஃப் செய்யப்பட்டுள்ளது. உங்கள் வழக்கமான பயண விவரங்களை Google அணுக அதை ஆன் செய்யுங்கள்.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">சுயவிவரத்தை உருவாக்குகிறது</string>
     <string name="onboarding_get_started">தொடங்குக</string>
     <string name="onboarding_home_address">வீட்டு முகவரி</string>
+    <string name="onboarding_home_location_v2">வீடு இருக்குமிடம்</string>
     <string name="onboarding_introduction_alternative_sentence_content">உங்கள் வழக்கமான பயணம் தொடர்பான டிரான்ஸிட் அறிவிப்புகளை உரிய நேரத்தில் பெற வீடு மற்றும் பணியிடத்திற்கான முகவரிகளை அமையுங்கள்</string>
     <string name="onboarding_introduction_first_sentence_content">உங்கள் முகப்புத் திரையிலும் பூட்டுத் திரையிலும் காட்டப்படும் நிகழ்நேர அறிவிப்புகள் மூலம் உங்கள் டிரான்ஸிட் அனுபவத்தை மேம்படுத்துங்கள்</string>
     <string name="onboarding_introduction_first_sentence_title">விரைவானது &amp; தடையற்றது</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">அதிர்வு மட்டும்</string>
     <string name="onboarding_transit_mode_volume_introduction">நீங்கள் பொது டிரான்ஸிட்டில் இருக்கும்போது ஒலியளவு அமைப்புகளைச் சரிசெய்தல்</string>
     <string name="onboarding_work_address">பணியிட முகவரி</string>
+    <string name="onboarding_work_location_v2">பணி செய்யும் இடம்</string>
     <string name="transit_mode_connectivity_settings_category">டிரான்ஸிட்டின்போது இணைப்புநிலை</string>
     <string name="transit_mode_footer_introduction">புறப்படும் நேரங்கள், தாமதங்கள், மாற்று வழிகள் ஆகியவை தொடர்பான நிகழ்நேர அறிவிப்புகள் மூலம் உங்கள் வழக்கமான பயணத்தை முன்கூட்டியே திட்டமிடலாம்.</string>
     <string name="transit_mode_footer_learn_more_text">வழக்கமான பயணத்திற்கான அறிவிப்புகளை அமையுங்கள்</string>

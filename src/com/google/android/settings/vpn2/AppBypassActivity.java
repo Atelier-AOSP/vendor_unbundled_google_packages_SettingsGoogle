@@ -21,6 +21,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
+import com.android.settingslib.widget.SettingsThemeHelper;
 
 import com.google.android.settings.R;
 import com.google.common.base.Verify;
@@ -72,8 +73,18 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
             throw new SecurityException("Illegal caller: " + callingPackage);
         }
         AppBypassUtils.removeUninstalledApp(this);
-        setContentView(R.layout.vpn_app_bypass_activity);
         mViewModel = new ViewModelProvider(this).get(AppBypassViewModel.class);
+        if (SettingsThemeHelper.isExpressiveTheme(this)) {
+            getSupportFragmentManager()
+                    .beginTransaction()
+                    .replace(
+                            com.android.settingslib.collapsingtoolbar.R.id.content_frame,
+                            new AppBypassFragment(),
+                            TAG)
+                    .commit();
+            return;
+        }
+        setContentView(R.layout.vpn_app_bypass_activity);
         mEnabledAdapter = new AppBypassEnabledAdapter(this, this);
         mCandidateAdapter = new AppBypassCandidateAdapter(this, this);
         mCarrierAppBypassSwitch = requireViewById(R.id.carrier_app_bypass_toggle);
@@ -84,9 +95,11 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
     protected void onStart() {
         super.onStart();
         observeDataFromViewModel();
-        initEnabledAdapter();
-        initCandidateAdapter();
-        initCarrierAppView();
+        if (!SettingsThemeHelper.isExpressiveTheme(this)) {
+            initEnabledAdapter();
+            initCandidateAdapter();
+            initCarrierAppView();
+        }
         mViewModel.fillAppBypassLists();
         if (shouldShowCarrierAppBypassBottomSheet()) {
             launchCarrierAppBypassBottomSheet(false);
@@ -125,6 +138,21 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
         launchCarrierAppBypassBottomSheet(true);
     }
 
+    void handleCarrierAppToggleFromFragment(boolean isChecked) {
+        if (isChecked) {
+            launchCarrierAppBypassBottomSheet(true);
+            return;
+        }
+        resetCarrierAppsSuggestion();
+        AppBypassSharedPreferenceUtils.setIgnoreVpnForCarrierApp(this, false);
+        ImmutableList<String> carrierApps = AppBypassSharedPreferenceUtils.getCarrierAppList(this);
+        if (carrierApps.isEmpty()) {
+            Log.w(TAG, "Carrier App list is empty");
+            return;
+        }
+        mViewModel.removeAppListFromBypassList(carrierApps);
+    }
+
     private void initCarrierAppView() {
         mCarrierAppBypassSwitch.setChecked(
                 AppBypassSharedPreferenceUtils.isIgnoreVpnForCarrierApp(this));
@@ -145,6 +173,10 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
                 .setOnClickListener(v -> handleCarrierAppToggle());
     }
 
+    void launchCarrierAppBypassBottomSheetFromFragment(boolean initializeAll) {
+        launchCarrierAppBypassBottomSheet(initializeAll);
+    }
+
     private void sendResult() {
         List<String> enabledList = mViewModel.getAppBypassEnabledLiveData().getValue();
         setResult(
@@ -161,20 +193,26 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
     @Override
     public void onItemClick(String packageName, Action action) {
         if (action.equals(Action.ADD)) {
-            requireViewById(R.id.candidate_apps_header_text)
-                    .sendAccessibilityEvent(AccessibilityEvent.TYPE_VIEW_FOCUSED);
+            if (!SettingsThemeHelper.isExpressiveTheme(this)) {
+                requireViewById(R.id.candidate_apps_header_text)
+                        .sendAccessibilityEvent(AccessibilityEvent.TYPE_VIEW_FOCUSED);
+            }
             mViewModel.addAppToBypassList(packageName);
         } else if (action.equals(Action.REMOVE)) {
-            requireViewById(R.id.enabled_apps_header_text)
-                    .sendAccessibilityEvent(AccessibilityEvent.TYPE_VIEW_FOCUSED);
+            if (!SettingsThemeHelper.isExpressiveTheme(this)) {
+                requireViewById(R.id.enabled_apps_header_text)
+                        .sendAccessibilityEvent(AccessibilityEvent.TYPE_VIEW_FOCUSED);
+            }
             mViewModel.removeAppFromBypassList(packageName);
         }
     }
 
     private void observeDataFromViewModel() {
         Verify.verify(mViewModel != null);
-        mViewModel.getAppBypassCandidateLiveData().observe(this, this::updateAppCandidateList);
-        mViewModel.getAppBypassEnabledLiveData().observe(this, this::updateAppEnabledList);
+        if (!SettingsThemeHelper.isExpressiveTheme(this)) {
+            mViewModel.getAppBypassCandidateLiveData().observe(this, this::updateAppCandidateList);
+            mViewModel.getAppBypassEnabledLiveData().observe(this, this::updateAppEnabledList);
+        }
         mViewModel
                 .getSetAppBypassEnabledLiveData()
                 .observe(this, this::onSetAppBypassEnabledFinished);
@@ -256,8 +294,12 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
             mIsShowBottomSheet = false;
             if (resultCode == RESULT_OK) {
                 AppBypassSharedPreferenceUtils.setIgnoreVpnForCarrierApp(this, true);
-                mCarrierAppBypassSwitch.setChecked(true);
-                resetCarrierAppsSuggestion();
+                if (SettingsThemeHelper.isExpressiveTheme(this)) {
+                    updateFragmentCarrierAppView();
+                } else {
+                    mCarrierAppBypassSwitch.setChecked(true);
+                    resetCarrierAppsSuggestion();
+                }
                 ArrayList<String> selectedApps =
                         data.getStringArrayListExtra(
                                 CarrierAppsBottomSheetActivity.EXTRA_CARRIER_APP_LIST);
@@ -271,6 +313,18 @@ public final class AppBypassActivity extends CollapsingToolbarBaseActivity
 
     private void resetCarrierAppsSuggestion() {
         AppBypassSharedPreferenceUtils.setSuggestedBypassList(this, new ArrayList<>());
+        if (SettingsThemeHelper.isExpressiveTheme(this)) {
+            updateFragmentCarrierAppView();
+            return;
+        }
         mCarrierAppsSuggestionChip.setVisibility(View.GONE);
+    }
+
+    private void updateFragmentCarrierAppView() {
+        AppBypassFragment fragment =
+                (AppBypassFragment) getSupportFragmentManager().findFragmentByTag(TAG);
+        if (fragment != null) {
+            fragment.updateCarrierAppView();
+        }
     }
 }

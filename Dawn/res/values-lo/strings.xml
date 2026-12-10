@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">ເພີ່ມບັນຊີ</string>
     <string name="onboarding_add_location">ເພີ່ມສະຖານທີ່</string>
+    <string name="onboarding_add_specific_address_v2">ເພີ່ມທີ່ຢູ່ທີ່ສະເພາະເຈາະຈົງ</string>
     <string name="onboarding_address_confirm_introduction">ຢືນຢັນວ່າທີ່ຢູ່ຂອງທ່ານເປັນປັດຈຸບັນ ແລະ ຖືກຕ້ອງ, ຮວມທັງທີ່ຢູ່ທີ່ເຄີຍບັນທຶກໄວ້. ຂໍ້ມູນນີ້ຈຳເປັນເພື່ອອັບເດດການໂດຍສານໃຫ້ທ່ານ.</string>
     <string name="onboarding_address_error_dialog_message">ສິ່ງນີ້ຈະຊ່ວຍໃຫ້ທ່ານຮັບການອັບເດດການເດີນທາງຂອງທ່ານໄດ້ຢ່າງທັນເວລາໃນຕອນທີ່ທ່ານຍັງຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ</string>
     <string name="onboarding_address_error_dialog_title">ຕັ້ງສະຖານທີ່ເຮືອນ ແລະ ບ່ອນເຮັດວຽກເພື່ອສືບຕໍ່</string>
     <string name="onboarding_address_introduction">ສິ່ງນີ້ຈະຊ່ວຍໃຫ້ທ່ານໄດ້ຮັບການອັບເດດການໂດຍສານຢ່າງທັນເວລາກ່ຽວກັບການທຽວຂອງທ່ານໃນເວລາທີ່ທ່ານຍັງຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ.</string>
     <string name="onboarding_address_introduction_link">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບທີ່ຢູ່ເຮືອນ ແລະ ທີ່ຢູ່ບ່ອນເຮັດວຽກຂອງທ່ານ</string>
+    <string name="onboarding_address_introduction_v2">ໃຊ້ບັນຊີ Google ດຽວກັນກັບແຜນທີ່ ແລະ ທີ່ຢູ່ທີ່ສະເພາະເຈາະຈົງເພື່ອຮັບຂໍ້ມູນອັບເດດການໂດຍສານໄດ້ທັນເວລາເມື່ອທ່ານຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ.</string>
     <string name="onboarding_allset_introduction">ການແຈ້ງເຕືອນຢູ່ໜ້າຈໍລັອກຈະມີປະໂຫຍດຫຼາຍຂຶ້ນເມື່ອຮຽນຮູ້ການເດີນທາງຂອງທ່ານ.</string>
+    <string name="onboarding_allset_introduction_detailed">ການແຈ້ງເຕືອນຢູ່ໜ້າຈໍລັອກຈະມີປະໂຫຍດຫຼາຍຂຶ້ນເມື່ອຮຽນຮູ້ການເດີນທາງຂອງທ່ານ. ທ່ານສາມາດປັບການຕັ້ງຄ່າເຫຼົ່ານີ້ໄດ້ທຸກເວລາໃນການຕັ້ງຄ່າ > ໂໝດ > ໂໝດການໂດຍສານ.</string>
     <string name="onboarding_allset_title">ທ່ານພ້ອມໝົດແລ້ວ!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການອະນຸຍາດສະຖານທີ່</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">ເພື່ອຮັບຂໍ້ມູນອັບເດດການທຽວໂດຍໃຊ້ການໂດຍສານຢູ່ອຸປະກອນຂອງທ່ານ, ໃຫ້ອັບເດດການຕັ້ງຄ່າສະຖານທີ່ໃນພື້ນຫຼັງຂອງ Google ແຜນທີ່ຂອງທ່ານເປັນ \"ອະນຸຍາດຕະຫຼອດເວລາ\" ແລະ \"ໃຊ້ສະຖານທີ່ແບບລະອຽດ.\"</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">ສະຖານທີ່ໃນພື້ນຫຼັງເປີດຢູ່</string>
     <string name="onboarding_background_location_positive_content">ເປີດໃນການຕັ້ງຄ່ານີ້ເພື່ອໃຫ້ Google ສາມາດສົ່ງຂໍ້ມູນການໂດຍສານໃຫ້ທ່ານໄດ້ທັນທີເມື່ອທ່ານຢູ່ເຮືອນ ຫຼື ບ່ອນເຮັດວຽກ.</string>
     <string name="onboarding_background_location_positive_title">ສະຖານທີ່ໃນພື້ນຫຼັງຖືກປິດໄວ້ຢູ່</string>
+    <string name="onboarding_button_adjust_settings">ປັບແຕ່ງການຕັ້ງຄ່າ</string>
     <string name="onboarding_button_close">ປິດ</string>
     <string name="onboarding_button_done">ແລ້ວໆ</string>
     <string name="onboarding_button_next">ຕໍ່ໄປ</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">ຂ້າມ</string>
     <string name="onboarding_button_to_google_wallet">ເຂົ້າໄປ Google Wallet</string>
     <string name="onboarding_choose_account">ເລືອກບັນຊີ</string>
+    <string name="onboarding_choose_account_v2">ເລືອກບັນຊີ</string>
     <string name="onboarding_confirm_location">ຢືນຢັນສະຖານທີ່ເຮືອນ ແລະ ສະຖານທີ່ເຮັດວຽກ</string>
     <string name="onboarding_confirm_permissions">ຢືນຢັນການຕັ້ງຄ່າສະຖານທີ່</string>
     <string name="onboarding_enable_location_dialog_message">ສະຖານທີ່ຂອງອຸປະກອນຂອງທ່ານປິດຢູ່. ເປີດໃຊ້ມັນເພື່ອໃຫ້ Google ສາມາດເຂົ້າເຖິງລາຍລະອຽດການທຽວຂອງທ່ານ.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">ການສ້າງໂປຣໄຟລ໌</string>
     <string name="onboarding_get_started">ເລີ່ມຕົ້ນ</string>
     <string name="onboarding_home_address">ທີ່ຢູ່ເຮືອນ</string>
+    <string name="onboarding_home_location_v2">ສະຖານທີ່ເຮືອນ</string>
     <string name="onboarding_introduction_alternative_sentence_content">ຕັ້ງຄ່າທີ່ຢູ່ເຮືອນ ແລະ ສະຖານທີ່ເຮັດວຽກເພື່ອຮັບຂໍ້ມູນອັບເດດກ່ຽວກັບການໂດຍສານໄດ້ທັນຕາມເວລາເມື່ອທ່ານທຽວ</string>
     <string name="onboarding_introduction_first_sentence_content">ປັບປຸງປະສົບການການໂດຍສານຂອງທ່ານດ້ວຍການອັບເດດແບບສົດໆຢູ່ເຮືອນ ແລະ ໜ້າຈໍລັອກຂອງທ່ານ</string>
     <string name="onboarding_introduction_first_sentence_title">ໄວ ແລະ ລ່ຽນໄຫຼ</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">ສັ່ນເທົ່ານັ້ນ</string>
     <string name="onboarding_transit_mode_volume_introduction">ປັບແກ້ການຕັ້ງຄ່າລະດັບສຽງໃນຂະນະທີ່ທ່ານກຳລັງຢູ່ໃນການໂດຍສານສາທາລະນະ</string>
     <string name="onboarding_work_address">ທີ່ຢູ່ບ່ອນເຮັດວຽກ</string>
+    <string name="onboarding_work_location_v2">ສະຖານທີ່ເຮັດວຽກ</string>
     <string name="transit_mode_connectivity_settings_category">ການເຊື່ອມຕໍ່ໃນລະຫວ່າງການໂດຍສານ</string>
     <string name="transit_mode_footer_introduction">ກຽມພ້ອມກ່ອນການທຽວຂອງທ່ານດ້ວຍຂໍ້ມູນອັບເດດແບບສົດໆກ່ຽວກັບເວລາອອກເດີນທາງ, ຄວາມຫຼ້າຊ້າ ແລະ ເສັ້ນທາງທາງເລືອກ.</string>
     <string name="transit_mode_footer_learn_more_text">ຕັ້ງຄ່າການແຈ້ງເຕືອນການທຽວ</string>

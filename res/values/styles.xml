@@ -3,6 +3,11 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <style name="BatteryAdvanceInfoBottomSheetStyle" parent="@style/Theme.Design.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="bottomSheetStyle">@style/Feedback.BottomSheet.Style</item>
+        <item name="enableEdgeToEdge">true</item>
+    </style>
     <style name="BottomSheetButtonBorderless" parent="@android:style/Widget.DeviceDefault.Button.Borderless.Colored">
         <item name="android:textColor">?android:colorAccent</item>
         <item name="android:layout_width">wrap_content</item>
@@ -36,6 +41,20 @@
         <item name="cardBackgroundColor">@color/dream_card_suw_color_state_list</item>
     </style>
 
+    <style name="Feedback.BottomSheet.Style" parent="@style/Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@drawable/feedback_bottom_sheet_rounded_bg</item>
+    </style>
+    <style name="GoogleMaterial3ChipFilter" parent="@style/Widget.MaterialComponents.Chip.Filter">
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="checkedIcon">@drawable/ic_check_24dp</item>
+        <item name="checkedIconTint">@color/settingslib_materialColorOnSurfaceInverse</item>
+        <item name="chipBackgroundColor">@color/chip_background_selector</item>
+        <item name="chipIconSize">20dp</item>
+        <item name="chipStrokeColor">@color/chip_stroke_selector</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipSurfaceColor">@android:color/transparent</item>
+        <item name="iconStartPadding">8dp</item>
+    </style>
     <style name="NoScreenSaverTextColor">
         <item name="android:textColor">@color/materialColorOnSurface</item>
     </style>
@@ -101,6 +120,13 @@
 
     <style name="TextAppearance.SuggestionCardTitle.TwoPane" parent="@style/TextAppearance.SuggestionCardTitle">
         <item name="android:textColor">@android:color/system_on_primary_fixed</item>
+    </style>
+
+    <style name="Theme.LightAnimations.Transparent" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
     </style>
 
     <style name="Theme.Settings.LocalePicker" parent="@style/Theme.Settings">

@@ -19,10 +19,10 @@
     <string name="fingerprint_sp_title_got_it">Получилось!</string>
     <string name="fingerprint_sp_title_scan_qr_code">Отсканируйте QR-код</string>
     <string name="protector_edu_subtitle">Защитная пленка может затруднить распознавание отпечатка пальца. Если вы ее используете, следуйте этим рекомендациям:</string>
-    <string name="screen_protector_edu_apply_instruction">Рекомендуем наклеить защитную пленку или стекло и удалить все пузырьки до того, как начнете настраивать разблокировку по отпечатку пальца. Если такой возможности нет, отсканируйте этот QR-код позже.</string>
+    <string name="screen_protector_edu_apply_instruction">Рекомендуем сначала наклеить защитную пленку или стекло и удалить все пузырьки, и только после этого настраивать разблокировку по отпечатку пальца. Если такой возможности нет, отсканируйте QR-код, когда будете готовы.</string>
     <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Узнайте больше на странице g.co/pixel/screenprotector&lt;/a&gt;</string>
     <string name="screen_protector_edu_mfg_recommendation">Используйте защитную пленку, сертифицированную по программе \"Сделано для Google\".</string>
-    <string name="screen_protector_edu_no_qr_code">Нет кода</string>
+    <string name="screen_protector_edu_no_qr_code">Нет QR-кода</string>
     <string name="screen_protector_edu_scan_it_later">Позже</string>
     <string name="screen_protector_edu_scan_qr_code">Сканировать</string>
     <string name="screen_protector_edu_title">Отсканируйте QR-код на упаковке защитной пленки</string>
@@ -31,6 +31,7 @@
     <string name="screen_protector_no_qr_code_title">Не нашли QR-код?</string>
     <string name="security_settings_udfps_screen_protector_confirm_button">Подтвердить</string>
     <string name="security_settings_udfps_screen_protector_description_none">Нет защитного стекла или пленки</string>
+    <string name="security_settings_udfps_screen_protector_description_on">Включено</string>
     <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
     <string name="security_settings_udfps_screen_protector_keywords">Защитная пленка, защитное стекло</string>
     <string name="security_settings_udfps_screen_protector_remove_description">Чтобы улучшить распознавание отпечатков пальцев, снимите защитное стекло или пленку, прежде чем отключать оптимизацию.</string>

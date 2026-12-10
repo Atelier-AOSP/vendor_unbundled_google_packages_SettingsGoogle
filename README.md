@@ -18,6 +18,7 @@ Tree path: `vendor/unbundled_google/packages/SettingsGoogle`
 | `SettingsGoogle-GeneralAccess` | library | Application class and feature factory |
 | `SettingsGoogle-HardwareInfo` | library | Hardware info feature provider |
 | `SettingsGoogle-RobustOpenCloseDetection` | library | Robust open/close detection preference |
+| `SettingsGoogle-Troubleshooting` | library | Wi-Fi screens for Pixel Troubleshooting, own R package |
 | `BiometricsCommonLib` | library | Shared fingerprint settings code |
 | `UDFPSLib`, `UsUDFPSLib`, `SFPSLib` | library | Optical UDFPS, ultrasonic UDFPS and side fingerprint |
 | `PixelDisplaySettingsLib` | library | Pixel display settings (`libs/`) |
@@ -31,6 +32,7 @@ AndroidManifest*.xml
 src/ res/ res-product/  Google code and Google-added resources only
 proto/                  wakelock stats, power monitor, feature availability
 Dawn/ SimpleMode/ Emoney/ GeneralAccess/ HardwareInfo/ RobustOpenCloseDetection/
+Troubleshooting/
 future/biometrics/      BiometricsLib (fingerprint) and FaceEnroll
 libs/                   PixelDisplaySettingsLib
 overlay/no-rro/         overrides of AOSP Settings resources

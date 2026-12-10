@@ -6,6 +6,7 @@ package com.google.android.settings.fuelgauge;
 
 import android.content.ContentProvider;
 import android.content.ContentValues;
+import android.content.Context;
 import android.content.UriMatcher;
 import android.database.Cursor;
 import android.database.MatrixCursor;
@@ -17,6 +18,8 @@ import androidx.annotation.VisibleForTesting;
 import com.android.internal.os.PowerProfile;
 import com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController;
 import com.android.settings.fuelgauge.batteryusage.BatteryDiffEntry;
+import com.android.settings.fuelgauge.batteryusage.bugreport.LogUtils;
+import com.android.settingslib.fuelgauge.BatteryUtils;
 
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
@@ -79,12 +82,28 @@ public final class BatteryUsageContentProvider extends ContentProvider {
 
     @Override
     public void dump(FileDescriptor fd, PrintWriter writer, String[] args) {
+        Context context = getContext();
+        if (context == null) {
+            Log.w(TAG, "failed to dump BatteryUsage state: null context");
+            return;
+        }
+        Context appContext = context.getApplicationContext();
+        if (appContext == null) {
+            Log.w(TAG, "failed to dump BatteryUsage state: null application context");
+            return;
+        }
+        if (BatteryUtils.isAdditionalProfile(appContext)) {
+            Log.w(TAG, "ignore battery usage states dump in the additional profile");
+            return;
+        }
         writer.println("dump BatteryUsage states:");
         writer.println(
                 "\tPowerProfile.getAveragePowerForOrdinal(): "
-                        + new PowerProfile(getContext())
+                        + new PowerProfile(appContext)
                                 .getAveragePowerForOrdinal(
                                         PowerProfile.POWER_GROUP_DISPLAY_SCREEN_FULL, 0));
+        LogUtils.dumpBatteryReattributeDatabaseHist(appContext, writer);
+        LogUtils.dumpBatteryUsageStats(appContext, writer);
     }
 
     private Cursor getBatteryUsageData() {

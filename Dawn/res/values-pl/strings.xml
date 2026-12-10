@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Dodaj konto</string>
     <string name="onboarding_add_location">Dodaj lokalizację</string>
+    <string name="onboarding_add_specific_address_v2">Dodaj konkretny adres</string>
     <string name="onboarding_address_confirm_introduction">Potwierdź, że adresy (w tym te zapisane wcześniej) są aktualne i dokładne. Jest to wymagane do przekazywania informacji o transporcie publicznym.</string>
     <string name="onboarding_address_error_dialog_message">Dzięki temu będziesz otrzymywać aktualne informacje dotyczące dojazdu transportem publicznym, jeszcze zanim wyjdziesz z domu lub pracy</string>
     <string name="onboarding_address_error_dialog_title">Aby kontynuować, ustaw lokalizacje domu i miejsca pracy</string>
     <string name="onboarding_address_introduction">Dzięki temu będziesz otrzymywać aktualne informacje dotyczące dojazdu transportem publicznym, jeszcze zanim wyjdziesz z domu lub pracy.</string>
     <string name="onboarding_address_introduction_link">Więcej informacji o adresach domowym i służbowym</string>
+    <string name="onboarding_address_introduction_v2">Użyj tego samego konta Google co w Mapach i podaj adres, aby otrzymywać aktualne informacje o transporcie publicznym, gdy jesteś w domu lub w pracy.</string>
     <string name="onboarding_allset_introduction">Powiadomienia na ekranie blokady będą stawały się coraz bardziej przydatne w miarę uczenia się Twoich nawyków dotyczących dojazdów.</string>
+    <string name="onboarding_allset_introduction_detailed">Powiadomienia na ekranie blokady będą stawały się coraz bardziej przydatne w miarę uczenia się Twoich nawyków dotyczących dojazdów. Możesz je dostosować w każdej chwili, wybierając Ustawienia > Tryby > Tryb transportu publicznego.</string>
     <string name="onboarding_allset_title">Wszystko gotowe</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Więcej informacji o dostępie do lokalizacji</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Aby otrzymywać na urządzeniu informacje o przejazdach transportem publicznym, zmień ustawienia dostępu Map Google do lokalizacji w tle na „Zawsze zezwalaj” i „Używaj dokładnej lokalizacji”.</string>
@@ -27,6 +30,7 @@ Zmiana tego ustawienia może wpłynąć na inne funkcje Map."</string>
     <string name="onboarding_background_location_negative_title">Lokalizacja w tle jest włączona</string>
     <string name="onboarding_background_location_positive_content">Włącz tę opcję w Ustawieniach, aby zezwolić Google na wysyłanie aktualnych informacji o transporcie publicznym, gdy jesteś w domu lub w pracy.</string>
     <string name="onboarding_background_location_positive_title">Lokalizacja w tle jest wyłączona</string>
+    <string name="onboarding_button_adjust_settings">Dostosuj ustawienia</string>
     <string name="onboarding_button_close">Zamknij</string>
     <string name="onboarding_button_done">Gotowe</string>
     <string name="onboarding_button_next">Dalej</string>
@@ -34,6 +38,7 @@ Zmiana tego ustawienia może wpłynąć na inne funkcje Map."</string>
     <string name="onboarding_button_skip">Pomiń</string>
     <string name="onboarding_button_to_google_wallet">Otwórz Portfel Google</string>
     <string name="onboarding_choose_account">Wybierz konto</string>
+    <string name="onboarding_choose_account_v2">Wybierz konto</string>
     <string name="onboarding_confirm_location">Potwierdź lokalizacje domu i miejsca pracy</string>
     <string name="onboarding_confirm_permissions">Potwierdź ustawienia lokalizacji</string>
     <string name="onboarding_enable_location_dialog_message">Lokalizacja urządzenia jest wyłączona. Włącz ją, aby pozwolić Google na dostęp do szczegółów trasy dojazdu.</string>
@@ -47,6 +52,7 @@ Zmiana tego ustawienia może wpłynąć na inne funkcje Map."</string>
     <string name="onboarding_finish_title">Tworzenie profilu</string>
     <string name="onboarding_get_started">Rozpocznij</string>
     <string name="onboarding_home_address">Adres domowy</string>
+    <string name="onboarding_home_location_v2">Lokalizacja domu</string>
     <string name="onboarding_introduction_alternative_sentence_content">Aby otrzymywać aktualne informacje dotyczące dojazdu transportem publicznym, ustaw lokalizacje domu i miejsca pracy</string>
     <string name="onboarding_introduction_first_sentence_content">Optymalizuj przejazdy transportem publicznym dzięki informacjom wyświetlanym w czasie rzeczywistym na ekranie głównym i ekranie blokady</string>
     <string name="onboarding_introduction_first_sentence_title">Szybko i wygodnie</string>
@@ -85,12 +91,13 @@ Może to być tymczasowy problem. Spróbuj ponownie lub połącz się z inną s
     <string name="onboarding_transit_mode_vibrate_only">Tylko wibracje</string>
     <string name="onboarding_transit_mode_volume_introduction">Dostosuj ustawienia głośności podczas korzystania z transportu publicznego</string>
     <string name="onboarding_work_address">Adres służbowy</string>
+    <string name="onboarding_work_location_v2">Lokalizacja miejsca pracy</string>
     <string name="transit_mode_connectivity_settings_category">Połączenia w trybie transportu publicznego</string>
     <string name="transit_mode_footer_introduction">Otrzymuj na bieżąco informacje o czasach odjazdu, opóźnieniach i alternatywnych trasach dojazdu.</string>
     <string name="transit_mode_footer_learn_more_text">Skonfiguruj powiadomienia dotyczące dojazdów</string>
     <string name="transit_mode_settings_introduction">Zaplanuj godziny automatycznego włączania trybu transportu publicznego i ustaw preferencje dotyczące głośności urządzenia oraz Bluetootha.</string>
     <string name="transit_mode_settings_title">Ustawienia trybu</string>
-    <string name="transit_mode_subtext">Wybierz ustawienia głośności, Bluetootha i inne</string>
+    <string name="transit_mode_subtext">Ustaw głośność, Bluetooth i inne</string>
     <string name="transit_mode_title">Transport publiczny</string>
     <string name="transit_mode_volume_settings_category">Ustawienia głośności w trybie transportu publicznego</string>
 </resources>

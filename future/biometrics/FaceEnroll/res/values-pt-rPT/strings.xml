@@ -4,13 +4,13 @@
 -->
 <resources>
     <string name="face_enroll_dialog_try_again">Tentar novamente</string>
-    <string name="face_enroll_partial_dialog_message">"Está tudo pronto, mas alguns ângulos do seu rosto não foram captados.
+    <string name="face_enroll_partial_dialog_message">"Está tudo pronto, mas alguns ângulos da sua cara não foram captados.
 
 Pode tentar configurar o Desbloqueio facial novamente mais tarde nas Definições."</string>
     <string name="face_enroll_partial_dialog_title">O Desbloqueio facial está configurado</string>
     <string name="face_enroll_timeout_dialog_accessibility_title">A configuração do Desbloqueio facial excedeu o tempo limite</string>
     <string name="face_enroll_timeout_dialog_title">Está a ter problemas?</string>
-    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantenha o seu rosto no centro do círculo e olhe diretamente para o telemóvel enquanto inclina a cabeça.
+    <string name="face_enroll_timeout_dialog_try_accessibility_message">"Mantenha a sua cara no centro do círculo e olhe diretamente para o telemóvel enquanto inclina a cabeça.
 
 Se tiver dificuldades em mover a cabeça, experimente a configuração rápida. A configuração rápida requer menos movimentos da cabeça, mas pode resultar num reconhecimento facial menos preciso no início."</string>
     <string name="face_enroll_timeout_dialog_try_again_message">Tente novamente agora ou configure o Desbloqueio facial mais tarde nas Definições</string>
@@ -35,10 +35,11 @@ Se tiver dificuldades em mover a cabeça, experimente a configuração rápida. 
     <string name="face_enrolling_title_accessibility">Mantenha o telemóvel à frente da sua cara</string>
     <string name="face_enrolling_title_accessibility_progress">Continue a olhar diretamente para o telemóvel</string>
     <string name="face_enrolling_too_close">Afaste o telemóvel</string>
-    <string name="face_enrolling_too_dark">Impossível ver o rosto. Tente com uma iluminação melhor.</string>
+    <string name="face_enrolling_too_dark">Impossível ver a cara. Tente com uma iluminação melhor.</string>
     <string name="face_enrolling_too_far">Aproxime o telemóvel</string>
     <string name="face_enrolling_too_high">Mova o telemóvel para baixo</string>
     <string name="face_enrolling_too_left">Mova o telemóvel para a direita</string>
     <string name="face_enrolling_too_low">Mova o telemóvel para cima</string>
     <string name="face_enrolling_too_right">Mova o telemóvel para a esquerda</string>
+    <string name="restore_snackbar_msg_during_face_unlock_enrolling">Volte quando terminar de configurar o Desbloqueio facial</string>
 </resources>

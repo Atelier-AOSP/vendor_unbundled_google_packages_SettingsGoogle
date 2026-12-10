@@ -25,10 +25,10 @@ import com.google.android.settings.biometrics.fingerprint.ui.view.SkipFindFpsDia
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.FingerprintEnrollResult
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.FingerprintMetricsViewModel
 import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.SetEnrollResultViewModel
-import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.UsUdfpsCalibratorViewModel
 import com.google.android.settings.biometrics.usudfps.R as UsUdfpsR
 import com.google.android.settings.biometrics.usudfps.factory.UsudfpsViewModelFactory
 import com.google.android.settings.biometrics.usudfps.ui.viewmodel.FindUsUdfpsViewModel
+import com.google.android.settings.biometrics.usudfps.ui.viewmodel.UsUdfpsCalibratorViewModel
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
@@ -83,7 +83,7 @@ class FindUsUdfpsFragment : Fragment(UsUdfpsR.layout.find_usudfps) {
             val colors =
                 requireContext()
                     .resources
-                    .getStringArray(R.array.fingerprint_udfps_education_illustration)
+                    .getStringArray(R.array.expressive_color_mapping)
                     .toList()
             LottieAnimationHelper.get().applyColor(requireContext(), lottieView, colors)
         }

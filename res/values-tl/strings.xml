@@ -35,6 +35,39 @@ Kapag nagbigay ng access, mabibigyan ng pahintulot ang app na ito na "<b>awtomat
 Kapag binawi ang access, kakailanganin ng app na hingin ang pahintulot mo para mangolekta at mag-upload ng ulat ng bug para sa bawat indibidwal na ulat ng isyu."</string>
     <string name="basic_battery_saver_summary">Nililimitahan ang mga visual effect at aktibidad sa background. Ino-on ang dark theme, kung hindi pa ito naka-on.</string>
     <string name="basic_battery_saver_title">Karaniwang Pantipid ng Baterya</string>
+    <string name="battery_advance_info_battery_usage_data_error">Hindi available ang buod dahil sa isyu sa iyong kamakailang data ng baterya. Tingnan sa ibaba ang pangkalahatang-ideya ng iyong paggamit.</string>
+    <string name="battery_advance_info_description">Tingnan ang iyong buod ng paggamit ng app at baterya para makatulong na pahabain ang tagal ng baterya mo. Mananatiling pribado ang iyong data at hindi ito kailanman aalis sa device mo.</string>
+    <string name="battery_advance_info_disabled_error">I-enable ang %1$s app para makita ang buod</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Gumamit ng mga buod ng paggamit ng baterya</string>
+    <string name="battery_advance_info_enabled_switch_title">Mga buod ng paggamit ng baterya</string>
+    <string name="battery_advance_info_error_action">I-enable sa mga setting</string>
+    <string name="battery_advance_info_error_unavailable">Hindi available ang buod. Tingnan sa ibang pagkakataon.</string>
+    <string name="battery_advance_info_feedback_done">Salamat sa feedback</string>
+    <string name="battery_advance_info_feedback_hint">I-share sa amin ang iyong feedback</string>
+    <string name="battery_advance_info_feedback_submit">Isumite</string>
+    <string name="battery_advance_info_feedback_title">Bakit ang rating na ito ang napili mo?</string>
+    <string name="battery_advance_info_feedback_type_other">Iba pa</string>
+    <string name="battery_advance_info_learn_more_description">Matuto pa tungkol sa content na binuo ng AI</string>
+    <string name="battery_advance_info_model_download_content">"Ina-update ang Gemini nano...
+Magiging available ang buod sa loob ng ilang minuto"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negatibong feedback</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Hindi tumpak</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Hindi nakakapagbigay ng insight</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Mahirap maunawaan</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Hindi mahuhusay na aksyon</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Kulang ang impormasyon</string>
+    <string name="battery_advance_info_no_response_error">Hindi tumutugon ang %1$s. Tingnan ulit sa ibang pagkakataon.</string>
+    <string name="battery_advance_info_positive_feedback_description">Positibong feedback</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Tumpak</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Kapupulutan ng insight</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Madaling maunawaan</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Mga kapaki-pakinabang na aksyon</string>
+    <string name="battery_advance_info_settings_footer">"Kinakalkula ang karaniwang tagal ng baterya batay sa iyong aktibidad sa nakalipas na 14 na araw.
+Mahalagang software ang mga app ng system para sa iyong Pixel at hindi puwedeng i-off ang mga ito. Para pasimplehin, kasama lang sa mga buod ang mga app na aktibo mong ginagamit."</string>
+    <string name="battery_advance_info_since_last_full_charge">Buod mula noong huling ma-full charge</string>
+    <string name="battery_advance_info_update_action">I-update sa Google Play Store</string>
+    <string name="battery_advance_info_version_error">I-update ang %1$s app para makita ang buod</string>
+    <string name="battery_advance_info_wifi_error">Kumonekta sa Wi-Fi para i-update ang Gemini Nano at makita ang buod</string>
     <string name="battery_saver_reminder_category">Mga Paalala</string>
     <string name="battery_saver_reminder_switch_summary">Makakuha ng mga paalala kapag mahina na ang baterya</string>
     <string name="battery_saver_reminder_switch_title">Mga paalala ng Pantipid ng Baterya</string>
@@ -70,6 +103,8 @@ Kapag binawi ang access, kakailanganin ng app na hingin ang pahintulot mo para m
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Para gawing mas maginhawa ang pag-unlock, gamitin ang Pag-unlock Gamit ang Fingerprint kasama ng Pag-unlock Gamit ang Mukha</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">I-set up ang Pag-unlock Gamit ang Fingerprint</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">I-set up ang Pag-unlock Gamit ang Fingerprint para sa trabaho</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Para gawing mas madali ang pag-unlock, i-set up ang Pag-unlock Gamit ang Mukha</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Para gawing mas madali ang pag-unlock, i-set up ang Pag-unlock Gamit ang Fingerprint</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Kanselahin</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Mga setting ng device</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Patakbuhin ang diagnostics</string>
@@ -88,6 +123,10 @@ Kapag binawi ang access, kakailanganin ng app na hingin ang pahintulot mo para m
     <string name="charging_optimization_remaining_time_label">Matatapos mag-charge nang %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Tapos na ang wireless na pag-charge •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Matatapos ang wireless na pag-charge nang %1$s •</string>
+    <string name="charging_string_battery_charging">Extreme na Pag-charge</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Extreme na Pag-charge</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Extreme na Pag-charge - Mapupuno pagkalipas ng %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Extreme na Pag-charge • Mapupuno pagkalipas ng %1$s</string>
     <string name="clear_calling_footer">"Para maprotektahan ang iyong privacy, hindi nagpapadala ng audio o mga pag-uusap sa Google ang Malinaw na Tawag.
 
 Gumagana ang Malinaw na Tawag sa Pagtawag gamit ang Wi-Fi at karamihan ng mga network. Hindi ito available para sa mga 3G network."</string>
@@ -177,6 +216,16 @@ Gumagana ang Malinaw na Tawag sa Pagtawag gamit ang Wi-Fi at karamihan ng mga ne
     <string name="connectivity_helper_d2d_summary">Abisuhan ang kausap mo kapag may mga isyu sa koneksyon ang iyong telepono habang nasa tawag</string>
     <string name="connectivity_helper_d2d_title">Ibahagi ang impormasyon ng koneksyon</string>
     <string name="connectivity_helper_footnote">Puwede mong ibahagi ang impormasyon ng koneksyon kapag sinusuportahang device at network ang ginagamit ng kausap mo</string>
+    <string name="contextual_cursor_dashboard_summary">Ituro at piliin ang mga bagay sa iyong screen para magtanong, maghambing, o gumawa gamit ang Gemini</string>
+    <string name="contextual_cursor_footer_text">Para magamit ang Magic Pointer, i-set up ang Google app bilang <annotation key="url">default na assist app</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Hindi available ang Magic Pointer para sa mga account na wala pang 13 taong gulang. <annotation key="url">Matuto pa tungkol sa Magic Pointer</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">I-wiggle ang iyong cursor para simulan ang Magic Pointer</string>
+    <string name="contextual_cursor_preferences_category">Mga Preference</string>
+    <string name="contextual_cursor_shortcut_title">Keyboard shortcut</string>
+    <string name="contextual_cursor_speed_summary">I-adjust kung gaano kadaling mag-wiggle ang iyong cursor para simulan ang Magic Pointer</string>
+    <string name="contextual_cursor_speed_title">Pagkasensitibo ng paggalaw ng cursor</string>
+    <string name="contextual_cursor_summary">Mag-point at pumili ng mga bagay sa iyong screen para magtanong, maghambing, o gumawa gamit ang Gemini. LINK_BEGINMatuto pa tungkol sa kung paano gumagana ang Magic PointerLINK_END</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">Awtomatikong ino-off ang iyong screen kung hindi mo ginagamit ang device mo</string>
     <string name="contextual_timeout_title">Adaptive na timeout</string>
     <string name="debugging_data_title">Pag-debug ng data</string>
@@ -184,13 +233,12 @@ Gumagana ang Malinaw na Tawag sa Pagtawag gamit ang Wi-Fi at karamihan ng mga ne
  "<li>Kumonekta sa Wi‑Fi</li>"
  "<li>I-on ulit ang Pagtawag gamit ang Wi-Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Awtomatiko itong susubukan ulit ng iyong telepono sa ibang pagkakataon.</string>
+    <string name="desktop_os_version_title">Desktop na bersyon</string>
     <string name="device_hub_summary">Siguraduhing pinakamahusay ang paggana ng iyong device</string>
-    <string name="device_hub_title">Health ng device at suporta</string>
+    <string name="device_hub_title">Kundisyon ng device at suporta</string>
     <string name="discover_tips_button">Tumuklas ng mga tip</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Nagcha-charge ng telepono</string>
-    <string name="double_tap_screen_to_sleep_summary">I-double tap ang bakanteng space sa lock screen para i-off ang screen.</string>
-    <string name="double_tap_screen_to_sleep_title">I-double tap para i-off ang screen</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Gumagana ang Malinaw na Tawag sa Pagtawag gamit ang Wi-Fi at karamihan ng mga ne
     <string name="keywords_battery_share_settings">battery share, reverse na wireless na pag-charge</string>
     <string name="keywords_comfort_filters">Mga Comfort filter, Eye Comfort, Comfort View, Night Light</string>
     <string name="keywords_contextual_screen_timeout">screen, timeout, adaptive, ayon sa konteksto</string>
-    <string name="keywords_double_tap_screen_to_sleep">i-double tap para i-sleep at i-lock screen</string>
     <string name="keywords_hearing_devices">may problema sa pandinig, pagkawala ng pandinig, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, mga ilaw, mga effect, glow, mga notification, mga tawag, mga alerto, mga paboritong contact</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, mga ilaw, mga effect, glow, assistant</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, mga ilaw, mga effect, glow, mga notification, mga tawag, mga alerto</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, mga ilaw, mga effect, glow</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mga liwanag, effect, glow, notification, tawag, alerto, paboritong contact</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mga liwanag, effect, glow, notification, mensahe, pag-uusap, alerto, paboritong contact</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mga liwanag, effect, glow, assistant</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mga liwanag, effect, glow, notification, tawag, alerto</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mga liwanag, effect, glow</string>
     <string name="keywords_limited_warranty">warranty, garantiya, limitadong warranty, pangako, pag-aayos, rma, kapalit</string>
     <string name="keywords_magnifier">Zoom, Pag-magnify, Malabo ang paningin, Palakihin, gawing mas malaki</string>
     <string name="keywords_notification_sound">tunog, haptics, naka-vibrate, pag-vibrate, notification, alerto</string>
@@ -258,22 +306,49 @@ Gumagana ang Malinaw na Tawag sa Pagtawag gamit ang Wi-Fi at karamihan ng mga ne
     <string name="keywords_satellite_sos">sos gamit ang satellite, sos</string>
     <string name="keywords_touch_sensitivity">pindutin, sensitivity, sensitibo, screen protector, film, tumutugon, pagtugon</string>
     <string name="keywords_touch_sensitivity_settings">pagpindot, adaptive, sensitivity, sensitibo, screen protector, film, responsive, responsiveness</string>
+    <string name="keywords_unlock_with_google_account">i-reset, pag-recover, i-unlock gamit ang google account, pag-recover ng lskf, pag-reset ng lskf</string>
     <string name="language_picker_page">Page ng Picker ng wika</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Matuto Pa</a></string>
     <string name="led_preference_title">Mga pattern LED indicator</string>
     <string name="legal_source_code_description">Makikita sa help center ng Pixel ang mga detalye tungkol sa source code para sa mga bahaging ginawang available bilang open source.</string>
     <string name="legal_source_code_title">Source code</string>
+    <string name="light_animations_aria_color_blue">Asul</string>
+    <string name="light_animations_aria_color_cyan">Cyan</string>
+    <string name="light_animations_aria_color_green">Berde</string>
+    <string name="light_animations_aria_color_orange">Orange</string>
+    <string name="light_animations_aria_color_pink">Pink</string>
+    <string name="light_animations_aria_color_purple">Purple</string>
+    <string name="light_animations_aria_color_red">Pula</string>
+    <string name="light_animations_aria_color_soft_red">Soft red</string>
+    <string name="light_animations_aria_color_teal">Teal</string>
+    <string name="light_animations_aria_color_white">Puti</string>
+    <string name="light_animations_aria_color_yellow">Dilaw</string>
+    <string name="light_animations_aria_none">Walang liwanag</string>
+    <string name="light_animations_btn_done">Tapos na</string>
+    <string name="light_animations_btn_preview">Preview</string>
+    <string name="light_animations_calls_only">Mga tawag lang</string>
+    <string name="light_animations_calls_title">Mga tawag sa telepono</string>
     <string name="light_animations_category_when_to_use">Pamahalaan ang mga experience</string>
-    <string name="light_animations_description">Makasunod nang hindi nalilito sa paggamit. Gumagamit ang [Pixel Glow] ng banayad na liwanag at kulay sa likod ng iyong device para magbigay-alam sa iyo ng mahalagang aktibidad kapag nakataob ito.</string>
-    <string name="light_animations_favorite_calls_summary">Mga banayad na ilaw kapag tinawagan ka ng mga paborito mong contact</string>
+    <string name="light_animations_description">Makasunod nang hindi nalilito sa paggamit. Gumagamit ang HiLight ng banayad na liwanag at kulay sa likod ng iyong device para magbigay-alam sa iyo ng mahalagang aktibidad kapag nakataob ito.</string>
+    <string name="light_animations_favorite_calls_summary">Naggo-glow kapag tinawagan ka ng mga paborito mong contact</string>
     <string name="light_animations_favorite_calls_title">Mga tawag mula sa mga paborito</string>
+    <string name="light_animations_favorite_message_summary">Naggo-glow kapag nagpadala sa iyo ng mga mensahe ang mga paborito mong contact</string>
+    <string name="light_animations_favorite_message_title">Mga mensahe ng mga paborito</string>
     <string name="light_animations_feedback_summary">Mga hands-free na interaction gamit ang visual na feedback</string>
     <string name="light_animations_feedback_title">Pakikipag-usap sa Gemini</string>
-    <string name="light_animations_footer_note">Mag-ingat sa paggamit ng Pixel Glow kung sensitibo ka sa ilaw. Kung na-on mo ang mga flash notification, hindi mo makikita ang Pixel Glow para sa mga incoming na tawag.</string>
-    <string name="light_animations_illustration_content_description">Preview na animation ng Pixel Glow</string>
+    <string name="light_animations_footer_note">Mag-ingat sa paggamit ng HiLight kung sensitibo ka sa liwanag. Kung na-on mo ang mga flash notification, hindi mo makikita ang HiLight para sa mga incoming na tawag.</string>
+    <string name="light_animations_illustration_content_description">Preview na animation ng HiLight</string>
+    <string name="light_animations_messages_title">Mga Mensahe</string>
+    <string name="light_animations_picker_subtitle">Pumili ng kulay para sa %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Pumili ng kulay.</string>
+    <string name="light_animations_picker_title">HiLight para sa mga paborito</string>
+    <string name="light_animations_picker_title_contact">HiLight para kay %1$s</string>
+    <string name="light_animations_preview_enabled">Naka-enable ang Preview</string>
     <string name="light_animations_summary">Gumamit ng banayad na ilaw at kulay para manatiling may-alam kapag nakataob ang iyong device</string>
-    <string name="light_animations_switch_title">Gamitin ang Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Gamitin ang HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">I-on</string>
+    <string name="light_animations_turn_on_in_settings">I-on muna sa mga setting ng HiLight</string>
     <string name="limited_warranty_introduction">I-tap ang bansang pinagbilhan para tingnan ang warranty para sa device na ito. Available din ang warranty sa g.co/devicewarranty</string>
     <string name="limited_warranty_title">Limitadong Warranty</string>
     <string name="night_light_intensity_title">Intensity</string>
@@ -302,11 +377,14 @@ Gumagana ang Malinaw na Tawag sa Pagtawag gamit ang Wi-Fi at karamihan ng mga ne
     <string name="phone_ringtone_title">Ringtone</string>
     <string name="play_application_detail_indication_summary">Tingnan kung may mga update</string>
     <string name="play_application_update_entry_title">Mga update sa app</string>
+    <string name="power_usage_battery_category">Baterya</string>
+    <string name="power_usage_charging_category">Pag-charge</string>
     <string name="repair_mode_active_summary">Nasa repair mode</string>
     <string name="repair_mode_summary">Secure na environment para sa pag-repair ng device</string>
     <string name="repair_mode_title">Repair mode</string>
     <string name="request_google_account_summary">Magdagdag ng Google account</string>
     <string name="reset_emoney_title">Burahin ang data para sa mga serbisyo ng Osaifu-keitai</string>
+    <string name="retail_demo_title">Retail demo</string>
     <string name="reverse_charging_auto_turn_on_title">Awtomatikong i-on</string>
     <string name="reverse_charging_charging_wirelessly_message">Hindi available dahil wireless na nagcha-charge ang telepono</string>
     <string name="reverse_charging_detail_charging_overheat_message">Hindi available dahil sa temperatura. Hintaying lumamig ang telepono at subukan ulit</string>
@@ -358,6 +436,7 @@ Itaob ang iyong telepono para subukan."</string>
     <string name="security_settings_face_enroll_too_hot_message">Hindi matapos ang pag-set up ng Pag-unlock Gamit ang Mukha dahil masyadong mainit ang telepono. Subukan ulit sa ibang pagkakataon kapag lumamig na ang telepono.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Laktawan ang Face Unlock</string>
     <string name="security_settings_face_enroll_too_hot_title">Masyadong mainit ang telepono</string>
+    <string name="security_settings_fingerprint_description_no_face">Sa device lang naka-store ang iyong mga fingerprint at hindi kailanman ipinapadala sa Google ang mga ito.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Gamitin ang fingerprint ng iyong anak para i-unlock ang kanyang telepono o i-verify na siya ito sa mga app</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Naka-store lang sa device at hindi kailanman ipinapadala sa Google ang mga fingerprint ng iyong anak</string>
     <string name="setup_suggestion_summary">Ilang hakbang na lang</string>
@@ -390,6 +469,7 @@ Itaob ang iyong telepono para subukan."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Magmensahe sa mga serbisyong pang-emergency kapag hindi ka makakonekta sa mobile o Wi‑Fi network</string>
+    <string name="supervision_twa_warning">Itinuturing na oras sa Chrome</string>
     <string name="suw_limited_warranty_title">Limitadong warranty</string>
     <string name="suw_warranty_next_button_text">Susunod</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Itaob ang iyong telepono para subukan."</string>
     <string name="touch_sensitivity_title">Screen protector mode</string>
     <string name="touch_sensitivity_title_v2">Mas mataas na sensitivity</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Itapat ang telepono sa harap ng mukha mo</string>
+    <string name="unlock_with_account_toggle_summary">Kung makalimutan mo ang iyong PIN o password, i-unlock ang device mo gamit ang iyong naka-link na Google account.</string>
+    <string name="unlock_with_account_toggle_title">I-unlock gamit ang Google Account</string>
+    <string name="unsupported_language_both_message">Hindi available ang TalkBack at Select to Speak sa %1$s. Kung pipiliin mo ang wikang ito, mao-off ang mga ito.</string>
+    <string name="unsupported_language_both_title">I-off ang screen reader?</string>
+    <string name="unsupported_language_dialog_cancel">Kanselahin</string>
+    <string name="unsupported_language_dialog_turn_off">I-off</string>
+    <string name="unsupported_language_select_to_speak_message">Hindi available ang Select to Speak sa %1$s. Kung pipiliin mo ang wikang ito, mao-off ang Select to Speak.</string>
+    <string name="unsupported_language_select_to_speak_title">I-off ang Select to Speak?</string>
+    <string name="unsupported_language_talkback_message">Hindi available ang TalkBack sa %1$s. Kung pipiliin mo ang wikang ito, mao-off ang TalkBack.</string>
+    <string name="unsupported_language_talkback_title">I-off ang TalkBack?</string>
+    <string name="use_contextual_cursor_title">Gamitin ang Magic Pointer</string>
     <string name="vpn_app_bypass">Huwag isama ang mga piniling app</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Mga kasalukuyang app ng carrier</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Ibukod sa VPN ang %1$d (na) app ng carrier?</string>

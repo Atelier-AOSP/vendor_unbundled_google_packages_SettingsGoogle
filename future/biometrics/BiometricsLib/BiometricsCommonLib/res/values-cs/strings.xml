@@ -7,8 +7,8 @@
     <string name="delete_all_fps_dialog_delete_button">Nastavit</string>
     <string name="delete_all_fps_dialog_title">Nastavit Odemknutí otiskem prstu?</string>
     <string name="fingerprint_enroll_finish_footer_button_add">Přidat další otisk</string>
-    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Čím víc budete Odemknutí otiskem prstu používat, tím lépe. A můžete přidat ještě víc otisků prstů.</string>
-    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Čím více budete Odemknutí otiskem prstu používat, tím lépe. A pro větší pohodlí můžete přidat ještě více otisků prstů.</string>
+    <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">Čím víc budete Odemknutí otiskem prstu používat, tím lépe bude fungovat. A můžete přidat ještě víc otisků prstů.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Čím víc budete Odemknutí otiskem prstu používat, tím lépe bude fungovat. A pro větší pohodlí můžete přidat ještě víc otisků prstů.</string>
     <string name="fingerprint_enroll_finish_title">V pořádku</string>
     <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Byl přidán 1 otisk</string>
     <string name="fingerprint_udfps_enroll_find_sensor_description">Snímač otisků prstů bude na další obrazovce. Největší flexibility dosáhnete, když nastavíte alespoň jeden prst z každé ruky.</string>
@@ -27,14 +27,18 @@
     <string name="frr_notification_set_face_unlock_description">Pokud váš otisk prstu nebude rozpoznán (např. když budete mít mokré prsty), použijte odemknutí obličejem</string>
     <string name="frr_notification_set_face_unlock_title">Nastavení odemknutí obličejem</string>
     <string name="frr_notification_title">Máte s odemknutím otiskem prstu potíže?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Vraťte se, až dokončíte nastavení odemknutí otiskem prstu</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Další informace najdete na adrese &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Obličeje se ukládají jen na zařízení a nikdy se neodesílají do Googlu</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Spolu s Odemknutím obličejem doporučujeme nastavit také Odemknutí otiskem prstu</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Bezpečné a užitečné</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Pokud máte ochranu displeje, nejlepších výsledků dosáhnete, když ji před nastavením otisku prstu nasadíte.\n\nNejlepších výsledků dosáhnete s ochranou displeje, která má certifikát Made for Google. S ostatními ochranami displeje nemusí otisk prstu fungovat.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">"Pokud používáte ochranu displeje, doporučujeme ji před nastavením otisku prstu nasadit.
+
+Nejlepších výsledků dosáhnete s ochranou displeje, která má certifikát Made for Google. S ostatními ochranami displeje nemusí otisk prstu fungovat."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Otisky prstů se ukládají jen na zařízení a nikdy se neodesílají do Googlu.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Doporučujeme přidat alespoň dva otisky prstů a nastavit Odemknutí obličejem.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Další informace najdete na stránce &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Nejlepších výsledků dosáhnete, když přidáte dva nebo víc otisků prstů</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Ukazatel průběhu. Dvojitým klepnutím provedete tuto akci: %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Držte prst na snímači, dokud neucítíte vibraci. Prsty nastavujte po jednom.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Držte prst na snímači, dokud se ukazatel průběhu nezaplní. Prsty nastavujte po jednom.</string>

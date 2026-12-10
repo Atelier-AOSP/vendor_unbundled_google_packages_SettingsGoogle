@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Dodajte nalog</string>
     <string name="onboarding_add_location">Dodajte lokaciju</string>
+    <string name="onboarding_add_specific_address_v2">Dodajte određenu adresu</string>
     <string name="onboarding_address_confirm_introduction">Potvrdite da su adrese aktuelne i tačne, uključujući one koje ste ranije sačuvali. To je neophodno da bismo vam pružali novosti o javnom prevozu.</string>
     <string name="onboarding_address_error_dialog_message">To će vam omogućiti da dobijate blagovremene novosti o javnom prevozu za redovno putovanje dok ste još kod kuće ili na poslu</string>
     <string name="onboarding_address_error_dialog_title">Podesite lokacije kuće i posla da biste nastavili</string>
     <string name="onboarding_address_introduction">To će vam omogućiti da dobijate blagovremene novosti o javnom prevozu za redovno putovanje dok ste još kod kuće ili na poslu.</string>
     <string name="onboarding_address_introduction_link">Saznajte više o kućnoj adresi i adresi na poslu</string>
+    <string name="onboarding_address_introduction_v2">Koristite isti Google nalog kao za Mape i određenu adresu da biste dobijali blagovremene novosti o javnom prevozu dok ste kod kuće ili na poslu.</string>
     <string name="onboarding_allset_introduction">Obaveštenja na zaključanom ekranu će biti sve korisnija kako budu učila vaše redovno putovanje.</string>
+    <string name="onboarding_allset_introduction_detailed">Obaveštenja na zaključanom ekranu će biti sve korisnija kako budu učila vaše redovno putovanje. Ova podešavanja možete da prilagodite u svakom trenutku u odeljku Podešavanja > Režimi > Režim javnog prevoza.</string>
     <string name="onboarding_allset_title">Spremni ste!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Saznajte više o dozvolama za lokaciju</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Da biste na uređaju dobijali novosti o redovnom putovanju, ažurirajte podešavanja za pristup lokaciji u pozadini za Google mape na „Dozvoli uvek“ i „Koristi preciznu lokaciju“.</string>
@@ -27,6 +30,7 @@ Promena ovog podešavanja može da utiče na druge funkcije Mapa."</string>
     <string name="onboarding_background_location_negative_title">Pristup lokaciji u pozadini je uključen</string>
     <string name="onboarding_background_location_positive_content">Uključite u Podešavanjima da biste omogućili Google-u da vam blagovremeno šalje informacije o javnom prevozu dok ste kod kuće ili na poslu.</string>
     <string name="onboarding_background_location_positive_title">Pristup lokaciji u pozadini je isključen</string>
+    <string name="onboarding_button_adjust_settings">Prilagodi podešavanja</string>
     <string name="onboarding_button_close">Zatvori</string>
     <string name="onboarding_button_done">Gotovo</string>
     <string name="onboarding_button_next">Dalje</string>
@@ -34,6 +38,7 @@ Promena ovog podešavanja može da utiče na druge funkcije Mapa."</string>
     <string name="onboarding_button_skip">Preskoči</string>
     <string name="onboarding_button_to_google_wallet">Idi u Google novčanik</string>
     <string name="onboarding_choose_account">Izaberite nalog</string>
+    <string name="onboarding_choose_account_v2">Odaberite nalog</string>
     <string name="onboarding_confirm_location">Potvrdite lokacije kuće i posla</string>
     <string name="onboarding_confirm_permissions">Potvrdite podešavanja lokacije</string>
     <string name="onboarding_enable_location_dialog_message">Lokacija uređaja je isključena. Uključite je da bi Google mogao da pristupa detaljima o redovnim putovanjima.</string>
@@ -47,6 +52,7 @@ Promena ovog podešavanja može da utiče na druge funkcije Mapa."</string>
     <string name="onboarding_finish_title">Profil se pravi</string>
     <string name="onboarding_get_started">Započnite</string>
     <string name="onboarding_home_address">Kućna adresa</string>
+    <string name="onboarding_home_location_v2">Lokacija doma</string>
     <string name="onboarding_introduction_alternative_sentence_content">Podesite lokacije kuće i posla da biste dobijali blagovremene novosti o javnom prevozu za redovno putovanje</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizujte putovanje javnim prevozom pomoću novosti u realnom vremenu na početnom i zaključanom ekranu</string>
     <string name="onboarding_introduction_first_sentence_title">Brzo i glatko</string>
@@ -85,6 +91,7 @@ To bi mogao da bude privremeni problem. Probajte ponovo ili se povežite na drug
     <string name="onboarding_transit_mode_vibrate_only">Samo vibriranje</string>
     <string name="onboarding_transit_mode_volume_introduction">Prilagodite podešavanja jačine zvuka tokom putovanja javnim prevozom</string>
     <string name="onboarding_work_address">Adresa na poslu</string>
+    <string name="onboarding_work_location_v2">Lokacija posla</string>
     <string name="transit_mode_connectivity_settings_category">Povezivost tokom putovanja javnim prevozom</string>
     <string name="transit_mode_footer_introduction">Budite spremni za redovno putovanje uz novosti u realnom vremenu o vremenima polaska, kašnjenjima i alternativnim rutama.</string>
     <string name="transit_mode_footer_learn_more_text">Podesite obaveštenja o redovnim putovanjima</string>

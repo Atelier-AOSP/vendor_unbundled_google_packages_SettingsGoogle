@@ -29,9 +29,9 @@ Hvis du har problemer med å bevege hodet, kan du prøve rask konfigurering. Ras
     <string name="face_enrolling_posture_changed_message">Telefonen må fortsette å være lagt sammen eller åpen for å konfigurere ansiktslås</string>
     <string name="face_enrolling_sensor_dirty">Rengjør den øverste delen av skjermen, inkludert den svarte linjen.</string>
     <string name="face_enrolling_stay_still">Hold deg i ro i noen sekunder</string>
-    <string name="face_enrolling_tilt_head_down">Senk ansiktet litt</string>
+    <string name="face_enrolling_tilt_head_down">Vipp hodet nedover</string>
     <string name="face_enrolling_tilt_head_to_arrow">Vri hodet mot pilen</string>
-    <string name="face_enrolling_tilt_head_up">Løft ansiktet litt</string>
+    <string name="face_enrolling_tilt_head_up">Vipp hodet oppover</string>
     <string name="face_enrolling_title_accessibility">Hold telefonen foran ansiktet</string>
     <string name="face_enrolling_title_accessibility_progress">Fortsett å se direkte på telefonen</string>
     <string name="face_enrolling_too_close">Flytt telefonen lenger unna</string>
@@ -41,4 +41,5 @@ Hvis du har problemer med å bevege hodet, kan du prøve rask konfigurering. Ras
     <string name="face_enrolling_too_left">Flytt telefonen til høyre</string>
     <string name="face_enrolling_too_low">Flytt telefonen høyere</string>
     <string name="face_enrolling_too_right">Flytt telefonen til venstre</string>
+    <string name="restore_snackbar_msg_during_face_unlock_enrolling">Kom tilbake når du har konfigurert ansiktslås</string>
 </resources>

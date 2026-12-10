@@ -19,7 +19,7 @@
     <string name="fingerprint_sp_title_got_it">OK</string>
     <string name="fingerprint_sp_title_scan_qr_code">Scannez le QR code</string>
     <string name="protector_edu_subtitle">Les protections d\'écran peuvent affecter la reconnaissance des empreintes. Pour optimiser le déverrouillage par empreinte digitale avec une protection d\'écran :</string>
-    <string name="screen_protector_edu_apply_instruction">Si possible, posez la protection d\'écran avant de configurer le déverrouillage par empreinte digitale et éliminez les bulles d\'air éventuelles. Si vous devez l\'appliquer après la configuration, scannez le QR code plus tard avec l\'appareil photo.</string>
+    <string name="screen_protector_edu_apply_instruction">"Si possible, posez la protection d'écran avant de configurer le déverrouillage par empreinte digitale et éliminez les bulles d'air éventuelles. Si vous devez l'appliquer après la configuration, scannez le QR avec l'appareil photo après."</string>
     <string name="screen_protector_edu_learn_more">&lt;a href=\'http://g.co/pixel/screenprotector\'&gt;Plus d\'informations sur g.co/pixel/screenprotector&lt;/a&gt;</string>
     <string name="screen_protector_edu_mfg_recommendation">Utilisez une protection d\'écran certifiée Made for Google.</string>
     <string name="screen_protector_edu_no_qr_code">Pas de QR code</string>
@@ -28,9 +28,10 @@
     <string name="screen_protector_edu_title">Scannez le QR code sur l\'emballage de la protection d\'écran</string>
     <string name="screen_protector_no_qr_code_msg">Les protections d\'écran certifiées Made for Google comportent un QR code sur l\'emballage. Les autres protections d\'écran peuvent interférer avec le capteur et l\'empêcher de fonctionner correctement.\n\nPlus d\'informations sur la page g.co/pixel/screenprotector</string>
     <string name="screen_protector_no_qr_code_ok">OK</string>
-    <string name="screen_protector_no_qr_code_title">Vous n\'avez pas vu de QR code ?</string>
+    <string name="screen_protector_no_qr_code_title">Vous ne trouvez pas de QR code ?</string>
     <string name="security_settings_udfps_screen_protector_confirm_button">Confirmer</string>
     <string name="security_settings_udfps_screen_protector_description_none">Aucune protection d\'écran</string>
+    <string name="security_settings_udfps_screen_protector_description_on">Activé</string>
     <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
     <string name="security_settings_udfps_screen_protector_keywords">Protection d\'écran</string>
     <string name="security_settings_udfps_screen_protector_remove_description">Pour améliorer la reconnaissance d\'empreintes digitales, retirez votre protection d\'écran avant de désactiver l\'optimisation pour la protection d\'écran</string>

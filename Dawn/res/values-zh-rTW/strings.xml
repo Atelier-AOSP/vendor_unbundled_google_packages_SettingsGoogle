@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">新增帳戶</string>
     <string name="onboarding_add_location">新增地點</string>
+    <string name="onboarding_add_specific_address_v2">新增確切地址</string>
     <string name="onboarding_address_confirm_introduction">請確認地址正確無誤 (包括先前儲存的地址)，這樣才能提供大眾運輸最新資訊。</string>
     <string name="onboarding_address_error_dialog_message">這樣一來，你還在家中或公司時，就能取得通勤路線的最新大眾運輸資訊</string>
     <string name="onboarding_address_error_dialog_title">必須設定住家和工作地點才能繼續</string>
     <string name="onboarding_address_introduction">這樣一來，你還在家中或公司時，就能取得通勤路線的最新大眾運輸資訊。</string>
     <string name="onboarding_address_introduction_link">進一步瞭解住家和公司地址</string>
+    <string name="onboarding_address_introduction_v2">使用和 Google 地圖一樣的 Google 帳戶並設定好地址，這樣在家或公司時，就能收到即時大眾運輸資訊。</string>
     <string name="onboarding_allset_introduction">熟悉你的通勤狀況後，​鎖定畫面跳出的通知會更實用。</string>
+    <string name="onboarding_allset_introduction_detailed">熟悉你的通勤狀況後，螢幕鎖定畫面跳出的通知會更實用。如要調整這些設定，隨時可以依序點選「設定」>「模式」>「大眾運輸模式」。</string>
     <string name="onboarding_allset_title">大功告成！</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">進一步瞭解位置存取權</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">如要在裝置上接收大眾運輸通勤路線的最新資訊，請將 Google 地圖的背景位置資訊設定更新為「一律允許」和「使用精確位置」。</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">背景位置資訊已開啟</string>
     <string name="onboarding_background_location_positive_content">請前往「設定」開啟這項功能，這樣就能在家中或公司及時取得 Google 提供的大眾運輸資訊。</string>
     <string name="onboarding_background_location_positive_title">背景位置資訊已關閉</string>
+    <string name="onboarding_button_adjust_settings">調整設定</string>
     <string name="onboarding_button_close">關閉</string>
     <string name="onboarding_button_done">完成</string>
     <string name="onboarding_button_next">繼續</string>
@@ -34,12 +38,13 @@
     <string name="onboarding_button_skip">略過</string>
     <string name="onboarding_button_to_google_wallet">前往 Google 錢包</string>
     <string name="onboarding_choose_account">選擇帳戶</string>
+    <string name="onboarding_choose_account_v2">選擇帳戶</string>
     <string name="onboarding_confirm_location">確認住家和公司地點資訊</string>
     <string name="onboarding_confirm_permissions">確認位置資訊設定</string>
     <string name="onboarding_enable_location_dialog_message">裝置定位已關閉。請開啟這項功能，允許 Google 存取通勤詳細資料。</string>
     <string name="onboarding_enable_location_dialog_positive">繼續</string>
     <string name="onboarding_enable_location_dialog_title">要開啟裝置定位功能嗎？</string>
-    <string name="onboarding_exit_confirmation_dialog_message">如要重新開始流程，請開啟「我的 Pixel」應用程式，然後前往「日常工具」</string>
+    <string name="onboarding_exit_confirmation_dialog_message">如要重新設定，請開啟「我的 Pixel」應用程式，然後前往「日常工具」</string>
     <string name="onboarding_exit_confirmation_dialog_positive">結束</string>
     <string name="onboarding_exit_confirmation_dialog_title">要立即結束嗎？</string>
     <string name="onboarding_finish_introduction">設定完成！Google 需要幾週的時間記住行程，大眾運輸資訊會隨著你的通勤情形調整。</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">正在建立個人資料</string>
     <string name="onboarding_get_started">開始使用</string>
     <string name="onboarding_home_address">住家地址</string>
+    <string name="onboarding_home_location_v2">住家位置</string>
     <string name="onboarding_introduction_alternative_sentence_content">設定住家和工作地點，及時取得通勤路線的最新大眾運輸資訊</string>
     <string name="onboarding_introduction_first_sentence_content">在主畫面和螢幕鎖定畫面顯示即時資訊，提升大眾運輸體驗</string>
     <string name="onboarding_introduction_first_sentence_title">快速又流暢</string>
@@ -58,9 +64,9 @@
     <string name="onboarding_maps_timeline_button">時間軸設定</string>
     <string name="onboarding_maps_timeline_dialog_message">如要關閉時間軸，請在下一個畫面中變更設定。</string>
     <string name="onboarding_maps_timeline_dialog_title">要前往 Google 帳戶活動控制項嗎？</string>
-    <string name="onboarding_maps_timeline_negative_content">請保持開啟，這樣就能取得 Google 根據通勤記錄適時提供的最新資訊</string>
+    <string name="onboarding_maps_timeline_negative_content">請保持開啟，這樣 Google 就能根據你的通勤記錄，適時提供最新資訊。</string>
     <string name="onboarding_maps_timeline_negative_title">時間軸已開啟</string>
-    <string name="onboarding_maps_timeline_positive_content">請前往 Google 帳戶設定開啟這項功能，這樣 Google 就能根據你的通勤記錄，適時提供的最新資訊。</string>
+    <string name="onboarding_maps_timeline_positive_content">請前往 Google 帳戶設定開啟這項功能，這樣 Google 就能根據你的通勤記錄，適時提供最新資訊。</string>
     <string name="onboarding_maps_timeline_positive_title">時間軸已關閉</string>
     <string name="onboarding_no_data_network_dialog_message">"沒有網路連線。
 這可能是暫時性問題。請再試一次，或連線到其他 Wi-Fi 網路。"</string>
@@ -71,12 +77,12 @@
     <string name="onboarding_permissions_error_dialog_message">兩項設定都要開啟才能繼續操作，讓 Google 地圖存取通勤詳細資料，找出最適合的大眾運輸路線。</string>
     <string name="onboarding_permissions_error_dialog_title">確認這兩項位置資訊設定</string>
     <string name="onboarding_permissions_introduction">允許 Google 地圖存取通勤詳細資料，就能找出最適合的大眾運輸路線。兩項設定都必須開啟，才能繼續操作。</string>
-    <string name="onboarding_set_location">設定住家和公司地點</string>
+    <string name="onboarding_set_location">設定住家和工作地點</string>
     <string name="onboarding_setup_transit_mode">設定大眾運輸模式</string>
     <string name="onboarding_transit_mode_bluetooth_text">一律開啟才能使用耳機</string>
     <string name="onboarding_transit_mode_bluetooth_title">通勤時使用藍牙</string>
     <string name="onboarding_transit_mode_introduction">輕觸「快速設定」中的「模式」設定方塊，即可開啟大眾運輸模式並存取相關設定。</string>
-    <string name="onboarding_transit_mode_introduction_link">進一步瞭解模式</string>
+    <string name="onboarding_transit_mode_introduction_link">進一步瞭解「模式」</string>
     <string name="onboarding_transit_mode_main_footer_title">使用大眾運輸模式</string>
     <string name="onboarding_transit_mode_setting_category">裝置音量和連線能力</string>
     <string name="onboarding_transit_mode_settings_introduction">通勤時調整音量並開啟藍牙</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">僅允許震動</string>
     <string name="onboarding_transit_mode_volume_introduction">調整搭乘大眾運輸工具時的音量設定</string>
     <string name="onboarding_work_address">公司地址</string>
+    <string name="onboarding_work_location_v2">工作地點</string>
     <string name="transit_mode_connectivity_settings_category">搭乘大眾運輸期間的連線設定</string>
     <string name="transit_mode_footer_introduction">掌握發車時間、誤點和替代路線等即時資訊，提早規劃通勤行程。</string>
     <string name="transit_mode_footer_learn_more_text">設定通勤通知</string>

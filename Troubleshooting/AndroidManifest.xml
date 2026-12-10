@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.google.android.settings.troubleshooting">
+
+    <application>
+        <activity
+            android:name="com.google.android.settings.troubleshooting.WifiAutoConnectionActivity"
+            android:exported="true"
+            android:label="@string/wifi_auto_connection_screen_title">
+            <intent-filter>
+                <action android:name="com.google.android.settings.troubleshooting.WIFI_AUTO_CONNECTION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.troubleshooting.WifiSelectionActivity"
+            android:exported="true"
+            android:label="@string/wifi_selection_screen_title">
+            <intent-filter>
+                <action android:name="com.google.android.settings.troubleshooting.WIFI_SELECTION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

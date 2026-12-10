@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Dodajte račun</string>
     <string name="onboarding_add_location">Dodajte lokaciju</string>
+    <string name="onboarding_add_specific_address_v2">Dodajte određenu adresu</string>
     <string name="onboarding_address_confirm_introduction">Potvrdite da su vaše adrese ažurne i točne, uključujući i prethodno spremljene. To je potrebno za pružanje obavijesti o javnom prijevozu.</string>
     <string name="onboarding_address_error_dialog_message">To će vam omogućiti da pravovremeno primate obavijesti o javnom prijevozu za putovanje na posao prije nego krenete od kuće ili za povratak kući dok ste još na poslu.</string>
     <string name="onboarding_address_error_dialog_title">Postavite lokaciju doma i posla da biste nastavili</string>
     <string name="onboarding_address_introduction">To će vam omogućiti da pravovremeno primate obavijesti o javnom prijevozu za putovanje na posao dok ste još kod kuće ili na poslu.</string>
     <string name="onboarding_address_introduction_link">Saznajte više o kućnoj i poslovnoj adresi</string>
+    <string name="onboarding_address_introduction_v2">Upotrijebite isti Google račun kao za Karte i određenu adresu da biste primali pravovremene obavijesti o javnom prijevozu kad ste kod kuće ili na poslu.</string>
     <string name="onboarding_allset_introduction">Obavijesti na zaključanom zaslonu postat će korisnije kad nauče vaše obrasce putovanja na posao.</string>
+    <string name="onboarding_allset_introduction_detailed">Obavijesti na zaključanom zaslonu postat će korisnije kad nauče vaše obrasce putovanja na posao. Te postavke uvijek možete prilagoditi u odjeljku Postavke > Načini rada > Način za javni prijevoz.</string>
     <string name="onboarding_allset_title">Spremni ste!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Saznajte više o dopuštenjima za lokaciju</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Da biste na uređaju primali obavijesti o putovanju javnim prijevozom, ažurirajte postavke lokacije u pozadini za Google karte na \"Dopusti cijelo vrijeme\" i \"Koristi točnu lokaciju\".</string>
@@ -27,6 +30,7 @@ Promjena te postavke može utjecati na druge značajke Karata."</string>
     <string name="onboarding_background_location_negative_title">Lokacija u pozadini je uključena</string>
     <string name="onboarding_background_location_positive_content">Uključite u postavkama da biste Googleu omogućili slanje pravovremenih informacija o javnom prijevozu kad ste kod kuće ili na poslu.</string>
     <string name="onboarding_background_location_positive_title">Lokacija u pozadini je isključena</string>
+    <string name="onboarding_button_adjust_settings">Prilagodite postavke</string>
     <string name="onboarding_button_close">Zatvori</string>
     <string name="onboarding_button_done">Gotovo</string>
     <string name="onboarding_button_next">Dalje</string>
@@ -34,6 +38,7 @@ Promjena te postavke može utjecati na druge značajke Karata."</string>
     <string name="onboarding_button_skip">Preskoči</string>
     <string name="onboarding_button_to_google_wallet">Otvori Google Wallet</string>
     <string name="onboarding_choose_account">Odaberite račun</string>
+    <string name="onboarding_choose_account_v2">Odabir računa</string>
     <string name="onboarding_confirm_location">Potvrdite kućnu i poslovnu adresu</string>
     <string name="onboarding_confirm_permissions">Potvrdite postavke lokacije</string>
     <string name="onboarding_enable_location_dialog_message">Lokacija vašeg uređaja je isključena. Uključite je da bi Google mogao pristupiti vašim podacima o putovanju na posao i s posla.</string>
@@ -42,11 +47,12 @@ Promjena te postavke može utjecati na druge značajke Karata."</string>
     <string name="onboarding_exit_confirmation_dialog_message">Postupak uvijek možete ponovo pokrenuti tako da otvorite aplikaciju Moj Pixel, a zatim Svakodnevni alati</string>
     <string name="onboarding_exit_confirmation_dialog_positive">Izlaz</string>
     <string name="onboarding_exit_confirmation_dialog_title">Želite li sada izaći?</string>
-    <string name="onboarding_finish_introduction">Spremni ste za rad. Obavijesti o javnom prijevozu prilagodit će se vašem putovanju na posao jer je potrebno nekoliko tjedana da Google nauči vaš raspored.</string>
+    <string name="onboarding_finish_introduction">Sve je spremno. Obavijesti o javnom prijevozu prilagodit će se vašem putovanju na posao kada Google za nekoliko tjedana nauči vaš raspored.</string>
     <string name="onboarding_finish_set_transit_card_introduction">U Google Wallet možete također dodati pokaze za javni prijevoz i upravljati njima.</string>
     <string name="onboarding_finish_title">Izrada profila</string>
     <string name="onboarding_get_started">Početak</string>
     <string name="onboarding_home_address">Kućna adresa</string>
+    <string name="onboarding_home_location_v2">Mjesto stanovanja</string>
     <string name="onboarding_introduction_alternative_sentence_content">Postavite lokaciju doma i posla da biste pravovremeno primali obavijesti o javnom prijevozu za putovanje na posao</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizirajte doživljaj putovanja javnim prijevozom uz obavijesti u stvarnom vremenu na početnom i zaključanom zaslonu</string>
     <string name="onboarding_introduction_first_sentence_title">Brzo i jednostavno</string>
@@ -85,6 +91,7 @@ To bi mogao biti privremeni problem. Pokušajte ponovno ili se povežite s nekom
     <string name="onboarding_transit_mode_vibrate_only">Samo vibracija</string>
     <string name="onboarding_transit_mode_volume_introduction">Prilagodite postavke glasnoće dok ste u javnom prijevozu</string>
     <string name="onboarding_work_address">Poslovna adresa</string>
+    <string name="onboarding_work_location_v2">Mjesto rada</string>
     <string name="transit_mode_connectivity_settings_category">Povezivost tijekom putovanja</string>
     <string name="transit_mode_footer_introduction">Budite korak ispred uz obavijesti u stvarnom vremenu o polascima, kašnjenjima i alternativnim rutama.</string>
     <string name="transit_mode_footer_learn_more_text">Postavite obavijesti o putovanju na posao</string>

@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Magdagdag ng account</string>
     <string name="onboarding_add_location">Magdagdag ng lokasyon</string>
+    <string name="onboarding_add_specific_address_v2">Magdagdag ng partikular na address</string>
     <string name="onboarding_address_confirm_introduction">Kumpirmahing napapanahon at eksakto ang iyong mga address, kabilang ang mga dati nang na-save. Kailangan ito para mabigyan ka ng mga update sa pampublikong sasakyan.</string>
     <string name="onboarding_address_error_dialog_message">Magbibigay-daan ito sa iyong makakuha ng mga napapanahong update sa pampublikong sasakyan tungkol sa pag-commute mo kapag nasa bahay o trabaho ka pa</string>
     <string name="onboarding_address_error_dialog_title">Itakda ang mga lokasyon ng bahay at trabaho para magpatuloy</string>
     <string name="onboarding_address_introduction">Magbibigay-daan ito sa iyong makakuha ng mga napapanahong update sa pampublikong sasakyan tungkol sa pag-commute mo kapag nasa bahay o trabaho ka pa.</string>
     <string name="onboarding_address_introduction_link">Matuto pa tungkol sa mga address ng iyong bahay at trabaho</string>
+    <string name="onboarding_address_introduction_v2">Gamitin ang parehong Google Account sa Maps at isang partikular na address para makakuha ng mga napapanahong update sa pampublikong sasakyan kapag nasa bahay o trabaho ka.</string>
     <string name="onboarding_allset_introduction">Magiging mas kapaki-pakinabang ang mga notification sa lockscreen habang natututunan ng mga ito ang iyong pag-commute.</string>
+    <string name="onboarding_allset_introduction_detailed">Magiging mas kapaki-pakinabang ang mga notification sa lock screen habang natututunan ng mga ito ang iyong pag-commute. Puwede mong i-adjust ang mga setting na ito anumang oras sa Mga Setting > Mga Mode > Transit mode.</string>
     <string name="onboarding_allset_title">Handa ka na!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Matuto pa tungkol sa mga pahintulot sa lokasyon</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Para makakuha ng mga update sa pag-commute sa pampublikong sasakyan sa iyong device, i-update ang mga setting mo ng lokasyon sa background ng Google Maps sa \"Palaging payagan\" at \"Gumamit ng eksaktong lokasyon.\"</string>
@@ -27,6 +30,7 @@ Posibleng makaapekto sa iba pang feature ng Maps ang setting na ito."</string>
     <string name="onboarding_background_location_negative_title">Naka-on ang lokasyon sa background</string>
     <string name="onboarding_background_location_positive_content">I-on sa Mga Setting para payagan ang Google na magpadala ng napapanahong impormasyon sa pampublikong sasakyan kapag nasa bahay o trabaho ka.</string>
     <string name="onboarding_background_location_positive_title">Naka-off ang lokasyon sa background</string>
+    <string name="onboarding_button_adjust_settings">Ayusin ang mga setting</string>
     <string name="onboarding_button_close">Isara</string>
     <string name="onboarding_button_done">Tapos na</string>
     <string name="onboarding_button_next">Susunod</string>
@@ -34,6 +38,7 @@ Posibleng makaapekto sa iba pang feature ng Maps ang setting na ito."</string>
     <string name="onboarding_button_skip">Laktawan</string>
     <string name="onboarding_button_to_google_wallet">Pumunta sa Google Wallet</string>
     <string name="onboarding_choose_account">Pumili ng account</string>
+    <string name="onboarding_choose_account_v2">Pumili ng account</string>
     <string name="onboarding_confirm_location">Kumpirmahin ang lokasyon ng bahay at trabaho</string>
     <string name="onboarding_confirm_permissions">Kumpirmahin ang mga setting ng lokasyon</string>
     <string name="onboarding_enable_location_dialog_message">Naka-off ang lokasyon ng iyong device. I-on ito para ma-access ng Google ang mga detalye ng pag-commute mo.</string>
@@ -47,6 +52,7 @@ Posibleng makaapekto sa iba pang feature ng Maps ang setting na ito."</string>
     <string name="onboarding_finish_title">Ginagawa ang profile</string>
     <string name="onboarding_get_started">Magsimula</string>
     <string name="onboarding_home_address">Address ng tahanan</string>
+    <string name="onboarding_home_location_v2">Lokasyon ng bahay</string>
     <string name="onboarding_introduction_alternative_sentence_content">Itakda ang mga lokasyon ng bahay at trabaho para makakuha ng mga napapanahong update sa pampublikong sasakyan tungkol sa iyong pag-commute</string>
     <string name="onboarding_introduction_first_sentence_content">I-optimize ang iyong experience sa pampublikong sasakyan gamit ang mga real-time na update sa home at lock screen mo</string>
     <string name="onboarding_introduction_first_sentence_title">Mabilis at walang-patid</string>
@@ -85,6 +91,7 @@ Posibleng pansamantalang problema ito. Subukan ulit o kumonekta sa ibang Wi-Fi n
     <string name="onboarding_transit_mode_vibrate_only">Mag-vibrate lang</string>
     <string name="onboarding_transit_mode_volume_introduction">I-adjust ang mga setting ng volume habang nasa pampublikong sasakyan ka</string>
     <string name="onboarding_work_address">Address ng trabaho</string>
+    <string name="onboarding_work_location_v2">Lokasyon ng trabaho</string>
     <string name="transit_mode_connectivity_settings_category">Pagkakonekta habang bumibiyahe</string>
     <string name="transit_mode_footer_introduction">Maging handa sa pag-commute mo sa pamamagitan ng mga real-time na update sa mga oras ng pag-alis, pagkaantala, at alternatibong ruta.</string>
     <string name="transit_mode_footer_learn_more_text">Mag-set up ng mga notification sa pag-commute</string>

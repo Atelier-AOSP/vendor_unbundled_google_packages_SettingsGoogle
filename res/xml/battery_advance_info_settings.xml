@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="battery_advance_info_settings_screen"
+    android:title="@string/battery_advance_info_enabled_switch_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="battery_advance_info_top_intro"
+        android:title="@string/battery_advance_info_description"
+        settings:searchable="false"/>
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="battery_advance_info_settings_main_switch"
+        android:title="@string/battery_advance_info_enabled_main_switch_title"
+        settings:controller="com.google.android.settings.fuelgauge.batteryadvanceinfo.BatteryAdvanceInfoSettingsController"/>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:title="@string/battery_advance_info_settings_footer"
+        android:selectable="false"/>
+</PreferenceScreen>

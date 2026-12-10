@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Shto llogari</string>
     <string name="onboarding_add_location">Shto një vendndodhje</string>
+    <string name="onboarding_add_specific_address_v2">Shto një adresë specifike</string>
     <string name="onboarding_address_confirm_introduction">Konfirmo që adresat e tua janë aktuale dhe të sakta, duke përfshirë ato që ke ruajtur më parë. Kjo nevojitet për të të dhënë përditësime për transportin publik.</string>
     <string name="onboarding_address_error_dialog_message">Kjo do të të lejojë të marrësh përditësime në kohë për transportin publik në lidhje me udhëtimin tënd ditor kur je ende në shtëpi ose në punë</string>
     <string name="onboarding_address_error_dialog_title">Cakto vendndodhjet e shtëpisë dhe të punës për të vazhduar</string>
     <string name="onboarding_address_introduction">Kjo do të të lejojë të marrësh përditësime në kohë për transportin publik në lidhje me udhëtimin tënd ditor kur je ende në shtëpi ose në punë.</string>
     <string name="onboarding_address_introduction_link">Mëso më shumë për adresat e shtëpisë dhe të punës</string>
+    <string name="onboarding_address_introduction_v2">Përdor të njëjtën \"Llogari të Google\" si Maps dhe një adresë specifike për të marrë përditësime në kohë për transportin publik kur je në shtëpi ose në punë.</string>
     <string name="onboarding_allset_introduction">Njoftimet e ekranit të kyçjes do të bëhen më të dobishme ndërsa mësojnë për udhëtimin tënd të përditshëm.</string>
+    <string name="onboarding_allset_introduction_detailed">"Njoftimet e ekranit të kyçjes do të bëhen më të dobishme ndërsa mësojnë për udhëtimin tënd ditor. Mund t'i rregullosh këto cilësime në çdo kohë te Cilësimet > Modalitetet > Modaliteti i transportit publik."</string>
     <string name="onboarding_allset_title">Je plotësisht gati!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Mëso rreth lejeve të vendndodhjes</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Për të marrë përditësime për udhëtimet ditore me transportin publik në pajisjen tënde, përditëso cilësimet e vendndodhjes në sfond të Google Maps në \"Lejo gjithmonë\" dhe \"Përdor vendndodhjen e saktë\".</string>
@@ -27,6 +30,7 @@ Ndryshimi i këtij cilësimi mund të ndikojë në veçoritë e tjera të Maps."
     <string name="onboarding_background_location_negative_title">Vendndodhja në sfond është aktive</string>
     <string name="onboarding_background_location_positive_content">"Aktivizoje te \"Cilësimet\" për të lejuar që Google të t'i dërgojë informacionet e transportit publik në kohë kur je në shtëpi ose në punë."</string>
     <string name="onboarding_background_location_positive_title">Vendndodhja në sfond është joaktive</string>
+    <string name="onboarding_button_adjust_settings">Rregullo cilësimet</string>
     <string name="onboarding_button_close">Mbyll</string>
     <string name="onboarding_button_done">U krye</string>
     <string name="onboarding_button_next">Para</string>
@@ -34,6 +38,7 @@ Ndryshimi i këtij cilësimi mund të ndikojë në veçoritë e tjera të Maps."
     <string name="onboarding_button_skip">Anashkalo</string>
     <string name="onboarding_button_to_google_wallet">Shko te \"Portofoli i Google\"</string>
     <string name="onboarding_choose_account">Zgjidh një llogari</string>
+    <string name="onboarding_choose_account_v2">Zgjidh llogarinë</string>
     <string name="onboarding_confirm_location">Konfirmo vendndodhjet e shtëpisë dhe të punës</string>
     <string name="onboarding_confirm_permissions">Konfirmo cilësimet e vendndodhjes</string>
     <string name="onboarding_enable_location_dialog_message">Vendndodhja e pajisjes sate është çaktivizuar. Aktivizoje që Google të mund të ketë qasje në detajet e udhëtimit tënd ditor.</string>
@@ -47,6 +52,7 @@ Ndryshimi i këtij cilësimi mund të ndikojë në veçoritë e tjera të Maps."
     <string name="onboarding_finish_title">Profili po krijohet</string>
     <string name="onboarding_get_started">Fillo</string>
     <string name="onboarding_home_address">Adresa e shtëpisë</string>
+    <string name="onboarding_home_location_v2">Vendndodhja e shtëpisë</string>
     <string name="onboarding_introduction_alternative_sentence_content">Cakto vendndodhjet e shtëpisë dhe të punës për të marrë përditësime në kohë për transportin publik për udhëtimet e tua ditore</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizo përvojën e transportit publik me përditësime në kohë reale në ekranin bazë dhe të kyçjes</string>
     <string name="onboarding_introduction_first_sentence_title">Funksionon shpejt dhe lehtësisht</string>
@@ -85,6 +91,7 @@ Ky mund të jetë një problem i përkohshëm. Provo përsëri ose lidhu me një
     <string name="onboarding_transit_mode_vibrate_only">Vetëm dridhje</string>
     <string name="onboarding_transit_mode_volume_introduction">Rregullo cilësimet e volumit gjatë transportit publik</string>
     <string name="onboarding_work_address">Adresa e punës</string>
+    <string name="onboarding_work_location_v2">Vendndodhja e punës</string>
     <string name="transit_mode_connectivity_settings_category">Lidhshmëria gjatë transportit publik</string>
     <string name="transit_mode_footer_introduction">Qëndro i informuar për udhëtimin tënd ditor me përditësimet në kohë reale për oraret e nisjes, vonesat dhe itineraret alternative.</string>
     <string name="transit_mode_footer_learn_more_text">Konfiguro njoftimet për udhëtimin ditor</string>

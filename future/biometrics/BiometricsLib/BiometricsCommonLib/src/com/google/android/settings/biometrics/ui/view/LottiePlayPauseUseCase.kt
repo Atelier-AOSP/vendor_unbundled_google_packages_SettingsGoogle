@@ -5,11 +5,14 @@
 package com.google.android.settings.biometrics.ui.view
 
 import android.animation.Animator
+import android.util.Log
 import android.view.View
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
 import com.airbnb.lottie.LottieAnimationView
+import com.airbnb.lottie.LottieDrawable
 import com.android.settingslib.widget.preference.illustration.R
+import kotlinx.coroutines.delay
 
 class LottiePlayPauseUseCase(private val lottie: LottieAnimationView) {
 
@@ -27,6 +30,25 @@ class LottiePlayPauseUseCase(private val lottie: LottieAnimationView) {
         }
 
     fun startAnimationAndSetupAccessibility() {
+        startAnimationAndSetAccessibility()
+    }
+
+    suspend fun startAnimAndSetAccessibilityWithDelightCase(applyAnimatedIcon: Boolean) {
+        if (applyAnimatedIcon) {
+            val delayMs =
+                lottie.context.resources.getInteger(
+                    com.google.android.setupdesign.R.integer.sud_lottie_animation_delay_ms
+                )
+            if (delayMs > 0) {
+                delay(delayMs.toLong())
+            } else {
+                Log.e(TAG, "0 delayMs for animatedIcon")
+            }
+        }
+        startAnimationAndSetAccessibility()
+    }
+
+    private fun startAnimationAndSetAccessibility() {
         lottie.addAnimatorListener(accessibilityUpdater)
         configureAccessibilityDelegate(true)
         lottie.playAnimation()
@@ -36,7 +58,11 @@ class LottiePlayPauseUseCase(private val lottie: LottieAnimationView) {
                 lottie.pauseAnimation()
             } else {
                 forceConfigureAccessibilityDelegate(true)
-                lottie.playAnimation()
+                if (lottie.repeatCount == LottieDrawable.INFINITE) {
+                    lottie.resumeAnimation()
+                } else {
+                    lottie.playAnimation()
+                }
             }
         }
     }
@@ -47,7 +73,7 @@ class LottiePlayPauseUseCase(private val lottie: LottieAnimationView) {
         lottie.setOnClickListener(null)
     }
 
-    fun forceConfigureAccessibilityDelegate(isPlaying: Boolean) {
+    private fun forceConfigureAccessibilityDelegate(isPlaying: Boolean) {
         configureAccessibilityDelegate(isPlaying)
         lottie.sendAccessibilityEvent(AccessibilityEvent.TYPE_WINDOW_CONTENT_CHANGED)
     }
@@ -75,5 +101,9 @@ class LottiePlayPauseUseCase(private val lottie: LottieAnimationView) {
                     )
                 }
             }
+    }
+
+    companion object {
+        private const val TAG = "LottiePlayPauseUseCase"
     }
 }

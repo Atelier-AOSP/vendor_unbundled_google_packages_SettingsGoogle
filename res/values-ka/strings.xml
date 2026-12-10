@@ -35,6 +35,39 @@
 წვდომის გაუქმების შემთხვევაში აპმა უნდა მოგთხოვოთ სისტემის ხარვეზის ანგარიშის შეგროვებისა და ატვირთვის ნებართვა, პრობლემის თითოეული ანგარიშისთვის."</string>
     <string name="basic_battery_saver_summary">ზღუდავს ვიზუალურ ეფექტებსა და აქტივობას ფონურ რეჟიმში. რთავს მუქ თემას, თუ უკვე ჩართული არაა.</string>
     <string name="basic_battery_saver_title">სტანდარტული ბატარეის დამზოგი</string>
+    <string name="battery_advance_info_battery_usage_data_error">შეჯამება მიუწვდომელია ბატარეის ბოლო მონაცემებთან დაკავშირებული პრობლემის გამო. იხილეთ ქვემოთ თქვენი მოხმარების ზოგადი მიმოხილვა.</string>
+    <string name="battery_advance_info_description">იხილეთ თქვენი აპებისა და ბატარეის მოხმარების შეჯამება, რათა გააუმჯობესოთ ბატარეის მუშაობის ხანგრძლივობა. თქვენი მონაცემები კონფიდენციალურია და არასდროს ტოვებს თქვენს მოწყობილობას.</string>
+    <string name="battery_advance_info_disabled_error">ჩართეთ %1$s აპი შეჯამების სანახავად</string>
+    <string name="battery_advance_info_enabled_main_switch_title">ბატარეის მოხმარების შეჯამებების გამოყენება</string>
+    <string name="battery_advance_info_enabled_switch_title">ბატარეის მოხმარების შეჯამებები</string>
+    <string name="battery_advance_info_error_action">პარამეტრებში გააქტიურება</string>
+    <string name="battery_advance_info_error_unavailable">შეჯამება მიუწვდომელია. შეამოწმეთ მოგვიანებით.</string>
+    <string name="battery_advance_info_feedback_done">გმადლობთ გამოხმაურებისთვის</string>
+    <string name="battery_advance_info_feedback_hint">გამოგვეხმაურეთ</string>
+    <string name="battery_advance_info_feedback_submit">გაგზავნა</string>
+    <string name="battery_advance_info_feedback_title">რატომ აირჩიეთ ეს რეიტინგი?</string>
+    <string name="battery_advance_info_feedback_type_other">სხვა</string>
+    <string name="battery_advance_info_learn_more_description">შეიტყვეთ მეტი ხელოვნური ინტელექტით შექმნილი კონტენტის შესახებ</string>
+    <string name="battery_advance_info_model_download_content">"მიმდინარეობს Gemini Nano-ს განახლება...
+შეჯამება ხელმისაწვდომი იქნება რამდენიმე წუთში"</string>
+    <string name="battery_advance_info_negative_feedback_description">უარყოფითი გამოხმაურება</string>
+    <string name="battery_advance_info_negative_feedback_type_1">არასწორია</string>
+    <string name="battery_advance_info_negative_feedback_type_2">არ არის სიღრმისეული</string>
+    <string name="battery_advance_info_negative_feedback_type_3">რთულად გასაგებია</string>
+    <string name="battery_advance_info_negative_feedback_type_4">მოქმედებები არ არის სასარგებლო</string>
+    <string name="battery_advance_info_negative_feedback_type_5">აკლია ინფორმაცია</string>
+    <string name="battery_advance_info_no_response_error">%1$s არ პასუხობს შეამოწმეთ მოგვიანებით.</string>
+    <string name="battery_advance_info_positive_feedback_description">დადებითი გამოხმაურება</string>
+    <string name="battery_advance_info_positive_feedback_type_1">ზუსტია</string>
+    <string name="battery_advance_info_positive_feedback_type_2">სიღრმისეულია</string>
+    <string name="battery_advance_info_positive_feedback_type_3">მარტივად გასაგებია</string>
+    <string name="battery_advance_info_positive_feedback_type_4">მოქმედებები სასარგებლოა</string>
+    <string name="battery_advance_info_settings_footer">"ბატარეის მუშაობის ჩვეულებრივი ხანგრძლივობა გამოითვლება თქვენი ბოლო 14 დღის აქტივობის მიხედვით.
+სისტემური აპები აუცილებელი პროგრამული უზრუნველყოფებია თქვენი Pixel-ისთვის და მათი გამორთვა შეუძლებელია. შეჯამებები მხოლოდ იმ აპებს მოიცავს, რომლებსაც აქტიურად იყენებთ."</string>
+    <string name="battery_advance_info_since_last_full_charge">შეჯამება ბოლო სრული დატენიდან</string>
+    <string name="battery_advance_info_update_action">განახლება Google Play Store-ში</string>
+    <string name="battery_advance_info_version_error">შეჯამების სანახავად განაახლეთ %1$s აპი</string>
+    <string name="battery_advance_info_wifi_error">დაუკავშირდით Wi-Fi-ს Gemini Nano-ს განახლებისა და შეჯამების სანახავად</string>
     <string name="battery_saver_reminder_category">შეხსენებები</string>
     <string name="battery_saver_reminder_switch_summary">მიიღეთ შეხსენებები, როდესაც ბატარეა იცლება</string>
     <string name="battery_saver_reminder_switch_title">ბატარეის დამზოგის შეხსენებები</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">განბლოკვის გასამარტივებლად გამოიყენეთ ანაბეჭდით განბლოკვა სახით განბლოკვასთან ერთად</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">ანაბეჭდით განბლოკვის დაყენება</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">ანაბეჭდით განბლოკვის დაყენება სამსახურისთვის</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">განბლოკვის გასამარტივებლად დააყენეთ სახით განბლოკვა</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">განბლოკვის გასამარტივებლად დააყენეთ ანაბეჭდით განბლოკვა</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">გაუქმება</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">მოწყობილობის პარამეტრები</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">დიაგნოსტიკის გაშვება</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">დატენვის დასრულების დრო: %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">უსადენო დატენა დასრულებულია •</string>
     <string name="charging_optimization_wireless_remaining_time_label">უსადენო დატენვის დასრულების დრო: %1$s •</string>
+    <string name="charging_string_battery_charging">ექსტრემალური დატენა</string>
+    <string name="charging_string_battery_charging_summary">%1$s - ექსტრემალური დატენა</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s — ექსტრემალური დატენა — სრულად დატენის დრო: %2$s</string>
+    <string name="charging_string_battery_charging_with_time">ექსტრემალური დატენა • სრულად დატენის დრო: %1$s</string>
     <string name="clear_calling_footer">"თქვენი კონფიდენციალურობის დასაცავად, სუფთა აუდიო არ უგზავნის Google-ს აუდიოს ან საუბრებს.
 
 სუფთა აუდიო მუშაობს Wi-Fi დარეკვისას და ქსელების უმეტესობაში, მაგრამ მიუწვდომელია 3G ქსელებისთვის."</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">შეტყობინებების მიღება</string>
     <string name="connectivity_helper_d2d_summary">შეატყობინეთ თანამოსაუბრეს, როდესაც თქვენს ტელეფონს ზარის განმავლობაში კავშირის პრობლემები აქვს</string>
     <string name="connectivity_helper_d2d_title">კავშირის ინფორმაციის გაზიარება</string>
-    <string name="connectivity_helper_footnote">შეგიძლიათ, თანამოსაუბრეს გაუზიაროთ კავშირის ინფორმაცია, როდესაც ის მხარდაჭერილი მოწყობილობით და ქსელით სარგებლობს</string>
+    <string name="connectivity_helper_footnote">შეგიძლიათ, აბონენტს გაუზიაროთ კავშირის ინფორმაცია, როდესაც ის მხარდაჭერილი მოწყობილობით და ქსელით სარგებლობს</string>
+    <string name="contextual_cursor_dashboard_summary">მიუთითეთ და აირჩიეთ ობიექტები ეკრანზე, რათა დასვათ კითხვები, შეადაროთ ან შექმნათ Gemini-ს მეშვეობით</string>
+    <string name="contextual_cursor_footer_text">ჯადოსნური კურსორის გამოსაყენებლად დააყენეთ Google აპი, როგორც <annotation key="url">ნაგულისხმევი დახმარების აპი</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">ჯადოსნური კურსორი მიუწვდომელია 13 წლამდე ასაკის მომხმარებელთა ანგარიშებისთვის. <annotation key="url">შეიტყვეთ მეტი ჯადოსნური კურსორის შესახებ</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">ჯადოსნური კურსორის გასააქტიურებლად შეარხიეთ კურსორი</string>
+    <string name="contextual_cursor_preferences_category">პარამეტრები</string>
+    <string name="contextual_cursor_shortcut_title">კლავიატურის მალსახმობი</string>
+    <string name="contextual_cursor_speed_summary">„ჯადოსნური კურსორის“ გასააქტიურებლად მოირგეთ კურსორის შერხევის მგრძნობიარობა</string>
+    <string name="contextual_cursor_speed_title">კურსორის შერხევის მგრძნობიარობა</string>
+    <string name="contextual_cursor_summary">მიუთითეთ და აირჩიეთ ობიექტები ეკრანზე, რათა დასვათ კითხვები, შეადაროთ ან შექმნათ რაიმე Gemini-ს მეშვეობით. LINK_BEGINშეიტყვეთ მეტი ჯადოსნური კურსორის მუშაობის პრინციპის შესახებLINK_END</string>
+    <string name="contextual_cursor_title">ჯადოსნური კურსორი</string>
     <string name="contextual_timeout_description">თუ არ იყენებთ მოწყობილობას, ავტომატურად გამორთავს ეკრანს</string>
     <string name="contextual_timeout_title">ადაპტირებული გამორთვის დრო</string>
     <string name="debugging_data_title">გამართვის მონაცემები</string>
@@ -184,13 +233,12 @@
  "<li>დაუკავშირდით Wi-Fi-ს</li>"
  "<li>ხელახლა ჩართეთ Wi-Fi დარეკვა</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">თქვენი ტელეფონი მოგვიანებით მის ჩართვას ავტომატურად ცდის.</string>
+    <string name="desktop_os_version_title">დესკტოპის ვერსია</string>
     <string name="device_hub_summary">დარწმუნდით, რომ თქვენი მოწყობილობა მაქსიმალურად ეფექტურად მუშაობს</string>
     <string name="device_hub_title">მოწყობილობის მდგომარეობა და მხარდაჭერა</string>
     <string name="discover_tips_button">მინიშნებების აღმოჩენა</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">ტელეფონი იტენება</string>
-    <string name="double_tap_screen_to_sleep_summary">ორმაგად შეეხეთ ცარიელ სივრცეს დაბლოკილ ეკრანზე, რათა გამორთოთ ეკრანი.</string>
-    <string name="double_tap_screen_to_sleep_title">ორმაგად შეეხეთ, რათა გამორთოთ ეკრანი</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">ბატარეის გაზიარება, პირუკუ უსადენო დატენა</string>
     <string name="keywords_comfort_filters">კომფორტის ფილტრები, თვალების კომფორტი, კომფორტული ხედი, ღამის განათება</string>
     <string name="keywords_contextual_screen_timeout">ეკრანი, გამორთვის დრო, ადაპტირებული, კონტექსტუალური</string>
-    <string name="keywords_double_tap_screen_to_sleep">ორმაგად შეეხეთ, რათა გადახვიდეთ ძილის რეჟიმში, დაბლოკოთ ეკრანი</string>
     <string name="keywords_hearing_devices">სმენის სირთულე, სმენის დაქვეითება, პირადი მოხმარების ხმის გამაძლიერებელი პროდუქტი (PSAP)</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, განათებები, ეფექტები, ბზინვარება, შეტყობინებები, ზარები, გაფრთხილებები, რჩეული კონტაქტები</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, განათება, ეფექტები, ბზინვარება, ასისტენტი</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, განათებები, ეფექტები, ბზინვარება, შეტყობინებები, ზარები, გაფრთხილებები</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, განათება, ეფექტები, ბზინვარება</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება, შეტყობინებები, ზარები, გაფრთხილებები, რჩეული კონტაქტები</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, სინათლის ზოლი, Glow bar, Light bar, Lightbar, განათებები, ეფექტები, ბზინვარება, შეტყობინებები, შეტყობინებები, საუბრები, გაფრთხილებები, რჩეული კონტაქტები</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება, ასისტენტი</string>
+    <string name="keywords_light_animations_settings">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება, შეტყობინებები, ზარები, გაფრთხილებები</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება</string>
     <string name="keywords_limited_warranty">გარანტია, გარანტიის მიცემა, შეზღუდული გარანტია, პირობა, შეკეთება, RMA, ჩანაცვლება</string>
     <string name="keywords_magnifier">მასშტაბირება, გადიდება, მხედველობადაქვეითებული, გადიდება, გადიდება</string>
     <string name="keywords_notification_sound">ხმა, ჰაპტიკა, ვიბრირება, ვიბრაცია, შეტყობინება, გაფრთხილება</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">სატელიტური SOS, SOS</string>
     <string name="keywords_touch_sensitivity">შეხება, მგრძნობიარობა, სენსიტიური, ეკრანის დამცავი, ფირი, რეაგირებადი, რეაგირება</string>
     <string name="keywords_touch_sensitivity_settings">შეხება, ადაპტირებული, მგრძნობიარობა, სენსიტიური, ეკრანის დამცავი, ფილმი, რეაგირებადი, რეაგირება</string>
+    <string name="keywords_unlock_with_google_account">გადაყენება, აღდგენა, განბლოკვა Google ანგარიშით, lskf აღდგენა, lskf გადაყენება</string>
     <string name="language_picker_page">ენის ამომრჩევის გვერდი</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">შეიტყვეთ მეტი</a></string>
     <string name="led_preference_title">LED ინდიკატორის ნიმუშები</string>
     <string name="legal_source_code_description">ღია კოდის სახით ხელმისაწვდომი საწყისი კოდის კომპონენტების შესახებ დეტალური ინფორმაციის ნახვა შესაძლებელია Pixel-ის დახმარების ცენტრში.</string>
     <string name="legal_source_code_title">საწყისი კოდი</string>
+    <string name="light_animations_aria_color_blue">ლურჯი</string>
+    <string name="light_animations_aria_color_cyan">ფირუზისფერი</string>
+    <string name="light_animations_aria_color_green">მწვანე</string>
+    <string name="light_animations_aria_color_orange">ნარინჯისფერი</string>
+    <string name="light_animations_aria_color_pink">ვარდისფერი</string>
+    <string name="light_animations_aria_color_purple">მეწამული</string>
+    <string name="light_animations_aria_color_red">წითელი</string>
+    <string name="light_animations_aria_color_soft_red">რბილი წითელი</string>
+    <string name="light_animations_aria_color_teal">ფირუზისფერი</string>
+    <string name="light_animations_aria_color_white">თეთრი</string>
+    <string name="light_animations_aria_color_yellow">ყვითელი</string>
+    <string name="light_animations_aria_none">განათება არაა</string>
+    <string name="light_animations_btn_done">მზადაა</string>
+    <string name="light_animations_btn_preview">გადახედვა</string>
+    <string name="light_animations_calls_only">მხოლოდ ზარები</string>
+    <string name="light_animations_calls_title">სატელეფონო ზარები</string>
     <string name="light_animations_category_when_to_use">გამოცდილების მართვა</string>
-    <string name="light_animations_description">დარჩით მომენტში კავშირის დაკარგვის გარეშე. [Pixel Glow] იყენებს დახვეწილ განათებას და ფერს თქვენი მოწყობილობის უკანა მხარეს, რათა შეგატყობინოთ მნიშვნელოვანი აქტივობის შესახებ, როდესაც ის ეკრანით ქვემოთაა.</string>
-    <string name="light_animations_favorite_calls_summary">შეუმჩნეველი განათება, როცა თქვენი რჩეული კონტაქტები გირეკავენ</string>
+    <string name="light_animations_description">არ მოწყდეთ რეალობას და შეინარჩუნეთ კავშირი. HiLight იყენებს დახვეწილ განათებას და ფერს თქვენი მოწყობილობის უკანა მხარეს, რათა შეგატყობინოთ მნიშვნელოვანი აქტივობის შესახებ, როდესაც ის ეკრანით ქვემოთაა.</string>
+    <string name="light_animations_favorite_calls_summary">ანათებს, როცა რჩეული კონტაქტები გირეკავენ</string>
     <string name="light_animations_favorite_calls_title">ზარები რჩეულებისგან</string>
+    <string name="light_animations_favorite_message_summary">ანათებს, როცა რჩეული კონტაქტები გიგზავნიან შეტყობინებებს</string>
+    <string name="light_animations_favorite_message_title">შეტყობინებები რჩეულებისგან</string>
     <string name="light_animations_feedback_summary">უკონტაქტო ინტერაქციები ვიზუალური გამოხმაურების გამოყენებით</string>
     <string name="light_animations_feedback_title">Gemini-სთან საუბარი</string>
-    <string name="light_animations_footer_note">გამოიყენეთ Pixel Glow სიფრთხილით, თუ სინათლისადმი მგრძნობიარე ხართ. თუ ჩართული გაქვთ ბლიც გაფრთხილებები, შემომავალი ზარებისთვის Pixel Glow-ს ვერ დაინახავთ.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow-ს გადახედვის ანიმაცია</string>
+    <string name="light_animations_footer_note">გამოიყენეთ HiLight სიფრთხილით, თუ განათებისადმი მგრძნობიარე ხართ. თუ ჩართული გაქვთ ბლიც გაფრთხილებები, შემომავალი ზარებისთვის HiLight-ს ვერ დაინახავთ.</string>
+    <string name="light_animations_illustration_content_description">HiLight-ის წინასწარი ვერსიის ანიმაცია</string>
+    <string name="light_animations_messages_title">Messages</string>
+    <string name="light_animations_picker_subtitle">აირჩიეთ ფერი %1$s-ისთვის</string>
+    <string name="light_animations_picker_subtitle_no_contact">ფერის არჩევა</string>
+    <string name="light_animations_picker_title">HiLight რჩეულებისთვის</string>
+    <string name="light_animations_picker_title_contact">HiLight %1$s-ისთვის</string>
+    <string name="light_animations_preview_enabled">გადახედვა ჩართულია</string>
     <string name="light_animations_summary">გამოიყენეთ სუსტი განათება და ფერი, რომ მიიღოთ ინფორმაცია, როცა თქვენი მოწყობილობა ეკრანით ქვემოთაა</string>
-    <string name="light_animations_switch_title">Pixel Glow-ს გამოყენება</string>
-    <string name="light_animations_title">Pixel-ის ბზინვარება</string>
+    <string name="light_animations_switch_title">HiLight-ის გამოყენება</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">ჩართვა</string>
+    <string name="light_animations_turn_on_in_settings">ჯერ ჩართეთ HiLight-ის პარამეტრებში</string>
     <string name="limited_warranty_introduction">შეხებით აირჩიეთ შეძენის ქვეყანა ამ მოწყობილობის გარანტიის სანახავად. გარანტია ასევე ხელმისაწვდომია აქ: g.co/devicewarranty</string>
     <string name="limited_warranty_title">შეზღუდული გარანტია</string>
     <string name="night_light_intensity_title">ინტენსივობა</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">ზარი</string>
     <string name="play_application_detail_indication_summary">განახლებების შემოწმება</string>
     <string name="play_application_update_entry_title">აპის განახლებები</string>
+    <string name="power_usage_battery_category">ბატარეა</string>
+    <string name="power_usage_charging_category">დატენა</string>
     <string name="repair_mode_active_summary">შეკეთების რეჟიმში</string>
     <string name="repair_mode_summary">უსაფრთხო გარემო მოწყობილობის შესაკეთებლად</string>
     <string name="repair_mode_title">შეკეთების რეჟიმი</string>
     <string name="request_google_account_summary">Google ანგარიშის დამატება</string>
     <string name="reset_emoney_title">Osaifu-keitai სერვისების მონაცემების წაშლა</string>
+    <string name="retail_demo_title">დემო-რეჟიმი საცალო მოვაჭრეებისთვის</string>
     <string name="reverse_charging_auto_turn_on_title">ავტომატურად ჩართვა</string>
     <string name="reverse_charging_charging_wirelessly_message">მიუწვდომელია, რადგან ტელეფონი უსადენოდ იტენება</string>
     <string name="reverse_charging_detail_charging_overheat_message">მოწყობილობა არ არის ხელმისაწვდომი მაღალი ტემპერატურის გამო. დაელოდეთ ტელეფონის გაგრილებას და ცადეთ ხელახლა.</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">სახით განბლოკვის დაყენება ვერ სრულდება, რადგან ტელეფონი გადახურებულია. ცადეთ მოგვიანებით, როდესაც ტელეფონი გაგრილდება.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">სახით განბლოკვის გამოტოვება</string>
     <string name="security_settings_face_enroll_too_hot_title">ტელეფონი გადახურებულია</string>
+    <string name="security_settings_fingerprint_description_no_face">თქვენი თითის ანაბეჭდები ინახება მხოლოდ მოწყობილობაზე და არ ეგზავნება Google-ს.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">გამოიყენეთ თქვენი ბავშვის თითის ანაბეჭდი მისი ტელეფონის განსაბლოკად ან აპებში მისი ვინაობის დასადასტურებლად</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">თქვენი ბავშვის თითის ანაბეჭდები მხოლოდ მოწყობილობაზე ინახება და არ ეგზავნება Google-ს</string>
     <string name="setup_suggestion_summary">დარჩა რამდენიმე ეტაპი</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">სპექტრის სიჩქარის გაძლიერება</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">გაუგზავნეთ შეტყობინება გადაუდებელი დახმარების სამსახურებს, როცა ვერ უკავშირდებით მობილურ ან Wi-Fi ქსელს</string>
+    <string name="supervision_twa_warning">ითვლება Chrome-ში გატარებულ დროდ</string>
     <string name="suw_limited_warranty_title">შეზღუდული გარანტია</string>
     <string name="suw_warranty_next_button_text">შემდეგ</string>
     <string name="suw_warranty_ok_button_text">კარგი</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">ეკრანის დამცავის რეჟიმი</string>
     <string name="touch_sensitivity_title_v2">გაზრდილი მგრძნობიარობა</string>
     <string name="traffic_light_face_enrolling_title_accessibility">დაიჭირეთ ტელეფონი სახის წინ</string>
+    <string name="unlock_with_account_toggle_summary">თუ PIN-კოდი ან პაროლი დაგავიწყდათ, განბლოკეთ მოწყობილობა მიბმული Google ანგარიშის გამოყენებით.</string>
+    <string name="unlock_with_account_toggle_title">Google ანგარიშით განბლოკვა</string>
+    <string name="unsupported_language_both_message">TalkBack და „მონიშვნა წარმოსათქმელად“ %1$s-ში არ არის ხელმისაწვდომი. თუ ამ ენას აირჩევთ, ისინი გამოირთვება.</string>
+    <string name="unsupported_language_both_title">გსურთ ეკრანის წამკითხველის გამორთვა?</string>
+    <string name="unsupported_language_dialog_cancel">გაუქმება</string>
+    <string name="unsupported_language_dialog_turn_off">გამორთვა</string>
+    <string name="unsupported_language_select_to_speak_message">„მონიშვნა წარმოსათქმელად“ %1$s-ში არ არის ხელმისაწვდომი. თუ ამ ენას აირჩევთ, „მონიშვნა წარმოსათქმელად“ გამოირთვება.</string>
+    <string name="unsupported_language_select_to_speak_title">გსურთ ფუნქციის „მონიშვნა წარმოსათქმელად“ გამორთვა?</string>
+    <string name="unsupported_language_talkback_message">TalkBack არ არის ხელმისაწვდომი %1$s-ში. თუ ამ ენას აირჩევთ, TalkBack გამოირთვება.</string>
+    <string name="unsupported_language_talkback_title">გსურთ Talkback-ის გამორთვა?</string>
+    <string name="use_contextual_cursor_title">ჯადოსნური კურსორის გამოყენება</string>
     <string name="vpn_app_bypass">არჩეული აპების გამორიცხვა</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">მიმდინარე ოპერატორის აპები</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">გამოირიცხოს %1$d ოპერატორის აპი VPN-იდან?</string>

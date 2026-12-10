@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Hesab əlavə edin</string>
     <string name="onboarding_add_location">Məkan əlavə edin</string>
+    <string name="onboarding_add_specific_address_v2">Xüsusi ünvan əlavə edin</string>
     <string name="onboarding_address_confirm_introduction">Ünvanların, o cümlədən əvvəlcədən yadda saxlanılan ünvanların dəqiq və aktual olduğunu təsdiqləyin. Bu sizə tranzit güncəllənmələrini təqdim etmək üçün tələb olunur.</string>
     <string name="onboarding_address_error_dialog_message">Bu sizə evdə və ya işdə olarkən gediş-gəlişinizlə bağlı vaxtında tranzit güncəllənmələri almağa imkan verəcək</string>
     <string name="onboarding_address_error_dialog_title">Davam etmək üçün ev və iş məkanlarını ayarlayın</string>
     <string name="onboarding_address_introduction">Bu sizə evdə və ya işdə olarkən gediş-gəlişinizlə bağlı vaxtında tranzit güncəllənmələri almağa imkan verəcək.</string>
     <string name="onboarding_address_introduction_link">Ev və iş ünvanlarınız haqqında daha çox məlumat əldə edin</string>
+    <string name="onboarding_address_introduction_v2">Evdə və ya işdə olarkən vaxtında tranzit güncəllənmələri əldə etmək üçün Xəritə ilə eyni Google Hesabından və xüsusi ünvandan istifadə edin.</string>
     <string name="onboarding_allset_introduction">Gediş-gəliş vaxtlarınızı öyrəndikcə kilid ekranı bildirişləri daha faydalı olacaq.</string>
+    <string name="onboarding_allset_introduction_detailed">Gediş-gəliş vaxtlarınızı öyrəndikcə kilid ekranı bildirişləri daha faydalı olacaq. Bu ayarları istənilən vaxt Ayarlar > Rejimlər > Tranzit rejimi bölməsində tənzimləyə bilərsiniz.</string>
     <string name="onboarding_allset_title">Hər şey hazırdır!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Məkan icazələri haqqında ətraflı məlumat</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Cihazınızda nəqliyyat gediş-gəliş yeniliklərini əldə etmək üçün Google Xəritə tətbiqinin arxa fon məkanı ayarlarını \"Həmişə icazə verin\" və \"Dəqiq məkandan istifadə edin\" olaraq güncəlləyin.</string>
@@ -27,6 +30,7 @@ Bu ayarın dəyişdirilməsi digər Xəritə funksiyalarına təsir edə bilər.
     <string name="onboarding_background_location_negative_title">Arxa fon məkanı aktivdir</string>
     <string name="onboarding_background_location_positive_content">Evdə və ya işdə olarkən Google-un vaxtında nəqliyyat məlumatları göndərməsinə icazə vermək üçün Ayarlarda aktiv edin.</string>
     <string name="onboarding_background_location_positive_title">Arxa fon məkanı deaktivdir</string>
+    <string name="onboarding_button_adjust_settings">Ayarları tənzimləyin</string>
     <string name="onboarding_button_close">Bağlayın</string>
     <string name="onboarding_button_done">Hazırdır</string>
     <string name="onboarding_button_next">Növbəti</string>
@@ -34,6 +38,7 @@ Bu ayarın dəyişdirilməsi digər Xəritə funksiyalarına təsir edə bilər.
     <string name="onboarding_button_skip">Ötürün</string>
     <string name="onboarding_button_to_google_wallet">Google Pulqabıya keçin</string>
     <string name="onboarding_choose_account">Hesab seçin</string>
+    <string name="onboarding_choose_account_v2">Hesab seçin</string>
     <string name="onboarding_confirm_location">Ev və iş məkanlarını təsdiqləyin</string>
     <string name="onboarding_confirm_permissions">Məkan ayarlarını təsdiqləyin</string>
     <string name="onboarding_enable_location_dialog_message">Cihazda məkan deaktiv edilib. Google-un gediş-gəliş məlumatlarınızı əldə etməsi üçün onu aktivləşdirin.</string>
@@ -47,6 +52,7 @@ Bu ayarın dəyişdirilməsi digər Xəritə funksiyalarına təsir edə bilər.
     <string name="onboarding_finish_title">Profil yaradılır</string>
     <string name="onboarding_get_started">Başlayın</string>
     <string name="onboarding_home_address">Ev ünvanı</string>
+    <string name="onboarding_home_location_v2">Evin məkanı</string>
     <string name="onboarding_introduction_alternative_sentence_content">Gediş-gəlişiniz haqqında vaxtında nəqliyyat yenilikləri əldə etmək üçün ev və iş məkanları ayarlayın</string>
     <string name="onboarding_introduction_first_sentence_content">Əsas səhifə və kilidli ekranda real vaxt yenilikləri ilə nəqliyyat təcrübənizi optimallaşdırın</string>
     <string name="onboarding_introduction_first_sentence_title">Sürətli və problemsiz</string>
@@ -85,6 +91,7 @@ Bu problem müvəqqəti ola bilər. Yenidən cəhd edin və ya başqa Wi-Fi şə
     <string name="onboarding_transit_mode_vibrate_only">Sadəcə vibrasiya</string>
     <string name="onboarding_transit_mode_volume_introduction">İctimai nəqliyyatda olarkən səs səviyyəsini tənzimləyin</string>
     <string name="onboarding_work_address">İş ünvanı</string>
+    <string name="onboarding_work_location_v2">İşin məkanı</string>
     <string name="transit_mode_connectivity_settings_category">Nəqliyyat zamanı bağlantı</string>
     <string name="transit_mode_footer_introduction">Gediş vaxtları, gecikmələr və alternativ marşrutlar haqqında real vaxt yenilikləri ilə gediş-gəliş zamanı bir addım öndə olun.</string>
     <string name="transit_mode_footer_learn_more_text">Gediş-gəliş bildirişlərini ayarlayın</string>

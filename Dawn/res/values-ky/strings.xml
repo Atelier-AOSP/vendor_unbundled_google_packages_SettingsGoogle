@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Аккаунт кошуу</string>
     <string name="onboarding_add_location">Жер кошуу</string>
+    <string name="onboarding_add_specific_address_v2">Белгилүү бир даректи кошуу</string>
     <string name="onboarding_address_confirm_introduction">Буга чейин сакталган жана учурдагы даректериңиз туура экенин ырастаңыз. Бул коомдук унаа боюнча жаңыртууларды көрсөтүү үчүн керек.</string>
     <string name="onboarding_address_error_dialog_message">Бул үйдө же жумушта болгонуңузда, күнүмдүк жол жөнүндө жаңыртууларды өз убагында алууга мүмкүнчүлүк берет</string>
     <string name="onboarding_address_error_dialog_title">Улантуу үчүн үйүңүздүн жана иштеген жериңиздин дарегин көрсөтүңүз</string>
     <string name="onboarding_address_introduction">Буд үйдө же жумушта болгонуңузда, басып өткөн аралык жөнүндө жаңыртууларды өз убагында алууга мүмкүнчүлүк берет.</string>
     <string name="onboarding_address_introduction_link">Үй жана жумуш дареги жөнүндө кеңири маалымат алыңыз</string>
+    <string name="onboarding_address_introduction_v2">Үйдө же жумушта болгонуңузда коомдук унаа тууралуу маалыматты өз убагында алуу үчүн Карталардагы Google аккаунтун жана белгилүү бир даректи колдонуңуз.</string>
     <string name="onboarding_allset_introduction">Кулпуланган экрандагы билдирмелер күнүмдүк жолго кеткен убакытты үйрөнгөндөн кийин пайдалуураак болот.</string>
+    <string name="onboarding_allset_introduction_detailed">Кулпуланган экрандагы билдирмелер күнүмдүк жолго кеткен убакытты үйрөнгөндөн кийин пайдалуураак болот. Бул параметрлерди каалаган убакта Параметрлер > Режимдер > Коомдук унаа режиминен тууралай аласыз.</string>
     <string name="onboarding_allset_title">Баары даяр!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Жүргөн жерди аныктоо уруксаттары жөнүндө кеңири маалымат</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Коомдук унаа менен басып өткөн жол боюнча жаңыртууларды алуу үчүн Google Карталардагы фондук режимде жайгашкан жерди аныктоо параметрлерин жаңыртып, \"Ар дайым уруксат берүү\" жана \"Так даректи колдонуу\" параметрлерине өзгөртүңүз.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Фондук режимде жайгашкан жерди аныктоо күйүк</string>
     <string name="onboarding_background_location_positive_content">"Google'дун коомдук унаа тууралуу маалыматты үйдө же жумушута болгонуңузда өз убагында алуу үчүн муну Параметрлерден күйгүзүңүз."</string>
     <string name="onboarding_background_location_positive_title">Жайгашкан жерди фондо аныктоо өчүк</string>
+    <string name="onboarding_button_adjust_settings">Параметрлерди тууралоо</string>
     <string name="onboarding_button_close">Жабуу</string>
     <string name="onboarding_button_done">Бүттү</string>
     <string name="onboarding_button_next">Кийинки</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Өткөрүп жиберүү</string>
     <string name="onboarding_button_to_google_wallet">Google Капчыкка өтүү</string>
     <string name="onboarding_choose_account">Аккаунт тандаңыз</string>
+    <string name="onboarding_choose_account_v2">Аккаунт тандоо</string>
     <string name="onboarding_confirm_location">Үй жана иштеген жерди ырастоо</string>
     <string name="onboarding_confirm_permissions">Жайгашкан жерди аныктоо параметрлерин ырастоо</string>
     <string name="onboarding_enable_location_dialog_message">Түзмөктүн турган жерин аныктоо өчүк. Google жумушка чейинки басып өткөн күнүмдүк жерлериңиздин чоо-жайын көрө алышы үчүн аны күйгүзүңүз.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Профиль түзүлүүдө</string>
     <string name="onboarding_get_started">Баштадык</string>
     <string name="onboarding_home_address">Үй дареги</string>
+    <string name="onboarding_home_location_v2">Үй дареги</string>
     <string name="onboarding_introduction_alternative_sentence_content">Күнүмдүк жолдогу коомдук унаанын жаңыртууларын убагында алуу үчүн үй менен жумуштун дарегин тууралаңыз</string>
     <string name="onboarding_introduction_first_sentence_content">Коомдук унаа менен басып өткөн жолуңузду анык убакытта башкы жана кулпуланган экраныңызда анык убакыттагы жаңыртуулар менен оптималдаштырыңыз</string>
     <string name="onboarding_introduction_first_sentence_title">Тез жана үзгүлтүксүз</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Дирилдөө гана</string>
     <string name="onboarding_transit_mode_volume_introduction">Коомдук унаада жүргөндө үн параметрелерин тууралаңыз</string>
     <string name="onboarding_work_address">Жумуш дареги</string>
+    <string name="onboarding_work_location_v2">Иштеген жери</string>
     <string name="transit_mode_connectivity_settings_category">Коомдук унаадагы байланыш</string>
     <string name="transit_mode_footer_introduction">Күнүмдүк сапарларыңыз, анын ичинде жөнөп кетүү убакыттары, кечигүүлөр жана кошумча маршруттар боюнча жаңыртууларды заматта алыңыз.</string>
     <string name="transit_mode_footer_learn_more_text">Күнүмдүк жол боюнча билдирмелерди тууралоо</string>

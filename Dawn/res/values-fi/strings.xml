@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Lisää tili</string>
     <string name="onboarding_add_location">Lisää sijainti</string>
+    <string name="onboarding_add_specific_address_v2">Lisää tarkka osoite</string>
     <string name="onboarding_address_confirm_introduction">Vahvista, että osoitteesi ovat ajan tasalla ja oikein, myös aiemmin tallennetut osoitteet. Tämä on tarpeen, jotta voit saada päivityksiä julkisesta liikenteestä.</string>
-    <string name="onboarding_address_error_dialog_message">Saat ajantasaiset julkisen liikenteen päivitykset työmatkasta, kun olet vielä kotona tai töissä</string>
+    <string name="onboarding_address_error_dialog_message">Saat julkisen liikenteen päivitykset työmatkasta oikeaan aikaan, kun olet vielä kotona tai töissä</string>
     <string name="onboarding_address_error_dialog_title">Jatka lisäämällä kodin ja työpaikan sijainnit</string>
     <string name="onboarding_address_introduction">Saat ajantasaiset julkisen liikenteen päivitykset työmatkasta, kun olet vielä kotona tai töissä.</string>
     <string name="onboarding_address_introduction_link">Lue lisää koti- ja työosoitteista</string>
+    <string name="onboarding_address_introduction_v2">Käytä samaa Google-tiliä kuin Maps ja lisää tarkka osoite, niin saat julkisen liikenteen päivityksiä oikeaan aikaan, kun olet kotona tai töissä.</string>
     <string name="onboarding_allset_introduction">Lukitusnäytön ilmoitukset muuttuvat hyödyllisemmiksi, kun ne oppivat työmatkasi.</string>
+    <string name="onboarding_allset_introduction_detailed">Lukitusnäytön ilmoitukset muuttuvat hyödyllisemmiksi, kun ne oppivat työmatkasi. Voit muuttaa asetuksia milloin tahansa kohdasta Asetukset > Tilat > Joukkoliikennetila.</string>
     <string name="onboarding_allset_title">Valmista!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Lue lisää sijaintiluvista</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Jos haluat saada julkisen liikenteen työmatkapäivityksiä laitteellesi, päivitä Google Mapsin taustasijaintiasetuksiksi \"Salli aina\" ja \"Käytä tarkkaa sijaintia\".</string>
@@ -18,15 +21,16 @@
     <string name="onboarding_background_location_bottom_sheet_dialog_positive">Asetukset</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_title">Pääsy sijaintiin tarvitaan</string>
     <string name="onboarding_background_location_button">Asetukset</string>
-    <string name="onboarding_background_location_dialog_message">"Poista seuraavalla näytöllä kohdan \"Salli aina\" valinta, jos haluat muuttaa sitä, miten Maps saa pääsyn sijaintiin.
+    <string name="onboarding_background_location_dialog_message">"Poista \"Salli aina\" -valinta seuraavasta näkymästä, jos haluat muuttaa Mapsin pääsyä sijaintiisi.
 
 Tämän asetuksen muuttaminen voi vaikuttaa muihin Mapsin ominaisuuksiin."</string>
     <string name="onboarding_background_location_dialog_positive">Avaa Asetukset</string>
     <string name="onboarding_background_location_dialog_title">Avataanko Google Maps -sijaintiasetukset?</string>
-    <string name="onboarding_background_location_negative_content">Pidä tämä päällä, jotta Google voi lähettää ajankohtaisia julkisen liikenteen tietoja, kun olet kotona tai töissä.</string>
+    <string name="onboarding_background_location_negative_content">Pidä tämä päällä, niin saat Googlelta julkisen liikenteen ilmoituksia oikeaan aikaan, kun olet kotona tai töissä.</string>
     <string name="onboarding_background_location_negative_title">Taustasijainti on päällä</string>
-    <string name="onboarding_background_location_positive_content">Laita päälle asetuksista, jotta Google voi lähettää ajankohtaisia julkisen liikenteen tietoja, kun olet kotona tai töissä.</string>
-    <string name="onboarding_background_location_positive_title">Taustasijainti on pois päältä</string>
+    <string name="onboarding_background_location_positive_content">Laita päälle asetuksista, niin saat Googlelta julkisen liikenteen ilmoituksia oikeaan aikaan, kun olet kotona tai töissä.</string>
+    <string name="onboarding_background_location_positive_title">Taustasijainti ei ole päällä</string>
+    <string name="onboarding_button_adjust_settings">Säädä asetuksia</string>
     <string name="onboarding_button_close">Sulje</string>
     <string name="onboarding_button_done">Valmis</string>
     <string name="onboarding_button_next">Seuraava</string>
@@ -34,6 +38,7 @@ Tämän asetuksen muuttaminen voi vaikuttaa muihin Mapsin ominaisuuksiin."</stri
     <string name="onboarding_button_skip">Ohita</string>
     <string name="onboarding_button_to_google_wallet">Siirry Google Walletiin</string>
     <string name="onboarding_choose_account">Valitse tili</string>
+    <string name="onboarding_choose_account_v2">Valitse tili</string>
     <string name="onboarding_confirm_location">Kodin ja työpaikan sijaintien vahvistus</string>
     <string name="onboarding_confirm_permissions">Vahvista sijaintiasetukset</string>
     <string name="onboarding_enable_location_dialog_message">Laitteen sijainti on pois päältä. Laita se päälle, jotta Google saa pääsyn työmatkatietoihin.</string>
@@ -47,7 +52,8 @@ Tämän asetuksen muuttaminen voi vaikuttaa muihin Mapsin ominaisuuksiin."</stri
     <string name="onboarding_finish_title">Profiilin luominen</string>
     <string name="onboarding_get_started">Aloita</string>
     <string name="onboarding_home_address">Kotiosoite</string>
-    <string name="onboarding_introduction_alternative_sentence_content">Lisää kodin ja työpaikan sijainnit, niin saat ajantasaisia julkisen liikenteen päivityksiä työmatkasta</string>
+    <string name="onboarding_home_location_v2">Kodin sijainti</string>
+    <string name="onboarding_introduction_alternative_sentence_content">Lisää kodin ja työpaikan sijainnit, niin saat työmatkasta julkisen liikenteen päivityksiä oikeaan aikaan</string>
     <string name="onboarding_introduction_first_sentence_content">Optimoi matka julkisella liikenteellä reaaliaikaisilla päivityksillä aloitus- ja lukitusnäytöllä</string>
     <string name="onboarding_introduction_first_sentence_title">Nopea ja saumaton</string>
     <string name="onboarding_introduction_second_sentence_content">Vahvista sijaintiasetukset käyttöönoton aikana, jotta Google voi lähettää ennakoivia päivityksiä lähtöajoista, viivästyksistä ja vaihtoehtoisista reiteistä</string>
@@ -56,7 +62,7 @@ Tämän asetuksen muuttaminen voi vaikuttaa muihin Mapsin ominaisuuksiin."</stri
     <string name="onboarding_introduction_third_sentence_title">Synkronoitu matkan perusteella</string>
     <string name="onboarding_introduction_title">Helpommat työmatkat</string>
     <string name="onboarding_maps_timeline_button">Aikajanan asetukset</string>
-    <string name="onboarding_maps_timeline_dialog_message">Jos haluat laittaa aikajanan pois päältä, muuta asetuksia seuraavalla näytöllä.</string>
+    <string name="onboarding_maps_timeline_dialog_message">Voit halutessasi laittaa aikajanan pois päältä seuraavassa näkymässä.</string>
     <string name="onboarding_maps_timeline_dialog_title">Siirrytäänkö Google-tilin tapahtumiin?</string>
     <string name="onboarding_maps_timeline_negative_content">Pidä tämä päällä, jotta Google voi lähettää päivityksiä oikeaan aikaan työmatkahistoriaan perusteella.</string>
     <string name="onboarding_maps_timeline_negative_title">Aikajana on päällä</string>
@@ -68,7 +74,7 @@ Tämä voi olla tilapäinen ongelma. Yritä uudelleen tai yhdistä toiseen Wi-Fi
     <string name="onboarding_no_data_network_dialog_title">Jotain meni pieleen</string>
     <string name="onboarding_permission_dialog_negative">Peru</string>
     <string name="onboarding_permission_dialog_positive">Aikajanan asetukset</string>
-    <string name="onboarding_permissions_error_dialog_message">Jatkaaksesi sinun on laitettava molemmat asetukset päälle. Näin Google Maps voi päästä työmatkatietoihisi, jotta voit optimoida julkisen liikenteen käyttöä.</string>
+    <string name="onboarding_permissions_error_dialog_message">Jatkaaksesi sinun on laitettava molemmat asetukset päälle. Näin Google Mapsilla on pääsy työmatkatietoihisi ja voit optimoida julkisen liikenteen käytön.</string>
     <string name="onboarding_permissions_error_dialog_title">Vahvista molemmat sijaintiasetukset</string>
     <string name="onboarding_permissions_introduction">Salli Google Mapsille pääsy työmatkatietoihin, jotta voit optimoida julkisen liikenteen käytön. Jatkaaksesi sinun on laitettava molemmat asetukset päälle.</string>
     <string name="onboarding_set_location">Lisää koti- ja työsijainnit</string>
@@ -85,12 +91,13 @@ Tämä voi olla tilapäinen ongelma. Yritä uudelleen tai yhdistä toiseen Wi-Fi
     <string name="onboarding_transit_mode_vibrate_only">Vain värinä</string>
     <string name="onboarding_transit_mode_volume_introduction">Säädä äänenvoimakkuutta julkisessa liikenteessä</string>
     <string name="onboarding_work_address">Työosoite</string>
+    <string name="onboarding_work_location_v2">Työpaikan sijainti</string>
     <string name="transit_mode_connectivity_settings_category">Yhteydet matkan aikana</string>
     <string name="transit_mode_footer_introduction">Pysy ajan tasalla työmatkastasi reaaliaikaisilla lähtöaika-, viivästymis- ja vaihtoehtoreittipäivityksillä.</string>
     <string name="transit_mode_footer_learn_more_text">Ota käyttöön työmatkailmoitukset</string>
     <string name="transit_mode_settings_introduction">Aseta ajat, jolloin matkatila palaa automaattisesti päälle, ja valitse laitteen äänenvoimakkuus ja Bluetooth-asetukset.</string>
     <string name="transit_mode_settings_title">Tilan asetukset</string>
     <string name="transit_mode_subtext">Aseta esimerkiksi äänenvoimakkuus ja Bluetooth</string>
-    <string name="transit_mode_title">Julkinen liikenne</string>
+    <string name="transit_mode_title">Joukkoliikenne</string>
     <string name="transit_mode_volume_settings_category">Äänenvoimakkuusasetukset matkan aikana</string>
 </resources>

@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">একাউণ্ট যোগ দিয়ক</string>
     <string name="onboarding_add_location">এটা অৱস্থান যোগ দিয়ক</string>
+    <string name="onboarding_add_specific_address_v2">এটা নিৰ্দিষ্ট ঠিকনা যোগ দিয়ক</string>
     <string name="onboarding_address_confirm_introduction">পূৰ্বতে ছেভ কৰাবোৰকে ধৰি আপোনাৰ ঠিকনাবোৰ বৰ্তমানৰ আৰু সঠিক বুলি নিশ্চিত কৰক। আপোনাক পৰিবহণ সম্পৰ্কীয় আপডে’ট প্ৰদান কৰিবলৈ ইয়াৰ প্ৰয়োজন হয়।</string>
     <string name="onboarding_address_error_dialog_message">এইটোৱে আপুনি ঘৰত বা কৰ্মস্থানত থকাৰ সময়তো আপোনাৰ নিত্য যাত্ৰাৰ বিষয়ে সময়মতে পৰিবহণৰ আপডে’ট পাবলৈ দিব</string>
     <string name="onboarding_address_error_dialog_title">অব্যাহত ৰাখিবলৈ ঘৰ আৰু কৰ্মস্থানৰ অৱস্থান ছেট কৰক</string>
     <string name="onboarding_address_introduction">এইটোৱে আপুনি ঘৰত বা কৰ্মস্থানত থকাৰ সময়তো আপোনাৰ নিত্য যাত্ৰাৰ বিষয়ে সময়মতে পৰিবহণৰ আপডে’ট পাবলৈ দিব।</string>
     <string name="onboarding_address_introduction_link">আপোনাৰ ঘৰ আৰু কৰ্মস্থানৰ ঠিকনাৰ বিষয়ে অধিক জানক</string>
+    <string name="onboarding_address_introduction_v2">আপুনি ঘৰত বা কৰ্মস্থানত থকাৰ সময়ত সময়মতে পৰিবহণৰ আপডে’ট পাবলৈ Mapsত একেটা Google একাউণ্ট আৰু এটা নিৰ্দিষ্ট ঠিকনা ব্যৱহাৰ কৰক।</string>
     <string name="onboarding_allset_introduction">লকস্ক্ৰীনৰ জাননীসমূহে আপোনাৰ নিত্য যাত্ৰাৰ বিষয়ে জনাৰ লগে লগে সেয়া অধিক সহায়ক হৈ পৰিব।</string>
+    <string name="onboarding_allset_introduction_detailed">লকস্ক্ৰীনৰ জাননীসমূহে আপোনাৰ নিত্য যাত্ৰাৰ বিষয়ে জনাৰ লগে লগে সেয়া অধিক সহায়ক হৈ পৰিব। আপুনি যিকোনো সময়তে ছেটিং > ম’ড > ট্ৰেনজিট ম’ডত এই ছেটিংসমূহ মিলাব পাৰে।</string>
     <string name="onboarding_allset_title">আপুনি সম্পূৰ্ণ সাজু!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">অৱস্থান সম্পৰ্কীয় অনুমতিৰ বিষয়ে অধিক জানক</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">আপোনাৰ ডিভাইচত নিত্য যাত্ৰাৰ বাবে পৰিবহণ সম্পৰ্কীয় আপডে’ট লাভ কৰিবলৈ, আপোনাৰ Google Mapsৰ অৱস্থানৰ নেপথ্য এক্সেছৰ ছেটিং \"সকলো সময়তে অনুমতি দিয়ক\" আৰু \"সঠিক অৱস্থান ব্যৱহাৰ কৰক\"লৈ আপডে’ট কৰক।</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">অৱস্থানৰ নেপথ্য এক্সেছ অন আছে</string>
     <string name="onboarding_background_location_positive_content">আপুনি ঘৰত বা কৰ্মস্থানত থকাৰ সময়ত Googleএ সময়মতে পৰিবহণৰ তথ্য পঠিওৱাৰ অনুমতি দিবলৈ এই ছেটিং অন কৰক।</string>
     <string name="onboarding_background_location_positive_title">নেপথ্যৰ অৱস্থান অফ আছে</string>
+    <string name="onboarding_button_adjust_settings">ছেটিং মিলাওক</string>
     <string name="onboarding_button_close">বন্ধ কৰক</string>
     <string name="onboarding_button_done">কৰা হ’ল</string>
     <string name="onboarding_button_next">পৰৱৰ্তী</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">এৰি যাওক</string>
     <string name="onboarding_button_to_google_wallet">Google Walletলৈ যাওক</string>
     <string name="onboarding_choose_account">এটা একাউণ্ট বাছনি কৰক</string>
+    <string name="onboarding_choose_account_v2">একাউণ্ট বাছনি কৰক</string>
     <string name="onboarding_confirm_location">ঘৰ আৰু কৰ্মস্থানৰ অৱস্থান নিশ্চিত কৰক</string>
     <string name="onboarding_confirm_permissions">অৱস্থানৰ ছেটিং নিশ্চিত কৰক</string>
     <string name="onboarding_enable_location_dialog_message">আপোনাৰ ডিভাইচটোৰ অৱস্থান অফ আছে। এইটো অন কৰক যাতে Googleএ আপোনাৰ নিত্য যাত্ৰাৰ সবিশেষ এক্সেছ কৰিব পাৰে।</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">প্ৰ’ফাইল সৃষ্টি কৰি থকা হৈছে</string>
     <string name="onboarding_get_started">আৰম্ভ কৰক</string>
     <string name="onboarding_home_address">ঘৰৰ ঠিকনা</string>
+    <string name="onboarding_home_location_v2">ঘৰৰ অৱস্থান</string>
     <string name="onboarding_introduction_alternative_sentence_content">আপোনাৰ নিত্য যাত্ৰাৰ বিষয়ে সময়মতে পৰিবহণৰ আপডে’টসমূহ পাবলৈ ঘৰ আৰু কৰ্মস্থানৰ অৱস্থান ছেট কৰক</string>
     <string name="onboarding_introduction_first_sentence_content">আপোনাৰ ঘৰ আৰু লক স্ক্ৰীনত ৰিয়েল-টাইম আপডে’টসমূহৰ সৈতে আপোনাৰ পৰিবহণৰ অভিজ্ঞতা অপ্টিমাইজ কৰক</string>
     <string name="onboarding_introduction_first_sentence_title">দ্ৰুত আৰু বাধাহীন</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">কেৱল কম্পন</string>
     <string name="onboarding_transit_mode_volume_introduction">আপুনি ৰাজহুৱা পৰিবহণত থকাৰ সময়ত ভলিউম ছেটিং মিলাওক</string>
     <string name="onboarding_work_address">কৰ্মস্থানৰ ঠিকনা</string>
+    <string name="onboarding_work_location_v2">কৰ্মস্থানৰ অৱস্থান</string>
     <string name="transit_mode_connectivity_settings_category">পৰিবহণৰ সময়ত সংযোগ</string>
     <string name="transit_mode_footer_introduction">প্ৰস্থানৰ সময়, বিলম্ব আৰু বিকল্প পথ সম্পৰ্কীয় ৰিয়েল টাইমৰ আপডে’ট পাই আপোনাৰ নিত্য যাত্ৰাৰ ক্ষেত্ৰ আপ টু ডেট হৈ থাকক।</string>
     <string name="transit_mode_footer_learn_more_text">নিত্য যাত্ৰাৰ জাননী ছেট আপ কৰক</string>

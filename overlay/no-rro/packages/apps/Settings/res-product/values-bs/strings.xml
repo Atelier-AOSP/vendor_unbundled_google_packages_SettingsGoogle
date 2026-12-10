@@ -69,7 +69,15 @@
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">Vi i vaše dijete možete u svakom trenutku u Postavkama izbrisati model lica djeteta ili isključiti otključavanje licem. Modeli lica će biti pohranjeni na tabletu dok se ne izbrišu.&lt;br&gt;&lt;br&gt;Saznajte više na &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;.</string>
 
     <!-- Footer description shown on face settings page. -->
-    <string name="security_settings_face_footer_description_class3" product="default">Koristite lice da otključate telefon ili potvrdite identitet, npr. kada se prijavljujete u aplikacije ili odobravate kupovinu.\n\nImajte na umu:\nU datom trenutku možete imati postavljeno samo jedno lice. Da dodate drugo lice, izbrišite postojeće.\n\nGledanjem u telefon možete ga otključati kada to ne namjeravate.\n\nTelefon može otključati neko ko vam jako sliči, poput identičnog brata ili sestre.\n</string>
+    <string name="security_settings_face_footer_description_class3" product="default">"Koristite lice da otključate telefon ili potvrdite identitet, npr. kada se prijavljujete u aplikacije ili odobravate kupovinu.
+
+Imajte na umu:
+U datom trenutku možete imati postavljeno samo jedno lice. Da dodate drugo lice, izbrišite postojeće.
+
+Telefon možete otključati ako pogledate u njega čak i ako vam to nije bila namjera.
+
+Telefon može otključati osoba koja mnogo liči na vas, npr. identični blizanac.
+"</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">Kada koristite Pixel Imprint, za ažuriranje modela otiska prsta se koriste slike. Slike koje se koriste za kreiranje modela vašeg otiska prsta se nikada ne pohranjuju, ali model otiska prsta se sigurno pohranjuje na vašem telefonu i nikada ga ne napušta. Cjelokupna obrada se vrši sigurno na vašem telefonu.</string>

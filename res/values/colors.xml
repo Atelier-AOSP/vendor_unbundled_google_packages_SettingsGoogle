@@ -30,6 +30,10 @@
     <color name="face_pill_pulsing">#bdc1c6</color>
     <color name="face_pill_shrinked">#4285f4</color>
     <color name="face_progress_bar_complete">#1a73e8</color>
+    <color name="keyboard_shortcut_icon_background">@android:color/system_surface_dim_light</color>
+    <color name="keyboard_shortcut_icon_foreground">@android:color/system_on_surface_variant_light</color>
+    <color name="loading_bar_primary">@android:color/system_primary_container_light</color>
+    <color name="loading_bar_tertiary">@android:color/system_tertiary_container_light</color>
     <color name="security_green">#1e8e3e</color>
     <color name="security_red">#d93025</color>
     <color name="security_status_unfilled_wedge">#dadce0</color>

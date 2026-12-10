@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">खाते जोडा</string>
     <string name="onboarding_add_location">स्थान जोडा</string>
+    <string name="onboarding_add_specific_address_v2">विशिष्ट पत्ता जोडा</string>
     <string name="onboarding_address_confirm_introduction">तुमचा पत्ता सद्य आणि अचूक असल्याचे कन्फर्म करा, यामध्ये पूर्वी सेव्ह केलेले पत्ते समाविष्ट आहेत. हे तुम्हाला परिवहनाशी संबंधित अपडेट देण्यासाठी आवश्यक आहे.</string>
     <string name="onboarding_address_error_dialog_message">हे तुम्ही घरी असताना किंवा कामावर असताना, तुम्हाला तुमच्या प्रवासाविषयी वेळोवेळी परिवहनाशी संबंधित अपडेट मिळवण्याची अनुमती देईल</string>
     <string name="onboarding_address_error_dialog_title">पुढे सुरू ठेवण्यासाठी घर आणि कामाची स्थाने सेट करा</string>
     <string name="onboarding_address_introduction">हे तुम्ही घरी असताना किंवा कामावर असताना, तुम्हाला तुमच्या प्रवासाबद्दल वेळेवर परिवहनाशी संबंधित अपडेट मिळवण्याची अनुमती देईल.</string>
     <string name="onboarding_address_introduction_link">तुमच्या घराबद्दल आणि ऑफिसच्या पत्त्याबद्दल अधिक जाणून घ्या</string>
+    <string name="onboarding_address_introduction_v2">तुम्ही घरी किंवा कामावर असताना परिवहनासंबंधित अपडेट वेळेवर मिळवण्यासाठी Maps वर असणारे Google खाते आणि विशिष्ट पत्ता वापरा.</string>
     <string name="onboarding_allset_introduction">तुमच्या प्रवासाविषयी जाणून घेतल्यावर लॉकस्क्रीनसंबंधित नोटिफिकेशन आणखी उपयुक्त ठरतील.</string>
+    <string name="onboarding_allset_introduction_detailed">तुमच्या प्रवासाविषयी जाणून घेतल्यावर लॉक स्क्रीनसंबंधित नोटिफिकेशन आणखी उपयुक्त ठरतील. तुम्ही ही सेटिंग्ज सेटिंग्ज > मोड > प्रवासी मोडमध्ये कधीही अ‍ॅडजस्ट करू शकता.</string>
     <string name="onboarding_allset_title">तुम्ही पूर्णपणे तयार आहात!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">स्थान परवानग्यांबद्दल अधिक जाणून घ्या</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">तुमच्या डिव्हाइसवर परिवहनाशी संबंधित प्रवासाचे अपडेट मिळवण्यासाठी, तुमच्या Google Maps च्या बॅकग्राउंड स्थान सेटिंग्ज \"नेहमी अनुमती द्या\" आणि \"अचूक स्थान वापरा\" वर अपडेट करा.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">बॅकग्राउंड स्थान सुरू आहे</string>
     <string name="onboarding_background_location_positive_content">तुम्ही घरी किंवा कामावर असताना Google ला वेळेवर परिवहनाशी संबंधित माहिती पाठवण्याची अनुमती देण्यासाठी सेटिंग्जमध्ये सुरू करा.</string>
     <string name="onboarding_background_location_positive_title">बॅकग्राउंड स्थान बंद आहे</string>
+    <string name="onboarding_button_adjust_settings">सेटिंग्ज समायोजित करा</string>
     <string name="onboarding_button_close">बंद करा</string>
     <string name="onboarding_button_done">पूर्ण झाले</string>
     <string name="onboarding_button_next">पुढील</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">वगळा</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet वर जा</string>
     <string name="onboarding_choose_account">खाते निवडा</string>
+    <string name="onboarding_choose_account_v2">खाते निवडा</string>
     <string name="onboarding_confirm_location">घर आणि कामाचे स्थान कन्फर्म करा</string>
     <string name="onboarding_confirm_permissions">स्थान सेटिंग्ज कन्फर्म करा</string>
     <string name="onboarding_enable_location_dialog_message">तुमच्या डिव्हाइसचे स्थान बंद केलेले आहे. ते सुरू करा, जेणेकरून Google तुमच्या प्रवासाचे तपशील अ‍ॅक्सेस करू शकेल.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">प्रोफाइल तयार करत आहे</string>
     <string name="onboarding_get_started">सुरुवात करा</string>
     <string name="onboarding_home_address">घराचा पत्ता</string>
+    <string name="onboarding_home_location_v2">घराचे स्थान</string>
     <string name="onboarding_introduction_alternative_sentence_content">तुमच्या प्रवासाविषयी वेळोवेळी परिवहन अपडेट मिळवण्यासाठी घर आणि कामाची स्थाने सेट करा</string>
     <string name="onboarding_introduction_first_sentence_content">तुमच्या होम आणि लॉक स्क्रीनवरील रीअल-टाइम अपडेटसह तुमचा परिवहनाचा अनुभव ऑप्टिमाइझ करा</string>
     <string name="onboarding_introduction_first_sentence_title">जलद आणि अखंड</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">फक्त व्हायब्रेशन</string>
     <string name="onboarding_transit_mode_volume_introduction">सार्वजनिक वाहतुकीमध्ये असताना व्हॉल्यूम सेटिंग्ज अ‍ॅडजस्ट करा</string>
     <string name="onboarding_work_address">ऑफिसचा पत्ता</string>
+    <string name="onboarding_work_location_v2">कामाचे स्थान</string>
     <string name="transit_mode_connectivity_settings_category">परिवहनादरम्यान कनेक्टिव्हिटी</string>
     <string name="transit_mode_footer_introduction">प्रस्थानाची वेळ, विलंब आणि पर्यायी मार्गांशी संबंधित रीअल-टाइम अपडेटसह तुमच्या प्रवासाची पूर्वतयारी करा.</string>
     <string name="transit_mode_footer_learn_more_text">प्रवासाशी संबंधित नोटिफिकेशन सेट करा</string>

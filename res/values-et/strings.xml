@@ -35,6 +35,39 @@ Juurdepääsu andmisel lubatakse sellel rakendusel "<b>automaatselt koguda ja la
 Juurdepääsu eemaldamisel peab rakendus iga konkreetse probleemi korral taotlema teilt luba veaaruande kogumiseks ja üleslaadimiseks."</string>
     <string name="basic_battery_saver_summary">Piirab visuaalseid efekte ja taustategevusi. Lülitab sisse tumeda teema, kui see ei ole juba sisse lülitatud.</string>
     <string name="basic_battery_saver_title">Standardne akusäästja</string>
+    <string name="battery_advance_info_battery_usage_data_error">Kokkuvõte pole saadaval, kuna teie hiljutiste akuandmetega on probleem. Vaadake allpool oma kasutuse üldist ülevaadet.</string>
+    <string name="battery_advance_info_description">Vaadake rakenduste ja akukasutuse kokkuvõtet, et aku tööiga pikendada. Teie andmed jäävad privaatseks ja neid ei saadeta kunagi teie seadmest välja.</string>
+    <string name="battery_advance_info_disabled_error">Kokkuvõtte nägemiseks lubage rakendus %1$s.</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Akukasutuse kokkuvõtete kasutamine</string>
+    <string name="battery_advance_info_enabled_switch_title">Akukasutuse kokkuvõtted</string>
+    <string name="battery_advance_info_error_action">Lubage seadetes</string>
+    <string name="battery_advance_info_error_unavailable">Kokkuvõte pole saadaval. Vaadake hiljem uuesti.</string>
+    <string name="battery_advance_info_feedback_done">Aitäh tagasiside eest</string>
+    <string name="battery_advance_info_feedback_hint">Andke meile tagasisidet.</string>
+    <string name="battery_advance_info_feedback_submit">Esita</string>
+    <string name="battery_advance_info_feedback_title">Miks valisite selle hinnangu?</string>
+    <string name="battery_advance_info_feedback_type_other">Muu</string>
+    <string name="battery_advance_info_learn_more_description">Lisateave AI genereeritud sisu kohta</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano värskendamine…
+Kokkuvõte on saadaval mõne minuti pärast."</string>
+    <string name="battery_advance_info_negative_feedback_description">Negatiivne tagasiside</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Ebatäpne</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Pole sisukas</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Keeruline aru saada</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Kohvad toimingud</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Puuduv teave</string>
+    <string name="battery_advance_info_no_response_error">%1$s ei vasta. Tulge hiljem tagasi.</string>
+    <string name="battery_advance_info_positive_feedback_description">Positiivne tagasiside</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Täpne</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Sisukas</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Lihtsasti mõistetav</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Kasulikud toimingud</string>
+    <string name="battery_advance_info_settings_footer">"Tavapärane aku tööiga arvutatakse teie viimase 14 päeva tegevuse põhjal.
+Süsteemirakendused on teie Pixeli jaoks hädavajalik tarkvara ja neid ei saa välja lülitada. Lihtsustamiseks hõlmavad kokkuvõtted ainult rakendusi, mida aktiivselt kasutate."</string>
+    <string name="battery_advance_info_since_last_full_charge">Kokkuvõte alates viimasest täislaadimisest</string>
+    <string name="battery_advance_info_update_action">Värskendage Google Play poes</string>
+    <string name="battery_advance_info_version_error">Kokkuvõtte nägemiseks värskendage rakendust %1$s.</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano värskendamiseks ja kokkuvõtte nägemiseks looge ühendus WiFi-võrguga.</string>
     <string name="battery_saver_reminder_category">Meeldetuletused</string>
     <string name="battery_saver_reminder_switch_summary">Hankige meeldetuletusi, kui akutase on madal</string>
     <string name="battery_saver_reminder_switch_title">Akusäästja meeldetuletused</string>
@@ -66,10 +99,12 @@ Juurdepääsu eemaldamisel peab rakendus iga konkreetse probleemi korral taotlem
     <string name="biometric_safety_issue_setup_face_unlock_title_for_work">Tööprofiili jaoks Näoga avamise funktsiooni seadistamine</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_subtitle">Avamise hõlbustamiseks seadistage nii sõrmejäljega kui ka näoga avamine.</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title">Seadistage funktsioonid Sõrmejäljega avamine ja Näoga avamine</string>
-    <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title_for_work">Tööprofiili jaoks sõrmejäljega ja näoga avamise seadistamine</string>
+    <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title_for_work">Seadistage tööprofiili jaoks sõrmejäljega ja näoga avamine</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Avamise hõlbustamiseks kasutage koos funktsioone Sõrmejäljega avamine ja Näoga avamine</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Sõrmejäljega avamise seadistamine</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Töö jaoks sõrmejäljega avamise seadistamine</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Avamise hõlbustamiseks seadistage funktsioon Näoga avamine.</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Avamise hõlbustamiseks seadistage funktsioon Sõrmejäljega avamine.</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Tühista</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Seadme seaded</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Käita diagnostika</string>
@@ -88,6 +123,10 @@ Juurdepääsu eemaldamisel peab rakendus iga konkreetse probleemi korral taotlem
     <string name="charging_optimization_remaining_time_label">Laadimine lõpeb %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Juhtmeta laadimine on lõppenud •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Juhtmeta laadimine lõpeb %1$s •</string>
+    <string name="charging_string_battery_charging">Ekstreemlaadimine</string>
+    <string name="charging_string_battery_charging_summary">%1$s – ekstreemlaadimine</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – ekstreemlaadimine – täielikult laetud %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Ekstreemlaadimine • Täielikult laetud %1$s</string>
     <string name="clear_calling_footer">"Teie privaatsuse kaitsmiseks ei saada funktsioon Selge heliga helistamine Google'ile heli ega vestlusi.
 
 Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pole saadaval 3G-võrkudes."</string>
@@ -176,7 +215,17 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
     <string name="connectivity_helper_call_quality_title">Märguannete hankimine</string>
     <string name="connectivity_helper_d2d_summary">Teavitage teist inimest, kui teie telefonil on kõne ajal ühendusprobleeme</string>
     <string name="connectivity_helper_d2d_title">Ühendusteabe jagamine</string>
-    <string name="connectivity_helper_footnote">Saate jagada ühendusteavet, kui teine helistaja kasutab toetatud seadet ja võrku</string>
+    <string name="connectivity_helper_footnote">Saate jagada ühendusteavet, kui teine helistaja kasutab toetatud seadet ja võrku.</string>
+    <string name="contextual_cursor_dashboard_summary">Osutage ekraanil olevatele objektidele ja valige need, et Geminile küsimusi esitada või Gemini abil võrrelda või luua.</string>
+    <string name="contextual_cursor_footer_text">"Maagilise kursori kasutamiseks määrake Google'i rakendus "<annotation key="url">vaikeabirakenduseks</annotation>.</string>
+    <string name="contextual_cursor_footer_u13_text">Maagiline kursor pole saadaval alla 13-aastastele kasutajatele. <annotation key="url">Lisateave maagilise kursori kohta</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Maagilise kursori käivitamiseks liigutage kursorit</string>
+    <string name="contextual_cursor_preferences_category">Eelistused</string>
+    <string name="contextual_cursor_shortcut_title">Klaviatuuri otsetee</string>
+    <string name="contextual_cursor_speed_summary">Reguleerige, kui palju peab kursorit Maagilise kursori käivitamiseks liigutama.</string>
+    <string name="contextual_cursor_speed_title">Kursori liigutamise tundlikkus</string>
+    <string name="contextual_cursor_summary">Osutage ekraanil olevatele objektidele ja valige need, et Geminile küsimusi esitada või Gemini abil võrrelda või luua. LINK_BEGINLisateave Maagilise kursori tööpõhimõtte kohtaLINK_END</string>
+    <string name="contextual_cursor_title">Maagiline kursor</string>
     <string name="contextual_timeout_description">Lülitab teie ekraani automaatselt välja, kui te oma seadet ei kasuta</string>
     <string name="contextual_timeout_title">Kohanduv ajalõpp</string>
     <string name="debugging_data_title">Silumisandmed</string>
@@ -184,13 +233,12 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
  "<li>Looge WiFi-ühendus.</li>"
  "<li>Lülitage WiFi-kõned uuesti sisse.</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Teie telefon proovib automaatselt hiljem uuesti.</string>
+    <string name="desktop_os_version_title">Arvutiversioon</string>
     <string name="device_hub_summary">Veenduge, et teie seade toimiks parimal võimalikul tasemel</string>
     <string name="device_hub_title">Seadme seisukord ja tugi</string>
     <string name="discover_tips_button">Avastage nõuandeid</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefoni laadimine</string>
-    <string name="double_tap_screen_to_sleep_summary">Ekraani väljalülitamiseks topeltpuudutage lukustuskuval tühja ala.</string>
-    <string name="double_tap_screen_to_sleep_title">Ekraani väljalülitamiseks topeltpuudutage</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -229,7 +277,7 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
     <string name="fast_pair_device_not_found_other_device_description">Viige see seade Pixeli telefonile lähemale ja proovige uuesti.</string>
     <string name="fast_pair_device_not_found_tws_headphone_description">Avage kõrvaklappide ümbris, viige see Pixeli telefonile lähemale ja proovige uuesti.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Seadista sõrmejälg</string>
-    <string name="firmware_update_accessory_version_number_title">Lisaseadme püsivara</string>
+    <string name="firmware_update_accessory_version_number_title">Tarviku püsivara</string>
     <string name="firmware_update_status_category">Seadme püsivara olek</string>
     <string name="firmware_update_status_title">Saadaval on püsivaravärskendus</string>
     <string name="firmware_update_version_number_category">Seadme püsivara versioon</string>
@@ -243,12 +291,12 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
     <string name="keywords_battery_share_settings">aku jagamine, vastastikune juhtmeta laadimine</string>
     <string name="keywords_comfort_filters">Mugavusfiltrid, silmade mugavus, mugavuskuva, öövalgus</string>
     <string name="keywords_contextual_screen_timeout">ekraan, ajalõpp, kohanduv, kontekstuaalne</string>
-    <string name="keywords_double_tap_screen_to_sleep">unerežiimile lülitamiseks topeltpuudutage, lukustage ekraan</string>
     <string name="keywords_hearing_devices">kuulmislangusega, kuulmislangus, kuulmiskadu, isiklik helivõimendi, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, tuled, efektid, kuma, märguanded, kõned, hoiatused, lemmikkontaktid</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, tuled, efektid, kuma, assistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, tuled, efektid, kuma, märguanded, kõned, hoiatused</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, tuled, efektid, kuma</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, tuled, efektid, kuma, märguanded, kõned, hoiatused, lemmikkontaktid</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, tuled, efektid, kuma, märguanded, sõnumid, vestlused, hoiatused, lemmikkontaktid</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, tuled, efektid, kuma, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, tuled, efektid, kuma, märguanded, kõned, hoiatused</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, tuled, efektid, kuma</string>
     <string name="keywords_limited_warranty">garantii, piiratud garantii, lubadus, parandus, parandamine, remont, RMA, kaubatagastuse volitus, asendus, asendamine</string>
     <string name="keywords_magnifier">suum, suurendamine, vaegnägija, suurendus, suuremaks muutmine</string>
     <string name="keywords_notification_sound">heli, haptika, värin, vibratsioon, märguanded, hoiatus</string>
@@ -258,22 +306,49 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
     <string name="keywords_satellite_sos">satelliit-sos, sos</string>
     <string name="keywords_touch_sensitivity">puudutus, tundlikkus, tundlik, ekraanikaitse, plastikkate, reageeriv, reaktsioon</string>
     <string name="keywords_touch_sensitivity_settings">puudutus, kohanduv, tundlikkus, tundlik, ekraanikaitse, plastkate, reageeriv, reaktsioon</string>
+    <string name="keywords_unlock_with_google_account">"lähtestamine, taastamine, avamine Google'i kontoga, lskf taastamine, lskf lähtestamine"</string>
     <string name="language_picker_page">Keele valimise leht</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Lisateave</a></string>
     <string name="led_preference_title">LED-näidiku muster</string>
     <string name="legal_source_code_description">Lisateave komponentide lähtekoodi kohta muudetakse avatud lähtekoodina kättesaadavaks ja leiate selle Pixeli abikeskusest.</string>
     <string name="legal_source_code_title">Lähtekood</string>
+    <string name="light_animations_aria_color_blue">Sinine</string>
+    <string name="light_animations_aria_color_cyan">Tsüaansinine</string>
+    <string name="light_animations_aria_color_green">Roheline</string>
+    <string name="light_animations_aria_color_orange">Oranž</string>
+    <string name="light_animations_aria_color_pink">Roosa</string>
+    <string name="light_animations_aria_color_purple">Lilla</string>
+    <string name="light_animations_aria_color_red">Punane</string>
+    <string name="light_animations_aria_color_soft_red">Pehme punane</string>
+    <string name="light_animations_aria_color_teal">Sinakasroheline</string>
+    <string name="light_animations_aria_color_white">Valge</string>
+    <string name="light_animations_aria_color_yellow">Kollane</string>
+    <string name="light_animations_aria_none">Valgus puudub</string>
+    <string name="light_animations_btn_done">Valmis</string>
+    <string name="light_animations_btn_preview">Eelvaade</string>
+    <string name="light_animations_calls_only">Ainult kõned</string>
+    <string name="light_animations_calls_title">Telefonikõned</string>
     <string name="light_animations_category_when_to_use">Kasutuskogemuse haldamine</string>
-    <string name="light_animations_description">Viibige hetkes, kuid jääge kättesaadavaks. [Pixel Glow] kasutab olulistest tegevustest teavitamiseks vaevumärgatavat värvilist valgust seadme tagaküljel, kui seade lebab esiküljel.</string>
-    <string name="light_animations_favorite_calls_summary">Vaevumärgatavad tuled, kui teile helistavad lemmikkontaktid</string>
+    <string name="light_animations_description">Viibige hetkes, kuid jääge kättesaadavaks. HiLight kasutab olulistest tegevustest teavitamiseks õrna värvilist valgust seadme tagaküljel, kui seade lebab esiküljel.</string>
+    <string name="light_animations_favorite_calls_summary">Kumab, kui teile helistavad lemmikkontaktid.</string>
     <string name="light_animations_favorite_calls_title">Kõned lemmikutelt</string>
+    <string name="light_animations_favorite_message_summary">Kumab, kui teile saadavad sõnumeid teie lemmikkontaktid.</string>
+    <string name="light_animations_favorite_message_title">Sõnumid lemmikutelt</string>
     <string name="light_animations_feedback_summary">Vabakäeinteraktsioonid visuaalse tagasiside abil</string>
     <string name="light_animations_feedback_title">Geminiga rääkimine</string>
-    <string name="light_animations_footer_note">Kui olete valgustundlik, olge Pixel Glow kasutamisel ettevaatlik. Kui teil on vilkuvad märguanded sisse lülitatud, ei näe te sissetulevate kõnede puhul Pixel Glow’d.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow eelvaate animatsioon</string>
-    <string name="light_animations_summary">Hoidke end vaevumärgatava valguse ja värvi abil kursis, kui seade lamab esiküljel.</string>
-    <string name="light_animations_switch_title">Kasuta Pixel Glow’d</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_footer_note">Kui olete valgustundlik, olge HiLighti kasutamisel ettevaatlik. Kui teil on vilkuvad märguanded sisse lülitatud, ei näe te sissetulevate kõnede puhul HiLighti.</string>
+    <string name="light_animations_illustration_content_description">HiLighti eelvaate animatsioon</string>
+    <string name="light_animations_messages_title">Sõnumid</string>
+    <string name="light_animations_picker_subtitle">Valige värv valiku %1$s jaoks.</string>
+    <string name="light_animations_picker_subtitle_no_contact">Valige värv.</string>
+    <string name="light_animations_picker_title">HiLight lemmikute jaoks</string>
+    <string name="light_animations_picker_title_contact">HiLight kontaktile %1$s</string>
+    <string name="light_animations_preview_enabled">Eelvaade on lubatud</string>
+    <string name="light_animations_summary">Hoidke end õrna valguse ja värvi abil kursis, kui seade lamab esiküljel.</string>
+    <string name="light_animations_switch_title">Kasuta HiLighti</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Lülita sisse</string>
+    <string name="light_animations_turn_on_in_settings">Lülitage esmalt sisse HiLighti seadetes</string>
     <string name="limited_warranty_introduction">Selle seadme garantii vaatamiseks puudutage riiki, kust seade osteti. Garantii on saadaval ka aadressil g.co/devicewarranty</string>
     <string name="limited_warranty_title">Piiratud garantii</string>
     <string name="night_light_intensity_title">Intensiivsus</string>
@@ -302,11 +377,14 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
     <string name="phone_ringtone_title">Helin</string>
     <string name="play_application_detail_indication_summary">Kontrollige värskendusi</string>
     <string name="play_application_update_entry_title">Rakenduste värskendused</string>
+    <string name="power_usage_battery_category">Aku</string>
+    <string name="power_usage_charging_category">Laadimine</string>
     <string name="repair_mode_active_summary">Parandamisrežiimis</string>
     <string name="repair_mode_summary">Turvaline keskkond seadme parandamiseks</string>
     <string name="repair_mode_title">Parandamisrežiim</string>
     <string name="request_google_account_summary">"Lisage Google'i konto"</string>
     <string name="reset_emoney_title">Osaifu-keitai teenuste andmete kustutamine</string>
+    <string name="retail_demo_title">Poedemo</string>
     <string name="reverse_charging_auto_turn_on_title">Lülita automaatselt sisse</string>
     <string name="reverse_charging_charging_wirelessly_message">Pole saadaval, kuna telefon laeb juhtmeta</string>
     <string name="reverse_charging_detail_charging_overheat_message">Temperatuuri tõttu pole saadaval. Oodake, kuni telefon jahtub, ja proovige uuesti</string>
@@ -318,8 +396,8 @@ Selge heliga helistamine toimib WiFi-kõnede ja enamiku võrkude puhul, kuid pol
 Teie telefoni aku saab selle funktsiooni kasutamisel kiiremini tühjaks. Kui teist seadet ei tuvastata, lülitub aku jagamine paari minuti pärast automaatselt välja. Tõhusamaks laadimiseks eemaldage telefoni ümbris ja muud asjad, mis võivad laadimist segada (nt metallesemed)."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">Aku jagamine pole saadaval, kuna akusäästja on sees.</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">Aku jagamine pole saadaval, kuna USB-C-seade on ühendatud</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">Aku jagamine pole laadimise ajal saadaval</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">Aku jagamine pole saadaval, kuna USB-C-seade on ühendatud.</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">Aku jagamine pole laadimise ajal saadaval.</string>
 
     <string name="reverse_charging_instructions_title">"Laadige Pixeliga oma teisi seadmeid.
 Proovimiseks pöörake telefon ümber."</string>
@@ -330,11 +408,11 @@ Proovimiseks pöörake telefon ümber."</string>
     <string name="reverse_charging_is_on_summary">Sees / muu seadme laadimine</string>
     <string name="reverse_charging_main_switch">Kasuta aku jagamist</string>
     <string name="reverse_charging_power_save_mode_is_on_message">Pole saadaval, kuna akusäästja on sees</string>
-    <string name="reverse_charging_sharing_level_message">Pole saadaval, kuna aku laetus on allapoole jagamistaset</string>
+    <string name="reverse_charging_sharing_level_message">Pole saadaval, kuna aku laetus on allapoole jagamistaset.</string>
     <string name="reverse_charging_switch_title">Laadige teisi seadmeid, asetades need Pixeli tagaküljele.</string>
     <string name="reverse_charging_title">Aku jagamine</string>
-    <string name="reverse_charging_unplug_usb_cable_message">Pole saadaval, kuna USB-C-seade on ühendatud</string>
-    <string name="reverse_charging_warning_summary">Pole saadaval, kuna aku laetus on alla %1$s</string>
+    <string name="reverse_charging_unplug_usb_cable_message">Pole saadaval, kuna USB-C-seade on ühendatud.</string>
+    <string name="reverse_charging_warning_summary">Pole saadaval, kuna aku laetus on alla %1$s.</string>
     <string name="reverse_charging_warning_title">Aku jagamine pole saadaval, kuna aku laetus on alla %1$s</string>
     <string name="robust_open_close_detection_description">Aitab Pixel Foldil täpsemini tuvastada, kas see on avatud või suletud. Akukasutus suureneb.</string>
     <string name="robust_open_close_detection_title">Täpne avamis-/sulgemistuvastus</string>
@@ -358,6 +436,7 @@ Proovimiseks pöörake telefon ümber."</string>
     <string name="security_settings_face_enroll_too_hot_message">Näoga avamise seadistust ei saa lõpule viia, kuna telefon on liiga kuum. Proovige uuesti, kui telefon on jahtunud.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Jäta Näoga avamine vahele</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefon on liiga kuum</string>
+    <string name="security_settings_fingerprint_description_no_face">Teie sõrmejäljed salvestatakse ainult seadmesse ja neid ei saadeta kunagi Google’ile.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Laps saab telefoni ekraaniluku avamiseks ja rakendustes oma isiku kinnitamiseks oma sõrmejälge kasutada.</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Teie lapse sõrmejäljed salvestatakse ainult seadmesse ja neid ei saadeta kunagi Google\'ile</string>
     <string name="setup_suggestion_summary">Vaid mõned toimingud veel.</string>
@@ -390,6 +469,7 @@ Proovimiseks pöörake telefon ümber."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Kui teil puudub ühendus mobiilside- või WiFi-võrguga, saatke hädaabiteenustele sõnum</string>
+    <string name="supervision_twa_warning">Arvestatakse Chrome’is veedetud ajana</string>
     <string name="suw_limited_warranty_title">Piiratud garantii</string>
     <string name="suw_warranty_next_button_text">Järgmine</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Proovimiseks pöörake telefon ümber."</string>
     <string name="touch_sensitivity_title">Ekraanikaitse režiim</string>
     <string name="touch_sensitivity_title_v2">Suurendatud tundlikkus</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Hoidke telefoni oma näo ees</string>
+    <string name="unlock_with_account_toggle_summary">"Kui unustate oma PIN-koodi või parooli, avage seade oma lingitud Google'i kontoga."</string>
+    <string name="unlock_with_account_toggle_title">"Avage Google'i kontoga"</string>
+    <string name="unsupported_language_both_message">TalkBack ja Vali ja kuula pole %1$s keeles saadaval. Kui valite selle keele, lülitatakse need välja.</string>
+    <string name="unsupported_language_both_title">Kas lülitada ekraanilugeja välja?</string>
+    <string name="unsupported_language_dialog_cancel">Tühista</string>
+    <string name="unsupported_language_dialog_turn_off">Lülita välja</string>
+    <string name="unsupported_language_select_to_speak_message">Funktsioon Vali ja kuula pole %1$s keeles saadaval. Kui valite selle keele, lülitatakse funktsioon Vali ja kuula välja.</string>
+    <string name="unsupported_language_select_to_speak_title">Kas lülitada funktsioon Vali ja kuula välja?</string>
+    <string name="unsupported_language_talkback_message">TalkBack pole %1$s keeles saadaval. Kui valite selle keele, lülitatakse TalkBack välja.</string>
+    <string name="unsupported_language_talkback_title">Kas lülitada TalkBack välja?</string>
+    <string name="use_contextual_cursor_title">Maagilise kursori kasutamine</string>
     <string name="vpn_app_bypass">Valitud rakenduste välistamine</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Praegused operaatori rakendused</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Kas välistada %1$d operaatori rakendust VPN-ist?</string>

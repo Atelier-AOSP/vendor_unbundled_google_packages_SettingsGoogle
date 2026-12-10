@@ -61,7 +61,8 @@ public final class MetricEventProperties {
         UNKNOWN(0),
         WALLET(1),
         TIPS(2),
-        MODES(3);
+        MODES(3),
+        NOTIFICATION(4);
 
         private final int mValue;
 

@@ -50,6 +50,7 @@ public abstract class CollapsingToolbarFooterBaseFragment extends SettingsBasePr
     private CollapsingToolbar mCollapsingToolbar;
     private ConnectivityManager mConnectivityManager;
     private View mFooterDivider;
+    private View mFooterFrame;
     private MenuProvider mMenuProvider;
     private MetricsFeatureProvider mMetricsFeatureProvider;
     private ConnectivityManager.NetworkCallback mNetworkCallback;
@@ -100,9 +101,16 @@ public abstract class CollapsingToolbarFooterBaseFragment extends SettingsBasePr
                 inflater.inflate(R.layout.collapsing_toolbar_footer_base_layout, container, false);
         mCollapsingToolbar = view.findViewById(R.id.onboarding_collapsing_toolbar);
         mFooterDivider = view.findViewById(R.id.footer_divider);
+        mFooterFrame = view.findViewById(R.id.footer_frame);
+        if (OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+            mFooterDivider.setVisibility(View.GONE);
+        }
         mButton = view.findViewById(R.id.button_always_on);
         mButtonDynamic = view.findViewById(R.id.button_dynamic);
         setActionBar(mCollapsingToolbar);
+        mCollapsingToolbar
+                .getAppBarLayout()
+                .setExpanded(OnboardingUtils.isUiRefreshV2Enabled(requireContext()), false);
         FrameLayout contentFrameLayout = mCollapsingToolbar.getContentFrameLayout();
         contentFrameLayout.addView(
                 super.onCreateView(inflater, contentFrameLayout, savedInstanceState),
@@ -127,10 +135,16 @@ public abstract class CollapsingToolbarFooterBaseFragment extends SettingsBasePr
                     (ViewGroup.MarginLayoutParams) v.getLayoutParams();
             containerParams.setMargins(insets.left, insets.top, insets.right, 0);
             v.setLayoutParams(containerParams);
+            // The refreshed all-set page moves the dynamic button to the bottom.
+            Button bottomButton =
+                    this instanceof OnboardingAllSetFragment
+                                    && OnboardingUtils.isUiRefreshV2Enabled(v.getContext())
+                            ? mButtonDynamic
+                            : mButton;
             ViewGroup.MarginLayoutParams buttonParams =
-                    (ViewGroup.MarginLayoutParams) mButton.getLayoutParams();
+                    (ViewGroup.MarginLayoutParams) bottomButton.getLayoutParams();
             buttonParams.bottomMargin = insets.bottom;
-            mButton.setLayoutParams(buttonParams);
+            bottomButton.setLayoutParams(buttonParams);
             return new WindowInsets.Builder(windowInsets)
                     .setInsets(
                             WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout(),
@@ -322,6 +336,18 @@ public abstract class CollapsingToolbarFooterBaseFragment extends SettingsBasePr
         return mButtonDynamic;
     }
 
+    public void setProgressVisible(boolean visible) {
+        if (mCollapsingToolbar != null) {
+            mCollapsingToolbar.setProgressVisible(visible);
+        }
+    }
+
+    public void setFooterVisible(boolean visible) {
+        if (mFooterFrame != null) {
+            mFooterFrame.setVisibility(visible ? View.VISIBLE : View.GONE);
+        }
+    }
+
     MetricsFeatureProvider getMetricsFeatureProvider() {
         return mMetricsFeatureProvider;
     }
@@ -352,8 +378,12 @@ public abstract class CollapsingToolbarFooterBaseFragment extends SettingsBasePr
                                         MENU_ID_CANCEL,
                                         Menu.NONE,
                                         android.R.string.cancel);
-                        item.setIcon(R.drawable.dawn_ic_cancel);
+                        item.setActionView(R.layout.onboarding_menu_cancel);
                         item.setShowAsAction(MenuItem.SHOW_AS_ACTION_IF_ROOM);
+                        View actionView = item.getActionView();
+                        if (actionView != null) {
+                            actionView.setOnClickListener(v -> showExitOnboardingDialog());
+                        }
                     }
 
                     @Override

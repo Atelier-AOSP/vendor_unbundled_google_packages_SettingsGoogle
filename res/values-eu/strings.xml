@@ -35,6 +35,39 @@ Baimena ematen baduzu, bidaltzen dituzun arazoen txosten guztietarako "<b>akatse
 Baimena kentzen baduzu, aldiz, arazoen txosten bakoitzerako akatsen txosten bat bildu eta kargatzeko baimena eskatuko dizu aplikazioak."</string>
     <string name="basic_battery_saver_summary">Ikusizko efektuak eta atzeko planoko jarduerak mugatzen ditu. Halaber, gai iluna aktibatzen du, dagoeneko aktibatuta ez badago.</string>
     <string name="basic_battery_saver_title">Bateria-aurreztaile estandarra</string>
+    <string name="battery_advance_info_battery_usage_data_error">Laburpena ez dago erabilgarri, azkenaldiko bateriaren datuekin arazo bat dagoelako. Ikusi behean zure erabileraren laburpena.</string>
+    <string name="battery_advance_info_description">Ikusi aplikazioen erabilerari eta bateria-kontsumoari buruzko laburpen bat bateriaren iraupena hobetzeko. Datuak pribatu gisa mantentzen dira eta ez dira inoiz ateratzen gailutik.</string>
+    <string name="battery_advance_info_disabled_error">Laburpena ikusteko, gaitu %1$s aplikazioa</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Erabili bateria-kontsumoari buruzko laburpenak</string>
+    <string name="battery_advance_info_enabled_switch_title">Bateria-kontsumoari buruzko laburpenak</string>
+    <string name="battery_advance_info_error_action">Gaitu ezarpenetan</string>
+    <string name="battery_advance_info_error_unavailable">Laburpena ez dago erabilgarri. Egiaztatu geroago.</string>
+    <string name="battery_advance_info_feedback_done">Mila esker iritzia emateagatik</string>
+    <string name="battery_advance_info_feedback_hint">Eman iezaguzu zure iritzia</string>
+    <string name="battery_advance_info_feedback_submit">Bidali</string>
+    <string name="battery_advance_info_feedback_title">Zergatik aukeratu duzu balorazio hori?</string>
+    <string name="battery_advance_info_feedback_type_other">Beste bat</string>
+    <string name="battery_advance_info_learn_more_description">Lortu AA bidezko edukiari buruzko informazio gehiago</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano eguneratzen…
+Minutu batzuk barru egongo da erabilgarri laburpena."</string>
+    <string name="battery_advance_info_negative_feedback_description">Iritzi negatiboa</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Ez da zuzena</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Ez da argigarria</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Zaila da ulertzea</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Ekintza desegokiak egin dira</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Informazioa falta da</string>
+    <string name="battery_advance_info_no_response_error">%1$s aplikazioak ez du erantzuten. Itzuli geroago.</string>
+    <string name="battery_advance_info_positive_feedback_description">Iritzi positiboa</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Zehatza da</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Argigarria da</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Ulerterraza da</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Ekintza lagungarriak ditu</string>
+    <string name="battery_advance_info_settings_footer">"Azken 14 egunetako jardueretan oinarrituta kalkulatzen da bateriaren ohiko iraupena.
+Sistemaren aplikazioak ezinbesteko softwarea dira Pixel-erako eta ezin dira desaktibatu. Hitz gutxitan, aktiboki erabiltzen dituzun aplikazioak soilik sartzen dira laburpenetan."</string>
+    <string name="battery_advance_info_since_last_full_charge">Laburpena, bateria guztiz kargatu zenetik</string>
+    <string name="battery_advance_info_update_action">Eguneratu Google Play Store-n</string>
+    <string name="battery_advance_info_version_error">Laburpena ikusteko, eguneratu %1$s aplikazioa</string>
+    <string name="battery_advance_info_wifi_error">Konektatu wifira Gemini Nano eguneratzeko eta laburpena ikusteko</string>
     <string name="battery_saver_reminder_category">Gogorarazpenak</string>
     <string name="battery_saver_reminder_switch_summary">Jaso gogorarazpenak bateria gutxi gelditzen zaizunean</string>
     <string name="battery_saver_reminder_switch_title">Bateria-aurreztailearen gogorarazpenak</string>
@@ -70,6 +103,8 @@ Baimena kentzen baduzu, aldiz, arazoen txosten bakoitzerako akatsen txosten bat 
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Erosoago desblokeatzeko, erabili Hatz-marka bidez desblokeatzea Aurpegi bidez desblokeatzea eginbidearekin batera</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Konfiguratu hatz-marka bidez desblokeatzeko eginbidea</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Konfiguratu Hatz-marka bidez desblokeatzea lanerako</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Erosoago desblokeatzeko, konfiguratu Aurpegi bidez desblokeatzea</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Erosoago desblokeatzeko, konfiguratu Hatz-marka bidez desblokeatzea</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Utzi</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Gailuaren ezarpenak</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Abiarazi diagnostikoa</string>
@@ -88,6 +123,10 @@ Baimena kentzen baduzu, aldiz, arazoen txosten bakoitzerako akatsen txosten bat 
     <string name="charging_optimization_remaining_time_label">Ordu honetan egongo da guztiz kargatuta: %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Hari gabe guztiz kargatu da •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Ordu honetan egongo da hari gabe guztiz kargatuta: %1$s •</string>
+    <string name="charging_string_battery_charging">Muturreko karga</string>
+    <string name="charging_string_battery_charging_summary">%1$s: muturreko karga</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s: muturreko karga. Ordu honetan egongo da guztiz kargatuta: %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Muturreko karga • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
     <string name="clear_calling_footer">"Zure pribatutasuna babesteko, Dei garbiak eginbideak ez ditu bidaltzen audioa edo elkarrizketak Google-ra.
 
 Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina ez 3G sareekin."</string>
@@ -145,8 +184,8 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
     <string name="comfort_filters_comfort_view_on_summary">Erosotasun moduko ikuspegia aktibatuta</string>
     <string name="comfort_filters_comfort_view_preference_adaptive_summary">Egokitua</string>
     <string name="comfort_filters_comfort_view_preference_manual_summary">Eskuzkoa</string>
-    <string name="comfort_filters_comfort_view_preference_title">Erosotasun-ikuspegi⁠a</string>
-    <string name="comfort_filters_entry_title">Erosotasun moduko iragazkiak</string>
+    <string name="comfort_filters_comfort_view_preference_title">Erosotasun-­ikuspegi⁠a</string>
+    <string name="comfort_filters_entry_title">Erosotasun-iragazkiak</string>
     <string name="comfort_filters_night_light_on_summary">Gaueko argia aktibatuta</string>
     <string name="comfort_filters_night_light_preference_custom_summary">Pertsonalizatua</string>
     <string name="comfort_filters_night_light_preference_no_schedule_summary">Bat ere ez</string>
@@ -159,7 +198,7 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
     <string name="comfort_filters_qs_settings_button_text">Ezarpenak</string>
     <string name="comfort_filters_qs_tile_title">Erosotasun-iragazkiak</string>
     <string name="comfort_filters_settings_page_main_summary">Murriztu neke bisuala iragazkiekin. Erosotasun moduko ikuspegiak pantailaren koloreak leuntzen eta pastel-estiloko egiten ditu, eta Gaueko argia eginbideak argi urdin indartsua mugatzen du gauean.</string>
-    <string name="comfort_filters_settings_page_main_title">Erosotasun moduko iragazkiak</string>
+    <string name="comfort_filters_settings_page_main_title">Erosotasun-iragazkiak</string>
     <string name="comfort_filters_turn_off_until_tomorrow_text">Desaktibatu bihar arte</string>
     <string name="comfort_view_ambient_adaptive_switch_summary">Ingurunearen arabera doitzen da</string>
     <string name="comfort_view_ambient_adaptive_switch_title">Dinamikoa</string>
@@ -177,6 +216,16 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
     <string name="connectivity_helper_d2d_summary">Jakinarazi besteei telefonoak konexio-arazoak dituenean deiak abian direnean</string>
     <string name="connectivity_helper_d2d_title">Partekatu konexioari buruzko informazioa</string>
     <string name="connectivity_helper_footnote">Beste deitzaileak gailu eta sare bateragarriak darabiltzanean parteka dezakezu konexioari buruzko informazioa</string>
+    <string name="contextual_cursor_dashboard_summary">Seinalatu eta hautatu pantailako objektuak Gemini-ri haiei buruz galdetzeko, haiek konparatzeko edo haiekin irudiak sortzeko</string>
+    <string name="contextual_cursor_footer_text">Erakusle magikoa erabiltzeko, konfiguratu Google aplikazioa <annotation key="url">laguntza-aplikazio lehenetsi</annotation> gisa</string>
+    <string name="contextual_cursor_footer_u13_text">Erakusle magikoa ez dago erabilgarri 13 urtetik beherako kontuetarako. <annotation key="url">Lortu erakusle magikoari buruzko informazio gehiago</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Erakusle magikoa abiarazteko, mugitu kurtsorea</string>
+    <string name="contextual_cursor_preferences_category">Hobespenak</string>
+    <string name="contextual_cursor_shortcut_title">Lasterbidea</string>
+    <string name="contextual_cursor_speed_summary">Doitu kurtsorea zenbateraino mugitu behar den Erakusle magikoa abiarazteko</string>
+    <string name="contextual_cursor_speed_title">Kurtsorea mugitzeko sentikortasuna</string>
+    <string name="contextual_cursor_summary">Seinalatu eta hautatu pantailako objektuak Gemini-ri haiei buruz galdetzeko, haiek konparatzeko edo haiekin irudiak sortzeko. LINK_BEGINLortu erakusle magikoaren funtzionamenduari buruzko informazio gehiagoLINK_END</string>
+    <string name="contextual_cursor_title">Erakusle magikoa</string>
     <string name="contextual_timeout_description">Pantaila automatikoki itzaltzen du, gailua erabiltzen ari ez bazara</string>
     <string name="contextual_timeout_title">Denbora-muga egokitua</string>
     <string name="debugging_data_title">Arazketa-datuak</string>
@@ -184,13 +233,12 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
  "<li>Konektatu wifira.</li>"
  "<li>Aktibatu Wifi bidezko deiak berriro.</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefonoa automatikoki saiatuko da berriro geroago.</string>
+    <string name="desktop_os_version_title">Ordenagailurako bertsioa</string>
     <string name="device_hub_summary">Ziurtatu gailuaren errendimendua ezin hobea dela</string>
     <string name="device_hub_title">Gailuaren egoera eta laguntza-zerbitzua</string>
     <string name="discover_tips_button">Ikusi aholkuak</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefonoa kargatzea</string>
-    <string name="double_tap_screen_to_sleep_summary">Pantaila itzaltzeko, sakatu birritan pantaila blokeatuko tarte huts bat.</string>
-    <string name="double_tap_screen_to_sleep_title">Pantaila itzaltzeko, sakatu birritan</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
     <string name="keywords_battery_share_settings">bateria partekatzea, beste gailu batzuk hari gabe kargatzea</string>
     <string name="keywords_comfort_filters">Erosotasun moduko iragazkiak, Begien erosotasuna, Erosotasun moduko ikuspegia, Gaueko argia</string>
     <string name="keywords_contextual_screen_timeout">pantaila, denbora-muga, egokitua, testuinguruaren arabera</string>
-    <string name="keywords_double_tap_screen_to_sleep">sakatu birritan inaktibo ezartzeko eta pantaila blokeatzeko</string>
     <string name="keywords_hearing_devices">entzumen-urritasuna, entzumen-galera, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, argiak, efektuak, distira, jakinarazpenak, deiak, alertak, gogoko kontaktuak</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, argiak, efektuak, distira, laguntzailea</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, argiak, efektuak, distira, jakinarazpenak, deiak, alertak</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, argiak, efektuak, distira</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, barra argiduna, argi-barra, argiak, efektuak, distira, jakinarazpenak, deiak, alertak, gogoko kontaktuak</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, barra argiduna, argi-barra, argiak, efektuak, distira, jakinarazpenak, mezuak, elkarrizketak, alertak, gogoko kontaktuak</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, barra argiduna, argi-barra, Gemini, argiak, efektuak, distira, laguntzailea</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, barra argiduna, argi-barra, Gemini, argiak, efektuak, distira, jakinarazpenak, deiak, alertak</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, barra argiduna, argi-barra, argiak, efektuak, distira</string>
     <string name="keywords_limited_warranty">bermea, berme mugatua, promesa, konponketa, konpondu, salgaiak itzultzeko baimena, ordezkapena, ordeztu, ordeztea</string>
     <string name="keywords_magnifier">zooma, lupa, ikusmen txarra, handitu, handiagotu</string>
     <string name="keywords_notification_sound">soinua, teknologia haptikoa, dardara, jakinarazpena, alerta</string>
@@ -258,22 +306,49 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
     <string name="keywords_satellite_sos">satelite bidezko SOS komunikazioa, SOS</string>
     <string name="keywords_touch_sensitivity">ukitu, sentikortasuna, sentikorra, pantailaren babesa, filma, moldagarri, moldagarritasun</string>
     <string name="keywords_touch_sensitivity_settings">ukitu, egokitua, sentikortasuna, sentikorra, pantaila babesteko osagarria, filma, moldagarria, moldagarritasuna</string>
+    <string name="keywords_unlock_with_google_account">berrezarri, berreskuratu, desblokeatu Google-ko kontuarekin, lskf berreskuratzea, lskf berrezartzea</string>
     <string name="language_picker_page">Hizkuntza-hautatzailearen orria</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Lortu informazio gehiago</a></string>
     <string name="led_preference_title">LED bidezko adierazlearen ereduak</string>
     <string name="legal_source_code_description">Pixel-en laguntza-zentroan aurki daitezke kode irekiko aplikazio gisa eskaintzen diren osagaien iturburu-kodeari buruzko xehetasunak.</string>
     <string name="legal_source_code_title">Iturburu-kodea</string>
+    <string name="light_animations_aria_color_blue">Urdina</string>
+    <string name="light_animations_aria_color_cyan">Ziana</string>
+    <string name="light_animations_aria_color_green">Berdea</string>
+    <string name="light_animations_aria_color_orange">Laranja</string>
+    <string name="light_animations_aria_color_pink">Arrosa</string>
+    <string name="light_animations_aria_color_purple">Morea</string>
+    <string name="light_animations_aria_color_red">Gorria</string>
+    <string name="light_animations_aria_color_soft_red">Gorri leuna</string>
+    <string name="light_animations_aria_color_teal">Berde urdinxka</string>
+    <string name="light_animations_aria_color_white">Zuria</string>
+    <string name="light_animations_aria_color_yellow">Horia</string>
+    <string name="light_animations_aria_none">Argirik ez</string>
+    <string name="light_animations_btn_done">Eginda</string>
+    <string name="light_animations_btn_preview">Aurreikusi</string>
+    <string name="light_animations_calls_only">Deiak soilik</string>
+    <string name="light_animations_calls_title">Telefono-deiak</string>
     <string name="light_animations_category_when_to_use">Kudeatu esperientziak</string>
-    <string name="light_animations_description">Egon unean kontzentratuta jakinarazpen garrantzitsuak galdu gabe. Gailua ahuspez dagoenean jarduera garrantzitsuen berri emateko, argi eta kolore sotilak erabiltzen ditu [Pixel Glow]-k gailuaren atzealdean.</string>
-    <string name="light_animations_favorite_calls_summary">Gogoko kontaktuek deitzean argi sotilak pizten dira</string>
+    <string name="light_animations_description">Egon unean kontzentratuta jakinarazpen garrantzitsuak galdu gabe. Gailua ahuspez dagoenean jarduera garrantzitsuen berri emateko, argi eta kolore sotilak erabiltzen ditu HiLight-ek gailuaren atzealdean.</string>
+    <string name="light_animations_favorite_calls_summary">Distira egiten du gogoko kontaktuek deitzen dizutenean</string>
     <string name="light_animations_favorite_calls_title">Gogokoen deiak</string>
+    <string name="light_animations_favorite_message_summary">Distira egiten du gogoko kontaktuek mezuak bidaltzen dizkizutenean</string>
+    <string name="light_animations_favorite_message_title">Gogokoen mezuak</string>
     <string name="light_animations_feedback_summary">Esku libreko interakzioak ikusizko seinaleen bidez</string>
     <string name="light_animations_feedback_title">Gemini-rekin hitz egitea</string>
-    <string name="light_animations_footer_note">Argiarekiko sentibera bazara, erabili kontuz Pixel Glow. Argi-jakinarazpenak aktibatuta badauzkazu, ez duzu ikusiko Pixel Glow sarrerako deietan.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow-ren aurrebistaren animazioa</string>
+    <string name="light_animations_footer_note">Argiarekiko sentibera bazara, erabili kontuz HiLight. Argi-jakinarazpenak aktibatuta badauzkazu, ez duzu ikusiko HiLight sarrerako deietan.</string>
+    <string name="light_animations_illustration_content_description">HiLight-en aurrebistaren animazioa</string>
+    <string name="light_animations_messages_title">Mezuak</string>
+    <string name="light_animations_picker_subtitle">Hautatu honen kolorea: %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Hautatu kolore bat</string>
+    <string name="light_animations_picker_title">HiLight gogokoetarako</string>
+    <string name="light_animations_picker_title_contact">%1$s erabiltzailearentzako HiLight</string>
+    <string name="light_animations_preview_enabled">Aurrebista gaituta dago</string>
     <string name="light_animations_summary">Erabili argi eta kolore sotilak gailua ahuspez dagoenean informazioa jasotzeko</string>
-    <string name="light_animations_switch_title">Erabili Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Erabili HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aktibatu</string>
+    <string name="light_animations_turn_on_in_settings">Lehenik, aktibatu HiLight-en ezarpenetan</string>
     <string name="limited_warranty_introduction">Gailuaren bermea ikusteko, adierazi zein herrialdetan egin zenuen erosketa. g.co/devicewarranty helbidean ere baduzu eskuragarri bermea.</string>
     <string name="limited_warranty_title">Berme mugatua</string>
     <string name="night_light_intensity_title">Intentsitatea</string>
@@ -302,11 +377,14 @@ Dei garbiak eginbideak wifi-deiekin eta sare gehienekin funtzionatzen du, baina 
     <string name="phone_ringtone_title">Tonua</string>
     <string name="play_application_detail_indication_summary">Bilatu eguneratzeak</string>
     <string name="play_application_update_entry_title">Aplikazio-eguneratzeak</string>
+    <string name="power_usage_battery_category">Bateria</string>
+    <string name="power_usage_charging_category">Kargatzea</string>
     <string name="repair_mode_active_summary">Konponketa moduan</string>
     <string name="repair_mode_summary">Gailua konpontzeko ingurune segurua</string>
     <string name="repair_mode_title">Konponketa modua</string>
     <string name="request_google_account_summary">Gehitu Google-ko kontu bat</string>
     <string name="reset_emoney_title">Ezabatu Osaifu-Keitai sistemako zerbitzuetako datu guztiak</string>
+    <string name="retail_demo_title">Saltzaileentzako demo modua</string>
     <string name="reverse_charging_auto_turn_on_title">Aktibatu automatikoki</string>
     <string name="reverse_charging_charging_wirelessly_message">Ez dago erabilgarri telefonoa haririk gabe ari delako kargatzen</string>
     <string name="reverse_charging_detail_charging_overheat_message">Ez dago erabilgarri, tenperatura dela eta. Itxaron telefonoa hoztu arte eta saiatu berriro.</string>
@@ -319,7 +397,7 @@ Eginbide hori erabiliz gero, bizkorrago agortuko da telefonoaren bateria. Minutu
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">Ezin da partekatu bateria, bateria-aurreztailea aktibatuta dagoelako</string>
     <string name="reverse_charging_detail_unplug_usb_cable_message">Ezin da partekatu bateria, USB-C gailu bat entxufatuta dagoelako</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">Bateria partekatzeko eginbidea ez dago erabilgarri telefonoa kargatu bitartean</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">Bateria partekatzeko eginbidea ez dago erabilgarri gailua kargatu bitartean</string>
 
     <string name="reverse_charging_instructions_title">"Kargatu beste gailu batzuk Pixel-arekin.
 Probatzeko, irauli telefonoa."</string>
@@ -330,11 +408,11 @@ Probatzeko, irauli telefonoa."</string>
     <string name="reverse_charging_is_on_summary">Aktibatuta / Kargatu beste gailu batzuk</string>
     <string name="reverse_charging_main_switch">Erabili Bateria partekatzea</string>
     <string name="reverse_charging_power_save_mode_is_on_message">Ez dago erabilgarri, bateria-aurreztailea aktibatuta dagoelako</string>
-    <string name="reverse_charging_sharing_level_message">Ez dago erabilgarri, partekatzeko behar dena baino bateria gutxiago geratzen zaiolako telefonoari</string>
+    <string name="reverse_charging_sharing_level_message">Ez dago erabilgarri, partekatzeko behar dena baino bateria gutxiago geratzen zaiolako gailuari</string>
     <string name="reverse_charging_switch_title">Kargatu beste gailu batzuk haiek Pixel gailuaren atzealdean jarrita</string>
     <string name="reverse_charging_title">Bateria partekatzea</string>
     <string name="reverse_charging_unplug_usb_cable_message">Ez dago erabilgarri beste gailu bat konektatuta dagoelako USB-C bidez</string>
-    <string name="reverse_charging_warning_summary">Ez dago erabilgarri bateria %1$s(e)tik beherakoa delako</string>
+    <string name="reverse_charging_warning_summary">Ez dago erabilgarri bateriaren %1$s edo gutxiago geratzen delako</string>
     <string name="reverse_charging_warning_title">Ezin da partekatu bateria, %1$s baino gutxiago gelditzen delako</string>
     <string name="robust_open_close_detection_description">Pixel Fold-ak zehaztasunez hautemango du irekita edo itxita dagoen. Bateria-erabilera luzatzen du.</string>
     <string name="robust_open_close_detection_title">Irekita/itxita dagoela ziurtasunez hautemateko eginbidea</string>
@@ -358,6 +436,7 @@ Probatzeko, irauli telefonoa."</string>
     <string name="security_settings_face_enroll_too_hot_message">Ezin da amaitu Aurpegi bidez desblokeatzea konfiguratzen telefonoa gehiegi berotu delako. Saiatu berriro telefonoa hozten denean.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Saltatu konfigurazio-prozesua</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefonoa gehiegi berotu da</string>
+    <string name="security_settings_fingerprint_description_no_face">Gailuan bakarrik gordetzen dira hatz-markak, eta ez dira inoiz bidaltzen Google-ra.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Desblokeatu telefonoa haurraren hatz-markarekin edo egiaztatu benetan hura dela aplikazioetan</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Gailuan bakarrik gordetzen dira haurraren hatz-markak, eta ez dira inoiz bidaltzen Google-ra</string>
     <string name="setup_suggestion_summary">Beste urrats gutxi batzuk egin behar dituzu</string>
@@ -390,6 +469,7 @@ Probatzeko, irauli telefonoa."</string>
     <string name="speed_boost_title">Spectrum-en abiadura handitzea</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Trukatu mezuak larrialdi-zerbitzuekin sare mugikor edo wifi-sare batera konektatu ezin zarenean</string>
+    <string name="supervision_twa_warning">Chrome-n emandako denbora gisa zenbatzen da</string>
     <string name="suw_limited_warranty_title">Berme mugatua</string>
     <string name="suw_warranty_next_button_text">Hurrengoa</string>
     <string name="suw_warranty_ok_button_text">Ados</string>
@@ -407,6 +487,17 @@ Probatzeko, irauli telefonoa."</string>
     <string name="touch_sensitivity_title">Pantaila babesteko osagarriaren modua</string>
     <string name="touch_sensitivity_title_v2">Sentikortasun handitua</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Eutsi telefonoari aurpegiaren aurrean</string>
+    <string name="unlock_with_account_toggle_summary">PINa edo pasahitza ahazten bazaizu, desblokeatu gailua lotutako Google-ko kontua erabilita.</string>
+    <string name="unlock_with_account_toggle_title">Desblokeatu Google-ko kontuarekin</string>
+    <string name="unsupported_language_both_message">TalkBack eta Hautatu ozen irakurtzeko ez daude erabilgarri hizkuntza honetan: %1$s. Hizkuntza hori hautatzen baduzu, desaktibatu egingo dira.</string>
+    <string name="unsupported_language_both_title">Pantaila-irakurgailua desaktibatu nahi duzu?</string>
+    <string name="unsupported_language_dialog_cancel">Utzi</string>
+    <string name="unsupported_language_dialog_turn_off">Desaktibatu</string>
+    <string name="unsupported_language_select_to_speak_message">\"Hautatu ozen irakurtzeko\" ez dago erabilgarri hizkuntza honetan: %1$s. Hizkuntza hori hautatzen baduzu, Hautatu ozen irakurtzeko desaktibatuko da.</string>
+    <string name="unsupported_language_select_to_speak_title">\"Hautatu ozen irakurtzeko\" desaktibatu nahi duzu?</string>
+    <string name="unsupported_language_talkback_message">TalkBack ez dago erabilgarri hizkuntza honetan: %1$s. Hizkuntza hori hautatzen baduzu, TalkBack desaktibatuko da.</string>
+    <string name="unsupported_language_talkback_title">TalkBack desaktibatu nahi duzu?</string>
+    <string name="use_contextual_cursor_title">Erabili Erakusle magikoa</string>
     <string name="vpn_app_bypass">Baztertu hautatutako aplikazioak</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Operadorearen une honetako aplikazioak</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">%1$d operadore-aplikazio VPNtik baztertu nahi dituzu?</string>

@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">Auf dem nächsten Bildschirm wirst du aufgefordert, deinen Kopf zu drehen, um dein Gesicht aus allen Blickwinkeln aufzunehmen.</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Einrichtung bei Ein­schränkung von Seh­vermögen oder Kopf­beweg­lichkeit</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">Sehvermögen oder Kopfbeweglichkeit eingeschränkt</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">Augen müssen geöffnet sein</string>
@@ -28,7 +28,7 @@
     <string name="security_settings_face_enroll_introduction_info_consent_glasses">Falls dein Kind eine Brille hat, kann es sie auch bei der Einrichtung tragen.</string>
 
     <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_how_title">So gehts</string>
+    <string name="security_settings_face_enroll_introduction_how_title">Funktionsweise</string>
 
     <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_control_title">Du hast die Kontrolle</string>
@@ -121,10 +121,10 @@
     <string name="hac_disclaimer_message">Kann die Audiolautstärke erhöhen, um die Kompatibilität mit Hörspulen zu verbessern, und unerwünschte Geräusche reduzieren</string>
 
     <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
-    <string name="keywords_talkback">Screenreader, Voice Over, VoiceOver, Sprachassistent, blind, eingeschränktes Sehvermögen, TTS, Sprachausgabe, gesprochenes Feedback</string>
+    <string name="keywords_talkback">Screenreader, Voice Over, VoiceOver, Sprachassistent, blind, eingeschränktes Sehvermögen, TTS, Text-zu-Sprache, gesprochenes Feedback</string>
 
     <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
-    <string name="keywords_live_transcribe">Untertitel, Automatische Untertitel, Schwerhörigkeit, Hörverlust, Spracherkennung in Echtzeit (CART), Spracherkennung</string>
+    <string name="keywords_live_transcribe">Untertitel, Automatische Untertitel, Schwerhörigkeit, Hörverlust, Spracherkennung in Echtzeit (CART), Sprache-zu-Text</string>
 
     <!-- List of synonyms used in the settings search bar to find the “Sound Notifications”. [CHAR LIMIT=NONE] -->
     <string name="keywords_sound_notifications">Benachrichtigungen, Schwerhörigkeit, Hörverlust, benachrichtigen</string>
@@ -143,6 +143,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">Stimme, Sprachsteuerung, Motorik, Hand, Mikro, Mikrofon, Spracheingabe, sprechen, Steuerung</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Akku &amp; Laden</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Zusammenfassung</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Zusammenfassung für %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">KI-generierte Inhalte</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Zusammenfassungen der Akkunutzung</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Akkunutzung und Bildschirmzeit werden nicht gemessen, während das Smartphone geladen wird.
+Die übliche Akkulaufzeit wird anhand deiner Aktivitäten der letzten 14 Tage berechnet.
+System-Apps sind essenzielle Software für dein Google Pixel und können nicht deaktiviert werden. Zur Vereinfachung enthalten die Zusammenfassungen nur die Apps, die du aktiv verwendest."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Funktion „Intelligenter Akku“ aktivieren</string>

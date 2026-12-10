@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">tale, stemmestyring, motor, hånd, mik., mikrofon, diktering, snakk, kontroll</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batteri og lading</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Sammendrag</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Sammendrag for %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-generert innhold</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Sammendrag av batteribruk</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Batteribruken og skjermtiden måles ikke når telefonen lades.
+Vanlig batterilevetid beregnes basert på aktiviteten din de siste 14 dagene.
+Systemapper er viktig programvare for Pixel-enheten og kan ikke slås av. For å gjøre det enklere inneholder sammendragene bare appene du bruker aktivt."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Slå på Tilpasset batteri</string>
 
@@ -171,7 +188,7 @@
     <string name="sound_dashboard_summary">Volum og fysiske effekter</string>
 
     <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
-    <string name="permissions_usage_summary">Aktivitet med app og AI-assistent</string>
+    <string name="permissions_usage_summary">Aktivitet med apper og AI-assistent</string>
 
     <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
          select what the USB connection for this device should be used for. This choice

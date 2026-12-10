@@ -35,6 +35,39 @@
 ביטול הגישה יוביל לכך שהאפליקציה תצטרך לבקש ממך הרשאה לאסוף נתונים ולהעלות דוח איתור באגים לכל בעיה בנפרד."</string>
     <string name="basic_battery_saver_summary">האפקטים הויזואליים והפעילות ברקע יוגבלו. העיצוב הכהה יופעל.</string>
     <string name="basic_battery_saver_title">חיסכון סטנדרטי בסוללה</string>
+    <string name="battery_advance_info_battery_usage_data_error">הסיכום לא זמין בגלל בעיה בנתוני הסוללה האחרונים. בהמשך מופיעה סקירה כללית של נתוני השימוש שלך.</string>
+    <string name="battery_advance_info_description">אפשר לראות סיכום של השימוש באפליקציות ובסוללה כדי לשפר את חיי הסוללה. הנתונים שלך נשארים פרטיים ואף פעם לא יוצאים מהמכשיר.</string>
+    <string name="battery_advance_info_disabled_error">כדי לראות את הסיכום, צריך להפעיל את אפליקציית %1$s</string>
+    <string name="battery_advance_info_enabled_main_switch_title">שימוש בסיכומי השימוש בסוללה</string>
+    <string name="battery_advance_info_enabled_switch_title">סיכומים של השימוש בסוללה</string>
+    <string name="battery_advance_info_error_action">הפעלה בהגדרות</string>
+    <string name="battery_advance_info_error_unavailable">הסיכום לא זמין. אפשר לבדוק אחר כך.</string>
+    <string name="battery_advance_info_feedback_done">תודה על המשוב</string>
+    <string name="battery_advance_info_feedback_hint">כאן אפשר לכתוב את המשוב</string>
+    <string name="battery_advance_info_feedback_submit">שליחה</string>
+    <string name="battery_advance_info_feedback_title">למה בחרת בדירוג הזה?</string>
+    <string name="battery_advance_info_feedback_type_other">אחר</string>
+    <string name="battery_advance_info_learn_more_description">‏מידע נוסף לגבי תוכן שנוצר על ידי AI</string>
+    <string name="battery_advance_info_model_download_content">"‏‫Gemini Nano מתעדכן…
+הסיכום יהיה זמין בעוד כמה דקות"</string>
+    <string name="battery_advance_info_negative_feedback_description">משוב שלילי</string>
+    <string name="battery_advance_info_negative_feedback_type_1">לא מדויק</string>
+    <string name="battery_advance_info_negative_feedback_type_2">לא קיבלתי תובנות</string>
+    <string name="battery_advance_info_negative_feedback_type_3">היה לי קשה להבין</string>
+    <string name="battery_advance_info_negative_feedback_type_4">מעט פעולות</string>
+    <string name="battery_advance_info_negative_feedback_type_5">מידע חסר</string>
+    <string name="battery_advance_info_no_response_error">אין תגובה מהאפליקציה %1$s. כדאי לבדוק בהמשך.</string>
+    <string name="battery_advance_info_positive_feedback_description">משוב חיובי</string>
+    <string name="battery_advance_info_positive_feedback_type_1">מדויק</string>
+    <string name="battery_advance_info_positive_feedback_type_2">קיבלתי תובנות</string>
+    <string name="battery_advance_info_positive_feedback_type_3">היה לי קל להבין</string>
+    <string name="battery_advance_info_positive_feedback_type_4">פעולות שימושיות</string>
+    <string name="battery_advance_info_settings_footer">"‏חיי הסוללה הרגילים מחושבים על סמך הפעילות שלך ב-14 הימים האחרונים.
+אפליקציות המערכת חיוניות ל-Pixel שלך ואי אפשר להשבית אותן. כדי לפשט את המידע, הסיכומים כוללים רק את האפליקציות שבהן השתמשת באופן פעיל."</string>
+    <string name="battery_advance_info_since_last_full_charge">סיכום מאז הטעינה המלאה האחרונה</string>
+    <string name="battery_advance_info_update_action">‏עדכון בחנות Google Play</string>
+    <string name="battery_advance_info_version_error">כדי לראות את הסיכום, צריך לעדכן את אפליקציית %1$s</string>
+    <string name="battery_advance_info_wifi_error">‏כדי לעדכן את Gemini Nano ולראות את הסיכום, צריך להתחבר ל-Wi-Fi</string>
     <string name="battery_saver_reminder_category">תזכורות</string>
     <string name="battery_saver_reminder_switch_summary">קבלת תזכורות כשרמת הטעינה נמוכה</string>
     <string name="battery_saver_reminder_switch_title">תזכורות על סוללה חלשה</string>
@@ -62,7 +95,7 @@
     <string name="biometric_safety_issue_add_more_fingerprints_title">להוסיף עוד טביעות אצבע?</string>
     <string name="biometric_safety_issue_add_more_fingerprints_title_for_work">הוספת עוד טביעות אצבע לפרופיל העבודה</string>
     <string name="biometric_safety_issue_setup_face_unlock_subtitle">כדי שיהיה לך קל יותר לפתוח את הנעילה, כדאי להשתמש ב\"פתיחה בזיהוי פנים\" בנוסף ל\"פתיחה בטביעת אצבע\"</string>
-    <string name="biometric_safety_issue_setup_face_unlock_title">הגדרת התכונה \"פתיחה בזיהוי פנים\"</string>
+    <string name="biometric_safety_issue_setup_face_unlock_title">הגדרת פתיחה בזיהוי פנים</string>
     <string name="biometric_safety_issue_setup_face_unlock_title_for_work">הגדרת התכונה \"פתיחה בזיהוי פנים\" בפרופיל עבודה</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_subtitle">כדי שיהיה לך קל יותר לפתוח את הנעילה, כדאי להגדיר את התכונות \"פתיחה בזיהוי פנים\" ו\"פתיחה בטביעת אצבע\"</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title">הגדרת התכונות \"פתיחה בזיהוי פנים\" ו\"פתיחה בטביעת אצבע\"</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">כדי שיהיה לך קל יותר לפתוח את הנעילה, כדאי להשתמש ב\"פתיחה בטביעת אצבע\" בנוסף ל\"פתיחה בזיהוי פנים\"</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">הגדרה של \"פתיחה בטביעת אצבע\"</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">הגדרת \"פתיחה בטביעת אצבע\" בפרופיל העבודה</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">כדי שיהיה קל יותר לפתוח את הנעילה, כדאי להגדיר את התכונה \"פתיחה בזיהוי פנים\"</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">כדי שיהיה קל יותר לפתוח את הנעילה, כדאי להגדיר את התכונה \"פתיחה בטביעת אצבע\"</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">ביטול</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">הגדרות המכשיר</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">הפעלת אבחון</string>
@@ -85,9 +120,13 @@
     <string name="charging_optimization_charge_label">‫%1$s – טעינה מלאה עד %2$s</string>
     <string name="charging_optimization_reach_limit_charge_label">‫%1$s – הטעינה הסתיימה</string>
     <string name="charging_optimization_reach_limit_remaining_time_label">הטעינה הסתיימה</string>
-    <string name="charging_optimization_remaining_time_label">טעינה מלאה עד %1$s</string>
+    <string name="charging_optimization_remaining_time_label">הטעינה תסתיים עד %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">הטעינה האלחוטית הסתיימה •</string>
     <string name="charging_optimization_wireless_remaining_time_label">הטעינה האלחוטית תסתיים עד %1$s •</string>
+    <string name="charging_string_battery_charging">טעינה מואצת</string>
+    <string name="charging_string_battery_charging_summary">‫%1$s – בטעינה מואצת</string>
+    <string name="charging_string_battery_charging_summary_with_time">‫%1$s – טעינה מואצת – טעינה מלאה עד %2$s</string>
+    <string name="charging_string_battery_charging_with_time">טעינה מואצת • טעינה מלאה עד %1$s</string>
     <string name="clear_calling_footer">"‏כדי להגן על הפרטיות שלך, התכונה \"שיחה ללא רעשי רקע\" לא שולחת אודיו או שיחות ל-Google.
 
 התכונה \"שיחה ללא רעשי רקע\" פועלת בשיחות Wi-Fi וברוב הרשתות. היא לא זמינה ברשתות 3G."</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">רוצה לנסות את הלחיצה המהירה?</string>
     <string name="columbus_gesture_training_finished_text">כדי לשנות את עוצמת הלחיצה הנדרשת לשימוש בלחיצה מהירה, יש לעבור ל\'הגדרות\'.</string>
     <string name="columbus_gesture_training_finished_title">הגדרת את הלחיצה המהירה</string>
-    <string name="columbus_gesture_training_intro_text_accidental">‏אחרי שלחצת פעמיים על גב המכשיר, ניתן להשתמש ב-Assistant תוך כדי תנועה. אפשר להתאים אישית את התנועה בהגדרות.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">‏לחצת פעמיים על גב המכשיר, דבר שמאפשר לך להשתמש ב-Assistant תוך כדי תנועה. אפשר להתאים אישית את התנועה בהגדרות.</string>
     <string name="columbus_gesture_training_intro_text_suw">אפשר לצלם צילום מסך, להציג התראות או להתחיל פעולה אחרת על ידי לחיצה פעמיים.</string>
     <string name="columbus_gesture_training_intro_title">לחיצה מהירה לפעולות מהירות</string>
     <string name="columbus_gesture_training_launch_no_selection_error">יש לבחור אפליקציה לפתיחה</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">קבלת עדכונים</string>
     <string name="connectivity_helper_d2d_summary">עדכון המשתתף/ת בשיחה שלטלפון שלך יש בעיות בחיבור במהלך שיחות</string>
     <string name="connectivity_helper_d2d_title">שיתוף פרטי החיבור</string>
-    <string name="connectivity_helper_footnote">יש לך אפשרות לשתף את פרטי החיבור עם המשתתף/ת בשיחה כאשר יש להם רשת או מכשיר נתמכים</string>
+    <string name="connectivity_helper_footnote">יש לך אפשרות לשתף את פרטי החיבור עם המשתתף/ת בשיחה כל עוד יש להם רשת או מכשיר נתמכים</string>
+    <string name="contextual_cursor_dashboard_summary">‏כדי לשאול את Gemini שאלות, להשוות או ליצור תוכן בעזרתו, אפשר להצביע על אובייקטים במסך ולבחור אותם</string>
+    <string name="contextual_cursor_footer_text">‏כדי להשתמש בסמן הקסם, צריך להגדיר את אפליקציית Google כ<annotation key="url">אפליקציית העזרה שתפעל כברירת מחדל</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">אי אפשר להשתמש בסמן הקסם בחשבונות של משתמשים מתחת לגיל 13. <annotation key="url">מידע נוסף על סמן הקסם</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">כדי להפעיל את סמן הקסם, צריך להזיז את הסמן</string>
+    <string name="contextual_cursor_preferences_category">העדפות</string>
+    <string name="contextual_cursor_shortcut_title">מקש קיצור</string>
+    <string name="contextual_cursor_speed_summary">שינוי הרגישות של תנועת הסמן להפעלת סמן הקסם</string>
+    <string name="contextual_cursor_speed_title">רגישות לתנועת הסמן</string>
+    <string name="contextual_cursor_summary">‏כדי לשאול את Gemini שאלות, להשוות או ליצור תוכן בעזרתו, אפשר להצביע על אובייקטים במסך ולבחור אותם. LINK_BEGINאיך עובד סמן הקסםLINK_END</string>
+    <string name="contextual_cursor_title">סמן הקסם</string>
     <string name="contextual_timeout_description">המסך נכבה באופן אוטומטי אם לא משתמשים במכשיר</string>
     <string name="contextual_timeout_title">כיבוי מסך דינמי</string>
     <string name="debugging_data_title">נתונים של ניפוי באגים</string>
@@ -184,13 +233,12 @@
  "<li>מתחברים ל-Wi-Fi</li>"
  "<li>מפעילים שוב את שיחות ה-Wi-Fi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">הטלפון ינסה שוב עוד מעט.</string>
+    <string name="desktop_os_version_title">גרסה למחשב</string>
     <string name="device_hub_summary">ההגדרה מוודאת שהמכשיר פועל בצורה הטובה ביותר</string>
     <string name="device_hub_title">תקינות המכשיר ותמיכה</string>
     <string name="discover_tips_button">טיפים מועילים</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">טעינת הטלפון</string>
-    <string name="double_tap_screen_to_sleep_summary">כדי לכבות את המסך, לוחצים לחיצה כפולה על אזור ריק במסך הנעילה.</string>
-    <string name="double_tap_screen_to_sleep_title">כדי לכבות את המסך, לוחצים לחיצה כפולה</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">שיתוף סוללה, טעינה אלחוטית הפוכה</string>
     <string name="keywords_comfort_filters">פילטרים להקלה על העיניים, נוחות העיניים, הפחתת האור הכחול, תאורת לילה</string>
     <string name="keywords_contextual_screen_timeout">מסך, זמן קצוב לכיבוי המסך, דינמי, הקשרי</string>
-    <string name="keywords_double_tap_screen_to_sleep">לחיצה כפולה כדי להעביר למצב שינה ולנעול את המסך</string>
     <string name="keywords_hearing_devices">‏כבדי שמיעה, אובדן שמיעה, לקות שמיעה, PSAP, מוקד חירום לציבור</string>
-    <string name="keywords_light_animations_favorite_calls">‏‫Pixel Glow, אורות, אפקטים, glow, הודעות, שיחות, התראות, אנשי קשר מועדפים</string>
-    <string name="keywords_light_animations_feedback">‏‫Pixel Glow, ‏ Gemini, אורות, אפקטים, glow, עוזר אישי</string>
-    <string name="keywords_light_animations_settings">‏‫Pixel Glow, ‏ Gemini, אורות, אפקטים, glow, הודעות, שיחות, התראות</string>
-    <string name="keywords_light_animations_toggle">‏‫Pixel Glow, אורות, אפקטים, glow</string>
+    <string name="keywords_light_animations_favorite_calls">‏‫HiLight,‏ Hi Light, ‏ Glowbar, ‏ Glow bar, ‏ Light bar, ‏ Lightbar, ‏ אורות, אפקטים, זוהר, התראות, שיחות, התראות, אנשי קשר מועדפים</string>
+    <string name="keywords_light_animations_favorite_messages">‏HiLight,‏ Hi Light,‏ Glowbar,‏ Glow bar, פס אור, Light bar,‏ Lightbar,‏ אורות, אפקטים, זוהר, אור, התראות, הודעות, שיחות, עדכונים, אנשי קשר מועדפים</string>
+    <string name="keywords_light_animations_feedback">‏‫HiLight,‏Hi Light, ‏Glowbar, ‏Glow bar, ‏Light bar, ‏Lightbar, ‏Gemini, אורות, אפקטים, זוהר, עוזר אישי</string>
+    <string name="keywords_light_animations_settings">‏‫HiLight, ‏Hi Light, ‏Glowbar, ‏Glow bar, ‏Light bar, ‏Lightbar, ‏Gemini, אורות, אפקטים, זוהר, התראות, שיחות, התראות</string>
+    <string name="keywords_light_animations_toggle">‏‫HiLight,‏Hi Light, ‏Glowbar, ‏Glow bar, ‏Light bar, ‏Lightbar, אורות, אפקטים, זוהר</string>
     <string name="keywords_limited_warranty">‏תנאי אחריות, אחריות, אחריות מוגבלת, הבטחה, תיקון, אישור החזרת סחורה (RMA), החלפה</string>
     <string name="keywords_magnifier">זום, הגדלה, לקוי ראייה, הגדלה</string>
     <string name="keywords_notification_sound">צליל, משוב פיזי, הפעלת רטט, רטט, הודעה, התראה</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">תקשורת לוויינית למצב חירום, מצב חירום</string>
     <string name="keywords_touch_sensitivity">מגע, רגישות, רגיש, מגן מסך, סרט, מגיב, תגובה</string>
     <string name="keywords_touch_sensitivity_settings">מגע, דינמי, רגישות, רגיש, מגן מסך, סרט, רספונסיבי, רספונסיביות</string>
+    <string name="keywords_unlock_with_google_account">‏איפוס, שחזור, ביטול נעילה באמצעות חשבון Google, שחזור LSKF, איפוס LSKF</string>
     <string name="language_picker_page">דף הכלי לבחירת שפה</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">מידע נוסף</a></string>
     <string name="led_preference_title">‏הדפוסים של אינדיקטור ה-LED</string>
     <string name="legal_source_code_description">‏יש חלקים בתוכנה שזמינים כקוד פתוח. אפשר למצוא את הפרטים לגבי קוד המקור במרכז העזרה של Pixel.</string>
     <string name="legal_source_code_title">קוד מקור</string>
+    <string name="light_animations_aria_color_blue">כחול</string>
+    <string name="light_animations_aria_color_cyan">ציאן</string>
+    <string name="light_animations_aria_color_green">ירוק</string>
+    <string name="light_animations_aria_color_orange">כתום</string>
+    <string name="light_animations_aria_color_pink">ורוד</string>
+    <string name="light_animations_aria_color_purple">סגול</string>
+    <string name="light_animations_aria_color_red">אדום</string>
+    <string name="light_animations_aria_color_soft_red">אדום בהיר</string>
+    <string name="light_animations_aria_color_teal">כחול-ירקרק</string>
+    <string name="light_animations_aria_color_white">לבן</string>
+    <string name="light_animations_aria_color_yellow">צהוב</string>
+    <string name="light_animations_aria_none">אור כבוי</string>
+    <string name="light_animations_btn_done">סיום</string>
+    <string name="light_animations_btn_preview">תצוגה מקדימה</string>
+    <string name="light_animations_calls_only">שיחות בלבד</string>
+    <string name="light_animations_calls_title">שיחות טלפון</string>
     <string name="light_animations_category_when_to_use">ניהול חוויית השימוש</string>
-    <string name="light_animations_description">‏להתעדכן במה שחשוב בלי להתנתק מהמציאות. התכונה [Pixel Glow] משתמשת באור ובצבע עדינים בגב המכשיר כדי להודיע לך על פעילות חשובה כשהמכשיר מונח עם הפנים כלפי מטה.</string>
-    <string name="light_animations_favorite_calls_summary">אורות עדינים כשאנשי הקשר המועדפים מתקשרים אליך</string>
+    <string name="light_animations_description">‏קל להתעדכן במה שחשוב בלי להתנתק מהמציאות. התכונה HiLight משתמשת באור ובצבע עדינים בגב המכשיר כדי להודיע על פעילות חשובה כשהמכשיר מונח עם הפנים כלפי מטה.</string>
+    <string name="light_animations_favorite_calls_summary">אור זוהר כשאנשי הקשר המועדפים מתקשרים אליך</string>
     <string name="light_animations_favorite_calls_title">שיחות מאנשי קשר מועדפים</string>
+    <string name="light_animations_favorite_message_summary">אור זוהר כשאנשי הקשר המועדפים שולחים לך הודעות</string>
+    <string name="light_animations_favorite_message_title">הודעות מאנשי קשר מועדפים</string>
     <string name="light_animations_feedback_summary">אינטראקציות בהפעלה קולית באמצעות משוב חזותי</string>
     <string name="light_animations_feedback_title">‏דיבור עם Gemini</string>
-    <string name="light_animations_footer_note">‏אם יש לך רגישות לאור, כדאי להשתמש בתכונה Pixel Glow בזהירות. אם הפעלת את התכונה \"הבהוב על התראות\",Pixel Glow לא יופעל בשיחות נכנסות.</string>
-    <string name="light_animations_illustration_content_description">‏אנימציית תצוגה מקדימה של Pixel Glow</string>
+    <string name="light_animations_footer_note">‏במקרה של רגישות לאור, חשוב להשתמש ב-HiLight בזהירות. אם הפעלת את התכונה \"הבהוב על התראות\", HiLight לא יופעל בשיחות נכנסות.</string>
+    <string name="light_animations_illustration_content_description">‏אנימציית תצוגה מקדימה של HiLight</string>
+    <string name="light_animations_messages_title">הודעות</string>
+    <string name="light_animations_picker_subtitle">‏בחירת צבע עבור %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">בחירת צבע</string>
+    <string name="light_animations_picker_title">‏HiLight של מועדפים</string>
+    <string name="light_animations_picker_title_contact">‏‫HiLight בשביל %1$s</string>
+    <string name="light_animations_preview_enabled">התצוגה המקדימה מופעלת</string>
     <string name="light_animations_summary">שימוש באורות ובצבעים עדינים כדי להמשיך להתעדכן כשהמכשיר מונח עם הפנים למטה</string>
-    <string name="light_animations_switch_title">‏שימוש ב-Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">‏שימוש ב-HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">הפעלה</string>
+    <string name="light_animations_turn_on_in_settings">‏קודם צריך להפעיל את האפשרות הזו בהגדרות של HiLight</string>
     <string name="limited_warranty_introduction">‏כדי לעיין בתנאי האחריות של המכשיר הזה, צריך ללחוץ על המדינה שבה הוא נרכש. תנאי האחריות זמינים גם בכתובת g.co/devicewarranty</string>
     <string name="limited_warranty_title">אחריות מוגבלת</string>
     <string name="night_light_intensity_title">עוצמה</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">רינגטון</string>
     <string name="play_application_detail_indication_summary">חיפוש עדכונים</string>
     <string name="play_application_update_entry_title">עדכונים לאפליקציות</string>
+    <string name="power_usage_battery_category">סוללה</string>
+    <string name="power_usage_charging_category">טעינה</string>
     <string name="repair_mode_active_summary">במצב תיקון</string>
     <string name="repair_mode_summary">סביבה מאובטחת לתיקון המכשיר</string>
     <string name="repair_mode_title">מצב תיקון</string>
     <string name="request_google_account_summary">‏הוספת חשבון Google</string>
     <string name="reset_emoney_title">‏מחיקת נתונים של שירותי Osaifu-keitai</string>
+    <string name="retail_demo_title">הדגמה לקמעונאים</string>
     <string name="reverse_charging_auto_turn_on_title">הפעלה אוטומטית</string>
     <string name="reverse_charging_charging_wirelessly_message">לא זמין מפני שהטלפון נטען באופן אלחוטי</string>
     <string name="reverse_charging_detail_charging_overheat_message">לא זמין בגלל הטמפרטורה. צריך לחכות עד שהטלפון יתקרר ולנסות שוב</string>
@@ -318,8 +396,8 @@
 הסוללה של הטלפון שלך תתרוקן מהר יותר בזמן השימוש בתכונה הזאת. שיתוף הסוללה נכבה באופן אוטומטי אחרי כמה דקות אם לא זוהה מכשיר נוסף. כדי לשפר את יכולת הטעינה, מומלץ להסיר את נרתיק הטלפון ופריטים אחרים שעלולים להפריע, כמו חפצים ממתכת."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">אי אפשר לשתף את הסוללה כי התכונה \"חיסכון בסוללה\" פועלת</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">‏שיתוף הסוללה לא זמין מפני שמחובר מכשיר USB-C</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">התכונה הזאת לא זמינה בזמן הטעינה</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">‏שיתוף הסוללה לא זמין בגלל שמחובר מכשיר USB-C</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">שיתוף הסוללה לא זמין בזמן הטעינה</string>
 
     <string name="reverse_charging_instructions_title">"‏אפשר לטעון מכשירים אחרים באמצעות ה-Pixel.
  בשביל לעשות את זה, צריך להפוך את הטלפון."</string>
@@ -330,10 +408,10 @@
     <string name="reverse_charging_is_on_summary">מופעל/ אפשר לטעון מכשירים אחרים</string>
     <string name="reverse_charging_main_switch">שימוש בשיתוף סוללה</string>
     <string name="reverse_charging_power_save_mode_is_on_message">אי אפשר לשתף כי מופעל מצב \"חיסכון בסוללה\"</string>
-    <string name="reverse_charging_sharing_level_message">לא זמין מפני שטעינת הסוללה נמוכה מרמה שמאפשרת שיתוף</string>
+    <string name="reverse_charging_sharing_level_message">לא זמין בגלל שטעינת הסוללה נמוכה מרמה שמאפשרת שיתוף</string>
     <string name="reverse_charging_switch_title">‏הצמדה של מכשירים לצד האחורי של ה-Pixel כדי להטעין אותם</string>
     <string name="reverse_charging_title">שיתוף סוללה</string>
-    <string name="reverse_charging_unplug_usb_cable_message">‏לא זמין מפני שמחובר מכשיר USB-C</string>
+    <string name="reverse_charging_unplug_usb_cable_message">‏לא זמין בגלל שמחובר מכשיר USB-C</string>
     <string name="reverse_charging_warning_summary">לא זמין כי רמת טעינת הסוללה נמוכה מ-%1$s</string>
     <string name="reverse_charging_warning_title">שיתוף הסוללה אינו זמין כי רמת טעינת הסוללה נמוכה מ-%1$s</string>
     <string name="robust_open_close_detection_description">‏ההגדרה הזו עוזרת ל-Pixel Fold לזהות אם המכשיר פתוח או סגור בצורה יותר מדויקת. הפעולה הזו מגבירה את השימוש בסוללה.</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">אי אפשר להשלים את הגדרת התכונה \"פתיחה בזיהוי פנים\" כי הטלפון חם מדי. כדאי לנסות שוב כשהטלפון יתקרר.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">דילוג על \"פתיחה בזיהוי פנים\"</string>
     <string name="security_settings_face_enroll_too_hot_title">הטלפון חם מדי</string>
+    <string name="security_settings_fingerprint_description_no_face">‏טביעות האצבע שלך מאוחסנות רק במכשיר ולא נשלחות אף פעם ל-Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">באמצעות טביעת האצבע של הילד או הילדה, אפשר לפתוח את נעילת הטלפון או לאמת את הזהות שלהם באפליקציות</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">‏טביעות האצבע של הילד או הילדה נשמרות רק במכשיר ואף פעם לא נשלחות ל-Google</string>
     <string name="setup_suggestion_summary">נשארו רק עוד כמה שלבים</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">הגברת מהירות הספקטרום</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">‏אפשר לשלוח הודעות לשירותי החירום כשאין חיבור לרשת סלולרית או לרשת Wi-Fi</string>
+    <string name="supervision_twa_warning">‏נספר כזמן השימוש ב-Chrome</string>
     <string name="suw_limited_warranty_title">אחריות מוגבלת</string>
     <string name="suw_warranty_next_button_text">הבא</string>
     <string name="suw_warranty_ok_button_text">אישור</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">מצב מגן מסך</string>
     <string name="touch_sensitivity_title_v2">רגישות מוגברת</string>
     <string name="traffic_light_face_enrolling_title_accessibility">צריך להחזיק את הטלפון מול הפנים</string>
+    <string name="unlock_with_account_toggle_summary">‏שכחת את קוד האימות או הסיסמה? אפשר לבטל את הנעילה של המכשיר באמצעות חשבון Google המקושר.</string>
+    <string name="unlock_with_account_toggle_title">‏פתיחה באמצעות חשבון Google</string>
+    <string name="unsupported_language_both_message">‏התכונות TalkBack ו\"הקראה\" לא זמינות בשפה %1$s. אם בוחרים בשפה הזו, הן יושבתו.</string>
+    <string name="unsupported_language_both_title">להשבית את קורא המסך?</string>
+    <string name="unsupported_language_dialog_cancel">ביטול</string>
+    <string name="unsupported_language_dialog_turn_off">השבתה</string>
+    <string name="unsupported_language_select_to_speak_message">‏התכונה \"הקראה\" לא זמינה בשפה %1$s. אם בוחרים בשפה הזו, היא תושבת.</string>
+    <string name="unsupported_language_select_to_speak_title">להשבית את התכונה \"הקראה\"?</string>
+    <string name="unsupported_language_talkback_message">‏התכונה TalkBack לא זמינה בשפה %1$s. אם בוחרים בשפה הזו, היא תושבת.</string>
+    <string name="unsupported_language_talkback_title">‏להשבית את TalkBack?</string>
+    <string name="use_contextual_cursor_title">שימוש בסמן הקסם</string>
     <string name="vpn_app_bypass">החרגת האפליקציות שנבחרו</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">אפליקציות הספק הנוכחיות</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">‏להחריג %1$d אפליקציות ספק מ-VPN?</string>

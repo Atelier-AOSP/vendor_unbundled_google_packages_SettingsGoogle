@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Προσθήκη λογαριασμού</string>
     <string name="onboarding_add_location">Προσθήκη τοποθεσίας</string>
+    <string name="onboarding_add_specific_address_v2">Προσθήκη συγκεκριμένης διεύθυνσης</string>
     <string name="onboarding_address_confirm_introduction">Επιβεβαιώστε ότι οι διευθύνσεις σας ισχύουν και είναι ακριβείς, συμπεριλαμβανομένων των διευθύνσεων που αποθηκεύσατε στο παρελθόν. Αυτό είναι απαραίτητο για να λαμβάνετε ενημερώσεις συγκοινωνίας.</string>
     <string name="onboarding_address_error_dialog_message">Με αυτόν τον τρόπο, θα μπορείτε να λαμβάνετε έγκαιρες ενημερώσεις συγκοινωνίας για τις συχνές διαδρομές σας πριν ξεκινήσετε από το σπίτι ή την εργασία σας</string>
     <string name="onboarding_address_error_dialog_title">Για να συνεχίσετε, ορίστε τις τοποθεσίες σπιτιού και εργασίας</string>
     <string name="onboarding_address_introduction">Με αυτόν τον τρόπο, θα μπορείτε να λαμβάνετε έγκαιρες ενημερώσεις συγκοινωνίας για τις συχνές διαδρομές σας πριν ξεκινήσετε από το σπίτι ή την εργασία σας.</string>
     <string name="onboarding_address_introduction_link">Μάθετε περισσότερα σχετικά με τις διευθύνσεις σπιτιού και εργασίας</string>
+    <string name="onboarding_address_introduction_v2">Χρησιμοποιήστε τον ίδιο Λογαριασμό Google με τους Χάρτες και μια συγκεκριμένη διεύθυνση, για να λαμβάνετε έγκαιρες ενημερώσεις για τη συγκοινωνία, όταν βρίσκεστε στο σπίτι ή στην εργασία σας.</string>
     <string name="onboarding_allset_introduction">Οι ειδοποιήσεις στην οθόνη κλειδώματος θα γίνουν πιο χρήσιμες καθώς μαθαίνουν τις συχνές διαδρομές σας.</string>
+    <string name="onboarding_allset_introduction_detailed">Οι ειδοποιήσεις στην οθόνη κλειδώματος θα γίνουν πιο χρήσιμες καθώς μαθαίνουν τις συχνές διαδρομές σας. Μπορείτε να προσαρμόσετε αυτές τις ρυθμίσεις ανά πάσα στιγμή από το μενού Ρυθμίσεις > Λειτουργίες > Λειτουργία συγκοινωνίας.</string>
     <string name="onboarding_allset_title">Είστε έτοιμοι!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Μάθετε περισσότερα σχετικά με τις άδειες τοποθεσίας</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Για να λαμβάνετε ενημερώσεις για τις συχνές διαδρομές σας με τη συγκοινωνία στη συσκευή σας, ενημερώστε τις ρυθμίσεις τοποθεσίας στο παρασκήνιο των Χαρτών Google στις επιλογές Να επιτρέπεται πάντα και Χρήση ακριβούς τοποθεσίας.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Η τοποθεσία στο παρασκήνιο είναι ενεργοποιημένη</string>
     <string name="onboarding_background_location_positive_content">Ενεργοποιήστε τη ρύθμιση στις Ρυθμίσεις για να επιτρέψετε στην Google να στέλνει έγκαιρες πληροφορίες σχετικά με τη συγκοινωνία όταν βρίσκεστε στο σπίτι ή στην εργασία.</string>
     <string name="onboarding_background_location_positive_title">Η τοποθεσία στο παρασκήνιο είναι απενεργοποιημένη</string>
+    <string name="onboarding_button_adjust_settings">Προσαρμογή ρυθμίσεων</string>
     <string name="onboarding_button_close">Κλείσιμο</string>
     <string name="onboarding_button_done">Τέλος</string>
     <string name="onboarding_button_next">Επόμενο</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Παράβλεψη</string>
     <string name="onboarding_button_to_google_wallet">Μετάβαση στο Πορτοφόλι Google</string>
     <string name="onboarding_choose_account">Επιλογή λογαριασμού</string>
+    <string name="onboarding_choose_account_v2">Επιλογή λογαριασμού</string>
     <string name="onboarding_confirm_location">Επιβεβαίωση τοποθεσιών σπιτιού και εργασίας</string>
     <string name="onboarding_confirm_permissions">Επιβεβαίωση ρυθμίσεων τοποθεσίας</string>
     <string name="onboarding_enable_location_dialog_message">Η τοποθεσία της συσκευής σας είναι απενεργοποιημένη. Ενεργοποιήστε την, ώστε η Google να μπορεί να έχει πρόσβαση στις λεπτομέρειες συχνών διαδρομών.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Δημιουργία προφίλ σε εξέλιξη</string>
     <string name="onboarding_get_started">Έναρξη</string>
     <string name="onboarding_home_address">Διεύθυνση σπιτιού</string>
+    <string name="onboarding_home_location_v2">Τοποθεσία οικίας</string>
     <string name="onboarding_introduction_alternative_sentence_content">Ορίστε τις τοποθεσίες σπιτιού και εργασίας, για να λαμβάνετε έγκαιρες ενημερώσεις συγκοινωνίας σχετικά με τις συχνές διαδρομές σας</string>
     <string name="onboarding_introduction_first_sentence_content">Βελτιστοποιήστε την εμπειρία σας στις συγκοινωνίες με ενημερώσεις σε πραγματικό χρόνο στην αρχική σας οθόνη και την οθόνη κλειδώματος</string>
     <string name="onboarding_introduction_first_sentence_title">Γρήγορη και απρόσκοπτη</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Μόνο δόνηση</string>
     <string name="onboarding_transit_mode_volume_introduction">Προσαρμόστε τις ρυθμίσεις έντασης ήχου κατά τη χρήση δημόσιας συγκοινωνίας</string>
     <string name="onboarding_work_address">Διεύθυνση εργασίας</string>
+    <string name="onboarding_work_location_v2">Τοποθεσία εργασίας</string>
     <string name="transit_mode_connectivity_settings_category">Συνδεσιμότητα κατά τη μετακίνηση</string>
     <string name="transit_mode_footer_introduction">Μείνετε ενημερωμένοι για τις συχνές διαδρομές σας με ενημερώσεις σε πραγματικό χρόνο σχετικά με τις ώρες αναχώρησης, τις καθυστερήσεις και τις εναλλακτικές διαδρομές.</string>
     <string name="transit_mode_footer_learn_more_text">Ρύθμιση ειδοποιήσεων συχνών διαδρομών</string>

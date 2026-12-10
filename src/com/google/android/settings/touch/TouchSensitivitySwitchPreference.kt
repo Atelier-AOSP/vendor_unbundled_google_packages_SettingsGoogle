@@ -19,7 +19,7 @@ import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.SwitchPreferenceBinding
 import com.google.android.settings.R
 import com.google.android.settings.touch.TouchSensitivityPreferenceController.TOUCH_SENSITIVITY_ENABLED
@@ -61,8 +61,8 @@ class TouchSensitivitySwitchPreference :
             else R.string.touch_sensitivity_summary
         )
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability(): Stability =
+        Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         context.resources.getBoolean(R.bool.config_show_touch_sensitivity)

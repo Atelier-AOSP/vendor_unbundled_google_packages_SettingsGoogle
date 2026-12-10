@@ -147,6 +147,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ശബ്ദം, ശബ്‌ദ നിയന്ത്രണം, ചലനക്ഷമത, കൈ, മൈക്ക്, മൈക്രോഫോൺ, കേട്ടെഴുത്ത്, സംസാരം, നിയന്ത്രണം</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ബാറ്ററിയും ചാർജിംഗും</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">സംഗ്രഹം</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s എന്നതിന്റെ സംഗ്രഹം</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI ജനറേറ്റ് ചെയ്‌ത ഉള്ളടക്കം</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ബാറ്ററി ഉപയോഗ സംഗ്രഹങ്ങൾ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ഫോൺ ചാർജ് ചെയ്യുമ്പോൾ ബാറ്ററി ഉപയോഗവും സ്‌ക്രീൻ സമയവും അളക്കില്ല.
+നിങ്ങളുടെ കഴിഞ്ഞ 14 ദിവസത്തെ ആക്റ്റിവിറ്റിയുടെ അടിസ്ഥാനത്തിലാണ് സാധാരണ ബാറ്ററി ലൈഫ് കണക്കാക്കുന്നത്.
+നിങ്ങളുടെ Pixel-ന് അത്യാവശ്യമായ സോഫ്റ്റ്‌വെയറാണ് സിസ്റ്റം ആപ്പുകൾ, അവ ഓഫാക്കാനാകില്ല. ലളിതമാക്കാൻ, നിങ്ങൾ സജീവമായി ഉപയോഗിക്കുന്ന ആപ്പുകൾ മാത്രമേ സംഗ്രഹങ്ങളിൽ ഉൾപ്പെടുത്തൂ."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">അഡാപ്റ്റീവ് ബാറ്ററി ഓണാക്കുക</string>
 
@@ -215,7 +232,9 @@
     <string name="automatic_storage_manager_activation_warning">നിങ്ങൾ കണക്റ്റ് ചെയ്തിരിക്കുമ്പോൾ, ബാക്കപ്പിനായി നിങ്ങൾ തിരഞ്ഞെടുത്ത ഗുണനിലവാരത്തിൽ ഫോട്ടോകളും വീഡിയോകളും ആക്‌സസ് ചെയ്യാവുന്നതാണ്.</string>
 
     <!-- Warning for when the automatic storage manager is turned off. [CHAR LIMIT=NONE] -->
-    <string name="automatic_storage_manager_deactivation_warning">സ്മാർട്ട് സ്റ്റോറേജ് ഓഫാക്കണോ?  \n\nനിങ്ങളുടെ സ്റ്റോറേജ് ഏതാണ്ട് നിറഞ്ഞിരിക്കുമ്പോൾ സ്മാർട്ട് സ്റ്റോറേജ് ഇടമൊന്നും സൃഷ്ടിച്ച് തരില്ല.</string>
+    <string name="automatic_storage_manager_deactivation_warning">"സ്മാർട്ട് സ്റ്റോറേജ് ഓഫാക്കണോ?  
+
+നിങ്ങളുടെ സ്റ്റോറേജ് ഏതാണ്ട് നിറഞ്ഞിരിക്കുമ്പോൾ സ്മാർട്ട് സ്റ്റോറേജ് ഇടമൊന്നും സൃഷ്ടിച്ച് തരില്ല."</string>
 
     <!-- Title for preference showing the primary account on the device [CHAR LIMIT=60]-->
     <string name="my_device_info_account_preference_title">Google Account</string>

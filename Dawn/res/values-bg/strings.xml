@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Добавяне на профил</string>
     <string name="onboarding_add_location">Добавяне на местоположение</string>
+    <string name="onboarding_add_specific_address_v2">Добавяне на конкретен адрес</string>
     <string name="onboarding_address_confirm_introduction">Потвърдете, че адресите ви са актуални и точни, включително запазените по-рано. Това е необходимо, за да получавате актуализации за обществения транспорт.</string>
     <string name="onboarding_address_error_dialog_message">Това ще ви позволи да получавате навременни актуализации за обществения транспорт за пътуването си, докато все още сте вкъщи или на работа</string>
     <string name="onboarding_address_error_dialog_title">Задайте домашния и служебния си адрес, за да продължите</string>
     <string name="onboarding_address_introduction">Така ще можете да получавате навременни актуализации относно обществения транспорт за пътуването ви, докато все още сте вкъщи или на работа.</string>
     <string name="onboarding_address_introduction_link">Научете повече за домашния и служебния адрес</string>
+    <string name="onboarding_address_introduction_v2">Използвайте същия профил в Google като в Карти и конкретен адрес, за да получавате навременни актуализации за обществения транспорт, когато сте вкъщи или на работа.</string>
     <string name="onboarding_allset_introduction">Известията на заключения екран ще стават по-полезни, като научават повече за пътуването ви до работното място.</string>
+    <string name="onboarding_allset_introduction_detailed">Известията на заключения екран ще стават по-полезни с научаването на повече информация за пътуването ви до работното място. Можете да коригирате тези настройки по всяко време от „Настройки > Режими > Режим за обществен транспорт“.</string>
     <string name="onboarding_allset_title">Готово!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Научете повече за разрешенията за достъп до местоположението</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">За да получавате на устройството си актуализации за пътуването до работното място с обществен транспорт, актуализирайте настройките за достъп на Google Карти до местоположението на заден план на „Разрешаване във всички случаи“ и „Използване на точното местоположение“.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Местоположението на заден план е включено</string>
     <string name="onboarding_background_location_positive_content">Включете от настройките, за да разрешите на Google да изпраща навременна информация за обществения транспорт, когато сте вкъщи или на работа.</string>
     <string name="onboarding_background_location_positive_title">Местоположението на заден план е изключено</string>
+    <string name="onboarding_button_adjust_settings">Коригиране на настройките</string>
     <string name="onboarding_button_close">Затваряне</string>
     <string name="onboarding_button_done">Готово</string>
     <string name="onboarding_button_next">Напред</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Пропускане</string>
     <string name="onboarding_button_to_google_wallet">Към Google Wallet</string>
     <string name="onboarding_choose_account">Изберете профил</string>
+    <string name="onboarding_choose_account_v2">Избиране на профил</string>
     <string name="onboarding_confirm_location">Потвърждаване на домашния и служебния адрес</string>
     <string name="onboarding_confirm_permissions">Потвърждаване на настройките за местоположението</string>
     <string name="onboarding_enable_location_dialog_message">Местоположението на устройството ви е изключено. Включете го, за да може Google да осъществява достъп до подробностите за пътуването ви до работното място.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Потребителският профил се създава</string>
     <string name="onboarding_get_started">Първи стъпки</string>
     <string name="onboarding_home_address">Домашен адрес</string>
+    <string name="onboarding_home_location_v2">Домашен адрес</string>
     <string name="onboarding_introduction_alternative_sentence_content">Задайте домашния и служебния си адрес, за да получавате навременни актуализации за обществения транспорт за пътуването си до работното място</string>
     <string name="onboarding_introduction_first_sentence_content">Оптимизирайте пътуването с обществен транспорт с актуализации в реално време на началния и заключения екран</string>
     <string name="onboarding_introduction_first_sentence_title">Бързо и безпроблемно</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Само вибриране</string>
     <string name="onboarding_transit_mode_volume_introduction">Коригирайте настройките за силата на звука, докато сте в обществения транспорт</string>
     <string name="onboarding_work_address">Служебен адрес</string>
+    <string name="onboarding_work_location_v2">Работно място</string>
     <string name="transit_mode_connectivity_settings_category">Свързаност в обществения транспорт</string>
     <string name="transit_mode_footer_introduction">Организирайте пътуването си до работното място с помощта на актуализации в реално време за часовете на тръгване, закъсненията и алтернативните маршрути.</string>
     <string name="transit_mode_footer_learn_more_text">Настройване на известия за пътуване до работното място</string>

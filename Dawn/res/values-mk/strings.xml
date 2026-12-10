@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Додајте сметка</string>
     <string name="onboarding_add_location">Додајте локација</string>
+    <string name="onboarding_add_specific_address_v2">Додајте конкретна адреса</string>
     <string name="onboarding_address_confirm_introduction">Потврдете дека вашите адреси се тековни и точни, вклучително и претходно зачуваните. Ова е потребно за да ви испраќаме информации за јавниот превоз.</string>
     <string name="onboarding_address_error_dialog_message">Ова ќе ви овозможи да добивате навремени информации за јавниот превоз за вашето патување кога сѐ уште сте дома или на работа</string>
     <string name="onboarding_address_error_dialog_title">Поставете ги локациите на вашиот дом и работа за да продолжите</string>
     <string name="onboarding_address_introduction">Ова ќе ви овозможи да добивате навремени информации за јавниот превоз за вашето патување кога сѐ уште сте дома или на работа.</string>
     <string name="onboarding_address_introduction_link">Дознајте повеќе за домашната и адресата на работа</string>
+    <string name="onboarding_address_introduction_v2">Користете ја истата сметка на Google како на „Карти“ и конкретна адреса за да добивате навремени известувања за јавниот превоз кога сте дома или на работа.</string>
     <string name="onboarding_allset_introduction">Известувањата на заклучениот екран ќе стануваат покорисни како што го учат вашето патување на работа.</string>
+    <string name="onboarding_allset_introduction_detailed">Известувањата на заклучениот екран ќе стануваат покорисни како што го учат вашето патување на работа. Може да ги приспособите поставкиве кога сакате во „Поставки > Режими > Режим ’Јавен превоз‘“.</string>
     <string name="onboarding_allset_title">Подготвени сте!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Дознајте повеќе за дозволите за локација</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">За да добивате новости за јавниот превоз за патувањето на работа на вашиот уред, ажурирајте ги поставките за локација во заднина на „Карти на Google“ на „Дозволи цело време“ и „Користи прецизна локација“.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">Локацијата во заднина е вклучена</string>
     <string name="onboarding_background_location_positive_content">Вклучете во „Поставки“ за да му дозволите на Google да испраќа навремени информации за јавниот превоз кога сте дома или на работа.</string>
     <string name="onboarding_background_location_positive_title">Локацијата во заднина е исклучена</string>
+    <string name="onboarding_button_adjust_settings">Приспособи ги поставките</string>
     <string name="onboarding_button_close">Затвори</string>
     <string name="onboarding_button_done">Готово</string>
     <string name="onboarding_button_next">Следно</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">Прескокни</string>
     <string name="onboarding_button_to_google_wallet">Отвори ја Google Wallet</string>
     <string name="onboarding_choose_account">Изберете сметка</string>
+    <string name="onboarding_choose_account_v2">Изберете сметка</string>
     <string name="onboarding_confirm_location">Потврдете ги локациите на вашиот дом и работа</string>
     <string name="onboarding_confirm_permissions">Потврдете ги поставките за локација</string>
     <string name="onboarding_enable_location_dialog_message">Локацијата на уредот е исклучена. Вклучете ја за да може Google да пристапи до вашите детали за патување на работа.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">Се создава профил</string>
     <string name="onboarding_get_started">Започнете</string>
     <string name="onboarding_home_address">Домашна адреса</string>
+    <string name="onboarding_home_location_v2">Локација на домот</string>
     <string name="onboarding_introduction_alternative_sentence_content">Поставете ги локациите на вашиот дом и работа за да добивате навремени информации за јавниот превоз за вашето патување на работа</string>
     <string name="onboarding_introduction_first_sentence_content">Оптимизирајте го вашето доживување со јавниот превоз со известувањата во реално време на почетниот и заклучениот екран</string>
     <string name="onboarding_introduction_first_sentence_title">Брзо и непречено</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">Само вибрации</string>
     <string name="onboarding_transit_mode_volume_introduction">Приспособете ги поставките за јачина на звукот додека сте во јавен превоз</string>
     <string name="onboarding_work_address">Адреса на работа</string>
+    <string name="onboarding_work_location_v2">Локација на работа</string>
     <string name="transit_mode_connectivity_settings_category">Поврзливост при јавен превоз</string>
     <string name="transit_mode_footer_introduction">Информирајте се за патувањето на работа со известувања во реално време за времето на поаѓање, доцнењата и алтернативните маршрути.</string>
     <string name="transit_mode_footer_learn_more_text">Поставете известувања за патување на работа</string>

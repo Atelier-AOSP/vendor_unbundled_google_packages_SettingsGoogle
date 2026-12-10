@@ -35,6 +35,39 @@
 ප්‍රවේශය අවලංගු කිරීම නිසා එක් එක් තනි නිකුතු වාර්තාවක් සඳහා දෝෂ වාර්තාවක් එකතු කිරීමට සහ උඩුගත කිරීමට ඔබේ අවසරය ඉල්ලීමට යෙදුමට අවශ්‍ය වේ."</string>
     <string name="basic_battery_saver_summary">දෘශ්‍ය ප්‍රයෝග සහ පසුබිම් ක්‍රියාකාරකම් සීමා කරයි. දැනටමත් ක්‍රියාත්මක නොවේ නම්, අඳුරු තේමාව ක්‍රියාත්මක කරයි.</string>
     <string name="basic_battery_saver_title">සම්මත බැටරි සුරැකුම</string>
+    <string name="battery_advance_info_battery_usage_data_error">ඔබේ මෑත බැටරි දත්තවල ගැටලුවක් නිසා සාරාංශය ලබා ගත නොහැක. ඔබේ භාවිතය පිළිබඳ සාමාන්‍ය දළ විශ්ලේෂණයක් සඳහා පහත බලන්න.</string>
+    <string name="battery_advance_info_description">ඔබේ බැටරි ආයු කාලය වැඩි කර ගැනීමට උදව් වීමට ඔබේ යෙදුම් සහ බැටරි භාවිතය පිළිබඳ සාරාංශයක් බලන්න. ඔබේ දත්ත පෞද්ගලිකව පවතින අතර කිසිවිටෙක ඔබේ උපාංගය හැර නොයයි.</string>
+    <string name="battery_advance_info_disabled_error">සාරාංශය බැලීමට %1$s යෙදුම සබල කරන්න</string>
+    <string name="battery_advance_info_enabled_main_switch_title">බැටරි භාවිත සාරාංශ භාවිතා කරන්න</string>
+    <string name="battery_advance_info_enabled_switch_title">බැටරි භාවිත සාරාංශ</string>
+    <string name="battery_advance_info_error_action">සැකසීම් තුළ සබල කරන්න</string>
+    <string name="battery_advance_info_error_unavailable">සාරාංශය ලබා ගත නොහැක. පසුව පරීක්ෂා කරන්න.</string>
+    <string name="battery_advance_info_feedback_done">ප්‍රතිපෝෂණය සඳහා ස්තූතියි</string>
+    <string name="battery_advance_info_feedback_hint">ඔබේ ප්‍රතිපෝෂණය අප සමග බෙදා ගන්න</string>
+    <string name="battery_advance_info_feedback_submit">යොමු කරන්න</string>
+    <string name="battery_advance_info_feedback_title">ඔබ මෙම ඇගයීම තෝරා ගත්තේ ඇයි?</string>
+    <string name="battery_advance_info_feedback_type_other">වෙනත්</string>
+    <string name="battery_advance_info_learn_more_description">AI ජනනය කළ අන්තර්ගතය ගැන තව දැන ගන්න</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano යාවත්කාලීන කරමින්...
+සාරාංශය මිනිත්තු කිහිපයකින් ලබා ගත හැකි වනු ඇත"</string>
+    <string name="battery_advance_info_negative_feedback_description">සෘණාත්මක ප්‍රතිපෝෂණය</string>
+    <string name="battery_advance_info_negative_feedback_type_1">සාවද්‍යයි</string>
+    <string name="battery_advance_info_negative_feedback_type_2">ඇතුළාන්තයක් නොමැත</string>
+    <string name="battery_advance_info_negative_feedback_type_3">තේරුම් ගැනීමට අපහසුයි</string>
+    <string name="battery_advance_info_negative_feedback_type_4">දුර්වල ක්‍රියා</string>
+    <string name="battery_advance_info_negative_feedback_type_5">මඟ හැරුණු තොරතුරු</string>
+    <string name="battery_advance_info_no_response_error">%1$s ප්‍රතිචාර නොදක්වයි පසුව ආපසු පරීක්ෂා කරන්න.</string>
+    <string name="battery_advance_info_positive_feedback_description">ධනාත්මක ප්‍රතිපෝෂණය</string>
+    <string name="battery_advance_info_positive_feedback_type_1">නිවැරදියි</string>
+    <string name="battery_advance_info_positive_feedback_type_2">තීක්ෂ්ණ බුද්ධියෙන් යුක්තයි</string>
+    <string name="battery_advance_info_positive_feedback_type_3">පහසුවෙන් තේරුම් ගත හැක</string>
+    <string name="battery_advance_info_positive_feedback_type_4">ප්‍රයෝජනවත් ක්‍රියා</string>
+    <string name="battery_advance_info_settings_footer">"සාමාන්‍ය බැටරි ආයු කාලය ඔබේ අවසන් දින 14 තුළ ක්‍රියාකාරකම් මත පදනම්ව ගණනය කරනු ලැබේ.
+පද්ධති යෙදුම් ඔබේ Pixel සඳහා අත්‍යවශ්‍ය මෘදුකාංග වන අතර ක්‍රියාවිරහිත කළ නොහැකි ය. පහසු කිරීමට, සාරාංශවල ඔබ සක්‍රියව භාවිතා කරන යෙදුම් පමණක් ඇතුළත් වේ."</string>
+    <string name="battery_advance_info_since_last_full_charge">අවසන් පූර්ණ ආරෝපණයේ සිට සාරාංශය</string>
+    <string name="battery_advance_info_update_action">Google Play Store තුළ යාවත්කාලීන කරන්න</string>
+    <string name="battery_advance_info_version_error">සාරාංශය බැලීමට %1$s යෙදුම යාවත්කාලීන කරන්න</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano යාවත්කාලීන කිරීමට සහ සාරාංශය බැලීමට Wi-Fi වෙත සම්බන්ධ වන්න</string>
     <string name="battery_saver_reminder_category">සිහිකැඳවීම්</string>
     <string name="battery_saver_reminder_switch_summary">බැටරිය අඩු වූ විට සිහිකැඳවීම් ලබා ගන්න</string>
     <string name="battery_saver_reminder_switch_title">බැටරි සුරැකුම් සිහිකැඳවීම්</string>
@@ -49,7 +82,7 @@
     <string name="battery_tip_battery_health_learn_more_description">බැටරි සෞඛ්‍යය පිළිබඳව තව දැන ගන්න</string>
     <string name="battery_tip_battery_health_reduced_title">බැටරි ධාරිතාව අඩු වේ</string>
     <string name="battery_tip_battery_health_unknown_title">බැටරි සෞඛ්‍යය හඳුනා ගත නොහැක</string>
-    <string name="battery_tip_dock_defender_active_title">බැටරිය ආරක්‍ෂා කිරීම සඳහා ආරෝපණය රඳවා ඇත</string>
+    <string name="battery_tip_dock_defender_active_title">බැටරිය සුරැකීම සඳහා ආරෝපණය කිරීම තාවකාලිකව නවත්වා ඇත</string>
     <string name="battery_tip_dock_defender_button_learn_more">තව දැන ගන්න</string>
     <string name="battery_tip_dock_defender_button_override">ප්‍රතික්‍ෂේප කරන්න</string>
     <string name="battery_tip_dock_defender_future_bypass_title">90% දක්වා ආරෝපණය කෙරේ</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">අගුළු හැරීම වඩාත් පහසු කිරීම සඳහා, මුහුණු අගුළු හැරීම සමග ඇඟිලි සලකුණු අගුළු හැරීම භාවිත කරන්න</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">ඇඟිලි සලකුණු අගුළු හැරීම පිහිටුවන්න</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">කාර්යාලය සඳහා ඇඟිලි සලකුණු අගුළු හැරීම පිහිටුවන්න</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">අගුළු හැරීම වඩාත් පහසු කිරීම සඳහා, මුහුණෙන් අගුළු හැරීම පිහිටුවන්න</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">අගුළු හැරීම වඩාත් පහසු කිරීම සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම පිහිටුවන්න</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">අවලංගු කරන්න</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">උපාංග සැකසීම්</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">දෝෂ නිර්ණ ධාවනය කරන්න</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$s වන විට ආරෝපණය නිමයි</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">රැහැන් රහිත ආරෝපණය අවසන් •</string>
     <string name="charging_optimization_wireless_remaining_time_label">%1$s වන විට රැහැන් රහිතව ආරෝපණ කිරීම අවසන් •</string>
+    <string name="charging_string_battery_charging">අතිශය ආරෝපණය</string>
+    <string name="charging_string_battery_charging_summary">%1$s - අතිශය ආරෝපණය</string>
+    <string name="charging_string_battery_charging_summary_with_time">- අතිශය ආරෝපණය - %1$s ක් %2$s වන විට සම්පූර්ණයි</string>
+    <string name="charging_string_battery_charging_with_time">අතිශය ආරෝපණය • %1$s වන විට සම්පූර්ණයි</string>
     <string name="clear_calling_footer">"ඔබේ පෞද්ගලිකත්වය ආරක්ෂා කිරීම සඳහා, පැහැදිලි ඇමතුම් Google වෙත ශ්‍රව්‍ය හෝ සංවාද නොයවයි.
 
 පැහැදිලි ඇමතුම් Wi‑Fi ඇමතුම් සහ බොහෝ ජාලවල ක්‍රියා කරයි, 3G ජාල සඳහා ලබා ගත නොහැක."</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">ඉක්මන් තට්ටු කිරීම උත්සාහ කරන්න</string>
     <string name="columbus_gesture_training_finished_text">ඉක්මන් තට්ටු කිරීම භාවිත කිරීමට අවශ්‍ය තට්ටු කිරීමේ ප්‍රබලතාව වෙනස් කිරීමට, සැකසීම් වෙත යන්න.</string>
     <string name="columbus_gesture_training_finished_title">ඔබ ඉක්මන් තට්ටු කිරීම පිහිටුවා ඇත</string>
-    <string name="columbus_gesture_training_intro_text_accidental">ඔබගේ උපාංගයේ පසුපස ඔබ මේ දැන් දෙවරක් තට්ටු කර ඇති අතර, එය ඔබට ඔබගේ සහායක එදිනෙදා කටයුතු අතරතුර භාවිත කිරීමට ඉඩ ලබා දේ. සැකසීම් තුළ ඔබට මෙම ඉංගිතය අභිරුචිකරණය කළ හැකිය.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">ඔබ මේ දැන් ඔබගේ උපාංගයේ පසුපස දෙවරක් තට්ටු කළ අතර, එමඟින් ඔබට යන ගමන් ඔබේ සහයක භාවිත කිරීමට ඉඩ සැලසේ. ඔබට සැකසීම් තුළ මෙම ඉංගිතය අභිරුචිකරණය කළ හැකිය.</string>
     <string name="columbus_gesture_training_intro_text_suw">තට්ටු කිරීම් දෙකකින් තිර රුවක් ගන්න, දැනුම්දීම් පෙන්වන්න හෝ තවත් ක්‍රියාවක් ආරම්භ කරන්න.</string>
     <string name="columbus_gesture_training_intro_title">ඉක්මන් ක්‍රියා සඳහා ඉක්මන් තට්ටු කිරීම</string>
     <string name="columbus_gesture_training_launch_no_selection_error">කරුණාකර විවෘත කිරීමට යෙදුමක් තෝරන්න</string>
@@ -177,6 +216,16 @@
     <string name="connectivity_helper_d2d_summary">ඇමතුම් අතරතුර ඔබගේ දුරකථනයේ සම්බන්ධතා ගැටලු ඇති විට අනෙක් පුද්ගලයාට දැනුම් දෙන්න</string>
     <string name="connectivity_helper_d2d_title">සම්බන්ධතා තතු බෙදා ගන්න</string>
     <string name="connectivity_helper_footnote">අනෙක් අමතන්නා සහාය දක්වන උපාංගයක් සහ ජාලයක් භාවිත කරන විට ඔබට සම්බන්ධතා තොරතුරු බෙදා ගත හැකිය</string>
+    <string name="contextual_cursor_dashboard_summary">Gemini සමග විමසීමට, සංසන්දනය කිරීමට හෝ නිර්මාණය කිරීමට වස්තු වෙත යොමු කර ඔබේ තිරය මත ඇති වස්තු තෝරන්න</string>
+    <string name="contextual_cursor_footer_text">මැජික් දර්ශකය භාවිතා කිරීමට, Google යෙදුම <annotation key="url">පෙරනිමි සහායක යෙදුම</annotation> ලෙස සකසන්න</string>
+    <string name="contextual_cursor_footer_u13_text">මැජික් පොයින්ටරය වයස අවුරුදු 13ට අඩු ගිණුම් සඳහා ලබා ගත නොහැකි ය. <annotation key="url">මැජික් දර්ශකය ගැන තව දැන ගන්න</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">මැජික් දර්ශකය ආරම්භ කිරීමට ඔබේ කර්සරය සෙලවන්න</string>
+    <string name="contextual_cursor_preferences_category">මනාප</string>
+    <string name="contextual_cursor_shortcut_title">යතුරු පුවරු කෙටිමඟ</string>
+    <string name="contextual_cursor_speed_summary">මැජික් දර්ශකය ආරම්භ කිරීමට ඔබේ කර්සරය කොතරම් පහසුවෙන් සෙලවෙන්නේද යන්න සකසන්න</string>
+    <string name="contextual_cursor_speed_title">කර්සරය සෙලවීමේ සංවේදීතාව</string>
+    <string name="contextual_cursor_summary">Gemini සමග විමසීමට, සංසන්දනය කිරීමට හෝ නිර්මාණය කිරීමට ඔබේ තිරය මත වස්තු පෙන්වා තෝරන්න. LINK_BEGINමැජික් දර්ශකය ක්‍රියා කරන ආකාරය ගැන තව දැන ගන්නLINK_END</string>
+    <string name="contextual_cursor_title">මැජික් දර්ශකය</string>
     <string name="contextual_timeout_description">ඔබ ඔබේ උපාංගය භාවිත නොකරන්නේ නම් ඔබේ තිරය ස්වයංක්‍රීයව අක්‍රිය කරයි</string>
     <string name="contextual_timeout_title">අනුවර්තන කල් ඉකුත්වීම</string>
     <string name="debugging_data_title">දත්ත නිදොස් කිරීම</string>
@@ -184,13 +233,12 @@
  "<li>Wi‑Fi වෙත සම්බන්ධ වන්න</li>"
  "<li>නැවත Wi‑Fi ඇමතුම ක්‍රියාත්මක කරන්න</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">ඔබේ දුරකථනය පසුව ස්වයංක්‍රීයව එය නැවත උත්සාහ කරනු ඇත.</string>
+    <string name="desktop_os_version_title">ඩෙස්ක්ටොප් අනුවාදය</string>
     <string name="device_hub_summary">ඔබේ උපාංගය උපරිමයෙන් ධාවනය වන බවට වග බලා ගන්න</string>
     <string name="device_hub_title">උපාංග සෞඛ්‍යය සහ සහාය</string>
     <string name="discover_tips_button">ඉඟි සොයා ගන්න</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">දුරකථනය ආරෝපණය වෙමින්</string>
-    <string name="double_tap_screen_to_sleep_summary">තිරය ක්‍රියාවිරහිත කිරීමට අගුළු තිරයේ හිස් ඉඩක් දෙවරක් තට්ටු කරන්න.</string>
-    <string name="double_tap_screen_to_sleep_title">තිරය ක්‍රියාවිරහිත කිරීමට දෙවරක් තට්ටු කරන්න</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">බැටරිය බෙදා ගැනීම, ප්‍රතිලෝම රැහැන් රහිත ආරෝපණය</string>
     <string name="keywords_comfort_filters">සුවපහසු පෙරහන්, ඇස් සුවපහසුව, සුවපහසු දසුන, රාත්‍රී ආලෝකය</string>
     <string name="keywords_contextual_screen_timeout">තිරය, කල් ඉකුත්වීම, අනුවර්තනය, සන්දර්භානුගත</string>
-    <string name="keywords_double_tap_screen_to_sleep">නිදා ගැනීමට දෙවරක් තට්ටු කරන්න, තිරය අගුළු දමන්න</string>
     <string name="keywords_hearing_devices">ඇසීමට අපහසු, ශ්‍රවණාබාධය, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, ආලෝක, ප්‍රයෝග, දීප්තිය, දැනුම්දීම්, ඇමතුම්, ඇඟවීම්, ප්‍රියතම සම්බන්ධතා</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, ආලෝකය, ප්‍රයෝග, දිළිසුම, සහායක</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, ආලෝකය, ප්‍රයෝග, බැබළීම, දැනුම්දීම්, ඇමතුම්, ඇඟවීම්</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, ආලෝක, ප්‍රයෝග, දිලිසීම</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, දිලිසෙන තීරුව, ආලෝක තීරුව, ආලෝකතීරුව, ආලෝක, ප්‍රයෝග, දීප්තිය, දැනුම්දීම්, ඇමතුම්, ඇඟවීම්, ප්‍රියතම සම්බන්ධතා</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight,Hi Light, Glowbar, දිලිසෙන තීරුව, ආලෝක තීරුව, ආලෝකතීරුව, ආලෝක, ප්‍රයෝග, දීප්තිය, දැනුම්දීම්, පණිවිඩ, සංවාද, ඇඟවීම්, ප්‍රියතම සම්බන්ධතා</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, දිලිසෙනතීරුව, දිලිසෙන තීරුව, ආලෝක තීරුව, ආලෝකතීරුව, Gemini, ආලෝකය, ප්‍රයෝග, දිළිසුම, සහායක</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, දිලිසෙනතීරුව, දිලිසෙන තීරුව, ආලෝක තීරුව, ආලෝකතීරුව, Gemini, ආලෝකය, ප්‍රයෝග, බැබළීම, දැනුම්දීම්, ඇමතුම්, ඇඟවීම්</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, දිලිසෙනතීරුව, දිලිසෙන තීරුව, ආලෝක තීරුව, ආලෝකතීරුව, ආලෝක, ප්‍රයෝග, දිලිසීම</string>
     <string name="keywords_limited_warranty">වගකීම, සහතික වීම, සීමිත වගකීම, පොරොන්දුව, අලුත්වැඩියාව, rma, ප්‍රතිස්ථාපනය</string>
     <string name="keywords_magnifier">විශාලනය, විශාලනය කිරීම, අඩු දෘශ්‍යතාව, විශාල කරන්න, වඩා ලොකු කරන්න</string>
     <string name="keywords_notification_sound">ශබ්දය, ස්පර්ශ, කම්පනය, කම්පනය වීම, දැනුම්දීම, ඇඟවීම</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">චන්ද්‍රිකා sos, sos</string>
     <string name="keywords_touch_sensitivity">ස්පර්ශය, සංවේදීතාව, සංවේදී, තිර ආරක්ෂකය, චිත්‍රපටය, ප්‍රතිචාරාත්මක, ප්‍රතිචාරාත්මකතාව</string>
     <string name="keywords_touch_sensitivity_settings">ස්පර්ශය, අනුවර්තනය, සංවේදීතාව, සංවේදී, තිර ආරක්ෂකය, පටලය, ප්‍රතිචාරාත්මක, ප්‍රතිචාරාත්මක බව</string>
+    <string name="keywords_unlock_with_google_account">යළි සැකසීම, ප්‍රතිසාධනය, Google ගිණුම සමග අගුළු ඇරීම, lskf ප්‍රතිසාධනය, lskf යළි සැකසීම</string>
     <string name="language_picker_page">භාෂා තෝරක පිටුව</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">තව දැන ගන්න</a></string>
     <string name="led_preference_title">LED දර්ශක රටා</string>
     <string name="legal_source_code_description">විවෘත මූලාශ්‍ර ලෙස ලබා ගත හැකි සංරචක සඳහා මූල කේතය පිළිබඳ විස්තර Pixel උදවු මධ්‍යස්ථානයෙන් සොයා ගත හැක.</string>
     <string name="legal_source_code_title">මූල කේතය</string>
+    <string name="light_animations_aria_color_blue">නිල්</string>
+    <string name="light_animations_aria_color_cyan">සියන්</string>
+    <string name="light_animations_aria_color_green">කොළ</string>
+    <string name="light_animations_aria_color_orange">තැඹිලි</string>
+    <string name="light_animations_aria_color_pink">රෝස</string>
+    <string name="light_animations_aria_color_purple">දම්</string>
+    <string name="light_animations_aria_color_red">රතු</string>
+    <string name="light_animations_aria_color_soft_red">මෘදු රතු</string>
+    <string name="light_animations_aria_color_teal">සේරා</string>
+    <string name="light_animations_aria_color_white">සුදු</string>
+    <string name="light_animations_aria_color_yellow">කහ</string>
+    <string name="light_animations_aria_none">ආලෝකය නැත</string>
+    <string name="light_animations_btn_done">නිමයි</string>
+    <string name="light_animations_btn_preview">පෙරදසුන</string>
+    <string name="light_animations_calls_only">ඇමතුම් පමණි</string>
+    <string name="light_animations_calls_title">දුරකථන ඇමතුම්</string>
     <string name="light_animations_category_when_to_use">අත්දැකීම් කළමනාකරණය කරන්න</string>
-    <string name="light_animations_description">ස්පර්ශය අහිමි නොවී මේ මොහොතේ රැඳී සිටින්න. [Pixel Glow] ඔබේ උපාංගයේ පිටුපස සියුම් ආලෝකය සහ වර්ණය භාවිත කර එය මුහුණ පහළට ඇති විට වැදගත් ක්‍රියාකාරකම් ගැන ඔබට දන්වයි.</string>
-    <string name="light_animations_favorite_calls_summary">ඔබේ ප්‍රියතම සම්බන්ධතා ඔබට කතා කරන විට සියුම් ආලෝකයන්</string>
+    <string name="light_animations_description">ස්පර්ශය අහිමි නොවී මේ මොහොතේ රැඳී සිටින්න. HiLight ඔබේ උපාංගයේ පිටුපස සියුම් ආලෝකය සහ වර්ණය භාවිත කර එය මුහුණ පහළට ඇති විට වැදගත් ක්‍රියාකාරකම් ගැන ඔබට දන්වයි.</string>
+    <string name="light_animations_favorite_calls_summary">ඔබේ ප්‍රියතම සම්බන්ධතා ඔබට කතා කරන විට දිදුලයි</string>
     <string name="light_animations_favorite_calls_title">ප්‍රියතම වෙතින් ඇමතුම්</string>
+    <string name="light_animations_favorite_message_summary">ඔබේ ප්‍රියතම සම්බන්ධතා ඔබට පණිවිඩ එවන විට දිදුලයි</string>
+    <string name="light_animations_favorite_message_title">ප්‍රියතම වෙතින් පණිවිඩ</string>
     <string name="light_animations_feedback_summary">දෘශ්‍ය ප්‍රතිපෝෂණ භාවිතයෙන් අත් රහිත අන්තර්ක්‍රියා</string>
     <string name="light_animations_feedback_title">Gemini සමග කථා කිරීම</string>
-    <string name="light_animations_footer_note">ඔබ ආලෝකයට සංවේදී නම් Pixel Glow ප්‍රවේශමෙන් භාවිතා කරන්න. ඔබ ෆ්ලෑෂ් දැනුම්දීම් ක්‍රියාත්මක කර ඇත්නම්, එන ඇමතුම් සඳහා Pixel Glow ඔබට නොපෙනේ.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow පෙරදසුන් සජීවීකරණය</string>
+    <string name="light_animations_footer_note">ඔබ ආලෝකයට සංවේදී නම් HiLight ප්‍රවේශමෙන් භාවිතා කරන්න. ඔබ ෆ්ලෑෂ් දැනුම්දීම් ක්‍රියාත්මක කර ඇත්නම්, එන ඇමතුම් සඳහා HiLight ඔබට නොපෙනේ.</string>
+    <string name="light_animations_illustration_content_description">HiLight පෙරදසුන් සජීවීකරණය</string>
+    <string name="light_animations_messages_title">පණිවිඩ</string>
+    <string name="light_animations_picker_subtitle">%1$s සඳහා වර්ණයක් තෝරන්න</string>
+    <string name="light_animations_picker_subtitle_no_contact">වර්ණයක් තෝරන්න</string>
+    <string name="light_animations_picker_title">ප්‍රියතමයන් සඳහා HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s සඳහා HiLight</string>
+    <string name="light_animations_preview_enabled">පෙරදසුන සබල කර ඇත</string>
     <string name="light_animations_summary">ඔබේ උපාංගය මුහුණ පහළට ඇති විට දැනුවත්ව සිටීමට සියුම් ආලෝකය සහ වර්ණය භාවිතා කරන්න</string>
-    <string name="light_animations_switch_title">Pixel Glow භාවිත කරන්න</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight භාවිතා කරන්න</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">ක්‍රියාත්මක කරන්න</string>
+    <string name="light_animations_turn_on_in_settings">පළමුව HiLight සැකසීම් තුළ ක්‍රියාත්මක කරන්න</string>
     <string name="limited_warranty_introduction">මෙම උපාංගය සඳහා වන වගකීම බැලීමට මිලදී ගත් රටට තට්ටු කරන්න. වගකීම් සහතිකය g.co/devicewarranty තුළ ද ඇත</string>
     <string name="limited_warranty_title">සීමිත වගකීම</string>
     <string name="night_light_intensity_title">ත්‍රීවතාවය</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">නාද රිද්මය</string>
     <string name="play_application_detail_indication_summary">යාවත්කාලීන සඳහා පරීක්ෂා කරන්න</string>
     <string name="play_application_update_entry_title">යෙදුම් යාවත්කාලීන</string>
+    <string name="power_usage_battery_category">බැටරිය</string>
+    <string name="power_usage_charging_category">ආරෝපණය වේ</string>
     <string name="repair_mode_active_summary">අලුත්වැඩියා ප්‍රකාරයේ ඇත</string>
     <string name="repair_mode_summary">උපාංගය අලුත්වැඩියා කිරීම සඳහා සුරක්ෂිත පරිසරයක්</string>
     <string name="repair_mode_title">අලුත්වැඩියා කිරීමේ ප්‍රකාරය</string>
     <string name="request_google_account_summary">Google ගිණුමක් එක් කරන්න</string>
     <string name="reset_emoney_title">Osaifu-keitai සේවා සඳහා දත්ත මකන්න</string>
+    <string name="retail_demo_title">සිල්ලර ආදර්ශනය</string>
     <string name="reverse_charging_auto_turn_on_title">ස්වයංක්‍රීයව ක්‍රියාත්මක කරන්න</string>
     <string name="reverse_charging_charging_wirelessly_message">දුරකථනය නොරැහැන්ව ආරෝපණය වන නිසා ලබා ගත නොහැකිය</string>
     <string name="reverse_charging_detail_charging_overheat_message">උෂ්ණත්වය නිසා නොලැබේ. දුරකථනය සිසිල් වන තෙක් රැඳී සිට නැවත උත්සාහ කරන්න</string>
@@ -318,8 +396,8 @@
 මෙම විශේෂාංගය භාවිත කරන විට ඔබේ දුරකථනයේ බැටරිය වේගයෙන් ඉවර වෙනු ඇත. වෙනත් උපාංගයක් අනාවරණය නොවන්නේ නම් මිනිත්තු කිහිපයකට පසු බැටරි බලය බෙදා ගැනීම ස්වයංක්‍රීයව ක්‍රියාවිරහිත වේ. වඩා හොඳ ආරෝපණය කිරීමක් සඳහා, ඔබගේ දුරකථනයේ කවරය සහ ලෝහ වස්තු වැනි බාධා ඇති වෙනත් අයිතම ඉවත් කරන්න."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">බැටරි සුරැකුම ක්‍රියාත්මක නිසා බැටරි බලය බෙදා ගැනීම ලබා ගත නොහැකිය</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C උපාංගය පේනුගත කිර ඇති නිසා බැටරි බලය බෙදා ගැනීම ලබා ගත නොහැකිය</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">ආරෝපණ කිරීමේදී බැටරි බෙදා ගැනීම නොලැබේ</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C උපාංගය පේනුගත කර ඇති නිසා බැටරි බෙදාගැනීම ලබා ගත නොහැකිය</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">ආරෝපණය කිරීමේ දී බැටරි බෙදාගැනීම ලබා ගත නොහැක</string>
 
     <string name="reverse_charging_instructions_title">"ඔබේ Pixel සමග වෙනත් උපාංග ආරෝපණය කරන්න.
 උත්සාහ කිරීමට ඔබ දුරකථනය ඉහළින් ෆ්ලිප් කරන්න."</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">දුරකථනය උණුසුම් වැඩි නිසා මුහුණෙන් අගුළු හැරීමේ සැකසුම සම්පූර්ණ කළ නොහැක. දුරකථනය සිසිල් වූ විට පසුව නැවත උත්සාහ කරන්න.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">මුහුණෙන් අගුළු හැරීම මග හරින්න</string>
     <string name="security_settings_face_enroll_too_hot_title">දුරකථනය උණුසුම් වැඩිය</string>
+    <string name="security_settings_fingerprint_description_no_face">ඔබේ ඇඟිලි සලකුණු උපාංගයේ පමණක් ගබඩා කර ඇති අතර කිසි විටෙක Google වෙත යවනු නොලැබේ.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">ඔබේ දරුවාගේ දුරකථනය අගුළු ඇරීමට හෝ යෙදුම්වල ඒ ඔවුන් බව සත්‍යාපනය කිරීමට ඔවුන්ගේ ඇඟිලි සලකුණ භාවිත කරන්න</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">ඔබේ දරුවාගේ ඇඟිලි සලකුණු උපාංගයේ පමණක් ගබඩා කර ඇති අතර කිසි විටෙක Google වෙත යවනු නොලැබේ</string>
     <string name="setup_suggestion_summary">තවත් පියවර කිහිපයක් පමණි</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">වර්ණාවලියේ වේගය වැඩි කිරීම</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">ඔබට ජංගම හෝ Wi-Fi ජාලයකට සම්බන්ධ වීමට නොහැකි වූ විට හදිසි සේවා සමග පණිවිඩයක් යවන්න</string>
+    <string name="supervision_twa_warning">Chrome හි කාලය ලෙස ගණන් කරයි</string>
     <string name="suw_limited_warranty_title">සීමිත වගකීම</string>
     <string name="suw_warranty_next_button_text">ඊළඟ</string>
     <string name="suw_warranty_ok_button_text">හරි</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">තිර ආරක්ෂක ප්‍රකාරය</string>
     <string name="touch_sensitivity_title_v2">සංවේදීතාව වැඩි වීම</string>
     <string name="traffic_light_face_enrolling_title_accessibility">ඔබේ දුරකථනය ඔබේ මුහුණ ඉදිරියෙන් අල්ලා ගන්න</string>
+    <string name="unlock_with_account_toggle_summary">ඔබට ඔබේ PIN හෝ මුරපදය අමතක වුවහොත්, ඔබේ සම්බන්ධිත Google ගිණුම භාවිතයෙන් ඔබේ උපාංගය අගුළු හරින්න.</string>
+    <string name="unlock_with_account_toggle_title">Google ගිණුම සමග අගුළු හරින්න</string>
+    <string name="unsupported_language_both_message">TalkBack සහ කථා කිරීමට තෝරන්න %1$s තුළ නොමැත. ඔබ මෙම භාෂාව තෝරා ගන්නේ නම්, ඒවා ක්‍රියා විරහිත වනු ඇත.</string>
+    <string name="unsupported_language_both_title">තිර කියවනය ක්‍රියාවිරහිත කරන්න ද?</string>
+    <string name="unsupported_language_dialog_cancel">අවලංගු කරන්න</string>
+    <string name="unsupported_language_dialog_turn_off">ක්‍රියාවිරහිත කරන්න</string>
+    <string name="unsupported_language_select_to_speak_message">කථා කිරීමට තෝරන්න %1$s තුළ නොමැත. ඔබ මෙම භාෂාව තෝරා ගන්නේ නම්, කථා කිරීමට තෝරන්න ක්‍රියාවිරහිත වනු ඇත.</string>
+    <string name="unsupported_language_select_to_speak_title">කථා කිරීමට තෝරන්න ක්‍රියා විරහිත කරන්න ද?</string>
+    <string name="unsupported_language_talkback_message">TalkBack %1$s තුළ නොමැත. ඔබ මෙම භාෂාව තෝරන්නේ නම්, TalkBack ක්‍රියාවිරහිත වනු ඇත.</string>
+    <string name="unsupported_language_talkback_title">TalkBack ක්‍රියාවිරහිත කරන්න ද?</string>
+    <string name="use_contextual_cursor_title">මැජික් දර්ශකය භාවිතා කරන්න</string>
     <string name="vpn_app_bypass">තෝරා ගත් යෙදුම් බැහැර කරන්න</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">වත්මන් වාහක යෙදුම්</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">VPN වෙතින් වාහක යෙදුම් %1$dක් බැහැර කරන්න ද?</string>
@@ -429,7 +520,7 @@
     <string name="vpn_preference_group_title">වෙනත්</string>
     <string name="warranty_country_information">%1$s %2$s</string>
     <string name="wifi_qr_code_animation_control">සජීවිකරණය විරාම කරන්න</string>
-    <string name="wireless_charging_learn_more"><annotation id="url">තව දැන ගන්න</annotation></string>
+    <string name="wireless_charging_learn_more"><annotation id="url"> තව දැන ගන්න</annotation></string>
     <string name="wireless_charging_learn_more_description">රැහැන් රහිත ආරෝපණය ගැන තව දැන ගන්න</string>
     <string name="wireless_charging_state">රැහැන් රහිත ආරෝපණය •</string>
     <string name="wireless_charging_state_and_duration">රැහැන් රහිත ආරෝපණය • %1$s •</string>

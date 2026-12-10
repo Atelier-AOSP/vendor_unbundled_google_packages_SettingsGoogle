@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Gehitu kontu bat</string>
     <string name="onboarding_add_location">Gehitu kokapena</string>
+    <string name="onboarding_add_specific_address_v2">Gehitu helbide zehatz bat</string>
     <string name="onboarding_address_confirm_introduction">Berretsi zure helbideak eguneratuta daudela eta zuzenak direla, aurrez gordetakoak barne. Garraio publikoari buruzko informazio eguneratua emateko behar dira.</string>
     <string name="onboarding_address_error_dialog_message">Honi esker, oraindik etxean edo lantokian zaudenean jaso ahalko duzu garraio publikoari buruzko informazio eguneratua</string>
     <string name="onboarding_address_error_dialog_title">Aurrera egiteko, ezarri etxearen eta lantokiaren kokapena</string>
     <string name="onboarding_address_introduction">Honi esker, oraindik etxean edo lantokian zaudenean jaso ahalko duzu garraio publikoari buruzko informazio eguneratua.</string>
     <string name="onboarding_address_introduction_link">Lortu etxeko eta laneko helbideei buruzko informazio gehiago</string>
+    <string name="onboarding_address_introduction_v2">Erabili Maps-ekin darabilzun Google-ko kontu bera eta helbide zehatz bat, etxean edo lanean zaudenean garraio publikoari buruzko informazio eguneratua jasotzeko.</string>
     <string name="onboarding_allset_introduction">Pantaila blokeatuko jakinarazpenak lagungarriagoak izango dira eguneroko joan-etorriak ikasten dituzten heinean.</string>
+    <string name="onboarding_allset_introduction_detailed">Pantaila blokeatuko jakinarazpenak lagungarriagoak izango dira eguneroko joan-etorriak ikasten dituzten heinean. Ezarpen horiek doitzeko, joan Ezarpenak > Moduak > Garraio publikorako modua atalera.</string>
     <string name="onboarding_allset_title">Prest zaude!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Lortu kokapena erabiltzeko baimenei buruzko informazio gehiago</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Gailuan garraio publikoko eguneroko joan-etorriei buruzko informazio eguneratua jasotzeko, eguneratu Google Maps-ek kokapena atzeko planoan erabiltzeko ezarpenak eta ezarri \"Eman baimena beti\" eta \"Erabili kokapen zehatza\".</string>
@@ -27,13 +30,15 @@ Ezarpen hori aldatuz gero, baliteke Maps-en beste eginbide batzuek eragina jasat
     <string name="onboarding_background_location_negative_title">Kokapena atzeko planoan erabiltzeko baimena aktibatuta dago</string>
     <string name="onboarding_background_location_positive_content">Aktiba ezazu Ezarpenak atalean, etxean zaudenean garraio publikoari buruzko informazio eguneratua bidaltzeko baimena emateko Google-ri.</string>
     <string name="onboarding_background_location_positive_title">Kokapena atzeko planoan erabiltzeko baimena desaktibatuta dago</string>
+    <string name="onboarding_button_adjust_settings">Doitu ezarpenak</string>
     <string name="onboarding_button_close">Itxi</string>
     <string name="onboarding_button_done">Eginda</string>
     <string name="onboarding_button_next">Hurrengoa</string>
     <string name="onboarding_button_settings">Eguneroko joan-etorrien ezarpenak</string>
     <string name="onboarding_button_skip">Saltatu</string>
-    <string name="onboarding_button_to_google_wallet">Joan Google Diru-zorroa zerbitzura</string>
+    <string name="onboarding_button_to_google_wallet">Joan Google Wallet-era</string>
     <string name="onboarding_choose_account">Aukeratu kontu bat</string>
+    <string name="onboarding_choose_account_v2">Aukeratu kontu bat</string>
     <string name="onboarding_confirm_location">Berretsi etxearen eta lantokiaren kokapenak</string>
     <string name="onboarding_confirm_permissions">Berretsi kokapen-ezarpenak</string>
     <string name="onboarding_enable_location_dialog_message">Gailuaren kokapena desaktibatuta dago. Aktiba ezazu Google-k eguneroko joan-etorriei buruzko xehetasunak atzitu ahal izan ditzan.</string>
@@ -43,10 +48,11 @@ Ezarpen hori aldatuz gero, baliteke Maps-en beste eginbide batzuek eragina jasat
     <string name="onboarding_exit_confirmation_dialog_positive">Irten</string>
     <string name="onboarding_exit_confirmation_dialog_title">Irten nahi duzu?</string>
     <string name="onboarding_finish_introduction">Prest zaude, eta garraio publikoari buruzko informazio eguneratua eguneroko joan-etorrira egokituko da, Google-k zenbait aste igarotzean zure ordutegia ikasi ostean.</string>
-    <string name="onboarding_finish_set_transit_card_introduction">Garraio-txartelak ere gehitu edo kudea ditzakezu Google Diru-zorroa zerbitzuan.</string>
+    <string name="onboarding_finish_set_transit_card_introduction">Garraio-txartelak ere gehitu edo kudea ditzakezu Google Wallet-en.</string>
     <string name="onboarding_finish_title">Profila sortzen</string>
     <string name="onboarding_get_started">Hasi erabiltzen</string>
     <string name="onboarding_home_address">Etxeko helbidea</string>
+    <string name="onboarding_home_location_v2">Etxearen kokapena</string>
     <string name="onboarding_introduction_alternative_sentence_content">Ezarri etxearen eta lantokiaren kokapena, garaiz jaso dezazun garraio publikoari buruzko informazio eguneratua eguneroko joan-etorriari dagokionez</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizatu garraio publikoaren erabilera, orri nagusian eta pantaila blokeatuan denbora errealeko informazio eguneratua ikusita</string>
     <string name="onboarding_introduction_first_sentence_title">Bizkorra eta erraza</string>
@@ -85,6 +91,7 @@ Baliteke aldi baterako arazoa izatea. Saiatu berriro edo konektatu beste wifi-sa
     <string name="onboarding_transit_mode_vibrate_only">Dardara soilik</string>
     <string name="onboarding_transit_mode_volume_introduction">Doitu bolumenaren ezarpenak garraio publikoan zaudenean</string>
     <string name="onboarding_work_address">Laneko helbidea</string>
+    <string name="onboarding_work_location_v2">Lantokiaren kokapena</string>
     <string name="transit_mode_connectivity_settings_category">Garraio publikoko konexioa</string>
     <string name="transit_mode_footer_introduction">Aurrea hartu eguneroko joan-etorriei denbora errealeko informazio eguneratua jasota irteera-orduei, atzerapenei eta ordezko ibilbideei buruz.</string>
     <string name="transit_mode_footer_learn_more_text">Konfiguratu eguneroko joan-etorriei buruzko jakinarazpenak</string>

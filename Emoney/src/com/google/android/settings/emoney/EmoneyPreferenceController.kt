@@ -86,7 +86,7 @@ class EmoneyPreferenceController(context: Context, preferenceKey: String) :
             val packageManager = mContext.packageManager
             if (
                 packageManager.resolveContentProvider(
-                    "com.google.android.countrydetectionservice.provider",
+                    "com.google.android.apps.pixel.countrydetectionproxy",
                     0,
                 ) == null
             ) {

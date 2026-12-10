@@ -7,6 +7,8 @@
     android:id="@+id/setup_wizard_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    app:sudAnimationIcon="@raw/icon_lock"
+    app:sudIsAnimatedIconDelayed="false"
     style="?attr/fingerprint_layout_theme">
     <LinearLayout
         android:gravity="center_vertical"
@@ -24,7 +26,7 @@
             android:layout_height="wrap_content"
             android:scaleType="centerInside"
             android:contentDescription="@string/sud_lottie_animation_view_accessibility_description"
-            app:lottie_autoPlay="true"
+            app:lottie_autoPlay="false"
             app:lottie_imageAssetsFolder="images"
             app:lottie_loop="false"
             style="@style/SudContentIllustration"/>

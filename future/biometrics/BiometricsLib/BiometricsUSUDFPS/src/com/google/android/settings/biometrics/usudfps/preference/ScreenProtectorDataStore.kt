@@ -8,7 +8,6 @@ import android.content.Context
 import android.util.Log
 import androidx.preference.Preference
 import androidx.preference.PreferenceDataStore
-import com.android.settings.R as AR
 import com.google.android.settings.biometrics.fingerprint.interactor.ScreenProtectorInteractor
 import com.google.android.settings.biometrics.fingerprint.interactor.Sp001AllowListInteractor
 import com.google.android.settings.biometrics.fingerprint.model.SpHal
@@ -52,7 +51,7 @@ class ScreenProtectorDataStoreImpl(
             )
         }
         if (uiData is SpUiData.ThirdParty) {
-            return context.getString(AR.string.switch_on_text)
+            return context.getString(R.string.security_settings_udfps_screen_protector_description_on)
         }
         return context.getString(R.string.security_settings_udfps_screen_protector_description_none)
     }

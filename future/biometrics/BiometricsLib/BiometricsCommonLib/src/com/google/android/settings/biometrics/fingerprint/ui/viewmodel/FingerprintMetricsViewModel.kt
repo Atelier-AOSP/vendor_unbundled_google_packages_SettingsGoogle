@@ -33,11 +33,13 @@ open class FingerprintMetricsViewModel : ViewModel() {
     open fun setScreen(screen: OnboardingScreen) {}
 
     open fun sendMetricsToLogger(resultCode: Int): OnboardingEvent = OnboardingEvent()
+
+    open fun logEnrollmentSuccess() {}
 }
 
 class FingerprintMetricsViewModelImpl(
     request: EnrollmentRequest,
-    userId: Int,
+    private val userId: Int,
     private val clock: Clock,
     private val numOfEnrolledInteractor: FingerprintNumOfEnrolledInteractor,
     private val spInteractor: ScreenProtectorInteractor,
@@ -118,6 +120,14 @@ class FingerprintMetricsViewModelImpl(
         screenInfoBuilder?.let { builder -> addScreenInfo(builder, "") }
         biometricsLogger?.logSettingsBiometricsOnboarding(onboardingEvent)
         return onboardingEvent
+    }
+
+    override fun logEnrollmentSuccess() {
+        biometricsLogger?.logEnrollmentSuccess(
+            Modality.MODALITY_FINGERPRINT_VALUE,
+            userId,
+            numOfEnrolledInteractor.getNumOfEnrolledFingerprints(),
+        )
     }
 
     private fun addScreenInfo(builder: ScreenInfoBuilder, suffix: String) {

@@ -35,6 +35,39 @@
 Հասանելիության հետկանչման դեպքում հավելվածը պետք է ստանա ձեր թույլտվությունը՝ հավաքելու և վերբեռնելու վրիպակի մասին հաշվետվություն յուրաքանչյուր առանձին վրիպակի հաշվետվության համար։"</string>
     <string name="basic_battery_saver_summary">Սահմանափակում է վիզուալ էֆեկտները և աշխատանքը ֆոնային ռեժիմում։ Միացնում է մուգ թեման, եթե այն դեռ միացված չէ։</string>
     <string name="basic_battery_saver_title">Մարտկոցի տնտեսման ստանդարտ ռեժիմ</string>
+    <string name="battery_advance_info_battery_usage_data_error">Ամփոփագիրը հասանելի չէ, քանի որ մարտկոցի վերջին տվյալների հետ կապված խնդիր կա։ Ստորև կարող եք տեսնել ձեր օգտագործման վերաբերյալ ընդհանուր տվյալները։</string>
+    <string name="battery_advance_info_description">Դիտեք ձեր հավելվածների և մարտկոցի օգտագործման ամփոփագիրը, որը կօգնի երկարացնել մարտկոցի աշխատաժամանակը։ Ձեր տվյալները մնում են կոնֆիդենցիալ և երբեք չեն փոխանցվում սարքից։</string>
+    <string name="battery_advance_info_disabled_error">Միացրեք %1$s հավելվածը՝ ամփոփագիրը տեսնելու համար</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Օգտագործել մարտկոցի օգտագործման մասին ամփոփագրերը</string>
+    <string name="battery_advance_info_enabled_switch_title">Մարտկոցի օգտագործման մասին ամփոփագրեր</string>
+    <string name="battery_advance_info_error_action">Միացնել կարգավորումներում</string>
+    <string name="battery_advance_info_error_unavailable">Ամփոփագիրը հասանելի չէ։ Ստուգեք ավելի ուշ։</string>
+    <string name="battery_advance_info_feedback_done">Շնորհակալություն կարծիքի համար</string>
+    <string name="battery_advance_info_feedback_hint">Հայտնեք մեզ ձեր կարծիքը</string>
+    <string name="battery_advance_info_feedback_submit">Ուղարկել</string>
+    <string name="battery_advance_info_feedback_title">Ինչո՞ւ եք ընտրել այս գնահատականը</string>
+    <string name="battery_advance_info_feedback_type_other">Այլ</string>
+    <string name="battery_advance_info_learn_more_description">Իմանալ ավելին ԱԲ գեներացրած բովանդակության մասին</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano-ն թարմացվում է…
+Ամփոփագիրը հասանելի կլինի մի քանի րոպեից"</string>
+    <string name="battery_advance_info_negative_feedback_description">Բացասական կարծիք</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Ոչ ճշգրիտ տեղեկություններ</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Ոչ օգտակար տեղեկություններ</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Անհասկանալի տեղեկություններ</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Անպատշաճ գործողություններ</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Բացակայող տեղեկություններ</string>
+    <string name="battery_advance_info_no_response_error">%1$s հավելվածը չի արձագանքում։ Փորձեք ավելի ուշ։</string>
+    <string name="battery_advance_info_positive_feedback_description">Դրական կարծիք</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Ճշգրիտ տեղեկություններ</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Օգտակար տեղեկություններ</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Հասկանալի տեղեկություններ</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Օգտակար գործողություններ</string>
+    <string name="battery_advance_info_settings_footer">"Մարտկոցի սովորական աշխատաժամանակը հաշվարկվում է վերջին 14 օրվա ձեր ակտիվության հիման վրա։
+Համակարգային հավելվածները կարևոր ծրագրեր են Pixel-ի աշխատանքի համար և չեն կարող անջատվել։ Ամփոփագրերում ներառված են միայն այն հավելվածները, որոնք դուք ակտիվորեն օգտագործում եք։"</string>
+    <string name="battery_advance_info_since_last_full_charge">Ամփոփ տվյալներ վերջին լրիվ լիցքավորումից հետո</string>
+    <string name="battery_advance_info_update_action">Թարմացնել Google Play Խանութում</string>
+    <string name="battery_advance_info_version_error">Թարմացրեք %1$s հավելվածը՝ ամփոփագիրը տեսնելու համար</string>
+    <string name="battery_advance_info_wifi_error">Միացեք Wi-Fi-ին՝ Gemini Nano-ն թարմացնելու և ամփոփագիրը տեսնելու համար</string>
     <string name="battery_saver_reminder_category">Հիշեցումներ</string>
     <string name="battery_saver_reminder_switch_summary">Ստանալ հիշեցումներ, երբ մարտկոցի լիցքը քիչ է</string>
     <string name="battery_saver_reminder_switch_title">Մարտկոցի տնտեսման հիշեցումներ</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Ապակողպումն ավելի հարմար դարձնելու համար օգտագործեք մատնահետքով ապակողպումը դեմքով ապակողպման հետ միասին</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Մատնահետքով ապակողպման կարգավորում</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Կարգավորեք մատնահետքով ապակողպումը աշխատանքային պրոֆիլում</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Ապակողպումն ավելի հարմար դարձնելու համար կարգավորեք դեմքով ապակողպումը</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Ապակողպումն ավելի հարմար դարձնելու համար կարգավորեք մատնահետքով ապակողպումը</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Չեղարկել</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Սարքի կարգավորումներ</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Գործարկել դիագնոստիկան</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">Լիցքավորումը կավարտվի %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Անլար լիցքավորումն ավարտված է •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Անլար լիցքավորումը կավարտվի %1$s •</string>
+    <string name="charging_string_battery_charging">Գերարագ լիցքավորում</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Գերարագ լիցքավորում</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – Գերարագ լիցքավորում – Ամբողջովին կլիցքավորվի մինչև %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Գերարագ լիցքավորում • Ամբողջովին կլիցքավորվի մինչև %1$s</string>
     <string name="clear_calling_footer">"Ձեր գաղտնիությունն ապահովելու համար «Մաքուր ձայնով զանգեր» գործառույթը չի ուղարկում ձայնագրությունները կամ զրույցները Google-ին։
 
 «Մաքուր ձայնով զանգեր» գործառույթն աշխատում է Wi‑Fi-ով զանգերի դեպքում և ցանցերի մեծամասնությունում, սակայն հասանելի չէ 3G ցանցերի համար։"</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">Ծանուցումների ստացում</string>
     <string name="connectivity_helper_d2d_summary">Ծանուցում ուղարկեք մյուս օգտատիրոջը, երբ ձեր հեռախոսը կապի խնդիրներ ունի զանգերի ընթացքում</string>
     <string name="connectivity_helper_d2d_title">Կապի տվյալների ուղարկում</string>
-    <string name="connectivity_helper_footnote">Միացման մասին տեղեկություններ ուղարկեք մյուս զանգողին, եթե նա օգտագործում է աջակցվող սարք և ցանց։</string>
+    <string name="connectivity_helper_footnote">Միացման մասին տեղեկություններ ուղարկեք մյուս զանգողին, եթե նա օգտագործում է աջակցվող սարք և ցանց</string>
+    <string name="contextual_cursor_dashboard_summary">Մատնանշեք և ընտրեք օբյեկտներ ձեր էկրանին՝ Gemini-ին հարցեր տալու, համեմատելու կամ ստեղծելու համար</string>
+    <string name="contextual_cursor_footer_text">Կախարդական նշորդն օգտագործելու համար Google հավելվածը սահմանեք որպես <annotation key="url">կանխադրված օգնական հավելված</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Կախարդական նշորդը հասանելի չէ 13 տարեկանից փոքր օգտատերերի հաշիվների համար։ <annotation key="url">Իմանալ ավելին կախարդական նշորդի մասին</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Արագ շարժեք մկնիկը՝ կախարդական նշորդը միացնելու համար</string>
+    <string name="contextual_cursor_preferences_category">Կարգավորումներ</string>
+    <string name="contextual_cursor_shortcut_title">Ստեղնային դյուրանցում</string>
+    <string name="contextual_cursor_speed_summary">Կարգավորեք, թե ինչ ուժգնությամբ է անհրաժեշտ մկնիկը շարժել՝ կախարդական նշորդը միացնելու համար</string>
+    <string name="contextual_cursor_speed_title">Նշորդի շարժման զգայունությունը</string>
+    <string name="contextual_cursor_summary">Մատնանշեք և ընտրեք օբյեկտներ ձեր էկրանին՝ Gemini-ին հարցեր տալու, համեմատելու կամ ստեղծելու համար։ LINK_BEGINԻմանալ ավելին, թե ինչպես է աշխատում կախարդական ցուցիչըLINK_END</string>
+    <string name="contextual_cursor_title">Կախարդական նշորդ</string>
     <string name="contextual_timeout_description">Ավտոմատ անջատում է էկրանը, եթե չեք օգտագործում սարքը</string>
     <string name="contextual_timeout_title">Հարմարվող սպասման ժամանակ</string>
     <string name="debugging_data_title">Տվյալների վրիպազերծում</string>
@@ -184,13 +233,12 @@
  "<li>Միացեք Wi‑Fi-ի</li>"
  "<li>Նորից միացրեք Wi‑Fi-ով զանգերը</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Ձեր հեռախոսը ավելի ուշ ավտոմատ կերպով նորից կփորձի զանգել։</string>
+    <string name="desktop_os_version_title">Համակարգչային տարբերակ</string>
     <string name="device_hub_summary">Համոզվեք, որ ձեր սարքը պատշաճ կերպով է աշխատում</string>
     <string name="device_hub_title">Սարքի վիճակը և աջակցում</string>
     <string name="discover_tips_button">Ստանալ խորհուրդներ</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Հեռախոսի լիցքավորում</string>
-    <string name="double_tap_screen_to_sleep_summary">Կրկնակի հպեք կողպէկրանի որևէ դատարկ հատվածի՝ էկրանն անջատելու համար։</string>
-    <string name="double_tap_screen_to_sleep_title">Կրկնակի հպեք՝ էկրանն անջատելու համար</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">մարտկոցի լիցքի փոխանցում, հակառակ անլար լիցքավորում</string>
     <string name="keywords_comfort_filters">Հարմարավետ դիտակերպի զտիչներ, Աչքերի համար հարմարավետ, Հարմարավետ դիտակերպ, Գիշերային լույս</string>
     <string name="keywords_contextual_screen_timeout">էկրան, սպասման ժամանակ, հարմարվող, համատեքստային</string>
-    <string name="keywords_double_tap_screen_to_sleep">կրկնակի հպումով անցնել քնի ռեժիմին, կողպել էկրանը</string>
     <string name="keywords_hearing_devices">լսողության խանգարում, լսողության կորուստ, հերթապահության միասնական դիսպետչերական ծառայություն</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, զանգեր, ազդանշաններ, նախընտրած կոնտակտներ</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, լույսեր, էֆեկտներ, փայլ, օգնական</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, զանգեր, ազդանշաններ</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, լույսեր, էֆեկտներ, փայլ</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, զանգեր, ազդանշաններ, կոնտակտների ընտրանի</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, հաղորդագրություններ, զրույցներ, ազդանշաններ, կոնտակտների ընտրանի</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, լույսեր, էֆեկտներ, փայլ, օգնական</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, զանգեր, ազդանշաններ</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, լույսեր, էֆեկտներ, փայլ</string>
     <string name="keywords_limited_warranty">երաշխիք, սահմանափակ երաշխիք, խոստում, վերանորոգում, նորոգում, rma, վերադարձ, փոխարինում</string>
     <string name="keywords_magnifier">Մասշտաբ, խոշորացում, թույլ տեսողություն, մեծացում, մեծացնել, խոշորացնել</string>
     <string name="keywords_notification_sound">ձայն, հապտիկ արձագանք, թրթռալ, թրթռոց, ծանուցում, ազդանշան</string>
@@ -258,23 +306,50 @@
     <string name="keywords_satellite_sos">satellite sos, sos</string>
     <string name="keywords_touch_sensitivity">հպել, զգայունություն, զգայուն, էկրանի պաշտպանիչ, թաղանթ, արձագանքող, արձագանքման ունակություն</string>
     <string name="keywords_touch_sensitivity_settings">հպում, հարմարվող, զգայունություն, զգայուն, էկրանի պաշտպանիչ, թաղանթ, ադապտիվ, արձագանքման ունակություն</string>
+    <string name="keywords_unlock_with_google_account">զրոյացնել, վերականգնել, ապակողպել google հաշվի միջոցով, lskf-ի վերականգնում, lskf-ի զրոյացում</string>
     <string name="language_picker_page">Լեզվի ընտրիչի էջ</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Իմանալ ավելին</a></string>
     <string name="led_preference_title">LED ցուցիչի կաղապարներ</string>
     <string name="legal_source_code_description">Մանրամասն տեղեկությունները բաղադրիչների սկզբնական կոդի մասին, որը հրապարակված է որպես բաց կոդ, կարելի է գտնել Pixel-ի օգնության կենտրոնում։</string>
     <string name="legal_source_code_title">Սկզբնական կոդ</string>
+    <string name="light_animations_aria_color_blue">Կապույտ</string>
+    <string name="light_animations_aria_color_cyan">Երկնագույն</string>
+    <string name="light_animations_aria_color_green">Կանաչ</string>
+    <string name="light_animations_aria_color_orange">Նարնջագույն</string>
+    <string name="light_animations_aria_color_pink">Վարդագույն</string>
+    <string name="light_animations_aria_color_purple">Մանուշակագույն</string>
+    <string name="light_animations_aria_color_red">Կարմիր</string>
+    <string name="light_animations_aria_color_soft_red">Մեղմ կարմիր</string>
+    <string name="light_animations_aria_color_teal">Փիրուզագույն</string>
+    <string name="light_animations_aria_color_white">Սպիտակ</string>
+    <string name="light_animations_aria_color_yellow">Դեղին</string>
+    <string name="light_animations_aria_none">Անջատել</string>
+    <string name="light_animations_btn_done">Պատրաստ է</string>
+    <string name="light_animations_btn_preview">Նախադիտել</string>
+    <string name="light_animations_calls_only">Միայն զանգեր</string>
+    <string name="light_animations_calls_title">Հեռախոսազանգեր</string>
     <string name="light_animations_category_when_to_use">Հաղորդակցման կառավարում</string>
-    <string name="light_animations_description">Մնացեք կապի մեջ՝ առանց շեղվելու։ [Pixel Glow] գործառույթը սարքի հետնամասը մեղմ գույնով լուսավորելու միջոցով տեղեկացնում է կարևոր գործողությունների մասին, երբ սարքը դրված է էկրանով դեպի ներքև։</string>
-    <string name="light_animations_favorite_calls_summary">Նուրբ լուսային էֆեկտներ, երբ ձեր նախընտրած կոնտակտները զանգեն ձեզ</string>
+    <string name="light_animations_description">Մնացեք կապի մեջ՝ առանց շեղվելու։ HiLight գործառույթը սարքի հետնամասը մեղմ գույնով լուսավորելու միջոցով տեղեկացնում է կարևոր գործողությունների մասին, երբ սարքը դրված է էկրանով դեպի ներքև։</string>
+    <string name="light_animations_favorite_calls_summary">Լուսավորվում է, երբ ձեր նախընտրած կոնտակտները զանգում են ձեզ</string>
     <string name="light_animations_favorite_calls_title">Զանգեր նախընտրած կոնտակտներից</string>
+    <string name="light_animations_favorite_message_summary">Լուսավորվում է, երբ ձեր նախընտրած կոնտակտները հաղորդագրություններ են ուղարկում ձեզ</string>
+    <string name="light_animations_favorite_message_title">SMS-ներ (կոնտակտների ընտրանի)</string>
     <string name="light_animations_feedback_summary">Ձայնային կառավարմամբ փոխազդեցություններ վիզուալ արձագանքի միջոցով</string>
     <string name="light_animations_feedback_title">Զրույց Gemini-ի հետ</string>
-    <string name="light_animations_footer_note">Զգուշությամբ օգտագործեք Pixel Glow-ը, եթե լուսազգայուն եք։ Եթե թարթող ծանուցումները միացված են, դուք չեք տեսնի Pixel Glow-ը մուտքային զանգերի համար։</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow-ի նախադիտման շարժանկար</string>
+    <string name="light_animations_footer_note">Զգուշությամբ օգտագործեք HiLight-ը, եթե լուսազգայուն եք։ Եթե թարթող ծանուցումները միացված են, դուք չեք տեսնի HiLight-ը մուտքային զանգերի համար։</string>
+    <string name="light_animations_illustration_content_description">HiLight-ի նախադիտման շարժանկար</string>
+    <string name="light_animations_messages_title">Messages</string>
+    <string name="light_animations_picker_subtitle">Ընտրեք գույն %1$s-ի համար</string>
+    <string name="light_animations_picker_subtitle_no_contact">Ընտրեք գույն</string>
+    <string name="light_animations_picker_title">HiLight՝ ընտրանու համար</string>
+    <string name="light_animations_picker_title_contact">HiLight-ը %1$s-ի համար</string>
+    <string name="light_animations_preview_enabled">Նախադիտումը միացված է</string>
     <string name="light_animations_summary">Մեղմ գույնով լուսավորման շնորհիվ միշտ տեղեկացված եղեք, երբ սարքը դրված է էկրանով դեպի ներքև</string>
-    <string name="light_animations_switch_title">Օգտագործել Pixel Glow-ը</string>
-    <string name="light_animations_title">Pixel Glow</string>
-    <string name="limited_warranty_introduction">Հպեք գնման երկրին՝ այս սարքի երաշխիքը տեսնելու համար։ Երաշխիքը նաև հասանելի է g.co/devicewarranty էջում։</string>
+    <string name="light_animations_switch_title">Օգտագործել HiLight-ը</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Միացնել</string>
+    <string name="light_animations_turn_on_in_settings">Նախ միացրեք HiLight-ի կարգավորումներում</string>
+    <string name="limited_warranty_introduction">Երաշխիքը տեսնելու համար հպեք այն երկրին, որտեղ գնել եք սարքը։ Երաշխիքը նաև հասանելի է g.co/devicewarranty էջում։</string>
     <string name="limited_warranty_title">Սահմանափակ երաշխիք</string>
     <string name="night_light_intensity_title">Ինտենսիվություն</string>
     <string name="night_light_schedule_dialog_title">Գիշերային լույսի ժամանակացույց</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">Զանգերանգ</string>
     <string name="play_application_detail_indication_summary">Թարմացումների առկայության ստուգում</string>
     <string name="play_application_update_entry_title">Հավելվածների թարմացումներ</string>
+    <string name="power_usage_battery_category">Մարտկոց</string>
+    <string name="power_usage_charging_category">Լիցքավորում</string>
     <string name="repair_mode_active_summary">Նորոգման ռեժիմում</string>
     <string name="repair_mode_summary">Ապահով միջավայր սարքի վերանորոգման համար</string>
     <string name="repair_mode_title">Նորոգման ռեժիմ</string>
     <string name="request_google_account_summary">Ավելացնել Google հաշիվ</string>
     <string name="reset_emoney_title">Ջնջել տվյալները Osaifu-keitai ծառայությունների համար</string>
+    <string name="retail_demo_title">Խանութի ցուցադրական ռեժիմ</string>
     <string name="reverse_charging_auto_turn_on_title">Ավտոմատ միացնել</string>
     <string name="reverse_charging_charging_wirelessly_message">Անհասանելի է, քանի որ հեռախոսն անլար լիցքավորման ռեժիմում է</string>
     <string name="reverse_charging_detail_charging_overheat_message">Տաքանալու պատճառով հասանելի չէ։ Սպասեք, մինչև հեռախոսը հովանա, ապա նորից փորձեք</string>
@@ -318,7 +396,7 @@
 Ձեր հեռախոսի մարտկոցի լիցքն ավելի արագ կսպառվի, եթե օգտագործեք այս գործառույթը։ Սարք չհայտնաբերելու դեպքում մարտկոցի լիցքի փոխանցումը մի քանի րոպեից ավտոմատ անջատվում է։ Ավելի արագ լիցքավորման համար հեռացրեք հեռախոսի պատյանը և մյուս պարագաները, որոնք կարող են խանգարել լիցքավորմանը, օրինակ՝ մետաղական օբյեկտները։"</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">Հնարավոր չէ կիսվել մարտկոցի լիցքով, քանի որ հեռախոսը մարտկոցի տնտեսման ռեժիմում է։</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">Հնարավոր չէ կիսվել մարտկոցի լիցքով, քանի որ USB-C միացքով սարք է միացված։</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">Մարտկոցի լիցքի փոխանցումը հասանելի չէ, քանի որ USB-C միացքով սարք է միացված</string>
     <string name="reverse_charging_detail_unsupported_charger_message">Մարտկոցի լիցքի փոխանցումը հասանելի չէ լիցքավորման ժամանակ</string>
 
     <string name="reverse_charging_instructions_title">"Լիցքավորեք այլ սարքեր Pixel հեռախոսով։
@@ -330,11 +408,11 @@
     <string name="reverse_charging_is_on_summary">Միացված է / Լիցքավորել այլ սարքեր</string>
     <string name="reverse_charging_main_switch">Օգտագործել մարտկոցի լիցքի փոխանցումը</string>
     <string name="reverse_charging_power_save_mode_is_on_message">Հասանելի չէ, քանի որ հեռախոսը մարտկոցի տնտեսման ռեժիմում է</string>
-    <string name="reverse_charging_sharing_level_message">Հասանելի չէ, քանի որ մարտկոցի լիցքի մակարդակը ցածր է համատեղ օգտագործման համար</string>
+    <string name="reverse_charging_sharing_level_message">Հասանելի չէ, քանի որ մարտկոցի լիցքը բավարար չէ փոխանցման համար</string>
     <string name="reverse_charging_switch_title">Լիցքավորեք այլ սարքեր՝ դրանք տեղադրելով ձեր Pixel հեռախոսի հակառակ կողմի վրա</string>
     <string name="reverse_charging_title">Մարտկոցի լիցքի փոխանցում</string>
-    <string name="reverse_charging_unplug_usb_cable_message">Հասանելի չէ, քանի որ USB-C միացքով սարք է միացված։</string>
-    <string name="reverse_charging_warning_summary">Հասանելի չէ, քանի որ մարտկոցի լիցքի մակարդակը %1$s-ից ցածր է։</string>
+    <string name="reverse_charging_unplug_usb_cable_message">Հասանելի չէ, քանի որ USB-C միացքով սարք է միացված</string>
+    <string name="reverse_charging_warning_summary">Հասանելի չէ, քանի որ մարտկոցի լիցքի մակարդակը %1$s-ից ցածր է</string>
     <string name="reverse_charging_warning_title">Հնարավոր չէ կիսվել մարտկոցի լիցքով, քանի որ մարտկոցի լիցքի մակարդակը %1$s-ից ցածր է։</string>
     <string name="robust_open_close_detection_description">Օգնում է ձեր Pixel Fold-ին ավելի ճշգրիտ որոշել՝ այն բաց է, թե փակ։ Մարտկոցի լիցքն ավելի արագ է սպառվում։</string>
     <string name="robust_open_close_detection_title">Բացման/փակման հուսալի հայտնաբ․</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">Հնարավոր չէ կարգավորել դեմքով ապակողպումը, քանի որ հեռախոսը գերտաքացել է։ Փորձեք ավելի ուշ, երբ այն հովանա։</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Բաց թողնել դեմքով ապակողպումը</string>
     <string name="security_settings_face_enroll_too_hot_title">Հեռախոսը գերտաքացել է</string>
+    <string name="security_settings_fingerprint_description_no_face">Ձեր մատնահետքերը պահվում են սարքում և երբեք չեն ուղարկվում Google-ին։</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Թույլ տվեք ձեր երեխային օգտագործել իր մատնահետքը՝ հեռախոսն ապակողպելու կամ հավելվածներում իր ինքնությունը հաստատելու համար</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Ձեր երեխայի մատնահետքերը պահվում են սարքում և երբեք չեն ուղարկվում Google-ին</string>
     <string name="setup_suggestion_summary">Մնացել է ընդամենը մի քանի քայլ</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Հաղորդագրություն գրեք արտակարգ իրավիճակների ծառայություններին, երբ չեք կարողանում միանալ բջջային կամ Wi‑Fi ցանցի</string>
+    <string name="supervision_twa_warning">Հաշվարկվում է որպես Chrome-ում անցկացված ժամանակ</string>
     <string name="suw_limited_warranty_title">Սահմանափակ երաշխիք</string>
     <string name="suw_warranty_next_button_text">Առաջ</string>
     <string name="suw_warranty_ok_button_text">Եղավ</string>
@@ -403,10 +483,21 @@
     <string name="touch_sensitivity_settings_summary">Կարգավորել հպէկրանի զգայունությունը</string>
     <string name="touch_sensitivity_settings_title">Էկրանի զգայունություն</string>
     <string name="touch_sensitivity_summary">Բարձրացնել հպէկրանի զգայունությունը և բարելավել արձագանքը հպմանը, երբ օգտագործվում է էկրանի պաշտպանիչ</string>
-    <string name="touch_sensitivity_summary_v2">Ավելի զգայուն դարձնել էկրանը թեթև հպումներին</string>
+    <string name="touch_sensitivity_summary_v2">Էկրանն ավելի զգայուն դարձնել թեթև հպումների նկատմամբ</string>
     <string name="touch_sensitivity_title">Էկրանի պաշտպանիչի ռեժիմ</string>
     <string name="touch_sensitivity_title_v2">Զգայունության բարձրացում</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Հեռախոսը պահեք ձեր դեմքի առջև</string>
+    <string name="unlock_with_account_toggle_summary">Եթե մոռանաք PIN կոդը կամ գաղտնաբառը, ապակողպեք սարքը կապված Google հաշվի միջոցով։</string>
+    <string name="unlock_with_account_toggle_title">Ապակողպեք Google հաշվի միջոցով</string>
+    <string name="unsupported_language_both_message">TalkBack-ը և «Ընտրեք և լսեք» գործառույթը հասանելի չեն %1$s լեզվով։ Եթե ընտրեք այս լեզուն, դրանք կանջատվեն։</string>
+    <string name="unsupported_language_both_title">Անջատե՞լ էկրանի ընթերցիչը</string>
+    <string name="unsupported_language_dialog_cancel">Չեղարկել</string>
+    <string name="unsupported_language_dialog_turn_off">Անջատել</string>
+    <string name="unsupported_language_select_to_speak_message">«Ընտրեք և լսեք» գործառույթը հասանելի չէ %1$s լեզվով։ Եթե ընտրեք այս լեզուն, «Ընտրեք և լսեք» գործառույթը կանջատվի։</string>
+    <string name="unsupported_language_select_to_speak_title">Անջատե՞լ «Ընտրեք և լսեք» գործառույթը</string>
+    <string name="unsupported_language_talkback_message">TalkBack-ը հասանելի չէ %1$s լեզվով։ Եթե ընտրեք այս լեզուն, TalkBack-ը կանջատվի։</string>
+    <string name="unsupported_language_talkback_title">Անջատե՞լ TalkBack-ը</string>
+    <string name="use_contextual_cursor_title">Օգտագործել կախարդական նշորդը</string>
     <string name="vpn_app_bypass">Բացառել ընտրված հավելվածները</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Օպերատորի ընթացիկ հավելվածներ</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Բացառե՞լ օպերատորի %1$d հավելված VPN-ից</string>

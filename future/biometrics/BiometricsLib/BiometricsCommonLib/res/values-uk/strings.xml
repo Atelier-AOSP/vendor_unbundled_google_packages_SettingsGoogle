@@ -27,14 +27,18 @@
     <string name="frr_notification_set_face_unlock_description">Використовуйте фейс-контроль, якщо не вдається розпізнати відбиток пальця (наприклад, коли у вас мокрі руки)</string>
     <string name="frr_notification_set_face_unlock_title">Налаштуйте фейс-контроль</string>
     <string name="frr_notification_title">Виникли проблеми з розблокуванням відбитком пальця?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Поверніться, коли налаштуєте розблокування відбитком пальця</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Докладніше: &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Модель обличчя зберігається лише на пристрої і ніколи не надсилається в Google.</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Для зручності налаштуйте фейс-контроль разом із розблокуванням відбитком пальця.</string>
-    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Надійно й корисно</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Перш ніж налаштувати відбиток пальця, приклейте на екран захисну плівку або захисне скло (за наявності), щоб розпізнавання працювало краще.\n\nРадимо використовувати захисну плівку чи скло, що мають маркування Made for Google. Якщо вони не матимуть такого маркування, відбиток пальця може не розпізнаватися.</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Відбитки пальців зберігаються лише на пристрої і ніколи не надсилаються в Google</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Для зручності додайте принаймні 2 відбитки пальців і налаштуйте фейс-контроль</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Надійно й зручно</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">"Якщо ви плануєте наклеїти захисну плівку або скло, зробіть це перед тим, як додати відбиток пальця, щоб розпізнавання працювало краще.
+
+Радимо використовувати захисну плівку чи скло, що мають маркування Made for Google. Якщо вони не матимуть такого маркування, відбиток пальця може не розпізнаватися."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Відбитки пальців зберігаються лише на пристрої і ніколи не надсилаються в Google.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Для зручності додайте принаймні 2 відбитки пальців і налаштуйте фейс-контроль.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Докладніше: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Для зручності додайте принаймні 2 відбитки пальців</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Індикатор перебігу. Двічі торкніться, щоб %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Утримуйте палець на сканері рівно, доки не відчуєте вібрацію. Одночасно можна налаштувати відбиток лише одного пальця.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Утримуйте палець на сканері рівно, доки індикатор перебігу не заповниться. Одночасно можна налаштувати відбиток лише одного пальця.</string>

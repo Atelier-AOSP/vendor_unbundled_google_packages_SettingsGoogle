@@ -27,14 +27,18 @@
     <string name="frr_notification_set_face_unlock_description">Parmak iziniz tanınmadığında (ör. parmaklarınız ıslak olduğunda) Yüz Tanıma Kilidi\'ni kullanın</string>
     <string name="frr_notification_set_face_unlock_title">Yüz Tanıma Kilidi\'ni ayarlayın</string>
     <string name="frr_notification_title">Parmak İzi Kilidi ile ilgili sorun mu yaşıyorsunuz?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">"Parmak İzi Kilidi'ni ayarlamayı tamamladıktan sonra tekrar kontrol edin"</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt; adresinden daha fazla bilgi edinebilirsiniz.</string>
-    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Yüzünüz yalnızca cihazda saklanır ve hiçbir zaman Google\'a gönderilmez</string>
-    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">En iyi deneyim için Yüz Tanıma Kilidi\'ni Parmak İzi Kilidi ile birlikte ayarlayın</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">"Yüzünüz yalnızca cihazda saklanır ve hiçbir zaman Google'a gönderilmez."</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">"En iyi deneyim için Yüz Tanıma Kilidi'ni Parmak İzi Kilidi ile birlikte ayarlayın."</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Güvenli ve faydalı</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Ekran koruyucunuz varsa en başarılı sonuç için, parmak izinizi ayarlamadan önce ekran koruyucunuzu uygulayın.\n\nEn iyi sonucu elde etmek için Made for Google sertifikalı bir ekran koruyucu kullanın. Parmak iziniz diğer ekran koruyucularla çalışmayabilir.</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Parmak izleriniz yalnızca cihazda saklanır ve hiçbir zaman Google\'a gönderilmez</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">En iyi deneyim için 2 veya daha fazla parmak izi ekleyin ve Yüz Tanıma Kilidi\'ni ayarlayın</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">"Ekran koruyucunuz varsa en başarılı sonuç için, parmak izinizi ayarlamadan önce ekran koruyucuyu takın.
+
+En iyi sonucu elde etmek için Made for Google sertifikalı bir ekran koruyucu kullanın. Parmak iziniz diğer ekran koruyucularla çalışmayabilir."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">"Parmak izleriniz yalnızca cihazda saklanır ve hiçbir zaman Google'a gönderilmez."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">"En iyi deneyim için 2 veya daha fazla parmak izi ekleyin ve Yüz Tanıma Kilidi'ni ayarlayın."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Daha fazla bilgiyi &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt; adresinde bulabilirsiniz.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">En iyi deneyimi elde etmek için 2 veya daha fazla parmak izi ekleyin</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. İlerleme çubuğu. %2$s için iki kez dokunun.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Bir titreşim hissedene kadar parmak izinizi sensörün üzerinde düz tutun. Aynı anda yalnızca bir parmak ayarlanabilir.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">İlerleme çubuğu dolana kadar parmağınızı sensörün üzerinde düz tutun. Aynı anda yalnızca bir parmak ayarlanabilir.</string>

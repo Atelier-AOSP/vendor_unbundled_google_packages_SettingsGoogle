@@ -29,9 +29,9 @@
     <string name="face_enrolling_posture_changed_message">얼굴 인식 잠금 해제를 설정하려면 휴대전화가 접은 상태 또는 펼친 상태여야 합니다.</string>
     <string name="face_enrolling_sensor_dirty">검은색 바를 포함해 화면 상단을 깨끗하게 닦아 주세요.</string>
     <string name="face_enrolling_stay_still">몇 초 동안 가만히 계세요.</string>
-    <string name="face_enrolling_tilt_head_down">고개를 아래로 살짝 낮춰 주세요</string>
+    <string name="face_enrolling_tilt_head_down">고개를 아래로 살짝 기울여 주세요.</string>
     <string name="face_enrolling_tilt_head_to_arrow">고개를 화살표 방향으로 살짝 기울여 주세요.</string>
-    <string name="face_enrolling_tilt_head_up">고개를 위로 살짝 들어 주세요</string>
+    <string name="face_enrolling_tilt_head_up">고개를 위로 살짝 들어 주세요.</string>
     <string name="face_enrolling_title_accessibility">휴대전화가 내 얼굴을 향하도록 잡습니다</string>
     <string name="face_enrolling_title_accessibility_progress">휴대전화를 계속해서 똑바로 바라보세요</string>
     <string name="face_enrolling_too_close">휴대전화를 얼굴에서 더 멀리 두세요</string>
@@ -41,4 +41,5 @@
     <string name="face_enrolling_too_left">휴대전화를 오른쪽으로 이동하세요</string>
     <string name="face_enrolling_too_low">휴대전화를 위로 이동하세요</string>
     <string name="face_enrolling_too_right">휴대전화를 왼쪽으로 이동하세요</string>
+    <string name="restore_snackbar_msg_during_face_unlock_enrolling">얼굴 인식 잠금 해제 설정을 완료한 후 다시 확인하세요</string>
 </resources>

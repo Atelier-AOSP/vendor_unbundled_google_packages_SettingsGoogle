@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">الصوت، التحكّم الصوتي، اليد، الميكروفون، المايك، الإملاء، التحدّث، التحكّم</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">البطارية والشحن</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">ملخّص</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">ملخّص عن \"%s\"</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">محتوى من إنشاء الذكاء الاصطناعي</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ملخّصات استخدام البطارية</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"‏لا يتم قياس نسبة استخدام البطارية ومدّة مشاهدة الشاشة أثناء شحن الهاتف.
+يتم احتساب عمر البطارية المعتاد استنادًا إلى نشاطك خلال آخر 14 يومًا.
+تُعدّ تطبيقات النظام برامج أساسية لهاتف Pixel ولا يمكن إيقافها. ولتسهيل التجربة، لا تتضمّن الملخّصات سوى التطبيقات المستخدَمة بشكل نشط."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">تفعيل ميزة \"البطارية التكيّفية\"</string>
 

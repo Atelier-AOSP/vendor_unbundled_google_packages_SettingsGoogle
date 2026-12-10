@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">Koristite otključavanje licem kada vam se otisak prsta ne prepozna, na primer, kada su vam prsti vlažni</string>
     <string name="frr_notification_set_face_unlock_title">Podesite otključavanje licem</string>
     <string name="frr_notification_title">Imate problema sa otključavanjem otiskom prsta?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Vratite se kada završite podešavanje otključavanja otiskom prsta</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Saznajte više na &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Lice se čuva samo na uređaju i nikada se ne šalje Google-u</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Da biste imali najbolji doživljaj, podesite Otključavanje licem i Otključavanje otiskom prsta</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Bezbedno i korisno</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Ako imate zaštitu za ekran, stavite je pre nego što podesite otisak prsta da biste ostvarili najbolje performanse.\n\nDa biste postigli najbolje rezultate, koristite zaštitu za ekran sa sertifikatom Napravljeno za Google. Otisak prsta možda neće raditi sa drugim zaštitama za ekran.</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Otisci prsta se čuvaju samo na uređaju i nikada se ne šalju Google-u</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Otisci prstiju se čuvaju samo na uređaju i nikada se ne šalju Google-u</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Da biste imali najbolji doživljaj, dodajte bar 2 otiska prsta i podesite Otključavanje licem</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Saznajte više na &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Da biste imali najbolji doživljaj, dodajte bar 2 otiska prsta</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Traka napretka. Dvaput dodirnite i %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Držite prst ravno na senzoru dok ne osetite vibriranje. Podešavajte samo jedan po jedan prst.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Držite prst ravno na senzoru dok se traka napretka ne popuni. Podešavajte jedan po jedan prst.</string>

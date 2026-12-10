@@ -5,16 +5,22 @@
 package com.google.android.settings.localepicker;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.LocaleList;
 import android.provider.Settings;
+import android.text.Editable;
+import android.text.TextUtils;
+import android.text.TextWatcher;
 import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
+import android.widget.Filter;
 
 import androidx.core.view.AccessibilityDelegateCompat;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
@@ -28,6 +34,7 @@ import com.android.internal.app.LocaleStore;
 import com.android.internal.app.SystemLocaleCollector;
 import com.android.settings.overlay.FeatureFactory;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.settings.R;
 import com.google.android.setupdesign.items.IItem;
 import com.google.android.setupdesign.items.ItemViewHolder;
@@ -45,6 +52,8 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
 public class SetupLocalePickerListController implements RecyclerItemAdapter.OnItemSelectedListener {
@@ -71,11 +80,14 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
     private LocaleSelectedListener mListener;
     private Set<LocaleStore.LocaleInfo> mLocaleList;
     private List<LocaleStore.LocaleInfo> mLocaleOptions;
+    private List<LocaleStore.LocaleInfo> mOriginalLocaleInfos;
     private LocaleStore.LocaleInfo mParentLocale;
+    private CharSequence mPrefix;
     private String mPskuString;
     private SectionItem mSearchBarItem;
     private SectionItem mSuggestedListGroup;
     private boolean mIsFromSearch = false;
+    private SearchFilter mSearchFilter = null;
     private List<LocaleStore.LocaleInfo> mSuggestedLocaleOptions = new ArrayList<>();
 
     public SetupLocalePickerListController(
@@ -111,9 +123,37 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
         if (recyclerView != null) {
             recyclerView.setAccessibilityDelegateCompat(
                     new LocalePickerAccessibilityDelegate(recyclerView));
+            if (isInlineLocaleSearchEnabled(mContext)) {
+                recyclerView.setItemAnimator(null);
+            }
         }
-        if (mSearchBarItem != null && (mIsNumberingSystemMode || !isRegionSearchSupported())) {
-            ((SearchBarItem) mSearchBarItem.getItemAt(0)).setVisible(false);
+        if (mSearchBarItem != null) {
+            SearchBarItem searchBarItem = (SearchBarItem) mSearchBarItem.getItemAt(0);
+            if (mIsNumberingSystemMode || !isRegionSearchSupported()) {
+                searchBarItem.setVisible(false);
+                searchBarItem.setInlineSearchListener(null);
+            } else {
+                searchBarItem.setVisible(true);
+                if (isInlineLocaleSearchEnabled(mContext)) {
+                    searchBarItem.setInlineSearchListener(
+                            new TextWatcher() {
+                                @Override
+                                public void beforeTextChanged(
+                                        CharSequence s, int start, int count, int after) {}
+
+                                @Override
+                                public void onTextChanged(
+                                        CharSequence s, int start, int before, int count) {
+                                    getFilter().filter(s.toString());
+                                }
+
+                                @Override
+                                public void afterTextChanged(Editable s) {}
+                            });
+                } else {
+                    searchBarItem.setInlineSearchListener(null);
+                }
+            }
         }
         if (mDividerItem != null
                 && (ThemeHelper.shouldApplyGlifExpressiveStyle(mActivity)
@@ -128,6 +168,9 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
         mIsFromSearch = false;
         updateHeaders();
         updateGroupItems();
+        if (isInlineLocaleSearchEnabled(mContext)) {
+            initializeSearchData();
+        }
     }
 
     private void updateHeaders() {
@@ -182,7 +225,8 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
             sortedLocaleList = getSortedLocaleList(getSupportedLocaleList());
         } else if (AccessibilityStateUtils.isTtsEnabled(mContext.getContentResolver())) {
             suggestedLocaleListByPsku = getTtsLocaleList();
-            sortedLocaleList = new ArrayList<>();
+            sortedLocaleList =
+                    getSortedLocaleList(getSupportedLocaleListForTts(suggestedLocaleListByPsku));
         } else {
             LocaleStore.updateSimCountries(mContext);
             mLocaleList = LocaleStore.getLevelLocales(mContext, new HashSet<>(), null, true);
@@ -197,12 +241,86 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
         setupItem(suggestedLocaleListByPsku, sortedLocaleList);
     }
 
+    public void initializeSearchData() {
+        mOriginalLocaleInfos = new ArrayList<>(getSupportedLocaleList());
+        mOriginalLocaleInfos.addAll(getSuggestedLocaleList());
+    }
+
+    public Filter getFilter() {
+        if (mSearchFilter == null) {
+            mSearchFilter = new SearchFilter();
+        }
+        return mSearchFilter;
+    }
+
+    class SearchFilter extends Filter {
+        @Override
+        protected FilterResults performFiltering(CharSequence prefix) {
+            FilterResults results = new FilterResults();
+            mPrefix = prefix;
+            if (TextUtils.isEmpty(prefix)) {
+                results.values = mOriginalLocaleInfos;
+                results.count = mOriginalLocaleInfos != null ? mOriginalLocaleInfos.size() : 0;
+                return results;
+            }
+            List<LocaleStore.LocaleInfo> newList =
+                    mOriginalLocaleInfos != null
+                            ? new ArrayList<>(mOriginalLocaleInfos)
+                            : new ArrayList<>();
+            Locale locale = Locale.getDefault();
+            String prefixString = LocaleHelper.normalizeForSearch(prefix.toString(), locale);
+            final ArrayList<LocaleStore.LocaleInfo> newValues = new ArrayList<>();
+            final int count = newList.size();
+            for (int i = 0; i < count; i++) {
+                final LocaleStore.LocaleInfo value = newList.get(i);
+                final String nameToCheck =
+                        LocaleHelper.normalizeForSearch(value.getFullNameInUiLanguage(), locale);
+                final String nativeNameToCheck =
+                        LocaleHelper.normalizeForSearch(value.getFullNameNative(), locale);
+                if (wordMatches(nativeNameToCheck, prefixString)
+                        || wordMatches(nameToCheck, prefixString)) {
+                    if (!newValues.contains(value)) {
+                        newValues.add(value);
+                    }
+                }
+            }
+            results.values = newValues;
+            results.count = newValues.size();
+            return results;
+        }
+
+        @Override
+        protected void publishResults(CharSequence constraint, FilterResults results) {
+            if (results.values != null) {
+                onSearchListChanged((ArrayList<LocaleStore.LocaleInfo>) results.values, constraint);
+            }
+        }
+
+        private boolean wordMatches(String valueText, String prefixString) {
+            if (valueText == null) {
+                return false;
+            }
+            if (valueText.startsWith(prefixString)) {
+                return true;
+            }
+            Matcher matcher = Pattern.compile("^.*?\\((.*)").matcher(valueText);
+            if (matcher.find()) {
+                return matcher.group(1).startsWith(prefixString);
+            }
+            return false;
+        }
+    }
+
     protected void onSearchListChanged(
             List<LocaleStore.LocaleInfo> localeInfoList, CharSequence prefix) {
         mSuggestedListGroup.clear();
         mAllListGroup.clear();
+        boolean isSearching = prefix != null && prefix.length() > 0;
+        if (mSearchBarItem != null && mSearchBarItem.getCount() > 0) {
+            ((SearchBarItem) mSearchBarItem.getItemAt(0)).setSearchingState(isSearching);
+        }
         List<LocaleStore.LocaleInfo> allSupportedLocaleList = getAllSupportedLocaleList();
-        if (prefix == null || prefix.toString().isEmpty()) {
+        if (!isSearching) {
             updateScreen();
             return;
         }
@@ -224,10 +342,10 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
 
     private void setupItemWithSearchResult(List<LocaleStore.LocaleInfo> localeInfoList) {
         if (mSuggestedListGroup.getHeader() != null) {
-            mSuggestedListGroup.removeChild(mSuggestedListGroup.getHeader());
+            mSuggestedListGroup.setHeaderTitle(null);
         }
         if (mAllListGroup.getHeader() != null) {
-            mAllListGroup.removeChild(mAllListGroup.getHeader());
+            mAllListGroup.setHeaderTitle(null);
         }
         mIsFromSearch = true;
         localeInfoList.stream().forEach(locale -> addLocaleItem(locale, true, mSuggestedListGroup));
@@ -264,6 +382,9 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
     @Override
     public void onItemSelected(IItem item) {
         if (item instanceof SearchBarItem) {
+            if (isInlineLocaleSearchEnabled(mContext)) {
+                return;
+            }
             Bundle extras = mActivity.getIntent().getExtras();
             extras.putSerializable("extra_target_locale", mParentLocale);
             extras.putBoolean("extra_is_numbering_system", mParentLocale.hasNumberingSystems());
@@ -274,61 +395,70 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
             return;
         }
         LocaleItem localeItem = (LocaleItem) item;
-        if (mParentLocale == null) {
-            FeatureFactory.getFeatureFactory()
-                    .getMetricsFeatureProvider()
-                    .action(
-                            mContext,
-                            localeItem.isSuggested()
-                                    ? SettingsEnums
-                                            .ACTION_CHOOSE_PREFERRED_LANGUAGE_FROM_SUGGESTED_LIST_IN_SUW
-                                    : SettingsEnums
-                                            .ACTION_CHOOSE_PREFERRED_LANGUAGE_FROM_ALL_LIST_IN_SUW);
-            Settings.Global.putInt(
-                    mContext.getContentResolver(),
-                    "is_suggested_locale",
-                    localeItem.isSuggested() ? 1 : 0);
-        } else if (!mIsNumberingSystemMode) {
-            if (mIsFromSearch) {
-                FeatureFactory.getFeatureFactory()
-                        .getMetricsFeatureProvider()
-                        .action(
-                                mContext,
-                                SettingsEnums.ACTION_CHOOSE_REGION_AFTER_SEARCH_REGION_IN_SUW);
-            } else {
-                FeatureFactory.getFeatureFactory()
-                        .getMetricsFeatureProvider()
-                        .action(
-                                mContext,
-                                localeItem.isSuggested()
-                                        ? SettingsEnums
-                                                .ACTION_CHOOSE_PREFERRED_REGION_FROM_SUGGESTED_LIST_IN_SUW
-                                        : SettingsEnums
-                                                .ACTION_CHOOSE_PREFERRED_REGION_FROM_ALL_LIST_IN_SUW);
-            }
-        }
         LocaleStore.LocaleInfo localeInfo = localeItem.getLocaleInfo();
-        if (isFinalSelectedLocale(localeInfo)) {
-            if (localeInfo.getLocale().getCountry().isEmpty()) {
-                localeInfo =
-                        LocaleStore.getLevelLocales(mContext, new HashSet<>(), localeInfo, true)
-                                .iterator()
-                                .next();
-            }
-            mListener.onLocaleSelected(localeInfo);
-            LocalePicker.updateLocales(new LocaleList(localeInfo.getLocale()));
-            Settings.Global.putInt(mContext.getContentResolver(), "is_locale_set", 1);
-            return;
-        }
-        if (localeInfo.getParent() == null) {
-            LocalePicker.updateLocales(new LocaleList(localeInfo.getLocale()));
-        }
-        Bundle extras = mActivity.getIntent().getExtras();
-        extras.putSerializable("extra_target_locale", localeInfo);
-        extras.putBoolean("extra_is_numbering_system", localeInfo.hasNumberingSystems());
-        Intent intent = new Intent("com.google.android.settings.localepicker.REGIONAND_PICKER");
-        intent.putExtras(extras);
-        mActivity.startActivityForResult(intent, 0);
+        checkLanguageAndShowWarning(
+                localeInfo,
+                () -> {
+                    if (mParentLocale == null) {
+                        FeatureFactory.getFeatureFactory()
+                                .getMetricsFeatureProvider()
+                                .action(
+                                        mContext,
+                                        localeItem.isSuggested()
+                                                ? SettingsEnums
+                                                        .ACTION_CHOOSE_PREFERRED_LANGUAGE_FROM_SUGGESTED_LIST_IN_SUW
+                                                : SettingsEnums
+                                                        .ACTION_CHOOSE_PREFERRED_LANGUAGE_FROM_ALL_LIST_IN_SUW);
+                        Settings.Global.putInt(
+                                mContext.getContentResolver(),
+                                "is_suggested_locale",
+                                localeItem.isSuggested() ? 1 : 0);
+                    } else if (!mIsNumberingSystemMode) {
+                        if (mIsFromSearch) {
+                            FeatureFactory.getFeatureFactory()
+                                    .getMetricsFeatureProvider()
+                                    .action(
+                                            mContext,
+                                            SettingsEnums
+                                                    .ACTION_CHOOSE_REGION_AFTER_SEARCH_REGION_IN_SUW);
+                        } else {
+                            FeatureFactory.getFeatureFactory()
+                                    .getMetricsFeatureProvider()
+                                    .action(
+                                            mContext,
+                                            localeItem.isSuggested()
+                                                    ? SettingsEnums
+                                                            .ACTION_CHOOSE_PREFERRED_REGION_FROM_SUGGESTED_LIST_IN_SUW
+                                                    : SettingsEnums
+                                                            .ACTION_CHOOSE_PREFERRED_REGION_FROM_ALL_LIST_IN_SUW);
+                        }
+                    }
+                    LocaleStore.LocaleInfo selectedLocale = localeInfo;
+                    if (isFinalSelectedLocale(selectedLocale)) {
+                        if (selectedLocale.getLocale().getCountry().isEmpty()) {
+                            selectedLocale =
+                                    LocaleStore.getLevelLocales(
+                                                    mContext, new HashSet<>(), selectedLocale, true)
+                                            .iterator()
+                                            .next();
+                        }
+                        mListener.onLocaleSelected(selectedLocale);
+                        LocalePicker.updateLocales(new LocaleList(selectedLocale.getLocale()));
+                        Settings.Global.putInt(mContext.getContentResolver(), "is_locale_set", 1);
+                        return;
+                    }
+                    if (selectedLocale.getParent() == null) {
+                        LocalePicker.updateLocales(new LocaleList(selectedLocale.getLocale()));
+                    }
+                    Bundle extras = mActivity.getIntent().getExtras();
+                    extras.putSerializable("extra_target_locale", selectedLocale);
+                    extras.putBoolean(
+                            "extra_is_numbering_system", selectedLocale.hasNumberingSystems());
+                    Intent intent =
+                            new Intent("com.google.android.settings.localepicker.REGIONAND_PICKER");
+                    intent.putExtras(extras);
+                    mActivity.startActivityForResult(intent, 0);
+                });
     }
 
     protected void initSuggestedListSectionItem(SectionItem suggestedListGroup) {
@@ -352,11 +482,11 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
     }
 
     protected List<LocaleStore.LocaleInfo> getTtsLocaleList() {
+        List<LocaleStore.LocaleInfo> result = new ArrayList<>();
         for (String languageTag : getTtsLocalesFromStringArray()) {
-            mSuggestedLocaleOptions.add(
-                    LocaleStore.getLocaleInfo(Locale.forLanguageTag(languageTag)));
+            result.add(LocaleStore.getLocaleInfo(Locale.forLanguageTag(languageTag)));
         }
-        return mSuggestedLocaleOptions;
+        return result;
     }
 
     private String[] getTtsLocalesFromStringArray() {
@@ -364,12 +494,13 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
     }
 
     private List<LocaleStore.LocaleInfo> getAllSupportedLocaleList() {
+        List<LocaleStore.LocaleInfo> result = new ArrayList<>();
         if (mLocaleList != null && !mLocaleList.isEmpty()) {
-            mLocaleOptions.addAll(mLocaleList);
-        } else {
-            Log.d(TAG, "Can not get locales because the locale list is null or empty.");
+            result.addAll(mLocaleList);
+            return result;
         }
-        return mLocaleOptions;
+        Log.d(TAG, "Can not get locales because the locale list is null or empty.");
+        return result;
     }
 
     protected List<LocaleStore.LocaleInfo> getSuggestedLocaleListByPsku() {
@@ -502,8 +633,9 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
     }
 
     private boolean isRegionSearchSupported() {
-        if (!mContext.getResources()
-                .getBoolean(R.bool.config_show_setuplocalepicker_region_searchbox)) {
+        if (mParentLocale == null
+                || !mContext.getResources()
+                        .getBoolean(R.bool.config_show_setuplocalepicker_region_searchbox)) {
             return false;
         }
         String languageTag = mParentLocale.getLocale().toLanguageTag();
@@ -625,6 +757,10 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
         }
     }
 
+    public static boolean isInlineLocaleSearchEnabled(Context context) {
+        return context.getResources().getBoolean(R.bool.config_inline_locale_search_enabled);
+    }
+
     public SectionItem getSectionForItem(IItem item) {
         if (mSuggestedListGroup != null && isChildOf(mSuggestedListGroup, item)) {
             return mSuggestedListGroup;
@@ -661,5 +797,124 @@ public class SetupLocalePickerListController implements RecyclerItemAdapter.OnIt
             }
         }
         return count;
+    }
+
+    private List<LocaleStore.LocaleInfo> getSupportedLocaleListForTts(
+            List<LocaleStore.LocaleInfo> ttsLocales) {
+        List<LocaleStore.LocaleInfo> result = new ArrayList<>();
+        if (mLocaleList != null && !mLocaleList.isEmpty()) {
+            HashMap<Locale, LocaleStore.LocaleInfo> locales = new HashMap<>(mLocaleList.size());
+            for (LocaleStore.LocaleInfo localeInfo : mLocaleList) {
+                if (!isTtsSuggestedLocale(localeInfo, ttsLocales)) {
+                    if (localeInfo.getLocale().getCountry().isEmpty()) {
+                        if (localeInfo.isTranslated()) {
+                            locales.put(localeInfo.getLocale(), localeInfo);
+                        }
+                    } else if (localeInfo.isTranslated()) {
+                        locales.put(
+                                localeInfo.getParent(),
+                                LocaleStore.getLocaleInfo(localeInfo.getParent()));
+                    }
+                }
+            }
+            result.addAll(locales.values());
+        }
+        return result;
+    }
+
+    private boolean isTtsSuggestedLocale(
+            LocaleStore.LocaleInfo localeInfo, List<LocaleStore.LocaleInfo> ttsLocales) {
+        for (LocaleStore.LocaleInfo ttsLocale : ttsLocales) {
+            if (ttsLocale.getLocale().equals(localeInfo.getLocale())) {
+                return true;
+            }
+            if (ttsLocale.getLocale().getCountry().isEmpty()
+                    && !localeInfo.getLocale().getCountry().isEmpty()
+                    && ttsLocale.getLocale().equals(localeInfo.getParent())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    boolean isLocaleSupportedByTts(LocaleStore.LocaleInfo localeInfo) {
+        for (LocaleStore.LocaleInfo ttsLocale : getTtsLocaleList()) {
+            if (ttsLocale.getLocale().getLanguage().equals(localeInfo.getLocale().getLanguage())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private void checkLanguageAndShowWarning(
+            LocaleStore.LocaleInfo localeInfo, Runnable onConfirmed) {
+        boolean isTalkBackEnabled =
+                AccessibilityStateUtils.isTalkBackEnabled(mContext.getContentResolver());
+        boolean isSelectToSpeakEnabled =
+                AccessibilityStateUtils.isSelectToSpeakEnabled(mContext.getContentResolver());
+        if ((isTalkBackEnabled || isSelectToSpeakEnabled) && !isLocaleSupportedByTts(localeInfo)) {
+            showUnsupportedLanguageDialog(
+                    localeInfo, isTalkBackEnabled, isSelectToSpeakEnabled, onConfirmed);
+        } else {
+            onConfirmed.run();
+        }
+    }
+
+    private void showUnsupportedLanguageDialog(
+            LocaleStore.LocaleInfo localeInfo,
+            boolean isTalkBackEnabled,
+            boolean isSelectToSpeakEnabled,
+            Runnable onConfirmed) {
+        String languageName = localeInfo.getFullNameNative();
+        String title;
+        String message;
+        if (isTalkBackEnabled) {
+            if (isSelectToSpeakEnabled) {
+                title = mContext.getString(R.string.unsupported_language_both_title);
+                message =
+                        mContext.getString(
+                                R.string.unsupported_language_both_message, languageName);
+            } else {
+                title = mContext.getString(R.string.unsupported_language_talkback_title);
+                message =
+                        mContext.getString(
+                                R.string.unsupported_language_talkback_message, languageName);
+            }
+        } else {
+            title = mContext.getString(R.string.unsupported_language_select_to_speak_title);
+            message =
+                    mContext.getString(
+                            R.string.unsupported_language_select_to_speak_message, languageName);
+        }
+        DialogInterface.OnClickListener turnOffListener =
+                (dialog, which) -> {
+                    AccessibilityStateUtils.disableTtsServices(mContext.getContentResolver());
+                    onConfirmed.run();
+                };
+        DialogInterface.OnClickListener cancelListener = (dialog, which) -> dialog.dismiss();
+        if (ThemeHelper.shouldApplyGlifExpressiveStyle(mActivity)) {
+            new MaterialAlertDialogBuilder(mActivity)
+                    .setTitle(title)
+                    .setMessage(message)
+                    .setPositiveButton(
+                            R.string.unsupported_language_dialog_turn_off, turnOffListener)
+                    .setNegativeButton(R.string.unsupported_language_dialog_cancel, cancelListener)
+                    .setCancelable(false)
+                    .create()
+                    .show();
+            return;
+        }
+        AlertDialog dialog =
+                new AlertDialog.Builder(mActivity)
+                        .setTitle(title)
+                        .setMessage(message)
+                        .setPositiveButton(
+                                R.string.unsupported_language_dialog_turn_off, turnOffListener)
+                        .setNegativeButton(
+                                R.string.unsupported_language_dialog_cancel, cancelListener)
+                        .setCancelable(false)
+                        .create();
+        dialog.show();
+        dialog.setCanceledOnTouchOutside(false);
     }
 }

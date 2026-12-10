@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Thêm tài khoản</string>
     <string name="onboarding_add_location">Thêm địa điểm</string>
+    <string name="onboarding_add_specific_address_v2">Thêm một địa chỉ cụ thể</string>
     <string name="onboarding_address_confirm_introduction">Xác nhận địa chỉ của bạn là mới nhất và chính xác, kể cả các địa chỉ đã lưu trước đó. Việc này là cần thiết để chúng tôi có thể cung cấp cho bạn thông tin cập nhật về phương tiện công cộng.</string>
     <string name="onboarding_address_error_dialog_message">Bằng cách này, bạn có thể nhận được thông tin cập nhật kịp thời về phương tiện công cộng cho tuyến đường của mình trong khi bạn vẫn ở nhà hoặc ở nơi làm việc</string>
     <string name="onboarding_address_error_dialog_title">Đặt địa chỉ nhà riêng và nơi làm việc để tiếp tục</string>
     <string name="onboarding_address_introduction">Tính năng này sẽ giúp bạn có được thông tin cập nhật kịp thời về phương tiện công cộng cho tuyến đường đi làm khi bạn vẫn đang ở nhà hoặc nơi làm việc.</string>
     <string name="onboarding_address_introduction_link">Tìm hiểu thêm về địa chỉ nhà riêng và địa chỉ nơi làm việc</string>
+    <string name="onboarding_address_introduction_v2">Hãy dùng cùng một Tài khoản Google với Maps và một địa chỉ cụ thể để nhận thông tin cập nhật kịp thời về phương tiện công cộng khi bạn ở nhà hoặc ở nơi làm việc.</string>
     <string name="onboarding_allset_introduction">Thông báo trên màn hình khoá sẽ trở nên hữu ích hơn khi hệ thống tìm hiểu về đường đi làm của bạn.</string>
+    <string name="onboarding_allset_introduction_detailed">Thông báo trên màn hình khoá sẽ trở nên hữu ích hơn khi hệ thống tìm hiểu về đường đi làm của bạn. Bạn có thể điều chỉnh các chế độ cài đặt này bất cứ lúc nào trong phần Cài đặt > Chế độ > Chế độ phương tiện công cộng.</string>
     <string name="onboarding_allset_title">Bạn đã hoàn tất!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Tìm hiểu thêm về quyền truy cập thông tin vị trí</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Để nhận thông tin cập nhật về đường đi làm bằng phương tiện công cộng trên thiết bị của bạn, hãy cập nhật quyền truy cập thông tin vị trí của Google Maps ở chế độ nền thành \"Luôn cho phép\" và \"Sử dụng vị trí chính xác\".</string>
@@ -27,6 +30,7 @@ Việc thay đổi chế độ cài đặt này có thể ảnh hưởng đến 
     <string name="onboarding_background_location_negative_title">Quyền truy cập thông tin vị trí ở chế độ nền đang bật</string>
     <string name="onboarding_background_location_positive_content">Hãy bật chế độ này trong phần Cài đặt để Google có thể gửi thông tin kịp thời về phương tiện công cộng khi bạn ở nhà hoặc nơi làm việc.</string>
     <string name="onboarding_background_location_positive_title">Quyền truy cập thông tin vị trí ở chế độ nền đang tắt</string>
+    <string name="onboarding_button_adjust_settings">Điều chỉnh chế độ cài đặt</string>
     <string name="onboarding_button_close">Đóng</string>
     <string name="onboarding_button_done">Xong</string>
     <string name="onboarding_button_next">Tiếp theo</string>
@@ -34,6 +38,7 @@ Việc thay đổi chế độ cài đặt này có thể ảnh hưởng đến 
     <string name="onboarding_button_skip">Bỏ qua</string>
     <string name="onboarding_button_to_google_wallet">Mở Google Wallet</string>
     <string name="onboarding_choose_account">Chọn tài khoản</string>
+    <string name="onboarding_choose_account_v2">Chọn tài khoản</string>
     <string name="onboarding_confirm_location">Xác nhận địa chỉ nhà riêng và nơi làm việc</string>
     <string name="onboarding_confirm_permissions">Xác nhận chế độ cài đặt vị trí</string>
     <string name="onboarding_enable_location_dialog_message">Bạn đang tắt dịch vụ vị trí trên thiết bị của mình. Hãy bật dịch vụ này để Google có thể truy cập thông tin về tuyến đường mà bạn đi làm.</string>
@@ -47,6 +52,7 @@ Việc thay đổi chế độ cài đặt này có thể ảnh hưởng đến 
     <string name="onboarding_finish_title">Đang tạo hồ sơ</string>
     <string name="onboarding_get_started">Bắt đầu</string>
     <string name="onboarding_home_address">Địa chỉ nhà riêng</string>
+    <string name="onboarding_home_location_v2">Vị trí nhà riêng</string>
     <string name="onboarding_introduction_alternative_sentence_content">Đặt địa chỉ nhà riêng và nơi làm việc để nhận thông tin cập nhật kịp thời về phương tiện công cộng cho tuyến đường mà bạn đi làm</string>
     <string name="onboarding_introduction_first_sentence_content">Cập nhật theo thời gian thực trên màn hình chính và màn hình khoá, giúp bạn tối ưu hoá trải nghiệm khi sử dụng phương tiện công cộng</string>
     <string name="onboarding_introduction_first_sentence_title">Nhanh chóng và liền mạch</string>
@@ -85,6 +91,7 @@ Việc thay đổi chế độ cài đặt này có thể ảnh hưởng đến 
     <string name="onboarding_transit_mode_vibrate_only">Chỉ rung</string>
     <string name="onboarding_transit_mode_volume_introduction">Điều chỉnh chế độ cài đặt âm lượng khi bạn đi phương tiện công cộng</string>
     <string name="onboarding_work_address">Địa chỉ nơi làm việc</string>
+    <string name="onboarding_work_location_v2">Vị trí nơi làm việc</string>
     <string name="transit_mode_connectivity_settings_category">Kết nối khi dùng phương tiện công cộng</string>
     <string name="transit_mode_footer_introduction">Nắm bắt thông tin liên quan đến đường đi làm nhờ thông tin cập nhật theo thời gian thực về thời gian khởi hành, tình trạng chậm trễ và tuyến đường thay thế.</string>
     <string name="transit_mode_footer_learn_more_text">Thiết lập thông báo về đường đi làm</string>

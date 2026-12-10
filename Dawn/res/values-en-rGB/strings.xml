@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Add account</string>
     <string name="onboarding_add_location">Add a location</string>
+    <string name="onboarding_add_specific_address_v2">Add a specific address</string>
     <string name="onboarding_address_confirm_introduction">Confirm that your addresses are current and exact, including previously saved ones. This is needed to give you public transport updates.</string>
     <string name="onboarding_address_error_dialog_message">"This will allow you to get timely public transport updates about your commute when you're still at home or work"</string>
     <string name="onboarding_address_error_dialog_title">Set home and work locations to continue</string>
     <string name="onboarding_address_introduction">This will allow you to get timely public transport updates about your commute when you’re still at home or work.</string>
     <string name="onboarding_address_introduction_link">Learn more about your home and work addresses</string>
+    <string name="onboarding_address_introduction_v2">"Use the same Google Account as Maps and a specific address to get timely public transport updates when you're at home or work."</string>
     <string name="onboarding_allset_introduction">Lock screen notifications will get more helpful as they learn your commute.</string>
+    <string name="onboarding_allset_introduction_detailed">Lock screen notifications will get more helpful as they learn your commute. You can adjust these settings at any time in Settings > Modes > Transport Mode.</string>
     <string name="onboarding_allset_title">"You're ready to go!"</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Learn more about location permissions</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">"To get public transport commute updates on your device, update your Google Maps background location settings to 'Allow all the time' and 'Use precise location'."</string>
@@ -27,6 +30,7 @@ Changing this setting may affect other Maps features."</string>
     <string name="onboarding_background_location_negative_title">Background location is on</string>
     <string name="onboarding_background_location_positive_content">"Turn on in settings to allow Google to send timely public transport info when you're at home or work."</string>
     <string name="onboarding_background_location_positive_title">Background location is off</string>
+    <string name="onboarding_button_adjust_settings">Adjust settings</string>
     <string name="onboarding_button_close">Close</string>
     <string name="onboarding_button_done">Done</string>
     <string name="onboarding_button_next">Next</string>
@@ -34,6 +38,7 @@ Changing this setting may affect other Maps features."</string>
     <string name="onboarding_button_skip">Skip</string>
     <string name="onboarding_button_to_google_wallet">Go to Google Wallet</string>
     <string name="onboarding_choose_account">Choose an account</string>
+    <string name="onboarding_choose_account_v2">Choose account</string>
     <string name="onboarding_confirm_location">Confirm home and work locations</string>
     <string name="onboarding_confirm_permissions">Confirm location settings</string>
     <string name="onboarding_enable_location_dialog_message">"Your device's location is turned off. Turn it on so that Google can access your commute details."</string>
@@ -47,9 +52,10 @@ Changing this setting may affect other Maps features."</string>
     <string name="onboarding_finish_title">Creating profile</string>
     <string name="onboarding_get_started">Get started</string>
     <string name="onboarding_home_address">Home address</string>
+    <string name="onboarding_home_location_v2">Home location</string>
     <string name="onboarding_introduction_alternative_sentence_content">Set home and work locations to get timely public transport updates about your commute</string>
     <string name="onboarding_introduction_first_sentence_content">Optimise your travel experience with real-time updates on your home and lock screen</string>
-    <string name="onboarding_introduction_first_sentence_title">Fast &amp; seamless</string>
+    <string name="onboarding_introduction_first_sentence_title">Fast and seamless</string>
     <string name="onboarding_introduction_second_sentence_content">Confirm location settings during setup so that Google can send proactive updates about departure times, delays and alternative routes</string>
     <string name="onboarding_introduction_second_sentence_title">Perfectly customised</string>
     <string name="onboarding_introduction_third_sentence_content">"Set up Transport Mode to automatically adjust your phone settings when you're commuting"</string>
@@ -85,6 +91,7 @@ This could be a temporary problem. Try again or connect to another Wi-Fi network
     <string name="onboarding_transit_mode_vibrate_only">Vibrate only</string>
     <string name="onboarding_transit_mode_volume_introduction">"Adjust volume settings while you're on public transport"</string>
     <string name="onboarding_work_address">Work address</string>
+    <string name="onboarding_work_location_v2">Work location</string>
     <string name="transit_mode_connectivity_settings_category">Connectivity during travel</string>
     <string name="transit_mode_footer_introduction">Stay ahead of your commute with real-time updates on departure times, delays and alternative routes.</string>
     <string name="transit_mode_footer_learn_more_text">Set up commute notifications</string>

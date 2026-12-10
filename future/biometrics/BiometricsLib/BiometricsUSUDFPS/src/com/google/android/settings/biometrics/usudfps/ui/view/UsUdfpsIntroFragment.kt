@@ -9,8 +9,8 @@ import android.util.Log
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.ViewModelProvider
 import com.google.android.settings.biometrics.fingerprint.ui.view.IntroFragment
-import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.UsUdfpsCalibratorViewModel
 import com.google.android.settings.biometrics.usudfps.factory.UsudfpsViewModelFactory
+import com.google.android.settings.biometrics.usudfps.ui.viewmodel.UsUdfpsCalibratorViewModel
 
 open class UsUdfpsIntroFragment : IntroFragment() {
 

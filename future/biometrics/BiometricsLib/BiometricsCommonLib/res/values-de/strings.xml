@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">Verwende die Entsperrung per Gesichtserkennung, wenn dein Fingerabdruck nicht erkannt wird, beispielsweise weil deine Finger nass sind</string>
     <string name="frr_notification_set_face_unlock_title">Entsperrung per Gesichtserkennung einrichten</string>
     <string name="frr_notification_title">Probleme mit der Entsperrung per Fingerabdruck?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Schau später noch einmal vorbei, sobald du die Entsperrung per Fingerabdruck eingerichtet hast</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Weitere Informationen findest du unter &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Dein Gesichtsmodell wird nur auf deinem Gerät gespeichert und niemals an Google gesendet.</string>
-    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Am besten verwendest du die Entsperrung per Gesichtserkennung zusammen mit der Entsperrung per Fingerabdruck, um die Funktionen optimal zu nutzen.</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Wir empfehlen, neben der Entsperrung per Gesichtserkennung auch die Entsperrung per Fingerabdruck einzurichten.</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Sicher und praktisch</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">Wenn du einen Displayschutz verwenden möchtest, solltest du ihn anbringen, bevor du deinen Fingerabdruck einrichtest, damit der Sensor richtig funktioniert.\n\nDie besten Ergebnisse erzielst du mit „Made for Google“-zertifizierten Displayschutzprodukten. Bei anderen Displayschutzprodukten wird dein Fingerabdruck möglicherweise nicht erkannt.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Deine Fingerabdrücke werden nur auf deinem Gerät gespeichert und niemals an Google gesendet.</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Am besten fügst du zwei oder mehr Fingerabdrücke hinzu und richtest die Entsperrung per Gesichtserkennung ein.</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Weitere Informationen findest du hier: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Am besten fügst du zwei oder mehr Fingerabdrücke hinzu und richtest auch die Gesichtsentsperrung ein.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">"Weitere Informationen findest du unter &lt;a href='http://g.co/pixel/fingerprintunlock'>g.co/pixel/fingerprintunlock&lt;/a>"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Am besten fügst du zwei oder mehr Fingerabdrücke hinzu</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Fortschrittsanzeige. Doppeltippen, um Folgendes zu tun: %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Lege deinen Finger so lange flach auf den Sensor, bis du eine Vibration spürst. Es kann nur ein Finger auf einmal eingerichtet werden.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Lege deinen Finger so lange flach auf den Sensor, bis die Fortschrittsanzeige vollständig gefüllt ist. Es kann nur ein Finger auf einmal eingerichtet werden.</string>

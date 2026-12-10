@@ -20,6 +20,7 @@ android_library {
         "src/**/*.kt",
         "src/**/*.aidl",
         "proto/app_wakelock_stats.proto",
+        "proto/battery_advance_info.proto",
         "proto/power_monitor_metrics.proto",
     ],
     proto: {
@@ -41,7 +42,20 @@ android_library {
         "SettingsGoogle-featureavailability-proto-lite",
         "SettingsGoogleLib",
         "android.frameworks.stats-V2-java",
+        "android_onboarding.common",
+        "android_onboarding.common.refs",
+        "android_onboarding.contracts",
+        "android_onboarding.contracts.annotations",
+        "android_onboarding.control",
+        "android_onboarding.control.annotations",
+        "android_onboarding.process",
+        "android_onboarding.tasks.security",
+        "android_onboarding.tasks.server",
+        "android_onboarding.utils.LazyBuilder",
+        "android_onboarding.utils.persistable",
+        "android_onboarding.wizardmanager.actions",
         "androidx.compose.runtime_runtime",
+        "androidx.datastore_datastore-preferences",
         "columbus-lib",
         "com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-java",
         "googlebattery-lib",
@@ -78,6 +92,7 @@ android_app {
         "SettingsGoogle-Dawn",
         "SettingsGoogle-Emoney",
         "SettingsGoogle-GeneralAccess",
+        "SettingsGoogle-Troubleshooting",
     ] + select(soong_config_variable("settings_google", "fingerprint_sensor"), {
         // Stock links only the sensor library of the device. Set it from the
         // product: $(call soong_config_set,settings_google,fingerprint_sensor,<value>).
@@ -105,7 +120,6 @@ filegroup {
     srcs: [
         "src/com/google/android/settings/biometrics/face/SquareFrameLayout.java",
         "src/com/google/android/settings/biometrics/face/Utils.java",
-        "src/com/google/android/settings/biometrics/face/anim/Cutout.java",
     ],
 }
 

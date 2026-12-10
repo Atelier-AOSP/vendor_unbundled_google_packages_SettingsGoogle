@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">アカウントを追加</string>
     <string name="onboarding_add_location">場所を追加します</string>
+    <string name="onboarding_add_specific_address_v2">特定の住所を追加</string>
     <string name="onboarding_address_confirm_introduction">最新の交通情報を受け取れるよう、保存済みの住所も含めて、住所が最新かつ正確であることを確認してください。</string>
     <string name="onboarding_address_error_dialog_message">自宅や職場にいるときでも、通勤に関する最新の交通情報をタイムリーに受け取ることができます</string>
     <string name="onboarding_address_error_dialog_title">続行するには、自宅と勤務先の住所を設定してください</string>
     <string name="onboarding_address_introduction">自宅や職場にいるときでも、通勤に関する最新の交通情報をタイムリーに受け取ることができます。</string>
     <string name="onboarding_address_introduction_link">自宅と勤務先の住所について</string>
+    <string name="onboarding_address_introduction_v2">マップと同じ Google アカウントを使用し、特定の住所を設定すると、自宅や職場にいるときでも、最新の交通情報をタイムリーに受け取ることができます。</string>
     <string name="onboarding_allset_introduction">あなたの通勤・通学の規則性を通知機能が学習することで、より関連性の高い通知がロック画面に表示されるようになります。</string>
+    <string name="onboarding_allset_introduction_detailed">あなたの通勤や通学の規則性を通知機能が学習することで、より関連性の高い通知がロック画面に表示されるようになります。これらの設定は、[設定] > [モード] > [交通機関モード] でいつでも変更できます。</string>
     <string name="onboarding_allset_title">設定完了</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">位置情報の利用許可の詳細</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">通勤に関する最新の交通情報をデバイスで受け取るには、Google マップのバックグラウンドでの位置情報の設定を [常に許可] および [正確な位置情報を使用] に変更してください。</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">バックグラウンドでの位置情報が ON です</string>
     <string name="onboarding_background_location_positive_content">[設定] で ON にすると、自宅や職場にいるときに交通情報をタイムリーに受け取れます。</string>
     <string name="onboarding_background_location_positive_title">バックグラウンドでの位置情報が OFF です</string>
+    <string name="onboarding_button_adjust_settings">設定を調整する</string>
     <string name="onboarding_button_close">閉じる</string>
     <string name="onboarding_button_done">完了</string>
     <string name="onboarding_button_next">次へ</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">スキップ</string>
     <string name="onboarding_button_to_google_wallet">Google ウォレットを開く</string>
     <string name="onboarding_choose_account">アカウントを選択</string>
+    <string name="onboarding_choose_account_v2">アカウントの選択</string>
     <string name="onboarding_confirm_location">自宅と勤務先の場所の確認</string>
     <string name="onboarding_confirm_permissions">位置情報の設定の確認</string>
     <string name="onboarding_enable_location_dialog_message">デバイスの位置情報が OFF になっています。Google が通勤情報にアクセスできるように、位置情報を ON にしてください。</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">プロフィールを作成中</string>
     <string name="onboarding_get_started">始める</string>
     <string name="onboarding_home_address">自宅の住所</string>
+    <string name="onboarding_home_location_v2">自宅の住所</string>
     <string name="onboarding_introduction_alternative_sentence_content">自宅と勤務先の場所を設定しておくと、通勤に関する最新の交通情報をタイムリーに受け取れます</string>
     <string name="onboarding_introduction_first_sentence_content">ホーム画面とロック画面で最新情報をリアルタイムに確認することで、最適な交通機関を選択できます</string>
     <string name="onboarding_introduction_first_sentence_title">高速でシームレス</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">バイブレーションのみ</string>
     <string name="onboarding_transit_mode_volume_introduction">公共交通機関利用時の音量設定を調整します</string>
     <string name="onboarding_work_address">勤務先の住所</string>
+    <string name="onboarding_work_location_v2">職場の住所</string>
     <string name="transit_mode_connectivity_settings_category">車内での接続性</string>
     <string name="transit_mode_footer_introduction">出発時刻、遅延情報、他の経路に関するリアルタイムの最新情報で、通勤をスムーズに。</string>
     <string name="transit_mode_footer_learn_more_text">通勤に関する通知のセットアップ</string>

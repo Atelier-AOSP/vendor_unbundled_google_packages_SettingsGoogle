@@ -9,6 +9,7 @@ import android.app.ActivityManager;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
+import android.os.Bundle;
 import android.util.Log;
 
 import androidx.annotation.Nullable;
@@ -22,19 +23,21 @@ import com.google.android.settings.experiments.PhenotypeProxy;
 import com.google.common.base.Splitter;
 import com.google.common.collect.ImmutableMap;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /** Starts Settings Intelligence's HaTS survey service for the activities its flag lists. */
 public class SurveyFeatureProviderImpl implements SurveyFeatureProvider {
     private static final String TAG = "SurveyFeatureProvider";
     private static final String EXTRA_ACTIVITY_NAME = "activityName";
+    private static final String EXTRA_PSD = "psd";
     private static final Splitter.MapSplitter FLAG_SPLITTER =
             Splitter.on(";").omitEmptyStrings().trimResults().withKeyValueSeparator(",");
 
     static final String ACTIVITY_TRIGGER_ID_FLAG = "HatsConfig__activity_trigger_id_map";
     static final String SURVEY_INTENT = "android.settings.hats.START_SERVICE";
 
-    private final ImmutableMap<String, Object> mPsdProviders =
+    private final ImmutableMap<String, SurveyPsdProviders.Provider> mPsdProviders =
             SurveyPsdProviders.createProvidersMap();
     private final Context mContext;
 
@@ -55,8 +58,13 @@ public class SurveyFeatureProviderImpl implements SurveyFeatureProvider {
             return;
         }
         Intent intent = createSurveyIntent(simpleKey);
-        // ??? R8 removed what stock does with the provider; the map is always empty.
-        mPsdProviders.get(simpleKey);
+        SurveyPsdProviders.Provider provider = mPsdProviders.get(simpleKey);
+        if (provider != null) {
+            ArrayList<Bundle> psd = provider.getPsd(mContext);
+            if (psd != null && !psd.isEmpty()) {
+                intent.putParcelableArrayListExtra(EXTRA_PSD, psd);
+            }
+        }
         try {
             mContext.startService(intent);
         } catch (Exception e) {

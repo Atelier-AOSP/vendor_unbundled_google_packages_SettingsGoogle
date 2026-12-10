@@ -35,8 +35,41 @@ Suteikus prieigą, šiai programai bus leidžiama "<b>automatiškai rinkti ir į
 Anuliavus prieigą programa turės prašyti jūsų leidimo rinkti ir įkelti kiekvieno atskiro problemos pranešimo pranešimą apie riktą."</string>
     <string name="basic_battery_saver_summary">Apribojami vaizdiniai efektai ir veikla fone. Įjungia tamsiąją temą, jei dar neįjungta.</string>
     <string name="basic_battery_saver_title">Įprasta Akumuliatoriaus tausojimo priemonė</string>
+    <string name="battery_advance_info_battery_usage_data_error">Suvestinė nepasiekiama dėl problemos, susijusios su naujausiais akumuliatoriaus duomenimis. Toliau pateikiama bendra naudojimo apžvalga.</string>
+    <string name="battery_advance_info_description">Peržiūrėkite programų ir akumuliatoriaus energijos vartojimo suvestinę, kad galėtumėte pailginti akumuliatoriaus veikimo laiką. Jūsų duomenys lieka privatūs ir niekada neperduodami iš įrenginio.</string>
+    <string name="battery_advance_info_disabled_error">Įgalinkite programą „%1$s“, kad peržiūrėtumėte suvestinę</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Naudoti akumuliatoriaus energijos vartojimo suvestines</string>
+    <string name="battery_advance_info_enabled_switch_title">Akumuliatoriaus energijos vartojimo suvestinės</string>
+    <string name="battery_advance_info_error_action">Įgalinti nustatymuose</string>
+    <string name="battery_advance_info_error_unavailable">Suvestinė nepasiekiama. Patikrinkite vėliau.</string>
+    <string name="battery_advance_info_feedback_done">Dėkojame už atsiliepimus!</string>
+    <string name="battery_advance_info_feedback_hint">Pateikite atsiliepimų</string>
+    <string name="battery_advance_info_feedback_submit">Pateikti</string>
+    <string name="battery_advance_info_feedback_title">Kodėl taip įvertinote?</string>
+    <string name="battery_advance_info_feedback_type_other">Kita</string>
+    <string name="battery_advance_info_learn_more_description">Sužinokite daugiau apie DI sugeneruotą turinį</string>
+    <string name="battery_advance_info_model_download_content">"„Gemini Nano“ atnaujinama...
+Suvestinė bus pasiekiama po kelių minučių"</string>
+    <string name="battery_advance_info_negative_feedback_description">Neigiamas atsiliepimas</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Netikslu</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Nesuteikia įžvalgų</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Sunku suprasti</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Prasti veiksmai</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Nepakanka informacijos</string>
+    <string name="battery_advance_info_no_response_error">„%1$s“ nereaguoja. Patikrinkite vėliau.</string>
+    <string name="battery_advance_info_positive_feedback_description">Teigiamas atsiliepimas</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Tikslu</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Suteikia įžvalgų</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Lengva suprasti</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Naudingi veiksmai</string>
+    <string name="battery_advance_info_settings_footer">"Įprastas akumuliatoriaus veikimo laikas apskaičiuojamas pagal pastarųjų keturiolikos dienų veiklą.
+Sistemos programos yra „Pixel“ įrenginiui būtina programinė įranga ir jų negalima išjungti. Siekiant supaprastinti, suvestinėse pateikiamos tik aktyviai naudojamos programos."</string>
+    <string name="battery_advance_info_since_last_full_charge">Suvestinė nuo paskutinio visiško įkrovimo</string>
+    <string name="battery_advance_info_update_action">Atnaujinti „Google Play“ parduotuvėje</string>
+    <string name="battery_advance_info_version_error">Atnaujinkite programą „%1$s“, kad peržiūrėtumėte suvestinę</string>
+    <string name="battery_advance_info_wifi_error">Prisijunkite prie „Wi-Fi“, kad atnaujintumėte „Gemini Nano“ ir peržiūrėtumėte suvestinę</string>
     <string name="battery_saver_reminder_category">Priminimai</string>
-    <string name="battery_saver_reminder_switch_summary">Gauti priminimų, kai akumuliatorius išsikraus</string>
+    <string name="battery_saver_reminder_switch_summary">Gauti priminimų, kai akumuliatorius senka</string>
     <string name="battery_saver_reminder_switch_title">Akumuliatoriaus tausojimo priemonės priminimai</string>
     <string name="battery_saver_schedule_category">Tvarkaraštis</string>
     <string name="battery_saver_schedule_switch_summary">Akumuliatoriaus tausojimo priemonė įjungiama akumuliatoriui pasiekus nustatytą lygį</string>
@@ -46,10 +79,10 @@ Anuliavus prieigą programa turės prašyti jūsų leidimo rinkti ir įkelti kie
     <!-- Battery Saver Schedule and Reminders -->
     <string name="battery_schedule_title">Tvarkaraštis ir priminimai</string>
 
-    <string name="battery_tip_battery_health_learn_more_description">Sužinokite daugiau apie akumuliatoriaus būseną</string>
+    <string name="battery_tip_battery_health_learn_more_description">Sužinokite daugiau apie akumuliatoriaus būklę</string>
     <string name="battery_tip_battery_health_reduced_title">Sumažinta akumuliatoriaus talpa</string>
     <string name="battery_tip_battery_health_unknown_title">Nepavyksta aptikti akumuliatoriaus būsenos</string>
-    <string name="battery_tip_dock_defender_active_title">Įkraunama sulaikius, siekiant apsaugoti akumuliatorių</string>
+    <string name="battery_tip_dock_defender_active_title">Įkrovimas pristabdytas, kad akumuliatorius būtų apsaugotas</string>
     <string name="battery_tip_dock_defender_button_learn_more">Sužinokite daugiau</string>
     <string name="battery_tip_dock_defender_button_override">Nepaisyti</string>
     <string name="battery_tip_dock_defender_future_bypass_title">Įkraunama iki 90 proc.</string>
@@ -70,6 +103,8 @@ Anuliavus prieigą programa turės prašyti jūsų leidimo rinkti ir įkelti kie
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Kad būtų patogiau atrakinti, naudokite atrakinimą piršto atspaudu ir atrakinimą pagal veidą</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Atrakinimo piršto atspaudu nustatymas</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Atrakinimo piršto atspaudu nustatymas darbo profilyje</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Kad būtų patogiau atrakinti, nustatykite atrakinimą pagal veidą</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Kad būtų patogiau atrakinti, nustatykite atrakinimą piršto atspaudu</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Atšaukti</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Įrenginio nustatymai</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Paleisti diagnostiką</string>
@@ -88,6 +123,10 @@ Anuliavus prieigą programa turės prašyti jūsų leidimo rinkti ir įkelti kie
     <string name="charging_optimization_remaining_time_label">Įkrovimas bus baigtas %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Belaidis įkrovimas baigtas •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Belaidis įkrovimas bus baigtas %1$s •</string>
+    <string name="charging_string_battery_charging">Itin spartus įkrovimas</string>
+    <string name="charging_string_battery_charging_summary">%1$s – itin spartus įkrovimas</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s – itin spartus įkrovimas – bus visiškai įkrauta %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Itin spartus įkrovimas • Bus visiškai įkrauta %1$s</string>
     <string name="clear_calling_footer">"Kad apsaugotų jūsų privatumą, funkcija „Aiškus skambutis“ nesiunčia garso įrašų ar pokalbių „Google“.
 
 Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir daugumą tinklų, bet nepasiekiama naudojant 3G tinklus."</string>
@@ -113,7 +152,7 @@ Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir dau
     <string name="columbus_gesture_training_enrolling_title">Išbandykite „Quick Tap“</string>
     <string name="columbus_gesture_training_finished_text">Jei norite pakeisti lietimo intensyvumą, reikalingą norint naudoti „Quick Tap“, eikite į nustatymus.</string>
     <string name="columbus_gesture_training_finished_title">Nustatėte „Quick Tap“</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Ką tik dukart palietėte įrenginio galinę dalį ir dabar galite naudoti Padėjėją keliaudami. Šį gestą galite tinkinti nustatymuose.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Ką tik dukart palietėte įrenginio galinę dalį – dabar Padėjėją galite naudoti bet kur. Šį gestą galite tinkinti nustatymuose.</string>
     <string name="columbus_gesture_training_intro_text_suw">Sukurkite ekrano kopiją, rodykite pranešimus arba pradėkite kitą veiksmą paliesdami du kartus.</string>
     <string name="columbus_gesture_training_intro_title">„Quick Tap“ spartiesiems veiksmams</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Pasirinkite norimą atidaryti programą</string>
@@ -177,6 +216,16 @@ Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir dau
     <string name="connectivity_helper_d2d_summary">Praneškite kitam asmeniui, jei kyla telefono ryšio problemų per skambučius</string>
     <string name="connectivity_helper_d2d_title">Bendrinti ryšio informaciją</string>
     <string name="connectivity_helper_footnote">Galite bendrinti ryšio informaciją, kai kitas skambintojas naudoja palaikomą įrenginį ir tinklą</string>
+    <string name="contextual_cursor_dashboard_summary">Nurodykite ir pasirinkite objektus ekrane, kad galėtumėte užduoti klausimų, palyginti ar kurti naudodami „Gemini“</string>
+    <string name="contextual_cursor_footer_text">Jei norite naudoti Magiškąją rodyklę, nustatykite „Google“ programą kaip <annotation key="url">numatytąją pagalbinę programą</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">Magiškoji rodyklė nepasiekiama jaunesnių nei trylikos metų naudotojų paskyrose. <annotation key="url">Sužinokite daugiau apie Magiškąją rodyklę</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Pajudinkite žymeklį, kad paleistumėte Magiškąją rodyklę</string>
+    <string name="contextual_cursor_preferences_category">Nuostatos</string>
+    <string name="contextual_cursor_shortcut_title">Spartieji klavišai</string>
+    <string name="contextual_cursor_speed_summary">Koreguokite, kaip lengvai žymeklis turi judėti, kad būtų paleista Magiškoji rodyklė</string>
+    <string name="contextual_cursor_speed_title">Žymeklio judėjimo jautrumas</string>
+    <string name="contextual_cursor_summary">Nurodykite ir pasirinkite objektus ekrane, kad galėtumėte užduoti klausimų, palyginti ar kurti naudodami „Gemini“. LINK_BEGINSužinokite daugiau apie tai, kaip veikia Magiškoji rodyklėLINK_END</string>
+    <string name="contextual_cursor_title">Magiškoji rodyklė</string>
     <string name="contextual_timeout_description">Automatiškai išjungiamas ekranas, jei nenaudojate įrenginio</string>
     <string name="contextual_timeout_title">Prisitaikantis skirtasis laikas</string>
     <string name="debugging_data_title">Derinimo duomenys</string>
@@ -184,13 +233,12 @@ Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir dau
  "<li>Prisijunkite prie „Wi-Fi“</li>"
  "<li>Vėl įjunkite „Wi-Fi“ skambinimą</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Vėliau telefonas automatiškai bandys dar kartą.</string>
+    <string name="desktop_os_version_title">Versija staliniams kompiuteriams</string>
     <string name="device_hub_summary">Įsitikinkite, kad įrenginys veikia geriausiai</string>
-    <string name="device_hub_title">Įreng. būsena ir palaik.</string>
+    <string name="device_hub_title">Įreng. būklė, palaikymas</string>
     <string name="discover_tips_button">Rasti patarimų</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Įkraunamas telefonas</string>
-    <string name="double_tap_screen_to_sleep_summary">Dukart palieskite tuščią vietą užrakinimo ekrane, kad išjungtumėte ekraną.</string>
-    <string name="double_tap_screen_to_sleep_title">Dukart palieskite, kad išjungtumėte ekraną</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir dau
     <string name="keywords_battery_share_settings">dalijimasis baterija, atvirkštinis belaidis įkrovimas</string>
     <string name="keywords_comfort_filters">Komforto filtrai, komfortas akims, komfortiškas rodinys, nakties šviesa</string>
     <string name="keywords_contextual_screen_timeout">ekranas, skirtasis laikas, prisitaikantis, kontekstinis</string>
-    <string name="keywords_double_tap_screen_to_sleep">dukart palieskite, kad įjungtumėte miego režimą, užrakinkite ekraną</string>
     <string name="keywords_hearing_devices">neprigirdintis asmuo, klausos sutrikimai, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">„Pixel Glow“, apšvietimas, efektai, švytėjimas, pranešimai, skambučiai, įspėjimai, mėgstamiausi kontaktai</string>
-    <string name="keywords_light_animations_feedback">„Pixel Glow“, „Gemini“, apšvietimas, efektai, švytėjimas, padėjėjas</string>
-    <string name="keywords_light_animations_settings">„Pixel Glow“, „Gemini“, apšvietimas, efektai, švytėjimas, pranešimai, skambučiai, įspėjimai</string>
-    <string name="keywords_light_animations_toggle">„Pixel Glow“, apšvietimas, efektai, švytėjimas</string>
+    <string name="keywords_light_animations_favorite_calls">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, apšvietimas, efektai, švytėjimas, pranešimai, skambučiai, įspėjimai, mėgstamiausi kontaktai</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, Lightbar, Light bar, šviesos juosta, šviesos, efektai, švytėjimas, pranešimai, žinutės, pokalbiai, įspėjimai, mėgstamiausi kontaktai</string>
+    <string name="keywords_light_animations_feedback">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, „Gemini“, apšvietimas, efektai, švytėjimas, pagelbiklis</string>
+    <string name="keywords_light_animations_settings">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, „Gemini“, apšvietimas, efektai, švytėjimas, pranešimai, skambučiai, įspėjimai</string>
+    <string name="keywords_light_animations_toggle">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, apšvietimas, efektai, švytėjimas</string>
     <string name="keywords_limited_warranty">garantija, garantijos, ribota garantija, įsipareigojimas, taisymas, gpl, pakeitimas</string>
     <string name="keywords_magnifier">Keisti mastelį, didinimas, sutrikusio regėjimo asmuo, padidinimas, padidinti</string>
     <string name="keywords_notification_sound">garsas, lietimo technologija, vibruoti, vibravimas, pranešimas, įspėjimas</string>
@@ -258,22 +306,49 @@ Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir dau
     <string name="keywords_satellite_sos">prisijungimas prie palydovo kritiniu atveju, SOS</string>
     <string name="keywords_touch_sensitivity">palietimas, jautrumas, jautrus, ekrano apsaugos priemonė, plėvelė, reaguojantis, reagavimas</string>
     <string name="keywords_touch_sensitivity_settings">palietimas, prisitaikantis, jautrumas, jautrus, apsauginis ekrano stiklas, plėvelė, reaguojantis, reagavimas</string>
+    <string name="keywords_unlock_with_google_account">nustatyti iš naujo, atkūrimas, atrakinti naudojant „Google“ paskyrą, LSKF atkūrimas, LSKF nustatymas iš naujo</string>
     <string name="language_picker_page">Kalbos rinkiklio puslapis</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Sužinokite daugiau</a></string>
     <string name="led_preference_title">LED indikatorių šablonai</string>
     <string name="legal_source_code_description">Išsamią informaciją apie komponentų, kurie pasiekiami kaip atvirasis šaltinis, šaltinio kodą rasite „Pixel“ pagalbos centre.</string>
     <string name="legal_source_code_title">Šaltinio kodas</string>
+    <string name="light_animations_aria_color_blue">Mėlyna</string>
+    <string name="light_animations_aria_color_cyan">Žalsvai mėlyna</string>
+    <string name="light_animations_aria_color_green">Žalia</string>
+    <string name="light_animations_aria_color_orange">Oranžinė</string>
+    <string name="light_animations_aria_color_pink">Rausva</string>
+    <string name="light_animations_aria_color_purple">Violetinė</string>
+    <string name="light_animations_aria_color_red">Raudona</string>
+    <string name="light_animations_aria_color_soft_red">Švelniai raudona</string>
+    <string name="light_animations_aria_color_teal">Žalsvai mėlyna</string>
+    <string name="light_animations_aria_color_white">Balta</string>
+    <string name="light_animations_aria_color_yellow">Geltona</string>
+    <string name="light_animations_aria_none">Nėra šviesos</string>
+    <string name="light_animations_btn_done">Atlikta</string>
+    <string name="light_animations_btn_preview">Peržiūrėti</string>
+    <string name="light_animations_calls_only">Tik skambučiai</string>
+    <string name="light_animations_calls_title">Telefono skambučiai</string>
     <string name="light_animations_category_when_to_use">Funkcijų tvarkymas</string>
-    <string name="light_animations_description">Būkite čia ir dabar, bet nepraraskite ryšio. [„Pixel Glow“] apšviečia galinę įrenginio dalį subtilia šviesa ir spalva, kad informuotų apie svarbią veiklą, kai įrenginys padėtas ekranu žemyn.</string>
-    <string name="light_animations_favorite_calls_summary">Subtilus apšvietimas, kai jums skambina mėgstamiausi kontaktai</string>
+    <string name="light_animations_description">Būkite čia ir dabar, bet nepraraskite ryšio. „HiLight“ apšviečia galinę įrenginio dalį subtilia šviesa ir spalva, kad informuotų apie svarbią veiklą, kai įrenginys padėtas ekranu žemyn.</string>
+    <string name="light_animations_favorite_calls_summary">Švyti, kai jums skambina mėgstamiausi kontaktai</string>
     <string name="light_animations_favorite_calls_title">Skambučiai iš mėgstamiausių</string>
+    <string name="light_animations_favorite_message_summary">Švyti, kai mėgstamiausi kontaktai siunčia jums pranešimus</string>
+    <string name="light_animations_favorite_message_title">Žinutės iš mėgstamiausių</string>
     <string name="light_animations_feedback_summary">Sąveikos laisvų rankų režimu naudojant vaizdinį grįžtamąjį ryšį</string>
     <string name="light_animations_feedback_title">Kalbėjimas su „Gemini“</string>
-    <string name="light_animations_footer_note">Naudokite „Pixel Glow“ apdairiai, jei esate jautrūs šviesai. Jei įjungti mirksėjimo pranešimai, nematysite „Pixel Glow“, kai jums kas nors skambins.</string>
-    <string name="light_animations_illustration_content_description">„Pixel Glow“ peržiūros animacija</string>
+    <string name="light_animations_footer_note">Naudokite „HiLight“ apdairiai, jei esate jautrūs šviesai. Jei įjungti mirksėjimo pranešimai, nematysite „HiLight“, kai jums kas nors skambins.</string>
+    <string name="light_animations_illustration_content_description">„HiLight“ peržiūros animacija</string>
+    <string name="light_animations_messages_title">Pranešimai</string>
+    <string name="light_animations_picker_subtitle">Pasirinkite %1$s spalvą</string>
+    <string name="light_animations_picker_subtitle_no_contact">Pasirinkite spalvą</string>
+    <string name="light_animations_picker_title">„HiLight“ į mėgstamiausius</string>
+    <string name="light_animations_picker_title_contact">„HiLight“ kontaktui %1$s</string>
+    <string name="light_animations_preview_enabled">Peržiūra įgalinta</string>
     <string name="light_animations_summary">Naudokite subtilų apšvietimą ir spalvą, kad būtumėte informuoti, kai įrenginys padėtas ekranu žemyn</string>
-    <string name="light_animations_switch_title">Naudoti „Pixel Glow“</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Naudoti „HiLight“</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Įjungti</string>
+    <string name="light_animations_turn_on_in_settings">Pirmiausia įjunkite „HiLight“ nustatymuose</string>
     <string name="limited_warranty_introduction">Palieskite šalį, kurioje įsigijote įrenginį, ir peržiūrėkite šio įrenginio garantiją. Garantija taip pat pasiekiama adresu g.co/devicewarranty</string>
     <string name="limited_warranty_title">Ribota garantija</string>
     <string name="night_light_intensity_title">Intensyvumas</string>
@@ -302,11 +377,14 @@ Funkcija „Aiškus skambutis“ veikia naudojant „Wi-Fi“ skambinimą ir dau
     <string name="phone_ringtone_title">Skambėjimo tonas</string>
     <string name="play_application_detail_indication_summary">Patikrinkite, ar yra naujinių</string>
     <string name="play_application_update_entry_title">Programų naujiniai</string>
+    <string name="power_usage_battery_category">Akumuliatorius</string>
+    <string name="power_usage_charging_category">Įkraunama</string>
     <string name="repair_mode_active_summary">Taisymo režimas</string>
     <string name="repair_mode_summary">Saugi aplinka taisant įrenginį</string>
     <string name="repair_mode_title">Taisymo režimas</string>
     <string name="request_google_account_summary">Pridėti „Google“ paskyrą</string>
     <string name="reset_emoney_title">Ištrinti „Osaifu-keitai“ paslaugų duomenis</string>
+    <string name="retail_demo_title">Demonstracinė versija mažmenininkams</string>
     <string name="reverse_charging_auto_turn_on_title">Automatinis įjungimas</string>
     <string name="reverse_charging_charging_wirelessly_message">Nepasiekiama, nes telefonas įkraunamas belaidžiu būdu</string>
     <string name="reverse_charging_detail_charging_overheat_message">Nepasiekiama dėl temperatūros. Palaukite, kol telefonas atvės, ir bandykite dar kartą.</string>
@@ -358,6 +436,7 @@ Norėdami pabandyti, apverskite telefoną."</string>
     <string name="security_settings_face_enroll_too_hot_message">Nepavyko užbaigti atrakinimo pagal veidą nustatymo, nes telefonas per daug įkaitęs. Vėliau bandykite dar kartą, kai telefonas atvės.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Praleisti atrakinimą pagal veidą</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefonas per daug įkaitęs</string>
+    <string name="security_settings_fingerprint_description_no_face">Pirštų atspaudai saugomi tik įrenginyje ir niekada nesiunčiami „Google“.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Naudokite vaiko piršto atspaudą, kad atrakintumėte jo telefoną ar patvirtintumėte jo tapatybę programose</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Vaiko pirštų atspaudai saugomi tik įrenginyje ir niekada nesiunčiami „Google“</string>
     <string name="setup_suggestion_summary">Liko tik keli veiksmai</string>
@@ -390,6 +469,7 @@ Norėdami pabandyti, apverskite telefoną."</string>
     <string name="speed_boost_title">Spektro spartos padidinimas</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Siųskite pranešimą pagalbos tarnyboms, kai negalite prisijungti prie mobiliojo ryšio ar „Wi‑Fi“ tinklo</string>
+    <string name="supervision_twa_warning">Skaičiuojama kaip laikas naršyklėje „Chrome“</string>
     <string name="suw_limited_warranty_title">Ribota garantija</string>
     <string name="suw_warranty_next_button_text">Kitas</string>
     <string name="suw_warranty_ok_button_text">Gerai</string>
@@ -407,6 +487,17 @@ Norėdami pabandyti, apverskite telefoną."</string>
     <string name="touch_sensitivity_title">Apsauginio ekrano stiklo režimas</string>
     <string name="touch_sensitivity_title_v2">Padidintas jautrumas</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Laikykite telefoną prieš save</string>
+    <string name="unlock_with_account_toggle_summary">Jei pamiršite PIN kodą arba slaptažodį, įrenginį galėsite atrakinti naudodami susietą „Google“ paskyrą.</string>
+    <string name="unlock_with_account_toggle_title">Atrakinti naudojant „Google“ paskyrą</string>
+    <string name="unsupported_language_both_message">„TalkBack“ ir „Teksto ištarimas“ nepasiekiami %1$s. Jei pasirinksite šią kalbą, šios funkcijos bus išjungtos.</string>
+    <string name="unsupported_language_both_title">Išjungti ekrano skaitytuvą?</string>
+    <string name="unsupported_language_dialog_cancel">Atšaukti</string>
+    <string name="unsupported_language_dialog_turn_off">Išjungti</string>
+    <string name="unsupported_language_select_to_speak_message">Teksto ištarimo funkcija nepasiekiama %1$s. Jei pasirinksite šią kalbą, Teksto ištarimo funkcija bus išjungta.</string>
+    <string name="unsupported_language_select_to_speak_title">Išjungti funkciją „Teksto ištarimas“?</string>
+    <string name="unsupported_language_talkback_message">„TalkBack“ nepasiekiama %1$s. Jei pasirinksite šią kalbą, „TalkBack“ bus išjungta.</string>
+    <string name="unsupported_language_talkback_title">Išjungti „TalkBack“?</string>
+    <string name="use_contextual_cursor_title">Naudoti Magiškąją rodyklę</string>
     <string name="vpn_app_bypass">Neleisti naudoti pasirinktoms programoms</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Dabartinės operatoriaus programos</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Išskirti operatorių programas (iš viso: %1$d) iš VPN?</string>

@@ -16,6 +16,7 @@ import android.graphics.drawable.Drawable;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Process;
+import android.os.SystemClock;
 import android.provider.Settings;
 import android.util.Log;
 import android.view.View;
@@ -27,12 +28,16 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.FragmentActivity;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.Preference;
+import androidx.preference.PreferenceScreen;
 
+import com.google.android.settings.dawn.MetricEventProperties.ONBOARDING_SOURCE_TYPE;
 import com.google.android.settings.dawn.MetricEventProperties.SWITCH_STATE;
 
 public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFragment {
     private static final String TAG = "OnboardingPermissionsFragment";
     private static final String KEY_ACCOUNT = "onboarding_account_preference";
+    private static final String KEY_INTRODUCTION_CATEGORY =
+            "onboarding_permissions_introduction_category";
     private static final String KEY_BACKGROUND_LOCATION = "onboarding_background_location_switch";
     private static final String KEY_MAPS_TIMELINE = "onboarding_maps_timeline_switch";
     private static final String DIALOG_ACTION_BACKGROUND_LOCATION_OFF =
@@ -63,6 +68,12 @@ public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFr
     private static final int SCREEN_ID_LOCATION_HISTORY = 227;
     private static final String LOCATION_HISTORY_STATUS_ON = "3";
     private static final String LOCATION_HISTORY_STATUS_CAN_CONSENT = "1";
+    private static final long DOUBLE_CLICK_INTERVAL_MS = 1000L;
+    private static final String EXTRA_SKIP_TRANSIT_FRAGMENT = "skip_transit_fragment";
+    private static final String EXTRA_LAUNCHED_FROM_WALLET = "launched_from_wallet";
+    private static final String EXTRA_ENTRY_SOURCE = "entry_source";
+    // Result of SettingsIntelligence's transit onboarding when the user leaves the flow.
+    private static final int RESULT_EXIT_ONBOARDING = 111; // ???
 
     private AccountInfoViewModel mAccountInfoViewModel;
     private Preference mAccountPref;
@@ -73,11 +84,13 @@ public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFr
     ActivityResultLauncher<Intent> mLocationHistoryConsentLauncher;
     ActivityResultLauncher<Intent> mLocationSettingActivityResultLauncher;
     private CustomizedButtonPreference mMapsTimelinePreference;
+    ActivityResultLauncher<Intent> mTransitActivityResultLauncher;
     private LocationHistoryViewModel mViewModel;
     private boolean mIsLhConsented = false;
     boolean mInitialTLState = false;
     boolean mInitialBLState = false;
     private boolean mIsTransitSettingsLaunched = false;
+    private long mLastClickTime = 0;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -102,8 +115,22 @@ public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFr
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         Log.d(TAG, "onCreatePreferences");
         addPreferencesFromResource(R.xml.onboarding_permissions);
-        mAccountPref = findPreference(KEY_ACCOUNT);
-        mAccountPref.setSelectable(false);
+        if (OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+            PreferenceScreen screen = getPreferenceScreen();
+            Preference account = findPreference(KEY_ACCOUNT);
+            Preference introductionCategory = findPreference(KEY_INTRODUCTION_CATEGORY);
+            if (account != null && screen != null) {
+                screen.removePreference(account);
+            }
+            if (introductionCategory != null && screen != null) {
+                screen.removePreference(introductionCategory);
+            }
+        } else {
+            mAccountPref = findPreference(KEY_ACCOUNT);
+            if (mAccountPref != null) {
+                mAccountPref.setSelectable(false);
+            }
+        }
         initBackgroundLocationPreference();
         initMapsTimelinePreference();
     }
@@ -143,36 +170,39 @@ public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFr
                             getFooterButton().setEnabled(areAllPermissionsEnabled());
                         });
         mViewModel.recordConsentImpression(OnboardingUtils.getActiveAccountIndex(requireContext()));
-        mAccountInfoViewModel = new ViewModelProvider(activity).get(AccountInfoViewModel.class);
-        mAccountInfoViewModel
-                .getSelectedAccountName()
-                .observe(
-                        getViewLifecycleOwner(),
-                        name -> {
-                            if (mAccountPref != null) {
-                                mAccountPref.setTitle(name != null ? name : "no account set");
-                            }
-                        });
-        mAccountInfoViewModel
-                .getSelectedAccountAvatarBitmap()
-                .observe(
-                        getViewLifecycleOwner(),
-                        bitmap -> {
-                            if (mAccountPref == null) {
-                                return;
-                            }
-                            if (bitmap != null) {
-                                mAccountPref.setIcon(new BitmapDrawable(getResources(), bitmap));
-                                return;
-                            }
-                            Log.d(TAG, "use default icon");
-                            Drawable accountIcon =
-                                    OnboardingUtils.getIconForAccount(
-                                            OnboardingUtils.getActiveAccount(context), context);
-                            if (accountIcon != null) {
-                                mAccountPref.setIcon(accountIcon);
-                            }
-                        });
+        if (!OnboardingUtils.isUiRefreshV2Enabled(context)) {
+            mAccountInfoViewModel = new ViewModelProvider(activity).get(AccountInfoViewModel.class);
+            mAccountInfoViewModel
+                    .getSelectedAccountName()
+                    .observe(
+                            getViewLifecycleOwner(),
+                            name -> {
+                                if (mAccountPref != null) {
+                                    mAccountPref.setTitle(name != null ? name : "no account set");
+                                }
+                            });
+            mAccountInfoViewModel
+                    .getSelectedAccountAvatarBitmap()
+                    .observe(
+                            getViewLifecycleOwner(),
+                            bitmap -> {
+                                if (mAccountPref == null) {
+                                    return;
+                                }
+                                if (bitmap != null) {
+                                    mAccountPref.setIcon(
+                                            new BitmapDrawable(getResources(), bitmap));
+                                    return;
+                                }
+                                Log.d(TAG, "use default icon");
+                                Drawable accountIcon =
+                                        OnboardingUtils.getIconForAccount(
+                                                OnboardingUtils.getActiveAccount(context), context);
+                                if (accountIcon != null) {
+                                    mAccountPref.setIcon(accountIcon);
+                                }
+                            });
+        }
         mDataStoreViewModel =
                 new ViewModelProvider(requireActivity()).get(DataStoreViewModel.class);
         mDataStoreViewModel
@@ -243,6 +273,41 @@ public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFr
     }
 
     private void onNextBtnClick(View view) {
+        long now = SystemClock.elapsedRealtime();
+        if (now - mLastClickTime < DOUBLE_CLICK_INTERVAL_MS) {
+            Log.d(TAG, "Prevented double click on next button.");
+            return;
+        }
+        mLastClickTime = now;
+        if (!OnboardingUtils.isUiRefreshV2Enabled(requireContext())) {
+            launchFallbackFragment();
+            return;
+        }
+        Log.d(TAG, "launch transit intent");
+        Intent intent = new Intent(OnboardingUtils.ACTION_TRANSIT_ONBOARDING);
+        intent.setPackage(OnboardingUtils.SETTINGS_INTELLIGENCE_PACKAGE);
+        intent.putExtra(EXTRA_SKIP_TRANSIT_FRAGMENT, mIsTransitSettingsLaunched || isWorkProfile());
+        boolean launchedFromWallet = false;
+        int entrySource = ONBOARDING_SOURCE_TYPE.UNKNOWN.getValue();
+        if (requireActivity() instanceof OnboardingSettingsActivity) {
+            OnboardingSettingsActivity activity = (OnboardingSettingsActivity) requireActivity();
+            launchedFromWallet = activity.isLaunchedFromWallet();
+            entrySource =
+                    new ViewModelProvider(activity)
+                            .get(EntrySourceViewModel.class)
+                            .getEntrySourceValue();
+        }
+        intent.putExtra(EXTRA_LAUNCHED_FROM_WALLET, launchedFromWallet);
+        intent.putExtra(EXTRA_ENTRY_SOURCE, entrySource);
+        try {
+            mTransitActivityResultLauncher.launch(intent);
+        } catch (ActivityNotFoundException e) {
+            Log.e(TAG, "Failed to launch transit onboarding activity, fallback to V1", e);
+            launchFallbackFragment();
+        }
+    }
+
+    private void launchFallbackFragment() {
         if (mIsTransitSettingsLaunched || isWorkProfile()) {
             Log.d(TAG, "launch finish fragment");
             launchFragment(new OnboardingFinishFragment(), TAG_FINISH);
@@ -522,6 +587,26 @@ public class OnboardingPermissionsFragment extends CollapsingToolbarFooterBaseFr
                             if (mMapsTimelinePreference != null) {
                                 mMapsTimelinePreference.setChecked(
                                         decision == LH_DECISION_CONSENTED);
+                            }
+                        });
+        mTransitActivityResultLauncher =
+                registerForActivityResult(
+                        new ActivityResultContracts.StartActivityForResult(),
+                        result -> {
+                            if (result == null) {
+                                return;
+                            }
+                            int resultCode = result.getResultCode();
+                            FragmentActivity activity = getActivity();
+                            if (!(activity instanceof OnboardingSettingsActivity)) {
+                                return;
+                            }
+                            if (resultCode == Activity.RESULT_OK) {
+                                Log.d(TAG, "Transit completed. Finishing onboarding.");
+                                ((OnboardingSettingsActivity) activity).finishOnboarding();
+                            } else if (resultCode == RESULT_EXIT_ONBOARDING) {
+                                Log.d(TAG, "User exited onboarding. Just finishing activity.");
+                                activity.finish();
                             }
                         });
     }

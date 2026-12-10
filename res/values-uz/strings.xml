@@ -35,6 +35,39 @@ Ruxsat berilsa, bu ilovaga siz yuborgan barcha xatolik hisobotlari uchun "<b>sha
 Ruxsatni bekor qilish uchun ilova sizdan har bir muammo hisoboti uchun xato hisobotini toʻplash va yuklash uchun ruxsat soʻrashini talab qiladi."</string>
     <string name="basic_battery_saver_summary">Vizual effektlar va fondagi faollikni cheklaydi. Agar allaqachon yoqilmagan boʻlsa, tungi mavzuni yoqadi.</string>
     <string name="basic_battery_saver_title">Standart quvvat tejash</string>
+    <string name="battery_advance_info_battery_usage_data_error">Oxirgi batareya maʼlumotlarida muammo borligi sababli xulosa ishlamaydi. Foydalanishingiz umumiy xulosasi uchun pastga qarang.</string>
+    <string name="battery_advance_info_description">Batareya umrini yaxshilash uchun ilova va batareya sarfi haqida xulosa oling. Maʼlumotlaringiz maxfiy qoladi va hech qachon qurilmangizdan tashqariga yuborilmaydi.</string>
+    <string name="battery_advance_info_disabled_error">Xulosani koʻrish uchun %1$s ilovasini yoqing</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Batareya sarfiga oid xulosalardan foydalanish</string>
+    <string name="battery_advance_info_enabled_switch_title">Batareya sarfiga oid xulosalar</string>
+    <string name="battery_advance_info_error_action">Sozlamalarda yoqish</string>
+    <string name="battery_advance_info_error_unavailable">Xulosa mavjud emas. Keyinroq tekshiring.</string>
+    <string name="battery_advance_info_feedback_done">Fikr-mulohazangiz uchun rahmat</string>
+    <string name="battery_advance_info_feedback_hint">Bizga fikr-mulohaza yuboring</string>
+    <string name="battery_advance_info_feedback_submit">Yuborish</string>
+    <string name="battery_advance_info_feedback_title">Nima uchun bu bahoni tanladingiz?</string>
+    <string name="battery_advance_info_feedback_type_other">Boshqa</string>
+    <string name="battery_advance_info_learn_more_description">AI yaratgan kontent haqida batafsil</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano yangilanmoqda...
+Xulosa bir necha daqiqadan keyin tayyor boʻladi"</string>
+    <string name="battery_advance_info_negative_feedback_description">Salbiy fikr-mulohaza</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Noaniq</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Tushunarli emas</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Tushunish qiyin</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Amallar kam</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Ayrim maʼlumotlar yetishmayapti</string>
+    <string name="battery_advance_info_no_response_error">%1$s javob bermayapti. Keyinroq qayta urining.</string>
+    <string name="battery_advance_info_positive_feedback_description">Ijobiy fikr-mulohaza</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Aniq</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Foydali</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Tushunarli</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Foydali amallar</string>
+    <string name="battery_advance_info_settings_footer">"Odatdagi batareya quvvati oxirgi 14 kunlik faoliyatingiz asosida hisoblanadi.
+Tizim ilovalari Pixel uchun zarur dasturiy taʼminot boʻlib, ularni faolsizlantirish imkonsiz. Soddalashtirish uchun xulosalarga faqat faol foydalanadigan ilovalaringiz kiritiladi."</string>
+    <string name="battery_advance_info_since_last_full_charge">Toʻliq quvvat olganidan keyingi xulosa</string>
+    <string name="battery_advance_info_update_action">Google Play Market orqali yangilash</string>
+    <string name="battery_advance_info_version_error">Xulosani koʻrish uchun %1$s ilovasini yangilang</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano yangilanishi va xulosani koʻrish uchun Wi-Fi tarmoqqa ulaning</string>
     <string name="battery_saver_reminder_category">Eslatmalar</string>
     <string name="battery_saver_reminder_switch_summary">Batareya quvvati kamayganda eslatmalar oling</string>
     <string name="battery_saver_reminder_switch_title">Quvvat tejash eslatmalari</string>
@@ -70,6 +103,8 @@ Ruxsatni bekor qilish uchun ilova sizdan har bir muammo hisoboti uchun xato hiso
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Qulfdan chiqarish yanada qulay boʻlishi uchun Yuz bilan ochish bilan birga Barmoq izi bilan ochish funksiyasini ishlating</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Barmoq izi bilan ochishni sozlang</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Ish uchun Barmoq izi bilan ochishni sozlang</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Qulfdan chiqarish yanada qulay boʻlishi uchun Yuz bilan ochish funksiyasini sozlang</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Qulfdan chiqarish yanada qulay boʻlishi uchun Barmoq izi bilan ochish funksiyasini sozlang</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Bekor qilish</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Qurilma sozlamalari</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Diagnostikani ishga tushirish</string>
@@ -88,6 +123,10 @@ Ruxsatni bekor qilish uchun ilova sizdan har bir muammo hisoboti uchun xato hiso
     <string name="charging_optimization_remaining_time_label">Quvvatlanishiga %1$s qoldi</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Simsiz quvvatlandi •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Simsiz quvvatlash %1$s da tugaydi •</string>
+    <string name="charging_string_battery_charging">Maksimal tezlikda quvvatlash</string>
+    <string name="charging_string_battery_charging_summary">%1$s – Maksimal tezlikda quvvatlash</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Maksimal tezlikda quvvatlash - Toʻlishiga %2$s qoldi</string>
+    <string name="charging_string_battery_charging_with_time">Maksimal tezlikda quvvatlash • Toʻlishiga %1$s qoldi</string>
     <string name="clear_calling_footer">"Maxfiylikni himoyalash maqsadida Tiniq ovoz funksiyasi audio va suhbatlarni Googlega yubormaydi.
 
 Tiniq ovoz Wi‑Fi va aksariyat tarmoqlarda ishlaydi, 3G tarmoqlarida ishlamaydi."</string>
@@ -176,7 +215,17 @@ Tiniq ovoz Wi‑Fi va aksariyat tarmoqlarda ishlaydi, 3G tarmoqlarida ishlamaydi
     <string name="connectivity_helper_call_quality_title">Bildirishnomalar olish</string>
     <string name="connectivity_helper_d2d_summary">Chaqiruv mobaynida telefonda yuz bergan aloqa muammolari haqida boshqa insonga xabar bering</string>
     <string name="connectivity_helper_d2d_title">Aloqa axborotini ulashish</string>
-    <string name="connectivity_helper_footnote">Boshqa telefon qiluvchi mos qurilma va tarmoqdan foydalansa, aloqa axborotini ulashishingiz mumkin</string>
+    <string name="connectivity_helper_footnote">Boshqa chaqiruvchi mos qurilma va tarmoqdan foydalansa, aloqa axborotini ulashishingiz mumkin</string>
+    <string name="contextual_cursor_dashboard_summary">Gemini bilan savol-javob qilish, taqqoslash yoki yaratish uchun ekrandagi obyektlarni koʻrsating va tanlang</string>
+    <string name="contextual_cursor_footer_text">Sehrli kursordan foydalanish uchun Google ilovasini <annotation key="url">asosiy yordamchi ilova</annotation> sifatida sozlang</string>
+    <string name="contextual_cursor_footer_u13_text">Sehrli kursor 13 yoshga toʻlmagan foydalanuvchilar hisoblari uchun mavjud emas. <annotation key="url">Sehrli kursor haqida batafsil</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Sehrli kursorni ishga tushirish uchun kursorni tebrating</string>
+    <string name="contextual_cursor_preferences_category">Sozlamalar</string>
+    <string name="contextual_cursor_shortcut_title">Tezkor tugma</string>
+    <string name="contextual_cursor_speed_summary">Sehrli kursorni ishga tushirish uchun kursorni silkiting, uning tebranishini oʻzingizga moslang</string>
+    <string name="contextual_cursor_speed_title">Kursor tebranish sezgirligi</string>
+    <string name="contextual_cursor_summary">Gemini bilan savol-javob qilish, taqqoslash yoki yaratish uchun ekrandagi obyektlarni koʻrsating va tanlang. LINK_BEGINSehrli kursor qanday ishlashi haqida batafsilLINK_END</string>
+    <string name="contextual_cursor_title">Sehrli kursor</string>
     <string name="contextual_timeout_description">Qurilmadan foydalanmasangiz, ekran avtomatik oʻchadi</string>
     <string name="contextual_timeout_title">Adaptiv taym-aut</string>
     <string name="debugging_data_title">Debaglash maʼlumotlari</string>
@@ -184,13 +233,12 @@ Tiniq ovoz Wi‑Fi va aksariyat tarmoqlarda ishlaydi, 3G tarmoqlarida ishlamaydi
  "<li>Wi‑Fi tarmoqqa ulaning</li>"
  "<li>Wi-Fi chaqiruvni qayta yoqing</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefoningiz keyinroq avtomatik qayta urinadi.</string>
+    <string name="desktop_os_version_title">Desktop versiyasi</string>
     <string name="device_hub_summary">Qurilmaning yuqori unumdorligini taʼminlash</string>
     <string name="device_hub_title">Qurilma holati va yordam</string>
     <string name="discover_tips_button">Maslahatlar bilan tanishish</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefon quvvat olmoqda</string>
-    <string name="double_tap_screen_to_sleep_summary">Ekran qulfidagi boʻshliqqa ikki marta bosilsa, ekranni oʻchirish</string>
-    <string name="double_tap_screen_to_sleep_title">Ekranni ikki marta bosib oʻchirish</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Tiniq ovoz Wi‑Fi va aksariyat tarmoqlarda ishlaydi, 3G tarmoqlarida ishlamaydi
     <string name="keywords_battery_share_settings">quvvat ulashish, simsiz teskari quvvatlash</string>
     <string name="keywords_comfort_filters">Qulaylik filtrlari, Koʻz uchun qulaylik, Qulay rejim, Tungi rejim</string>
     <string name="keywords_contextual_screen_timeout">ekran, taym-aut, adaptiv, matnga oid</string>
-    <string name="keywords_double_tap_screen_to_sleep">uyqu rejimiga oʻtish uchun ikki marta bosish, ekran qulfi</string>
     <string name="keywords_hearing_devices">nuqsonli eshitish, karlik, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, chiroqlar, effektlar, porlash, bildirishnomalar, chaqiruvlar, ogohlantiruvlar, sevimli kontaktlar</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, chiroqlar, effektlar, porlash, yordamchi</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, chiroqlar, effektlar, porlash, bildirishnomalar, chaqiruvlar, ogohlantiruvlar</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, chiroqlar, effektlar, porlash</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, chiroqlar, effektlar, porlash, bildirishnomalar, chaqiruvlar, ogohlantiruvlar, sevimli kontaktlar</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, nurli panel, yorugʻlik paneli, Lightbar, chiroqlar, effektlar, shu’la, bildirishnomalar, xabarlar, suhbatlar, ogohlantiruvlar, sevimli kontaktlar</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, Gemini, chiroqlar, effektlar, porlash, yordamchi</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, Gemini, chiroqlar, effektlar, porlash, bildirishnomalar, chaqiruvlar, ogohlantiruvlar</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, chiroqlar, effektlar, porlash</string>
     <string name="keywords_limited_warranty">kafolat, garantiya, cheklangan kafolat, vaʼda, taʼmirlash, rma, almashtirish</string>
     <string name="keywords_magnifier">Zum, kattalashtirish, zaif koʻrish, kattalashtirish, katta qilish</string>
     <string name="keywords_notification_sound">tovush, tebranishli effektlar, vibratsiya, tebranish, bildirishnoma, ogohlantirish</string>
@@ -258,22 +306,49 @@ Tiniq ovoz Wi‑Fi va aksariyat tarmoqlarda ishlaydi, 3G tarmoqlarida ishlamaydi
     <string name="keywords_satellite_sos">sputnik sos, sos</string>
     <string name="keywords_touch_sensitivity">tegish, sezuvchanlik, sezuvchan, ekran himoyasi, himoya oynasi, tez, tezlik</string>
     <string name="keywords_touch_sensitivity_settings">sensor, adaptiv, sezuvchanlik, sezuvchan, ekran himoyasi, himoya oynasi, tez, tezlik</string>
+    <string name="keywords_unlock_with_google_account">asliga qaytarish, tiklash, google hisobi bilan qulfdan chiqarish, lskf tiklash, lskf asliga qaytarish</string>
     <string name="language_picker_page">Tilni tanlash sahifasi</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Batafsil</a></string>
     <string name="led_preference_title">LED indikatori andozalari</string>
     <string name="legal_source_code_description">Ommaga ochiq kodli DT shaklida joylangan komponentlar birlamchi kodi haqida batafsil axborotni Pixel yordam markazidan olish mumkin.</string>
     <string name="legal_source_code_title">Birlamchi kod</string>
+    <string name="light_animations_aria_color_blue">Koʻk</string>
+    <string name="light_animations_aria_color_cyan">Zangori</string>
+    <string name="light_animations_aria_color_green">Yashil</string>
+    <string name="light_animations_aria_color_orange">Apelsinrang</string>
+    <string name="light_animations_aria_color_pink">Pushti</string>
+    <string name="light_animations_aria_color_purple">Siyohrang</string>
+    <string name="light_animations_aria_color_red">Qizil</string>
+    <string name="light_animations_aria_color_soft_red">Och qizil</string>
+    <string name="light_animations_aria_color_teal">Feruzarang</string>
+    <string name="light_animations_aria_color_white">Oq</string>
+    <string name="light_animations_aria_color_yellow">Sariq</string>
+    <string name="light_animations_aria_none">Chiroqsiz</string>
+    <string name="light_animations_btn_done">Tayyor</string>
+    <string name="light_animations_btn_preview">Razm solish</string>
+    <string name="light_animations_calls_only">Faqat chaqiruvlar</string>
+    <string name="light_animations_calls_title">Telefon chaqiruvlari</string>
     <string name="light_animations_category_when_to_use">Tajribalarni boshqarish</string>
-    <string name="light_animations_description">Aloqani uzmasdan, lahzadan bahra oling. [Pixel Glow] qurilmangiz orqa tomonidagi nozik yorugʻlik va rangdan foydalanib, muhim harakatlar haqida xabar beradi.</string>
-    <string name="light_animations_favorite_calls_summary">Sevimli kontaktlaringiz sizga telefon qilganda nozik chiroqlar</string>
+    <string name="light_animations_description">Aloqani uzmasdan, lahzadan bahra oling. HiLight qurilmangiz orqa tomonidagi nozik yorugʻlik va rangdan foydalanib, muhim harakatlar haqida xabar beradi.</string>
+    <string name="light_animations_favorite_calls_summary">Sevimli kontaktlaringiz telefon qilganda yonadi</string>
     <string name="light_animations_favorite_calls_title">Saralanganlardan chaqiruvlar</string>
+    <string name="light_animations_favorite_message_summary">Sevimli kontaktlaringizdan xabar kelganda yonadi</string>
+    <string name="light_animations_favorite_message_title">Saralanganlardan xabarlar</string>
     <string name="light_animations_feedback_summary">Vizual signallar yordamida ovozli boshqaruv asosida oʻzaro muloqot</string>
     <string name="light_animations_feedback_title">Gemini bilan gaplashish</string>
-    <string name="light_animations_footer_note">Yorugʻlikka sezgir boʻlsangiz, Pixel Glow funksiyasidan ehtiyotkorlik bilan foydalaning. Yoritkichli bildirishnomalar yoqilgan boʻlsa, kiruvchi chaqiruvlar uchun Pixel Glow funksiyasi ishlamaydi.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow razm solish animatsiyasi</string>
+    <string name="light_animations_footer_note">Yorugʻlikka sezgir boʻlsangiz, HiLight funksiyasidan ehtiyotkorlik bilan foydalaning. Yoritkichli bildirishnomalar yoqilgan boʻlsa, kiruvchi chaqiruvlar uchun HiLight funksiyasi ishlamaydi.</string>
+    <string name="light_animations_illustration_content_description">HiLight tanishuv animatsiyasi</string>
+    <string name="light_animations_messages_title">Xabarlar</string>
+    <string name="light_animations_picker_subtitle">%1$s uchun rang tanlang</string>
+    <string name="light_animations_picker_subtitle_no_contact">Rang tanlash</string>
+    <string name="light_animations_picker_title">Sevimlilar uchun HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s uchun HiLight</string>
+    <string name="light_animations_preview_enabled">Razm solish yoqildi</string>
     <string name="light_animations_summary">Qurilma yuztuban turganda xabardor boʻlish uchun nozik chiroq va rangdan foydalaning</string>
-    <string name="light_animations_switch_title">Pixel Glow ishlating</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight ishlatish</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Yoqish</string>
+    <string name="light_animations_turn_on_in_settings">Avval HiLight sozlamalarida yoqing</string>
     <string name="limited_warranty_introduction">Bu qurilma kafolatini koʻrish uchun xarid mamlakatining ustiga bosing. Kafolat bilan g.co/devicewarranty sahifasida tanishish ham mumkin.</string>
     <string name="limited_warranty_title">Cheklangan kafolat</string>
     <string name="night_light_intensity_title">Intensivlik</string>
@@ -302,11 +377,14 @@ Tiniq ovoz Wi‑Fi va aksariyat tarmoqlarda ishlaydi, 3G tarmoqlarida ishlamaydi
     <string name="phone_ringtone_title">Rington</string>
     <string name="play_application_detail_indication_summary">Yangilanish mavjudligini tekshiring</string>
     <string name="play_application_update_entry_title">Ilova yangilanishlari</string>
+    <string name="power_usage_battery_category">Batareya</string>
+    <string name="power_usage_charging_category">Quvvat olmoqda</string>
     <string name="repair_mode_active_summary">Tuzatish rejimida</string>
     <string name="repair_mode_summary">Qurilmani tuzatish uchun xavfsiz muhit</string>
     <string name="repair_mode_title">Tuzatish rejimi</string>
     <string name="request_google_account_summary">Google hisobini qo‘shish</string>
     <string name="reset_emoney_title">Osaifu-keitai xizmatlari uchun maʼlumotlarni tozalash</string>
+    <string name="retail_demo_title">Demo rejim</string>
     <string name="reverse_charging_auto_turn_on_title">Avtomatik yoqish</string>
     <string name="reverse_charging_charging_wirelessly_message">Telefon simsiz quvvat olayotgani sababli hozir ishlamaydi</string>
     <string name="reverse_charging_detail_charging_overheat_message">Qurilma isib ketgani uchun ishlamaydi. Telefon soviguncha kuting va qayta urining</string>
@@ -358,6 +436,7 @@ Boshlash uchun telefonni teskari qiling."</string>
     <string name="security_settings_face_enroll_too_hot_message">Telefon qizib ketdi va ekran qulfi hozir yuz bilan ochilmaydi. Telefon sovigandan keyin qayta urining.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Yuz bilan ochishni keyin sozlash</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefon qizib ketdi</string>
+    <string name="security_settings_fingerprint_description_no_face">Barmoq izlaringiz faqat qurilmaning oʻzida saqlanadi va hech qachon Googlega yuborilmaydi</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Farzandingizning barmoq izidan telefon qulfini ochish yoki ilovalarda tasdiqlash uchun foydalaning</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Farzandingiz barmoq izlari faqat qurilmada saqlanadi va hech qachon Googlega yuborilmaydi.</string>
     <string name="setup_suggestion_summary">Yana bir nechta qadam qoldi</string>
@@ -390,6 +469,7 @@ Boshlash uchun telefonni teskari qiling."</string>
     <string name="speed_boost_title">Spektr tezligini oshirish</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Mobil yoki Wi‐Fi tarmoqqa ulanolmaganingizda favqulodda xizmatlarga xabar yuborish</string>
+    <string name="supervision_twa_warning">Chromeda sarflangan vaqt sifatida hisoblash</string>
     <string name="suw_limited_warranty_title">Cheklangan kafolat</string>
     <string name="suw_warranty_next_button_text">Keyingisi</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Boshlash uchun telefonni teskari qiling."</string>
     <string name="touch_sensitivity_title">Ekran himoyasi rejimi</string>
     <string name="touch_sensitivity_title_v2">Oshirilgan sezgirlik</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Telefonni yuzingizga qaratib tutib turing</string>
+    <string name="unlock_with_account_toggle_summary">PIN yoki parolingizni unutsangiz, qurilmani unga ulangan Google hisobingiz orqali qulfdan ochishingiz mumkin.</string>
+    <string name="unlock_with_account_toggle_title">Google hisobi bilan qulfdan chiqarish</string>
+    <string name="unsupported_language_both_message">TalkBack va Teginib tinglash funksiyalari %1$s tilida ishlamaydi. Bu tilni tanlasangiz, ushbu funksiyalar faolsizlantiriladi.</string>
+    <string name="unsupported_language_both_title">Skrin-rider faolsizlantirilsinmi?</string>
+    <string name="unsupported_language_dialog_cancel">Bekor qilish</string>
+    <string name="unsupported_language_dialog_turn_off">Faolsizlantirish</string>
+    <string name="unsupported_language_select_to_speak_message">Teginib tinglash %1$s tilida ishlamaydi. Bu tilni tanlasangiz, Teginib tinglash funksiyasi faolsizlantiriladi.</string>
+    <string name="unsupported_language_select_to_speak_title">Teginib tinglash faolsizlantirilsinmi?</string>
+    <string name="unsupported_language_talkback_message">TalkBack %1$s tilida ishlamaydi. Bu tilni tanlasangiz, TalkBack faolsizlantiriladi.</string>
+    <string name="unsupported_language_talkback_title">Talkback funksiyasi oʻchirilsinmi?</string>
+    <string name="use_contextual_cursor_title">Sehrli kursor ishlatish</string>
     <string name="vpn_app_bypass">Tanlangan ilovalarni istisno qilish</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Joriy operator ilovalari</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">%1$d ta operator ilovasi VPN ishlatmasinmi?</string>

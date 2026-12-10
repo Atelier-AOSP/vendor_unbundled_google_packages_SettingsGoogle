@@ -4,6 +4,7 @@
 
 package com.google.android.settings.biometrics.metrics;
 
+import android.content.Context;
 import android.util.Log;
 import android.util.proto.ProtoOutputStream;
 import android.util.proto.ProtoStream;
@@ -42,6 +43,12 @@ public class BiometricsLoggerImpl implements BiometricsLogger {
     // OnboardingScreenInfo.dwell_time_millis
     private static final long FIELD_DWELL_TIME_MILLIS =
             ProtoStream.FIELD_COUNT_SINGLE | ProtoStream.FIELD_TYPE_INT64 | 3;
+
+    private final BiometricDataStoreRepository mDataStoreRepositoryRepo;
+
+    public BiometricsLoggerImpl(Context context) {
+        mDataStoreRepositoryRepo = BiometricDataStoreRepository.getInstance(context);
+    }
 
     @Override
     public void logSettingsBiometricsOnboarding(OnboardingEvent onboardingEvent) {
@@ -133,5 +140,15 @@ public class BiometricsLoggerImpl implements BiometricsLogger {
                 .addAllRepeatedBiometricsOnboarding(messages)
                 .build()
                 .toByteArray();
+    }
+
+    @Override
+    public void logEnrollmentSuccess(int modality, int userId, int remainingEnrollCount) {
+        mDataStoreRepositoryRepo.launchLogEvent(modality, true, userId, remainingEnrollCount);
+    }
+
+    @Override
+    public void logUnenrollmentSuccess(int modality, int userId, int remainingEnrollCount) {
+        mDataStoreRepositoryRepo.launchLogEvent(modality, false, userId, remainingEnrollCount);
     }
 }

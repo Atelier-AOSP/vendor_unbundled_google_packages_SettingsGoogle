@@ -8,7 +8,6 @@ import android.hardware.fingerprint.FingerprintEnrollOptions
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.android.settings.biometrics.fingerprint2.domain.interactor.AccessibilityInteractor
 import com.android.settings.biometrics.fingerprint2.domain.interactor.FingerprintSensorInteractor
 import com.android.settings.biometrics.fingerprint2.domain.interactor.OrientationInteractor
 import com.android.settings.biometrics.fingerprint2.lib.domain.interactor.CanEnrollFingerprintsInteractor
@@ -18,6 +17,7 @@ import com.android.settings.biometrics.fingerprint2.lib.domain.interactor.UserIn
 import com.android.settings.biometrics.fingerprint2.lib.model.EnrollReason
 import com.android.settings.biometrics.fingerprint2.lib.model.FingerEnrollState
 import com.android.systemui.biometrics.shared.model.FingerprintSensor
+import com.google.android.settings.biometrics.combination.interactor.AccessibilityInteractor
 import com.google.android.settings.biometrics.fingerprint.interactor.FingerprintEnrollStageThresholdInteractor
 import com.google.android.settings.biometrics.fingerprint.interactor.HareModeGetter
 import com.google.android.settings.biometrics.fingerprint.interactor.SafetySourceUpdater
@@ -47,9 +47,9 @@ import kotlinx.coroutines.launch
 abstract class EnrollUsUdfpsViewModel : ViewModel() {
     abstract val progressFlow: StateFlow<UsudfpsProgress?>
     abstract val stageFlow: StateFlow<EnrollStage>
+    abstract val nextStageFlow: StateFlow<EnrollStage>
     abstract val hareStageFlow: StateFlow<HareStage>
     abstract val nextHareStageFlow: StateFlow<HareStage>
-    abstract val isStageHalfCompletedFlow: StateFlow<Boolean>
     abstract val helpFlow: SharedFlow<FingerEnrollState.EnrollHelp?>
     abstract val errorFlow: SharedFlow<FingerEnrollState.EnrollError?>
     abstract val acquiredFlow: SharedFlow<FingerEnrollState.Acquired?>
@@ -67,7 +67,7 @@ abstract class EnrollUsUdfpsViewModel : ViewModel() {
 
     abstract suspend fun getSensorProp(): FingerprintSensor
 
-    abstract fun isAccessibilityEnabled(): Boolean
+    abstract fun isScreenReaderEnabled(): Boolean
 
     abstract suspend fun isEnrollable(): Boolean
 
@@ -102,15 +102,41 @@ class EnrollUsUdfpsViewModelImpl(
                     return@transform
                 }
                 val completedSteps = progress.totalStepsRequired - progress.remainingSteps
-                for (stage in EnrollStage.POSITIVE_STAGES) {
-                    if (completedSteps < getThresholdSteps(progress, stage)) {
-                        emit(stage)
+                var previousThreshold = 0
+                var stage: EnrollStage? = null
+                for (thresholdStage in EnrollStage.THRESHOLD_STAGES) {
+                    val threshold = getThresholdSteps(progress, thresholdStage)
+                    if (completedSteps < threshold) {
+                        stage =
+                            if (
+                                thresholdStage in EnrollStage.HALF_COMPLETED_STAGES.keys &&
+                                    completedSteps - previousThreshold >=
+                                        (threshold - previousThreshold) / 2
+                            ) {
+                                EnrollStage.HALF_COMPLETED_STAGES[thresholdStage]
+                            } else {
+                                thresholdStage
+                            }
+                        break
+                    }
+                    previousThreshold = threshold
+                }
+                emit(stage ?: EnrollStage.LAST_STAGE)
+            }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, EnrollStage.INIT_STAGE)
+
+    override val nextStageFlow: StateFlow<EnrollStage> =
+        stageFlow
+            .transform { stage ->
+                for (i in 0..EnrollStage.STAGES.size - 2) {
+                    if (stage == EnrollStage.STAGES[i]) {
+                        emit(EnrollStage.STAGES[i + 1])
                         return@transform
                     }
                 }
-                emit(EnrollStage.LAST_STAGE)
+                emit(EnrollStage.STAGES.last())
             }
-            .stateIn(viewModelScope, SharingStarted.Eagerly, EnrollStage.UNKNOWN)
+            .stateIn(viewModelScope, SharingStarted.Eagerly, EnrollStage.STAGES[1])
 
     override val hareStageFlow: StateFlow<HareStage> =
         _progressFlow
@@ -125,35 +151,6 @@ class EnrollUsUdfpsViewModelImpl(
                 emit(if (progress == null) HareStage.TAP_TO_STAGE[1] else toNextHareStage(progress))
             }
             .stateIn(viewModelScope, SharingStarted.Eagerly, HareStage.TAP_TO_STAGE[1])
-
-    override val isStageHalfCompletedFlow: StateFlow<Boolean> =
-        _progressFlow
-            .transform { progress ->
-                if (progress == null) {
-                    emit(false)
-                    return@transform
-                }
-                if (getHareMode() != HareMode.Disabled) {
-                    emit(false)
-                    Log.d(TAG, "Not supported in HareMode")
-                    return@transform
-                }
-                val completedSteps = progress.totalStepsRequired - progress.remainingSteps
-                var previousThreshold = 0
-                for (stage in EnrollStage.POSITIVE_STAGES) {
-                    val threshold = getThresholdSteps(progress, stage)
-                    if (previousThreshold <= completedSteps && completedSteps < threshold) {
-                        emit(
-                            completedSteps - previousThreshold >=
-                                (threshold - previousThreshold) / 2
-                        )
-                        return@transform
-                    }
-                    previousThreshold = threshold
-                }
-                emit(true)
-            }
-            .stateIn(viewModelScope, SharingStarted.Eagerly, false)
 
     private fun toHareStage(progress: UsudfpsProgress): HareStage {
         val index =
@@ -271,8 +268,8 @@ class EnrollUsUdfpsViewModelImpl(
         return sensorInteractor.fingerprintSensor.first()
     }
 
-    override fun isAccessibilityEnabled(): Boolean {
-        return accessibilityInteractor.isEnabled
+    override fun isScreenReaderEnabled(): Boolean {
+        return accessibilityInteractor.isScreenReaderEnabled()
     }
 
     override suspend fun getHareMode(): HareMode = hareModeGetter.getHareMode()

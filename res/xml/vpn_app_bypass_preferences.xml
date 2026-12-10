@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="preference_topintro"
+        android:title="@string/vpn_bypass_description"/>
+
+    <PreferenceCategory
+        android:key="carrier_bypass_category"
+        android:layout="@layout/settingslib_untitled_preference_category">
+
+        <SwitchPreferenceCompat
+            android:key="carrier_app_bypass_toggle"
+            android:title="@string/vpn_bypass_carrier_description"/>
+
+        <com.android.settingslib.widget.ButtonPreference
+            android:key="carrier_apps_suggestion_chip"
+            android:title="@string/vpn_bypass_carrier_app_suggestion_text"
+            app:buttonPreferenceSize="normal"
+            app:buttonPreferenceType="filled"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="enabled_apps_category"
+        android:title="@string/vpn_bypass_category_title">
+
+        <Preference
+            android:key="enabled_apps_hint"
+            android:summary="@string/add_bypassed_application_hint"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="candidate_apps_category"
+        android:title="@string/all_apps_category_title"/>
+</PreferenceScreen>

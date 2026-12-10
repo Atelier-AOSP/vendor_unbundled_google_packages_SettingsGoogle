@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Fiók hozzáadása</string>
     <string name="onboarding_add_location">Hely hozzáadása</string>
+    <string name="onboarding_add_specific_address_v2">Cím hozzáadása</string>
     <string name="onboarding_address_confirm_introduction">Erősítse meg, hogy a címei naprakészek és pontosak (a korábban mentett címeket is beleértve). Erre a tömegközlekedéssel kapcsolatos friss hírekhez van szükség.</string>
     <string name="onboarding_address_error_dialog_message">Így időben értesülhet az ingázással kapcsolatos közlekedési információkról, amikor még otthon vagy a munkahelyén tartózkodik</string>
     <string name="onboarding_address_error_dialog_title">A folytatáshoz állítsa be az otthoni és a munkahelyi címet</string>
     <string name="onboarding_address_introduction">Így időben értesülhet az ingázással kapcsolatos közlekedési információkról, amikor még otthon vagy a munkahelyén tartózkodik.</string>
     <string name="onboarding_address_introduction_link">További információ az otthoni és a munkahelyi címekről</string>
+    <string name="onboarding_address_introduction_v2">Használja ugyanazt a Google-fiókot, mint a Térkép esetében, és adjon meg egy konkrét címet, hogy időben értesülhessen a tömegközlekedési információkról, amikor otthon vagy a munkahelyén tartózkodik.</string>
     <string name="onboarding_allset_introduction">A lezárási képernyőn megjelenő értesítések egyre hasznosabbá válnak, ahogy megismerik az ingázási szokásait.</string>
+    <string name="onboarding_allset_introduction_detailed">A lezárási képernyőn megjelenő értesítések egyre hasznosabbá válnak, ahogy megismerik az Ön ingázási szokásait. Ezeket a beállításokat bármikor módosíthatja a Beállítások > Módok > Tömegközlekedési mód menüpontban.</string>
     <string name="onboarding_allset_title">Készen is van!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">További információ a helymeghatározási jogosultságokról</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Ha az ingázással kapcsolatos híreket szeretne kapni az eszközén, módosítsa a Google Térkép háttérbeli helyhozzáférési beállításait „Mindig engedélyezett” és „Pontos helyadatok használata” értékre.</string>
@@ -18,7 +21,7 @@
     <string name="onboarding_background_location_bottom_sheet_dialog_positive">Beállítások</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_title">Helyadat-hozzáférés szükséges</string>
     <string name="onboarding_background_location_button">Beállítások</string>
-    <string name="onboarding_background_location_dialog_message">"A következő képernyőn szüntesse meg a „Mindig engedélyezett” beállítás kijelölését, ha módosítani szeretné, hogy a Térkép szolgáltatás hogyan férhet hozzá az Ön tartózkodási helyéhez.
+    <string name="onboarding_background_location_dialog_message">"A következő képernyőn szüntesse meg a „Mindig engedélyezett” beállítás kijelölését, ha módosítani szeretné, hogy a Térkép hogyan férhet hozzá az Ön tartózkodási helyéhez.
 
 A beállítás módosítása hatással lehet a Térkép más funkcióira is."</string>
     <string name="onboarding_background_location_dialog_positive">Ugrás a Beállításokhoz</string>
@@ -27,6 +30,7 @@ A beállítás módosítása hatással lehet a Térkép más funkcióira is."</s
     <string name="onboarding_background_location_negative_title">A háttérbeli helyhozzáférés be van kapcsolva</string>
     <string name="onboarding_background_location_positive_content">Kapcsolja be a Beállításokban, hogy a Google időben küldhessen tömegközlekedési információkat, amikor Ön otthon vagy a munkahelyén tartózkodik.</string>
     <string name="onboarding_background_location_positive_title">A háttérbeli helyhozzáférés ki van kapcsolva</string>
+    <string name="onboarding_button_adjust_settings">Beállítások módosítása</string>
     <string name="onboarding_button_close">Bezárás</string>
     <string name="onboarding_button_done">Kész</string>
     <string name="onboarding_button_next">Tovább</string>
@@ -34,6 +38,7 @@ A beállítás módosítása hatással lehet a Térkép más funkcióira is."</s
     <string name="onboarding_button_skip">Kihagyás</string>
     <string name="onboarding_button_to_google_wallet">A Google Wallet megnyitása</string>
     <string name="onboarding_choose_account">Válasszon fiókot</string>
+    <string name="onboarding_choose_account_v2">Fiók kiválasztása</string>
     <string name="onboarding_confirm_location">Otthoni és munkahelyi hely megerősítése</string>
     <string name="onboarding_confirm_permissions">Helybeállítások megerősítése</string>
     <string name="onboarding_enable_location_dialog_message">Az eszköz helyadatai ki vannak kapcsolva. Kapcsolja be őket, hogy a Google hozzáférhessen az ingázási adataihoz.</string>
@@ -47,6 +52,7 @@ A beállítás módosítása hatással lehet a Térkép más funkcióira is."</s
     <string name="onboarding_finish_title">A profil létrehozása folyamatban van</string>
     <string name="onboarding_get_started">Kezdő lépések</string>
     <string name="onboarding_home_address">Lakcím</string>
+    <string name="onboarding_home_location_v2">Otthon helye</string>
     <string name="onboarding_introduction_alternative_sentence_content">Állítsa be otthoni és munkahelyi címét, hogy időben értesülhessen az ingázással kapcsolatos közlekedési információkról</string>
     <string name="onboarding_introduction_first_sentence_content">Optimalizálhatja a tömegközlekedést a kezdőképernyőn és a lezárási képernyőn megjelenő valós idejű, friss információkkal.</string>
     <string name="onboarding_introduction_first_sentence_title">Gyors és zökkenőmentes</string>
@@ -85,6 +91,7 @@ Ez átmeneti probléma is lehet. Próbálja újra, vagy csatlakozzon egy másik 
     <string name="onboarding_transit_mode_vibrate_only">Csak rezgés</string>
     <string name="onboarding_transit_mode_volume_introduction">A hangerő-beállítások módosítása tömegközlekedés közben</string>
     <string name="onboarding_work_address">Munkahelyi cím</string>
+    <string name="onboarding_work_location_v2">Munkavégzés helye</string>
     <string name="transit_mode_connectivity_settings_category">Kapcsolódás az utazás során</string>
     <string name="transit_mode_footer_introduction">Valós idejű frissítéseket kaphat az indulási időpontokról, a késésekről és az alternatív útvonalakról, hogy mindig naprakész lehessen az ingázással kapcsolatban.</string>
     <string name="transit_mode_footer_learn_more_text">Ingázási értesítések beállítása</string>

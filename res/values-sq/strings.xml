@@ -35,6 +35,39 @@ Dhënia e qasjes do ta lejojë këtë aplikacion që "<b>të mbledhë dhe të ng
 Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde për të mbledhur dhe ngarkuar një raport të defekteve në kod për çdo raport individual të problemeve."</string>
     <string name="basic_battery_saver_summary">Kufizon efektet vizuale dhe aktivitetin në sfond. Aktivizon \"Temën e errët\", nëse nuk është aktivizuar tashmë.</string>
     <string name="basic_battery_saver_title">Kursyesi standard i baterisë</string>
+    <string name="battery_advance_info_battery_usage_data_error">Përmbledhja nuk ofrohet për shkak të një problemi me të dhënat e tua të fundit të baterisë. Shiko më poshtë për një përmbledhje të përgjithshme të përdorimit tënd.</string>
+    <string name="battery_advance_info_description">Shiko një përmbledhje të përdorimit të aplikacioneve dhe të baterisë për të ndihmuar në përmirësimin e kohëzgjatjes së baterisë. Të dhënat e tua qëndrojnë private dhe nuk largohen asnjëherë nga pajisja jote.</string>
+    <string name="battery_advance_info_disabled_error">Aktivizo aplikacionin %1$s për të parë përmbledhjen</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Përdor përmbledhjet e përdorimit të baterisë</string>
+    <string name="battery_advance_info_enabled_switch_title">Përmbledhjet e përdorimit të baterisë</string>
+    <string name="battery_advance_info_error_action">Aktivizo te cilësimet</string>
+    <string name="battery_advance_info_error_unavailable">Përmbledhja nuk ofrohet. Kontrollo më vonë.</string>
+    <string name="battery_advance_info_feedback_done">Faleminderit për komentin</string>
+    <string name="battery_advance_info_feedback_hint">Ndaj komentin tënd me ne</string>
+    <string name="battery_advance_info_feedback_submit">Dërgo</string>
+    <string name="battery_advance_info_feedback_title">Pse zgjodhe këtë vlerësim?</string>
+    <string name="battery_advance_info_feedback_type_other">Tjetër</string>
+    <string name="battery_advance_info_learn_more_description">Mëso më shumë rreth përmbajtjes së gjeneruar nga IA-ja</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano po përditësohet...
+Përmbledhja do të ofrohet pas disa minutash"</string>
+    <string name="battery_advance_info_negative_feedback_description">Komente negative</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Të pasakta</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Nuk janë informuese</string>
+    <string name="battery_advance_info_negative_feedback_type_3">E vështirë të kuptoja</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Veprime të padobishme</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Mungojnë informacione</string>
+    <string name="battery_advance_info_no_response_error">%1$s nuk përgjigjet. Kontrollo përsëri më vonë.</string>
+    <string name="battery_advance_info_positive_feedback_description">Komente pozitive</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Të sakta</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Informuese</string>
+    <string name="battery_advance_info_positive_feedback_type_3">"Të lehta për t'u kuptuar"</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Veprime të dobishme</string>
+    <string name="battery_advance_info_settings_footer">"Kohëzgjatja e zakonshme e baterisë llogaritet bazuar në 14 ditët e fundit të aktivitetit tënd.
+Aplikacionet e sistemit janë softuerë thelbësorë për pajisjen tënde Pixel dhe nuk mund të çaktivizohen. Për ta thjeshtuar, përmbledhjet përfshijnë vetëm aplikacionet që përdor në mënyrë aktive."</string>
+    <string name="battery_advance_info_since_last_full_charge">Përmbledhja që nga karikimi i fundit i plotë</string>
+    <string name="battery_advance_info_update_action">Përditëso në \"Dyqanin e Google Play\"</string>
+    <string name="battery_advance_info_version_error">Përditëso aplikacionin %1$s për të parë përmbledhjen</string>
+    <string name="battery_advance_info_wifi_error">Lidhu me Wi-Fi për të përditësuar Gemini Nano dhe për të parë përmbledhjen</string>
     <string name="battery_saver_reminder_category">Alarmet rikujtuese</string>
     <string name="battery_saver_reminder_switch_summary">Merr alarme rikujtuese kur bateria është në nivel të ulët</string>
     <string name="battery_saver_reminder_switch_title">Alarmet rikujtuese për \"Kursyesin e baterisë\"</string>
@@ -70,6 +103,8 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Për ta bërë më praktike shkyçjen, përdor \"Shkyçjen me gjurmën e gishtit\" bashkë me \"Shkyçjen me fytyrë\"</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Konfiguro \"Shkyçjen me gjurmën e gishtit\"</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Konfiguro \"Shkyçjen me gjurmën e gishtit\" për punën</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Për ta bërë më praktike shkyçjen, konfiguro \"Shkyçjen me fytyrë\"</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Për ta bërë më praktike shkyçjen, konfiguro \"Shkyçjen me gjurmën e gishtit\"</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Anulo</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Cilësimet e pajisjes</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Ekzekuto diagnostikimin</string>
@@ -88,6 +123,10 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="charging_optimization_remaining_time_label">Karikimi përfundoi në %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Karikimi wireless përfundoi •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Karikimi wireless përfundoi në %1$s •</string>
+    <string name="charging_string_battery_charging">Karikimi ekstrem</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Karikim ekstrem</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Karikim ekstrem - Plot deri në %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Karikim ekstrem • Plot deri në %1$s</string>
     <string name="clear_calling_footer">"Për të mbrojtur privatësinë tënde, \"Telefonata e qartë\" nuk dërgon audio apo biseda te Google.
 
 \"Telefonata e qartë\" funksionon në telefonatat Wi‑Fi dhe në shumicën e rrjeteve, nuk ofrohet për rrjetet 3G."</string>
@@ -113,7 +152,7 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="columbus_gesture_training_enrolling_title">Provo \"Trokitjen e shpejtë\"</string>
     <string name="columbus_gesture_training_finished_text">Për të ndryshuar forcën e trokitjes që nevojitet për të përdorur \"Trokitjen e shpejtë\", shko te \"Cilësimet\".</string>
     <string name="columbus_gesture_training_finished_title">Ke konfiguruar \"Trokitjen e shpejtë\"</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Sapo ke trokitur dy herë mbrapa pajisjes, gjë që të lejon ta përdorësh \"Asistentin\" në lëvizje. Mund ta personalizosh këtë gjest te cilësimet.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Sapo ke trokitur dy herë në pjesën e pasme të pajisjes, gjë që të lejon ta përdorësh \"Asistentin\" në lëvizje. Mund ta personalizosh këtë gjest te cilësimet.</string>
     <string name="columbus_gesture_training_intro_text_suw">Nxirr një pamje ekrani, shfaq njoftimet ose fillo një veprim tjetër në dy trokitje.</string>
     <string name="columbus_gesture_training_intro_title">Përdor \"Trokitjen e shpejtë\" për veprimet e shpejta</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Zgjidh një aplikacion për ta hapur</string>
@@ -176,7 +215,17 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="connectivity_helper_call_quality_title">Merr njoftime</string>
     <string name="connectivity_helper_d2d_summary">Njoftoje personin tjetër kur telefoni yt ka probleme me lidhjen gjatë telefonatave</string>
     <string name="connectivity_helper_d2d_title">Ndaj informacionin e lidhjes</string>
-    <string name="connectivity_helper_footnote">Nuk mund ta ndash informacionin e lidhjes kur telefonuesi tjetër është duke përdorur një pajisje dhe rrjet të mbështetur</string>
+    <string name="connectivity_helper_footnote">"Nuk mund t'i ndash informacionet e lidhjes kur telefonuesi tjetër të jetë duke përdorur një pajisje dhe rrjet të mbështetur"</string>
+    <string name="contextual_cursor_dashboard_summary">Trego dhe zgjidh objektet në ekranin tënd për të pyetur, për të krahasuar ose për të krijuar me Gemini</string>
+    <string name="contextual_cursor_footer_text">Për të përdorur \"Treguesin magjik\", konfiguro aplikacionin e Google si <annotation key="url">aplikacionin e parazgjedhur të asistentit</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">\"Treguesi magjik\" nuk ofrohet për llogaritë nën 13 vjeç. <annotation key="url">Mëso më shumë rreth \"Treguesit magjik\"</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Tund kursorin për të nisur \"Treguesin magjik\"</string>
+    <string name="contextual_cursor_preferences_category">Preferencat</string>
+    <string name="contextual_cursor_shortcut_title">Shkurtorja e tastierës</string>
+    <string name="contextual_cursor_speed_summary">Rregullo se sa lehtë tundet kursorin për të nisur \"Treguesin magjik\"</string>
+    <string name="contextual_cursor_speed_title">Ndjeshmëria e tundjes së kursorit</string>
+    <string name="contextual_cursor_summary">Trego dhe zgjidh objektet në ekranin tënd për të pyetur, për të krahasuar ose për të krijuar me Gemini. LINK_BEGINMëso më shumë se si funksionon \"Treguesi magjik\"LINK_END</string>
+    <string name="contextual_cursor_title">Treguesi magjik</string>
     <string name="contextual_timeout_description">Çaktivizon automatikisht ekranin nëse ti nuk po e përdor pajisjen</string>
     <string name="contextual_timeout_title">Koha e pritjes me përshtatje</string>
     <string name="debugging_data_title">Të dhënat e korrigjimit të gabimeve</string>
@@ -184,13 +233,12 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
  "<li>Lidhu me Wi‑Fi</li>"
  "<li>Aktivizo përsëri \"Telefonatat me Wi-Fi\"</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Telefoni yt do ta provojë përsëri automatikisht më vonë.</string>
+    <string name="desktop_os_version_title">Versioni për desktop</string>
     <string name="device_hub_summary">Sigurohu që pajisja jote të funksionojë më së miri</string>
-    <string name="device_hub_title">Gjendja dhe mbështetja</string>
+    <string name="device_hub_title">Gjendja dhe mbështetja e pajisjes</string>
     <string name="discover_tips_button">Zbulo këshilla</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefoni po karikohet</string>
-    <string name="double_tap_screen_to_sleep_summary">Trokit dy herë në një hapësirë boshe në ekranin e kyçjes për të fikur ekranin.</string>
-    <string name="double_tap_screen_to_sleep_title">Trokit dy herë për të fikur ekranin</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="keywords_battery_share_settings">ndarja e baterisë, karikimi wireless i anasjellë</string>
     <string name="keywords_comfort_filters">Filtrat e komoditetit, \"Komoditeti i syve\", \"Pamja komode\", \"Drita e natës\"</string>
     <string name="keywords_contextual_screen_timeout">ekrani, koha e pritjes, me përshtatje, kontekstuale</string>
-    <string name="keywords_double_tap_screen_to_sleep">trokit dy herë për ta vendosur në gjumë, kyç ekranin</string>
     <string name="keywords_hearing_devices">vështirësi në dëgjim, humbje dëgjimi, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, dritat, efektet, ndriçimi, njoftimet, telefonatat, sinjalizimet, kontaktet e preferuara</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, dritat, efektet, ndriçimi, asistenti</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, dritat, efektet, ndriçimi, njoftimet, telefonatat, sinjalizimet</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, drita, efektet, ndriçimi</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, dritat, efektet, ndriçimi, njoftimet, telefonatat, sinjalizimet, kontaktet e preferuara</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, dritat, efektet, ndriçimi, njoftimet, mesazhet, bisedat, sinjalizimet, kontaktet e preferuara</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, dritat, efektet, ndriçimi, asistenti</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, dritat, efektet, ndriçimi, njoftimet, telefonatat, sinjalizimet</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, dritat, efektet, ndriçimi</string>
     <string name="keywords_limited_warranty">garanci, siguri, garanci e kufizuar, premtim, riparim, AKM, zëvendësim</string>
     <string name="keywords_magnifier">Zmadho, zmadhimi, shikim i dobët, bëje më të madh</string>
     <string name="keywords_notification_sound">tingulli, prekja, lësho dridhje, dridhje, njoftim, sinjalizim</string>
@@ -258,22 +306,49 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="keywords_satellite_sos">sos satelitor, sos</string>
     <string name="keywords_touch_sensitivity">prekje, ndjeshmëri, i ndjeshëm, mbrojtësi i ekranit, shtresë plastike, reagues, reagueshmëria</string>
     <string name="keywords_touch_sensitivity_settings">prekje, me përshtatje, ndjeshmëri, i ndjeshëm, mbrojtësi i ekranit, shtresë plastike, reagues, reagueshmëria</string>
+    <string name="keywords_unlock_with_google_account">rivendosja, rikuperimi, shkyçja me llogarinë e google, rikuperimi i lskf, rivendosja e lskf</string>
     <string name="language_picker_page">Faqja e zgjedhësit të gjuhës</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Mëso më shumë</a></string>
     <string name="led_preference_title">Motivet e treguesit LED</string>
     <string name="legal_source_code_description">Detajet për kodin e burimit për përbërësit e ofruar si me burim të hapur mund të gjendjen në qendrën e ndihmës të Pixel.</string>
     <string name="legal_source_code_title">Kodi i burimit</string>
+    <string name="light_animations_aria_color_blue">Blu</string>
+    <string name="light_animations_aria_color_cyan">E bruztë</string>
+    <string name="light_animations_aria_color_green">E gjelbër</string>
+    <string name="light_animations_aria_color_orange">Portokalli</string>
+    <string name="light_animations_aria_color_pink">Rozë</string>
+    <string name="light_animations_aria_color_purple">Vjollcë</string>
+    <string name="light_animations_aria_color_red">E kuqe</string>
+    <string name="light_animations_aria_color_soft_red">E kuqe e lehtë</string>
+    <string name="light_animations_aria_color_teal">Gurkali</string>
+    <string name="light_animations_aria_color_white">E bardhë</string>
+    <string name="light_animations_aria_color_yellow">E verdhë</string>
+    <string name="light_animations_aria_none">Nuk ka dritë</string>
+    <string name="light_animations_btn_done">U krye</string>
+    <string name="light_animations_btn_preview">Shiko paraprakisht</string>
+    <string name="light_animations_calls_only">Vetëm për telefonatat</string>
+    <string name="light_animations_calls_title">Telefonatat</string>
     <string name="light_animations_category_when_to_use">Menaxho përvojat</string>
-    <string name="light_animations_description">Shijo momentin pa humbur kontaktin. [Pixel Glow] përdor dritë dhe ngjyra të lehta në pjesën e pasme të pajisjes sate për të të informuar për aktivitetet e rëndësishme kur ajo është përmbys.</string>
-    <string name="light_animations_favorite_calls_summary">Drita të lehta kur të telefonojnë kontaktet e tua të preferuara</string>
+    <string name="light_animations_description">Shijo momentin pa humbur kontaktin. HiLight përdor dritë dhe ngjyra të lehta në pjesën e pasme të pajisjes sate për të të informuar për aktivitetet e rëndësishme kur ajo është përmbys.</string>
+    <string name="light_animations_favorite_calls_summary">Ndriçon kur të telefonojnë kontaktet e tua të preferuara</string>
     <string name="light_animations_favorite_calls_title">Telefonatat nga të preferuarat</string>
+    <string name="light_animations_favorite_message_summary">Ndriçon kur kontaktet e tua të preferuara të dërgojnë mesazhe</string>
+    <string name="light_animations_favorite_message_title">Mesazhet nga kontaktet e preferuara</string>
     <string name="light_animations_feedback_summary">Ndërveprimet pa përdorur duart duke përdorur sinjalizimet vizuale</string>
     <string name="light_animations_feedback_title">Të folurit me Gemini</string>
-    <string name="light_animations_footer_note">Përdore me kujdes Pixel Glow nëse je i ndjeshëm ndaj dritës. Nëse i ke të aktivizuara njoftimet me blic, nuk do ta shohësh Pixel Glow për telefonatat hyrëse.</string>
-    <string name="light_animations_illustration_content_description">Animacioni i pamjes paraprake të Pixel Glow</string>
+    <string name="light_animations_footer_note">Përdore me kujdes HiLight nëse je i ndjeshëm ndaj dritës. Nëse i ke të aktivizuara njoftimet me blic, nuk do ta shohësh HiLight për telefonatat hyrëse.</string>
+    <string name="light_animations_illustration_content_description">Animacioni i pamjes paraprake të HiLight</string>
+    <string name="light_animations_messages_title">Mesazhet</string>
+    <string name="light_animations_picker_subtitle">Zgjidh një ngjyrë për: %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Zgjidh një ngjyrë</string>
+    <string name="light_animations_picker_title">HiLight për të preferuarat</string>
+    <string name="light_animations_picker_title_contact">HiLight për %1$s</string>
+    <string name="light_animations_preview_enabled">Pamja paraprake është aktivizuar</string>
     <string name="light_animations_summary">Përdor dritë dhe ngjyra të lehta për të qëndruar i informuar kur pajisja jote është përmbys</string>
-    <string name="light_animations_switch_title">Përdor Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Përdor HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aktivizo</string>
+    <string name="light_animations_turn_on_in_settings">Aktivizoje në fillim te cilësimet e HiLight</string>
     <string name="limited_warranty_introduction">Trokit te shteti i blerjes për të shikuar garancinë për këtë pajisje. Garancia ofrohet gjithashtu në g.co/devicewarranty</string>
     <string name="limited_warranty_title">Garancia e kufizuar</string>
     <string name="night_light_intensity_title">Intensiteti</string>
@@ -302,11 +377,14 @@ Revokimi i qasjes do t'i kërkojë aplikacionit që të kërkojë lejen tënde p
     <string name="phone_ringtone_title">Toni i ziles</string>
     <string name="play_application_detail_indication_summary">Kontrollo për përditësime</string>
     <string name="play_application_update_entry_title">Përditësimet e aplikacioneve</string>
+    <string name="power_usage_battery_category">Bateria</string>
+    <string name="power_usage_charging_category">Po karikohet</string>
     <string name="repair_mode_active_summary">Në modalitetin e riparimit</string>
     <string name="repair_mode_summary">Mjedis i sigurt për riparimin e pajisjes</string>
     <string name="repair_mode_title">Modaliteti i riparimit</string>
     <string name="request_google_account_summary">Shto një \"Llogari të Google\"</string>
     <string name="reset_emoney_title">Spastro të dhënat për shërbimet e Osaifu-Keitai</string>
+    <string name="retail_demo_title">Demonstrimi i shitjes me pakicë</string>
     <string name="reverse_charging_auto_turn_on_title">Aktivizo automatikisht</string>
     <string name="reverse_charging_charging_wirelessly_message">Nuk ofrohet sepse telefoni po karikohet në mënyrë wireless</string>
     <string name="reverse_charging_detail_charging_overheat_message">Nuk ofrohet për shkak të temperaturës. Prit që telefoni të ftohet dhe provo përsëri</string>
@@ -333,7 +411,7 @@ Ktheje telefonin nga ana tjetër dhe provo."</string>
     <string name="reverse_charging_sharing_level_message">Nuk ofrohet sepse bateria është nën nivelin e ndarjes</string>
     <string name="reverse_charging_switch_title">Kariko pajisjet e tjera duke i vendosur ato mbi pjesën e pasme të pajisjes sate Pixel</string>
     <string name="reverse_charging_title">Ndarja e baterisë</string>
-    <string name="reverse_charging_unplug_usb_cable_message">Nuk ofrohet për shkak se pajisja USB-C është në prizë</string>
+    <string name="reverse_charging_unplug_usb_cable_message">Nuk ofrohet sepse pajisja USB-C është në prizë</string>
     <string name="reverse_charging_warning_summary">Nuk ofrohet sepse bateria është nën %1$s</string>
     <string name="reverse_charging_warning_title">\"Ndarja e baterisë\" nuk ofrohet sepse bateria është nën %1$s</string>
     <string name="robust_open_close_detection_description">E ndihmon pajisjen Pixel Fold që të kuptojë me më shumë saktësi nëse është e hapur apo e mbyllur. Rrit përdorimin e baterisë.</string>
@@ -358,6 +436,7 @@ Ktheje telefonin nga ana tjetër dhe provo."</string>
     <string name="security_settings_face_enroll_too_hot_message">Konfigurimi i \"Shkyçjes me fytyrë\" nuk mund të kryhet për shkak se telefoni është tepër i nxehtë. Provo përsëri më vonë kur telefoni të ftohet.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Anashkalo \"Shkyçjen me fytyrë\"</string>
     <string name="security_settings_face_enroll_too_hot_title">Telefoni është tepër i nxehtë</string>
+    <string name="security_settings_fingerprint_description_no_face">Gjurmët e tua të gishtave ruhen vetëm në pajisje dhe nuk i dërgohen asnjëherë Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Përdor gjurmën e gishtit të fëmijës tënd për t\'i shkyçur telefonin ose për të verifikuar që është fëmija në aplikacione</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Gjurmët e gishtave të fëmijës tënd ruhen vetëm në pajisje dhe nuk i dërgohen asnjëherë Google</string>
     <string name="setup_suggestion_summary">Vetëm edhe disa hapa</string>
@@ -390,6 +469,7 @@ Ktheje telefonin nga ana tjetër dhe provo."</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Shkëmbe mesazhe me shërbimet e urgjencës kur nuk mund të lidhesh me një rrjet celular ose Wi‑Fi</string>
+    <string name="supervision_twa_warning">Llogaritet si kohë në Chrome</string>
     <string name="suw_limited_warranty_title">Garancia e kufizuar</string>
     <string name="suw_warranty_next_button_text">Para</string>
     <string name="suw_warranty_ok_button_text">Në rregull</string>
@@ -407,6 +487,17 @@ Ktheje telefonin nga ana tjetër dhe provo."</string>
     <string name="touch_sensitivity_title">Modaliteti i mbrojtësit të ekranit</string>
     <string name="touch_sensitivity_title_v2">Ndjeshmëria e rritur</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Mbaje telefonin përpara fytyrës sate</string>
+    <string name="unlock_with_account_toggle_summary">Nëse harron kodin PIN ose fjalëkalimin, shkyçe pajisjen duke përdorur \"Llogarinë tënde të lidhur të Google\".</string>
+    <string name="unlock_with_account_toggle_title">Shkyç me \"Llogarinë e Google\"</string>
+    <string name="unsupported_language_both_message">TalkBack dhe \"Zgjidh që të thuhet\" nuk ofrohen në %1$s. Nëse zgjedh këtë gjuhë, ato do të çaktivizohen.</string>
+    <string name="unsupported_language_both_title">Të çaktivizohet lexuesi i ekranit?</string>
+    <string name="unsupported_language_dialog_cancel">Anulo</string>
+    <string name="unsupported_language_dialog_turn_off">Çaktivizo</string>
+    <string name="unsupported_language_select_to_speak_message">\"Zgjidh që të thuhet\" nuk ofrohet në %1$s. Nëse zgjedh këtë gjuhë, \"Zgjidh që të thuhet\" do të çaktivizohet.</string>
+    <string name="unsupported_language_select_to_speak_title">Të çaktivizohet \"Zgjidh që të thuhet\"?</string>
+    <string name="unsupported_language_talkback_message">TalkBack nuk ofrohet në %1$s. Nëse zgjedh këtë gjuhë, TalkBack do të çaktivizohet.</string>
+    <string name="unsupported_language_talkback_title">Të çaktivizohet TalkBack?</string>
+    <string name="use_contextual_cursor_title">Përdor \"Treguesin magjik\"</string>
     <string name="vpn_app_bypass">Përjashto aplikacionet e zgjedhura</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Aplikacionet aktuale të operatorit celular</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Të përjashtohen %1$d aplikacione të operatorit celular nga VPN-ja?</string>

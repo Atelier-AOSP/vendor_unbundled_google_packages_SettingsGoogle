@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">Kitame ekrane sukinėkite galvą, kad užfiksuotumėte veidą visais kampais</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Nust. esant ribotam regėj. ar galvos judes.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">Nustatyti – silpna rega/galvos judesiai</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">Akys turi būti atmerktos</string>
@@ -131,6 +131,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">balsas, valdymas balsu, motorika, ranka, mikrofonas, diktavimas, kalbėti, valdyti</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Akumuliatorius ir įkrovimas</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Suvestinė</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s: suvestinė</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">DI sugeneruotas turinys</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Akumuliatoriaus energijos vartojimo suvestinės</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Akumuliatoriaus energijos vartojimas ir įrenginio naudojimo laikas nėra vertinami, kai telefonas įkraunamas.
+Įprastas akumuliatoriaus veikimo laikas apskaičiuojamas pagal pastarųjų keturiolikos dienų veiklą.
+Sistemos programos yra būtinos „Pixel“ įrenginiui ir jų negalima išjungti. Siekiant supaprastinti, suvestinėse pateikiamos tik aktyviai naudojamos programos."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Įjunkite prisitaikantį akumuliatorių</string>

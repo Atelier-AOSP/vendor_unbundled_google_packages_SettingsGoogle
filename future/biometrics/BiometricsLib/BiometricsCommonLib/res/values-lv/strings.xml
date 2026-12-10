@@ -27,7 +27,8 @@
     <string name="frr_notification_set_face_unlock_description">Izmantojiet autorizāciju pēc sejas, ja netiek atpazīts pirksta nospiedums, piemēram, kad pirksti ir mitri.</string>
     <string name="frr_notification_set_face_unlock_title">Iestatiet autorizāciju pēc sejas</string>
     <string name="frr_notification_title">Vai radušās problēmas saistībā ar autorizāciju ar pirksta nospiedumu?</string>
-    <string name="security_settings_face_enroll_introduction_learn_more_message">Uzziniet vairāk vietnē &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Atgriezieties šeit pēc autorizācijas ar pirksta nospiedumu iestatīšanas pabeigšanas.</string>
+    <string name="security_settings_face_enroll_introduction_learn_more_message">"Uzziniet vairāk vietnē &lt;a href='http://g.co/pixel/faceunlock'>g.co/pixel/faceunlock&lt;/a>."</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Jūsu sejas modelis tiek glabāts tikai ierīcē un nekad netiek nosūtīts uzņēmumam Google.</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Lai gūtu vislabāko pieredzi, iestatiet autorizāciju pēc sejas un autorizāciju ar pirksta nospiedumu.</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">Droši un ērti</string>
@@ -35,6 +36,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Jūsu pirkstu nospiedumi tiek glabāti tikai ierīcē un nekad netiek nosūtīti uzņēmumam Google.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Lai gūtu vislabāko pieredzi, pievienojiet vismaz divu pirkstu nospiedumus un iestatiet autorizāciju pēc sejas.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Uzziniet vairāk vietnē &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Lai gūtu vislabāko pieredzi, pievienojiet vismaz divu pirkstu nospiedumus</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Norises josla. Veiciet dubultskārienu, lai veiktu šo darbību: %2$s</string>
     <string name="security_settings_udfps_enroll_start_message_new">Turiet pirkstu plakaniski uz sensora, līdz sajūtat vibrāciju. Vienlaikus iestatiet tikai vienu pirkstu.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Turiet pirkstu plakaniski uz sensora, līdz norises josla ir aizpildīta. Vienlaikus iestatiet tikai vienu pirkstu.</string>

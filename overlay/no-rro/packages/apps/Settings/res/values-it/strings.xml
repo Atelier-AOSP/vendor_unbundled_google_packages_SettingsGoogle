@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voce, controllo vocale, motore, manuale, mic, microfono, dettatura, parlare, controllo</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batteria e ricarica</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Riepilogo</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Riepilogo per %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">"Contenuto generato con l'AI"</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">"Riepiloghi dell'utilizzo della batteria"</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"L'utilizzo della batteria e il tempo di utilizzo non vengono misurati quando lo smartphone è in carica.
+La durata della batteria \"normale\" viene calcolata in base agli ultimi 14 giorni di attività.
+Le app di sistema sono software essenziale per il tuo Pixel e non possono essere disattivate. Per semplicità, i riepiloghi includono solo le app che utilizzi attivamente."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Attiva Batteria Adattiva</string>
 

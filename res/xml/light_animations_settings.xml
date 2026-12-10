@@ -23,7 +23,7 @@
         android:key="light_animations_illustration"
         android:order="30"
         settings:searchable="false"
-        settings:lottie_rawRes="@drawable/clear_calling"
+        settings:lottie_rawRes="@raw/light_animations_main_illustration"
         settings:controller="com.google.android.settings.system.lights.LightAnimationsIllustrationPreferenceController"/>
 
     <PreferenceCategory
@@ -35,7 +35,7 @@
             android:key="light_animations_feedback"
             android:title="@string/light_animations_feedback_title"
             android:summary="@string/light_animations_feedback_summary"
-            android:icon="@drawable/ic_phone"
+            android:icon="@drawable/ic_light_feedback"
             android:dependency="light_animations_toggle"
             settings:keywords="@string/keywords_light_animations_feedback"
             settings:controller="com.google.android.settings.system.lights.LightAnimationsFeedbackController"/>
@@ -48,6 +48,15 @@
             android:dependency="light_animations_toggle"
             settings:keywords="@string/keywords_light_animations_favorite_calls"
             settings:controller="com.google.android.settings.system.lights.LightAnimationsFavoriteCallsController"/>
+
+        <SwitchPreferenceCompat
+            android:key="light_animations_favorite_messages"
+            android:title="@string/light_animations_favorite_message_title"
+            android:summary="@string/light_animations_favorite_message_summary"
+            android:icon="@drawable/ic_chat_bubble_24dp"
+            android:dependency="light_animations_toggle"
+            settings:keywords="@string/keywords_light_animations_favorite_messages"
+            settings:controller="com.google.android.settings.system.lights.LightAnimationsFavoriteMessagesController"/>
     </PreferenceCategory>
 
     <com.android.settingslib.widget.FooterPreference

@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">hääl, hääljuhtimine, motoorika, käsi, mikrofon, dikteerimine, kõnelemine, juhtimine</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Aku ja laadimine</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Kokkuvõte</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Ajavahemiku %s kokkuvõte</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI genereeritud sisu</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Akukasutuse kokkuvõtted</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Telefoni laadimise ajal akukasutust ja ekraaniaega ei mõõdeta.
+Tavapärane aku tööiga arvutatakse teie viimase 14 päeva tegevuse põhjal.
+Süsteemirakendused on teie Pixeli jaoks hädavajalik tarkvara ja neid ei saa välja lülitada. Lihtsustamiseks hõlmavad kokkuvõtted ainult rakendusi, mida aktiivselt kasutate."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Kohanduva akuhalduri sisselülitamine</string>
 
@@ -257,7 +274,7 @@
     <string name="identity_check_watch_notification_summary">Ühendatud Pixel Watchi abil lisab identiteedikontroll rohkem viise teie isiku tuvastamiseks, et vältida soovimatut juurdepääsu rakendustele.</string>
 
     <!-- Safety Center app security subpage summary [CHAR LIMIT=NONE] -->
-    <string name="safety_center_app_security_summary">Play Protecti skannimine on sisse lülitatud</string>
+    <string name="safety_center_app_security_summary">Play Protecti skannimine on sisse lülitatud.</string>
 
     <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
     <string name="safety_center_app_security_footer">Play Protect kontrollib teie rakendusi ja seadet regulaarselt ohtliku käitumise suhtes. Teid teavitatakse kõigist leitud turvariskidest.</string>
@@ -266,7 +283,7 @@
     <string name="safety_center_app_security_search_terms">Rakenduste turvalisus, Play Protect, Google Play Protect, rakenduste ohutus</string>
 
     <!-- Safety Center account security subpage summary [CHAR LIMIT=NONE] -->
-    <string name="safety_center_account_security_summary">Google’i konto on kaitstud</string>
+    <string name="safety_center_account_security_summary">Google’i konto on kaitstud.</string>
 
     <!-- Safety Center account security source search terms [CHAR LIMIT=NONE] -->
     <string name="safety_center_account_security_search_terms">Google\'i turvalisuse kontroll, Google\'i turvalisus, turvalisuse kontroll, konto turvalisus, Google\'i konto turvalisus, Google\'i konto</string>

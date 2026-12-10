@@ -29,9 +29,9 @@
     <string name="face_enrolling_posture_changed_message">โทรศัพท์ต้องพับหรือกางออกเพื่อตั้งค่าการปลดล็อกด้วยใบหน้า</string>
     <string name="face_enrolling_sensor_dirty">ทำความสะอาดด้านบนของหน้าจอ รวมถึงแถบสีดำ</string>
     <string name="face_enrolling_stay_still">ทำหน้านิ่งๆ เป็นเวลา 2-3 วินาที</string>
-    <string name="face_enrolling_tilt_head_down">ปรับมุมศีรษะลง</string>
+    <string name="face_enrolling_tilt_head_down">ก้มศีรษะลง</string>
     <string name="face_enrolling_tilt_head_to_arrow">ปรับมุมศีรษะไปทางลูกศร</string>
-    <string name="face_enrolling_tilt_head_up">ปรับมุมศีรษะขึ้น</string>
+    <string name="face_enrolling_tilt_head_up">เงยหน้าขึ้น</string>
     <string name="face_enrolling_title_accessibility">ถือโทรศัพท์ไว้ตรงหน้าคุณ</string>
     <string name="face_enrolling_title_accessibility_progress">มองตรงไปที่โทรศัพท์ค้างไว้</string>
     <string name="face_enrolling_too_close">ขยับโทรศัพท์ให้ห่างกว่านี้</string>
@@ -41,4 +41,5 @@
     <string name="face_enrolling_too_left">เลื่อนโทรศัพท์ไปทางขวา</string>
     <string name="face_enrolling_too_low">ยกโทรศัพท์ให้สูงขึ้น</string>
     <string name="face_enrolling_too_right">เลื่อนโทรศัพท์ไปทางซ้าย</string>
+    <string name="restore_snackbar_msg_during_face_unlock_enrolling">กลับมาตรวจสอบเมื่อตั้งค่าการปลดล็อกด้วยใบหน้าเสร็จแล้ว</string>
 </resources>

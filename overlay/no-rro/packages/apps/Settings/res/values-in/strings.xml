@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">Di layar berikutnya, putar kepala agar dapat mengambil foto semua sudut wajah Anda</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Penyiapan untuk yang memiliki keterbatasan pandangan atau gerakan kepala</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">Penyiapan untuk yang memiliki keterbatasan penglihatan atau gerakan kepala</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">Mata harus terbuka</string>
@@ -137,6 +137,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">suara, kontrol suara, motorik, tangan, mikrofon, dikte, bicara, kontrol</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Baterai &amp; pengisian daya</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Ringkasan</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Ringkasan untuk %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Konten buatan AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Ringkasan penggunaan baterai</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Penggunaan baterai dan waktu pemakaian perangkat tidak diukur saat ponsel sedang mengisi daya.
+Daya tahan baterai biasa dihitung berdasarkan aktivitas Anda selama 14 hari terakhir.
+Aplikasi sistem adalah software penting untuk Pixel Anda dan tidak dapat dinonaktifkan. Agar sederhana, ringkasan hanya menyertakan aplikasi yang aktif Anda gunakan."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aktifkan Baterai Adaptif</string>

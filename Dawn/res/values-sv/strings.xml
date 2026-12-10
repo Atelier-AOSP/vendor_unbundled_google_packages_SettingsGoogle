@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Lägg till konto</string>
     <string name="onboarding_add_location">Lägg till en plats</string>
+    <string name="onboarding_add_specific_address_v2">Lägg till en specifik adress</string>
     <string name="onboarding_address_confirm_introduction">Kontrollera att dina adresser är aktuella och exakta, inklusive tidigare sparade adresser. Detta behövs för att ge dig uppdateringar om kollektivtrafiken.</string>
     <string name="onboarding_address_error_dialog_message">Detta gör att du kan få aktuella uppdateringar om kollektivtrafiken för din pendlingsrutt när du fortfarande är hemma eller på jobbet</string>
     <string name="onboarding_address_error_dialog_title">Ange hem- och jobbadress för att fortsätta</string>
     <string name="onboarding_address_introduction">Detta gör att du kan få aktuella uppdateringar om kollektivtrafiken för din pendlingsrutt när du fortfarande är hemma eller på jobbet.</string>
     <string name="onboarding_address_introduction_link">Läs mer om hem- och jobbadresser</string>
+    <string name="onboarding_address_introduction_v2">Använd samma Google-konto som i Maps och en specifik adress för att få aktuella uppdateringar om kollektivtrafiken när du är hemma eller på jobbet.</string>
     <string name="onboarding_allset_introduction">Aviseringar på låsskärmen blir mer användbara i takt med att de lär sig dina pendlingsmönster.</string>
+    <string name="onboarding_allset_introduction_detailed">Aviseringar på låsskärmen blir mer användbara i takt med att de lär sig dina pendlingsmönster. Du kan ändra dessa inställningar när som helst i Inställningar > Lägen > Kollektivtrafikläge.</string>
     <string name="onboarding_allset_title">Nu är det klart!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Läs mer om platsbehörigheter</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Om du vill få uppdateringar om kollektivtrafiken för pendlingen på enheten ska du ändra behörigheterna för platsåtkomst i bakgrunden för Google Maps till Tillåt alltid och Använd exakt plats.</string>
@@ -26,7 +29,8 @@ Andra funktioner i Maps kan påverkas om du ändrar den här inställningen."</s
     <string name="onboarding_background_location_negative_content">Låt detta vara aktiverat så att Google kan skicka aktuell information om kollektivtrafiken när du är hemma eller på jobbet.</string>
     <string name="onboarding_background_location_negative_title">Platsåtkomst i bakgrunden är aktiverat</string>
     <string name="onboarding_background_location_positive_content">Aktivera i Inställningar så att Google kan skicka aktuell information om kollektivtrafiken när du är hemma eller på jobbet.</string>
-    <string name="onboarding_background_location_positive_title">Plats i bakgrunden är inaktiverat</string>
+    <string name="onboarding_background_location_positive_title">Plats i bakgrunden är inaktiverad</string>
+    <string name="onboarding_button_adjust_settings">Justera inställningarna</string>
     <string name="onboarding_button_close">Stäng</string>
     <string name="onboarding_button_done">Klar</string>
     <string name="onboarding_button_next">Nästa</string>
@@ -34,6 +38,7 @@ Andra funktioner i Maps kan påverkas om du ändrar den här inställningen."</s
     <string name="onboarding_button_skip">Hoppa över</string>
     <string name="onboarding_button_to_google_wallet">Öppna Google Wallet</string>
     <string name="onboarding_choose_account">Välj ett konto</string>
+    <string name="onboarding_choose_account_v2">Välj konto</string>
     <string name="onboarding_confirm_location">Bekräfta hem- och jobbadress</string>
     <string name="onboarding_confirm_permissions">Bekräfta platsinställningar</string>
     <string name="onboarding_enable_location_dialog_message">Plats är inaktiverad på enheten. Aktivera den så att Google kan få åtkomst till information om din pendling.</string>
@@ -47,6 +52,7 @@ Andra funktioner i Maps kan påverkas om du ändrar den här inställningen."</s
     <string name="onboarding_finish_title">Skapar profil</string>
     <string name="onboarding_get_started">Kom igång</string>
     <string name="onboarding_home_address">Hemadress</string>
+    <string name="onboarding_home_location_v2">Hemadress</string>
     <string name="onboarding_introduction_alternative_sentence_content">Ange hem- och jobbadress för att få aktuella uppdateringar om kollektivtrafiken för din pendlingsväg</string>
     <string name="onboarding_introduction_first_sentence_content">Optimera dina kollektivtrafikresor med uppdateringar i realtid på startskärmen och låsskärmen</string>
     <string name="onboarding_introduction_first_sentence_title">Snabbt och smidigt</string>
@@ -60,7 +66,7 @@ Andra funktioner i Maps kan påverkas om du ändrar den här inställningen."</s
     <string name="onboarding_maps_timeline_dialog_title">Vill du öppna aktivitetsinställningarna för Google-kontot?</string>
     <string name="onboarding_maps_timeline_negative_content">Låt detta vara aktiverat så att Google kan skicka uppdateringar vid rätt tidpunkt baserat på pendlingshistoriken.</string>
     <string name="onboarding_maps_timeline_negative_title">Tidslinjen är aktiverad</string>
-    <string name="onboarding_maps_timeline_positive_content">Aktivera den i inställningarna för Google-kontot om du vill få uppdateringar vid rätt tidpunkt baserat på din pendlingshistorik.</string>
+    <string name="onboarding_maps_timeline_positive_content">Aktivera tidslinjen i inställningarna för Google-kontot om du vill få uppdateringar vid rätt tidpunkt utifrån på din pendlingshistorik.</string>
     <string name="onboarding_maps_timeline_positive_title">Tidslinjen är inaktiverad</string>
     <string name="onboarding_no_data_network_dialog_message">"Du har ingen nätverksanslutning. 
 Detta kan bero på ett tillfälligt problem. Försök igen eller anslut till ett annat wifi-nätverk."</string>
@@ -68,7 +74,7 @@ Detta kan bero på ett tillfälligt problem. Försök igen eller anslut till ett
     <string name="onboarding_no_data_network_dialog_title">Något gick fel</string>
     <string name="onboarding_permission_dialog_negative">Avbryt</string>
     <string name="onboarding_permission_dialog_positive">Inställningar för tidslinjen</string>
-    <string name="onboarding_permissions_error_dialog_message">Båda inställningarna måste vara aktiverade för att fortsätta. Det gör att Google Maps får åtkomst till din pendlingsinformation för att optimera din resa.</string>
+    <string name="onboarding_permissions_error_dialog_message">Båda inställningarna måste vara aktiverade för att fortsätta. Då får Google Maps åtkomst till din pendlingsinformation och din resa optimeras.</string>
     <string name="onboarding_permissions_error_dialog_title">Bekräfta båda platsinställningarna</string>
     <string name="onboarding_permissions_introduction">Ge Google Maps åtkomst till din pendlingsinformation för att optimera din resa. Båda inställningarna måste vara aktiverade för att fortsätta.</string>
     <string name="onboarding_set_location">Ställ in hem- och jobbadressen</string>
@@ -85,6 +91,7 @@ Detta kan bero på ett tillfälligt problem. Försök igen eller anslut till ett
     <string name="onboarding_transit_mode_vibrate_only">Endast vibration</string>
     <string name="onboarding_transit_mode_volume_introduction">Ändra volyminställningarna när du åker kollektivt</string>
     <string name="onboarding_work_address">Jobbadress</string>
+    <string name="onboarding_work_location_v2">Arbetsplats</string>
     <string name="transit_mode_connectivity_settings_category">Anslutning under resan</string>
     <string name="transit_mode_footer_introduction">Håll dig uppdaterad om din pendling med uppdateringar i realtid om avgångstider, förseningar och alternativa rutter.</string>
     <string name="transit_mode_footer_learn_more_text">Ställ in pendlingsaviseringar</string>

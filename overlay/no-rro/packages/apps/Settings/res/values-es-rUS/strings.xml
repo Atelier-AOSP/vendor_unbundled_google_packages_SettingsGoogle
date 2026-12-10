@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">En la pantalla siguiente, gira la cabeza para que se capturen todos los ángulos de tu rostro</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Configurar con visión o movilidad limitadas</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">Configurar para visión o movilidad limitadas</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">Es necesario mantener los ojos abiertos</string>
@@ -94,7 +94,7 @@
     <string name="dark_ui_text_force_invert">Usa un fondo oscuro para reducir el uso de batería y hacer que la pantalla sea más cómoda de ver. El tema cambiará si tienes un programa, cuando la pantalla está apagada.</string>
 
     <!-- Summary for the top level wallpapers settings [CHAR LIMIT=NONE]-->
-    <string name="wallpaper_dashboard_summary">Colores, íconos temáticos, cuadrícula de apps</string>
+    <string name="wallpaper_dashboard_summary">Colores, íconos temáticos y cuadrícula de apps</string>
 
     <!-- Title of the communal settings under Settings > Communal [CHAR LIMIT=30] -->
     <string name="communal_settings_title">Modo Hub</string>
@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voz, control por voz, motor, mano, micro, micrófono, dictado, hablar, control</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batería y carga</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Resumen</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Resumen de %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Contenido generado por IA</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Resúmenes de uso de batería</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"El uso de batería y el tiempo de uso no se miden cuando el teléfono se está cargando.
+La duración de batería habitual se calcula en función de los últimos 14 días de actividad.
+Las apps del sistema son un software esencial para tu Pixel y no se pueden desactivar. Para simplificar, los resúmenes solo incluyen las apps que usas de forma activa."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activar Batería adaptable</string>
 
@@ -166,7 +183,7 @@
     <string name="fullbackup_data_summary">Crea una copia de seguridad de los datos del dispositivo (como las contraseñas de Wi-Fi y el historial de llamadas) y los datos de las apps (como las opciones de configuración y los archivos que estas almacenan) de forma automática en Google Drive.\n\nAl activar la copia de seguridad automática, los datos del dispositivo y de las apps se guardan de forma periódica en una carpeta privada en Google Drive. Los datos de las apps incluyen cualquier información que estas guarden (según la configuración del programador), incluso datos potencialmente confidenciales, como contactos, mensajes y fotos.\n\nLa copia de seguridad de los datos no incide en la cuota de almacenamiento de Drive. No se creará una copia de seguridad de los archivos de gran tamaño o aquellos que los programadores hayan decidido excluir del servicio.</string>
 
     <!-- Summary for Apps & Notification settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="app_and_notification_dashboard_summary">Asistente, apps recientes, apps predeterminadas</string>
+    <string name="app_and_notification_dashboard_summary">Asistente, apps recientes y apps predeterminadas</string>
 
     <string name="keywords_gesture">gestos, movimientos</string>
 
@@ -182,7 +199,7 @@
     <string name="usb_use_file_transfers">Transferencia de archivos / Android Auto</string>
 
     <!-- Summary for Display settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="display_dashboard_summary">Tema oscuro, tamaño de la fuente, tacto</string>
+    <string name="display_dashboard_summary">Tema oscuro, tamaño de la fuente y entrada táctil</string>
 
     <!-- Used as title on the automatic storage manager settings. [CHAR LIMIT=60] -->
     <string name="automatic_storage_manager_settings">Almacenamiento inteligente</string>
@@ -236,7 +253,7 @@
     <string name="show_stylus_pointer_icon">Permitir que las apps muestren el puntero cuando se mueve el cursor</string>
 
     <!-- Title on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_watch_issue_card_title">La Verificación de identidad y Pixel Watch</string>
+    <string name="identity_check_watch_issue_card_title">Verificación de identidad y Pixel Watch</string>
 
     <!-- Summary on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
     <string name="identity_check_watch_issue_card_summary">Con un Pixel Watch conectado, la Verificación de identidad agrega más formas de verificar tu identidad para evitar el acceso no deseado a las apps</string>

@@ -6,6 +6,7 @@ package com.google.android.settings.biometrics.fingerprint.data.repository
 
 import android.os.SystemProperties
 import android.util.Log
+import com.google.android.settings.biometrics.fingerprint.factory.UdfpsFingerprintExtSupplier
 import com.google.android.settings.biometrics.fingerprint.model.SpHal
 import com.google.hardware.biometrics.fingerprint.IFingerprintExt
 import java.util.function.Supplier
@@ -16,9 +17,10 @@ interface FrrRepository {
     fun setScreenProtector(spHal: SpHal)
 }
 
-class FrrRepositoryImpl
-private constructor(private val fingerprintExtSupplier: Supplier<IFingerprintExt?>) :
-    FrrRepository {
+class FrrRepositoryImpl(
+    private val isHalFeature: Boolean,
+    private val fingerprintExtSupplier: Supplier<IFingerprintExt?>,
+) : FrrRepository {
 
     override val screenProtector: SpHal?
         get() {
@@ -49,6 +51,10 @@ private constructor(private val fingerprintExtSupplier: Supplier<IFingerprintExt
                 Log.e(TAG, "Got exception during set", e)
             }
         }
+        if (!isHalFeature) {
+            Log.w(TAG, "No hal feature")
+            return
+        }
         throw SecurityException("Fail to setup")
     }
 
@@ -60,9 +66,10 @@ private constructor(private val fingerprintExtSupplier: Supplier<IFingerprintExt
 
         @JvmStatic
         @Synchronized
-        fun getInstance(fingerprintExtSupplier: Supplier<IFingerprintExt?>): FrrRepository {
+        fun getInstance(isHalFeature: Boolean): FrrRepository {
             if (instance == null) {
-                instance = FrrRepositoryImpl(fingerprintExtSupplier)
+                instance =
+                    FrrRepositoryImpl(isHalFeature, UdfpsFingerprintExtSupplier(isHalFeature))
             }
             return instance!!
         }

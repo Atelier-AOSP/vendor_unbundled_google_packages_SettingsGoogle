@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/contextual_cursor_title">
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:title="@string/use_contextual_cursor_title"
+        android:key="use_contextual_cursor"
+        settings:controller="com.google.android.settings.contextualcursor.UseContextualCursorPreferenceController"/>
+    <PreferenceCategory
+        android:title="@string/contextual_cursor_preferences_category"
+        android:key="contextual_cursor_preferences_category"
+        settings:controller="com.google.android.settings.contextualcursor.ContextualCursorPreferencesCategoryController">
+        <SwitchPreferenceCompat
+            android:title="@string/contextual_cursor_mouse_entrypoint"
+            android:key="contextual_cursor_mouse_entrypoint"
+            settings:controller="com.google.android.settings.contextualcursor.MouseEntrypointPreferenceController"/>
+        <com.android.settingslib.widget.SliderPreference
+            android:max="3"
+            android:title="@string/contextual_cursor_speed_title"
+            android:key="contextual_cursor_speed"
+            android:summary="@string/contextual_cursor_speed_summary"
+            android:defaultValue="2"
+            android:min="0"
+            settings:controller="com.google.android.settings.contextualcursor.ContextualCursorSpeedPreferenceController"
+            settings:iconEnd="@drawable/ic_add_24dp"
+            settings:iconStart="@drawable/ic_remove_24dp"
+            settings:seekBarIncrement="1"/>
+        <Preference
+            android:title="@string/contextual_cursor_shortcut_title"
+            android:key="contextual_cursor_shortcut"
+            android:summary="@string/contextual_cursor_shortcut_summary"
+            settings:controller="com.google.android.settings.contextualcursor.ContextualCursorShortcutPreferenceController"/>
+    </PreferenceCategory>
+    <com.android.settingslib.widget.FooterPreference
+        android:key="contextual_cursor_footer"
+        settings:controller="com.google.android.settings.contextualcursor.ContextualCursorFooterPreferenceController"/>
+</PreferenceScreen>

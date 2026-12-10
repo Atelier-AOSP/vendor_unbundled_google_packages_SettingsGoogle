@@ -35,8 +35,41 @@
 Хандах эрхийг цуцалснаар тус аппаас асуудлын мэдээ тус бүрд алдааны мэдээг цуглуулах болон байршуулах зөвшөөрлийг танаас хүсэхийг шаардана."</string>
     <string name="basic_battery_saver_summary">Визуал эффект, дэвсгэрийн үйл ажиллагааг хязгаарладаг. Бараан загварыг асаалттай биш бол асаана.</string>
     <string name="basic_battery_saver_title">Стандарт батарей хэмнэгч</string>
+    <string name="battery_advance_info_battery_usage_data_error">Таны батарейн саяхны өгөгдөлтэй холбоотой асуудлын улмаас хураангуй боломжгүй. Ашиглалтынхаа ерөнхий тоймыг доороос харна уу.</string>
+    <string name="battery_advance_info_description">Батарейн ажиллах хугацаагаа сайжруулахын тулд апп, батарей ашиглалтынхаа хураангуйг хараарай. Таны өгөгдөл нууцлалтай байх бөгөөд таны төхөөрөмжийг хэзээ ч орхихгүй.</string>
+    <string name="battery_advance_info_disabled_error">Хураангуйг харахын тулд %1$s аппыг идэвхжүүлнэ үү</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Батарей ашиглалтын хураангуйг ашиглах</string>
+    <string name="battery_advance_info_enabled_switch_title">Батарей ашиглалтын хураангуй</string>
+    <string name="battery_advance_info_error_action">Тохиргооноос идэвхжүүлнэ үү</string>
+    <string name="battery_advance_info_error_unavailable">Хураангуй боломжгүй байна. Дараа шалгана уу.</string>
+    <string name="battery_advance_info_feedback_done">Санал хүсэлтээ илгээсэнд баярлалаа</string>
+    <string name="battery_advance_info_feedback_hint">Санал хүсэлтээ бидэнтэй хуваалцах</string>
+    <string name="battery_advance_info_feedback_submit">Илгээх</string>
+    <string name="battery_advance_info_feedback_title">Та яагаад энэ үнэлгээг сонгосон бэ?</string>
+    <string name="battery_advance_info_feedback_type_other">Бусад</string>
+    <string name="battery_advance_info_learn_more_description">ХОУ-аар үүсгэсэн контентын талаар нэмэлт мэдээлэл авах</string>
+    <string name="battery_advance_info_model_download_content">"Gemini nano-г шинэчилж байна...
+Хураангуй хэдэн минутын дараа боломжтой болно"</string>
+    <string name="battery_advance_info_negative_feedback_description">Сөрөг санал хүсэлт</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Оновчгүй</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Ойлголт өгөхүйц биш</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Ойлгоход хэцүү</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Муу үйлдлүүд</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Мэдээлэл дутуу байна</string>
+    <string name="battery_advance_info_no_response_error">%1$s хариу өгөхгүй байна. Дараа дахин шалгана уу.</string>
+    <string name="battery_advance_info_positive_feedback_description">Эерэг санал хүсэлт</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Үнэн зөв</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Ойлголт өгсөн</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Ойлгоход хялбар</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Хэрэгтэй үйлдлүүд</string>
+    <string name="battery_advance_info_settings_footer">"Батарейн ажиллах ердийн хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.
+Системийн аппууд таны Pixel-д зайлшгүй шаардлагатай программ хангамж бөгөөд тэдгээрийг унтраах боломжгүй. Хялбаршуулахын тулд хураангуйд зөвхөн таны идэвхтэй ашигладаг аппуудыг оруулдаг."</string>
+    <string name="battery_advance_info_since_last_full_charge">Сүүлд бүрэн цэнэглэснээс хойших хураангуй</string>
+    <string name="battery_advance_info_update_action">Google Play Store-д шинэчлэх</string>
+    <string name="battery_advance_info_version_error">Хураангуйг харахын тулд %1$s аппыг шинэчилнэ үү</string>
+    <string name="battery_advance_info_wifi_error">Gemini Nano-г шинэчилж, хураангуйг харахын тулд Wi-Fi-д холбогдоно уу</string>
     <string name="battery_saver_reminder_category">Сануулагчид</string>
-    <string name="battery_saver_reminder_switch_summary">Цэнэг бага байх үед сануулагч аваарай</string>
+    <string name="battery_saver_reminder_switch_summary">Батарейн цэнэг бага байхад сануулагч аваарай</string>
     <string name="battery_saver_reminder_switch_title">Батарей хэмнэгчийн сануулагч</string>
     <string name="battery_saver_schedule_category">Хуваарь</string>
     <string name="battery_saver_schedule_switch_summary">Цэнэг таны тохируулсан түвшнээс доош унах үед Батарей хэмнэгч асна</string>
@@ -49,7 +82,7 @@
     <string name="battery_tip_battery_health_learn_more_description">Батарейн барилтын талаар нэмэлт мэдээлэл авах</string>
     <string name="battery_tip_battery_health_reduced_title">Батарейн багтаамж буурсан</string>
     <string name="battery_tip_battery_health_unknown_title">Батарейн барилтыг илрүүлэх боломжгүй</string>
-    <string name="battery_tip_dock_defender_active_title">Батарейг хамгаалахын тулд цэнэглэлийг барих</string>
+    <string name="battery_tip_dock_defender_active_title">Батарейг хамгаалахын тулд цэнэглэхийг хүлээлгэсэн</string>
     <string name="battery_tip_dock_defender_button_learn_more">Нэмэлт мэдээлэл авах</string>
     <string name="battery_tip_dock_defender_button_override">Дарах</string>
     <string name="battery_tip_dock_defender_future_bypass_title">90% болгохоор цэнэглэх</string>
@@ -70,6 +103,8 @@
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Түгжээг тайлахыг илүү дөхөм болгохын тулд Царайгаар түгжээ тайлах онцлогийн хамт Хурууны хээгээр түгжээ тайлах онцлогийг ашиглаарай</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Хурууны хээгээр түгжээ тайлахыг тохируулах</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Ажилд зориулж Хурууны хээгээр түгжээ тайлах онцлогийг тохируулах</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Түгжээг тайлахыг илүү дөхөм болгохын тулд Царайгаар түгжээ тайлахыг тохируулна уу</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Түгжээг тайлахыг илүү дөхөм болгохын тулд Хурууны хээгээр түгжээ тайлахыг тохируулна уу</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Цуцлах</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Төхөөрөмжийн тохиргоо</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Оношилгоо явуулах</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$s гэхэд цэнэглэж дуусна</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Утасгүй цэнэглэж дууслаа •</string>
     <string name="charging_optimization_wireless_remaining_time_label">%1$s гэхэд утасгүй цэнэглэж дууслаа •</string>
+    <string name="charging_string_battery_charging">Дээд хурдаар цэнэглэх</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Дээд хурдаар цэнэглэж байна</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Дээд хурдаар цэнэглэж байна - %2$s гэхэд дүүрнэ</string>
+    <string name="charging_string_battery_charging_with_time">Дээд хурдаар цэнэглэж байна • %1$s гэхэд дүүрнэ</string>
     <string name="clear_calling_footer">"Таны нууцлалыг хамгаалахын тулд Тод дуудлага Google рүү аудио эсвэл харилцан яриануудыг илгээдэггүй.
 
 Тод дуудлага нь Wi-Fi дуудлага болон ихэнх сүлжээнд ажилладаг бөгөөд 3G сүлжээнүүдэд боломжгүй."</string>
@@ -113,7 +152,7 @@
     <string name="columbus_gesture_training_enrolling_title">Шуурхай товшилтыг туршина уу</string>
     <string name="columbus_gesture_training_finished_text">Шуурхай товшилтыг ашиглахад шаардлагатай товшилтын хүчийг өөрчлөхийн тулд Тохиргоо руу очно уу.</string>
     <string name="columbus_gesture_training_finished_title">Та Шуурхай товшилтыг тохирууллаа</string>
-    <string name="columbus_gesture_training_intro_text_accidental">Та дөнгөж сая төхөөрөмжийнхөө ард хоёр удаа товшсон бөгөөд энэ нь танд явж байх зуураа Туслахаа ашиглах боломжийг олгодог. Та тохиргоонд энэ зангааг өөрчлөх боломжтой.</string>
+    <string name="columbus_gesture_training_intro_text_accidental">Та дөнгөж сая төхөөрөмжийнхөө ар талд хоёр удаа товшсон бөгөөд энэ нь танд явж байх зуур Туслахаа ашиглах боломжийг олгодог. Та энэхүү зангааг тохиргооноос тусгайлан өөрчлөх боломжтой.</string>
     <string name="columbus_gesture_training_intro_text_suw">Хоёр товшилтоор дэлгэцийн агшин авах, мэдэгдэл харуулах эсвэл өөр үйлдэл эхлүүлнэ үү.</string>
     <string name="columbus_gesture_training_intro_title">Шуурхай үйлдэл хийх бол Шуурхай товшилтыг ашиглана уу</string>
     <string name="columbus_gesture_training_launch_no_selection_error">Нээх апп сонгоно уу</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">Мэдэгдэл авах</string>
     <string name="connectivity_helper_d2d_summary">Таны утас дуудлагын үеэр холболтын асуудалтай тулгарахад нөгөө хүндээ мэдэгдэнэ үү</string>
     <string name="connectivity_helper_d2d_title">Холболтыг мэдээллийг хуваалцах</string>
-    <string name="connectivity_helper_footnote">Та нөгөө дуудлага хийгчээ дэмжигдсэн төхөөрөмж болон сүлжээ ашиглаж байгаа үед холболтын мэдээллийг хуваалцах боломжтой</string>
+    <string name="connectivity_helper_footnote">Нөгөө дуудлага хийгч дэмжигдсэн төхөөрөмж, сүлжээ ашиглаж байгаа тохиолдолд та холболтын мэдээлэл хуваалцах боломжтой</string>
+    <string name="contextual_cursor_dashboard_summary">Gemini-р асуух, харьцуулах, үүсгэхийн тулд дэлгэц дээрх объект руу зааж, сонгоно уу</string>
+    <string name="contextual_cursor_footer_text">Magic Pointer-г ашиглахын тулд Google-н аппыг <annotation key="url">өгөгдмөл туслах апп</annotation> болгон тохируулна уу</string>
+    <string name="contextual_cursor_footer_u13_text">Magic Pointer-г 13-аас доош насны хүүхдийн бүртгэлд ашиглах боломжгүй. <annotation key="url">Magic Pointer-н талаар нэмэлт мэдээлэл авах</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Magic Pointer-г эхлүүлэхийн тулд курсороо хөдөлгөнө үү</string>
+    <string name="contextual_cursor_preferences_category">Сонголт</string>
+    <string name="contextual_cursor_shortcut_title">Гарын товчлол</string>
+    <string name="contextual_cursor_speed_summary">Magic Pointer-г эхлүүлэхийн тулд курсор тань хэр хялбар хөдлөхийг тохируулна уу</string>
+    <string name="contextual_cursor_speed_title">Курсорын хөдөлгөөний мэдрэгшил</string>
+    <string name="contextual_cursor_summary">Gemini-р асуух, харьцуулах, үүсгэхийн тулд дэлгэц дээрээ объект руу зааж, сонгоно уу. LINK_BEGINMagic Pointer хэрхэн ажилладаг талаар нэмэлт мэдээлэл авахLINK_END</string>
+    <string name="contextual_cursor_title">Magic Pointer</string>
     <string name="contextual_timeout_description">Таныг төхөөрөмжөө ашиглахгүй байвал таны дэлгэцийг автоматаар унтраадаг</string>
     <string name="contextual_timeout_title">Дасан зохицох хугацаа</string>
     <string name="debugging_data_title">Дебагийн өгөгдөл</string>
@@ -184,13 +233,12 @@
  "<li>Wi‑Fi-д холбогдох</li>"
  "<li>Wi-Fi дуудлагыг дахин асаах</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Таны утас үүнийг дараа автоматаар дахин оролдоно.</string>
+    <string name="desktop_os_version_title">Компьютерын хувилбар</string>
     <string name="device_hub_summary">Таны төхөөрөмж хамгийн сайнаараа ажиллаж байгааг баталгаажуулна уу</string>
     <string name="device_hub_title">Төхөөрөмжийн төлөв, тусламж</string>
     <string name="discover_tips_button">Зөвлөгөөнүүдтэй танилцах</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Утсыг цэнэглэж байна</string>
-    <string name="double_tap_screen_to_sleep_summary">Дэлгэцийг унтраахын тулд түгжээтэй дэлгэц дээрх хоосон зайн дээр хоёр товшино уу.</string>
-    <string name="double_tap_screen_to_sleep_title">Дэлгэцийг унтраахын тулд хоёр товших</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -229,7 +277,7 @@
     <string name="fast_pair_device_not_found_other_device_description">Уг төхөөрөмжийг Pixel-н утсандаа ойртуулаад, дахин оролдоно уу.</string>
     <string name="fast_pair_device_not_found_tws_headphone_description">Чихэвчийн гэрийг нээж, Pixel-н утсандаа ойртуулаад, дараа нь дахин оролдоно уу.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Хурууны хээ тохируулах</string>
-    <string name="firmware_update_accessory_version_number_title">Нэмэлт хэрэгслийн жижиг программ</string>
+    <string name="firmware_update_accessory_version_number_title">Дагалдах хэрэгслийн жижиг программ</string>
     <string name="firmware_update_status_category">Төхөөрөмжийн жижиг программын төлөв</string>
     <string name="firmware_update_status_title">Жижиг программын шинэчлэлт боломжтой</string>
     <string name="firmware_update_version_number_category">Төхөөрөмжийн жижиг программын хувилбар</string>
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">батарей хуваалцах, урвуу утасгүй цэнэглэлт</string>
     <string name="keywords_comfort_filters">Тав тухтай филтер, Нүд амраагч, Тав тухтай харагдах байдал, Шөнийн гэрэл</string>
     <string name="keywords_contextual_screen_timeout">дэлгэц, хугацаа, дасан зохицох, хам сэдэвт</string>
-    <string name="keywords_double_tap_screen_to_sleep">идэвхгүй болгох, дэлгэцийг түгжихийн тулд хоёр товших</string>
     <string name="keywords_hearing_devices">сонсголын бэрхшээл, сонсголын алдагдал, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, гэрэл, эффект, үл мэдэг гэрэл, мэдэгдэл, дуудлага, сэрэмжлүүлэг, дуртай харилцагчид</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, гэрэл, эффект, үл мэдэг гэрэл, туслах</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, гэрэл, эффект, үл мэдэг гэрэл, мэдэгдэл, дуудлага, сэрэмжлүүлэг</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, гэрэл, эффект, үл мэдэг гэрэл</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, гэрэл, эффект, үл мэдэг гэрэл, мэдэгдэл, дуудлага, сэрэмжлүүлэг, дуртай харилцагчид</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, Гэрлэн зурвас, Гэрлэн зурвас, Light bar, Lightbar, гэрэл, эффект, гэрэлтэлт, мэдэгдэл, мессеж, харилцан яриа, сэрэмжлүүлэг, дуртай харилцагчид</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, гэрэл, эффект, үл мэдэг гэрэл, туслах</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, гэрэл, эффект, үл мэдэг гэрэл, мэдэгдэл, дуудлага, сэрэмжлүүлэг</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, гэрэл, эффект, үл мэдэг гэрэл</string>
     <string name="keywords_limited_warranty">баталгаа, баталгаа, хязгаарлагдмал баталгаа, амлалт, засвар, rma, солих</string>
     <string name="keywords_magnifier">Томруулалт, Томруулах, Сул хараа, Томруулах, том болгох</string>
     <string name="keywords_notification_sound">дуу чимээ, хүртэхүй, чичрэх, чичиргээ, мэдэгдэл, дохио</string>
@@ -258,22 +306,49 @@
     <string name="keywords_satellite_sos">хиймэл дагуул sos, sos</string>
     <string name="keywords_touch_sensitivity">хүрэх, мэдрэгшил, мэдрэг, дэлгэц хамгаалагч, хальс, хариу үйлдэлтэй, хариу үйлдэл</string>
     <string name="keywords_touch_sensitivity_settings">хүрэх, дасан зохицох, мэдрэгшил, эзмэг, дэлгэц хамгаалагч, хальс, хариу үйлдэлт, хариу үйлдэл үзүүлэх чадвар</string>
+    <string name="keywords_unlock_with_google_account">шинэчлэх, сэргээх, google бүртгэлээр түгжээг тайлах, lskf сэргээх, lskf шинэчлэх</string>
     <string name="language_picker_page">Хэл сонгох хуудас</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Нэмэлт мэдээлэл авах</a></string>
     <string name="led_preference_title">LED заалтын загварууд</string>
     <string name="legal_source_code_description">Нээлттэй эх код байдлаар боломжтой болгосон бүрэлдэхүүн хэсгийн эх кодын талаарх дэлгэрэнгүйг Pixel-н тусламжийн төвөөс олж болно.</string>
     <string name="legal_source_code_title">Эх код</string>
+    <string name="light_animations_aria_color_blue">Хөх</string>
+    <string name="light_animations_aria_color_cyan">Шар хөх</string>
+    <string name="light_animations_aria_color_green">Ногоон</string>
+    <string name="light_animations_aria_color_orange">Улбар шар</string>
+    <string name="light_animations_aria_color_pink">Ягаан</string>
+    <string name="light_animations_aria_color_purple">Нил ягаан</string>
+    <string name="light_animations_aria_color_red">Улаан</string>
+    <string name="light_animations_aria_color_soft_red">Зөөлөн улаан</string>
+    <string name="light_animations_aria_color_teal">Номин ногоон</string>
+    <string name="light_animations_aria_color_white">Цагаан</string>
+    <string name="light_animations_aria_color_yellow">Шар</string>
+    <string name="light_animations_aria_none">Гэрэлгүй</string>
+    <string name="light_animations_btn_done">Болсон</string>
+    <string name="light_animations_btn_preview">Урьдчилан үзэх</string>
+    <string name="light_animations_calls_only">Зөвхөн дуудлага</string>
+    <string name="light_animations_calls_title">Утасны дуудлага</string>
     <string name="light_animations_category_when_to_use">Хэрэглээнүүдийг удирдах</string>
-    <string name="light_animations_description">Холбоо тасрахгүйгээр төвлөрсөн хэвээр байгаарай. [Pixel Glow] нь таны төхөөрөмжийг доош харуулсан үед чухал үйл ажиллагааны талаар танд мэдэгдэхийн тулд төхөөрөмжийн тань ард үл мэдэг гэрэл, өнгийг ашигладаг.</string>
-    <string name="light_animations_favorite_calls_summary">Таны дуртай харилцагчид тан руу залгахад үл мэдэг гэрэл асна</string>
+    <string name="light_animations_description">Холбоо тасрахгүйгээр төвлөрсөн хэвээр байгаарай. HiLight нь таны төхөөрөмжийг доош харуулсан үед чухал үйл ажиллагааны талаар танд мэдэгдэхийн тулд төхөөрөмжийн тань ард үл мэдэг гэрэл, өнгө ашигладаг.</string>
+    <string name="light_animations_favorite_calls_summary">Таны дуртай харилцагчид тан руу залгахад гэрэлтэнэ</string>
     <string name="light_animations_favorite_calls_title">Дуртай харилцагчдаас ирсэн дуудлагууд</string>
+    <string name="light_animations_favorite_message_summary">Таны дуртай харилцагчид тан руу мессеж илгээхэд гэрэлтэнэ</string>
+    <string name="light_animations_favorite_message_title">Дуртай харилцагчдаас ирсэн мессеж</string>
     <string name="light_animations_feedback_summary">Визуал хариуг ашиглан гараас хамаарахгүй харилцан үйлдэл хийх</string>
     <string name="light_animations_feedback_title">Gemini-тай ярих</string>
-    <string name="light_animations_footer_note">Хэрэв та гэрэлд мэдрэг бол Pixel Glow-г болгоомжтой ашиглаарай. Хэрэв та гэрэл анивчдаг мэдэгдлийг асаасан бол ирсэн дуудлагад Pixel Glow-г харахгүй.</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow-н урьдчилсан үзэлтийн хөдөлгөөнт зураг</string>
+    <string name="light_animations_footer_note">Хэрэв та гэрэлд мэдрэг бол HiLight-г болгоомжтой ашиглаарай. Хэрэв та гэрэл анивчдаг мэдэгдлийг асаасан бол ирсэн дуудлагад HiLight харагдахгүй.</string>
+    <string name="light_animations_illustration_content_description">HiLight-н урьдчилсан үзэлтийн хөдөлгөөнт зураг</string>
+    <string name="light_animations_messages_title">Мессеж</string>
+    <string name="light_animations_picker_subtitle">%1$s-д зориулж өнгө сонгох</string>
+    <string name="light_animations_picker_subtitle_no_contact">Өнгө сонгох</string>
+    <string name="light_animations_picker_title">Дуртай харилцагчдад зориулсан HiLight</string>
+    <string name="light_animations_picker_title_contact">%1$s-д зориулсан HiLight</string>
+    <string name="light_animations_preview_enabled">Урьдчилан үзэхийг идэвхжүүлсэн</string>
     <string name="light_animations_summary">Таны төхөөрөмж доош харсан үед мэдээлэлтэй байхын тулд үл мэдэг гэрэл, өнгө ашиглаарай</string>
-    <string name="light_animations_switch_title">Pixel Glow-г ашиглах</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight-г ашиглах</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Асаах</string>
+    <string name="light_animations_turn_on_in_settings">Эхлээд HiLight-н тохиргооноос асаана уу</string>
     <string name="limited_warranty_introduction">Энэ төхөөрөмжийн баталгааг харахын тулд худалдан авсан улс дээрээ товшино уу. Мөн баталгааг g.co/devicewarranty дээрээс авах боломжтой</string>
     <string name="limited_warranty_title">Хязгаарлагдмал баталгаа</string>
     <string name="night_light_intensity_title">Нэвчилт</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">Хонхны ая</string>
     <string name="play_application_detail_indication_summary">Шинэчлэлт шалгах</string>
     <string name="play_application_update_entry_title">Аппын шинэчлэлтүүд</string>
+    <string name="power_usage_battery_category">Батарей</string>
+    <string name="power_usage_charging_category">Цэнэглэх</string>
     <string name="repair_mode_active_summary">Засварын горимд байна</string>
     <string name="repair_mode_summary">Төхөөрөмж засах аюулгүй орчин</string>
     <string name="repair_mode_title">Засварын горим</string>
     <string name="request_google_account_summary">Google бүртгэл нэмэх</string>
     <string name="reset_emoney_title">Osaifu-keitai үйлчилгээний өгөгдлийг устгах</string>
+    <string name="retail_demo_title">Жижиглэнгийн жишээ</string>
     <string name="reverse_charging_auto_turn_on_title">Автоматаар асаах</string>
     <string name="reverse_charging_charging_wirelessly_message">Утсыг утасгүйгээр цэнэглэж байгаа тул боломжгүй</string>
     <string name="reverse_charging_detail_charging_overheat_message">Температурын улмаас боломжгүй. Утас хөрөхийг хүлээгээд, дахин оролдоно уу</string>
@@ -318,8 +396,8 @@
 Энэ онцлогийг ашиглаж байх үед таны утасны батарей илүү хурдан дуусна. Өөр төхөөрөмж илрүүлээгүй бол Батарей хуваалцах онцлог хэдэн минутын дараа автоматаар унтардаг. Илүү сайн цэнэглэхийн тулд утасны гэр болон металл объект зэрэг саад болж болзошгүй бусад зүйлийг салгана уу"</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">Батарей хэмнэгч асаалттай байгаа тул Батарей хуваалцах боломжгүй</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C төхөөрөмж залгаатай байгаа тул батарей хуваалцах боломжгүй</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">Цэнэглэх үед Батарей хуваалцах боломжгүй</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">USB-C төхөөрөмж залгаатай байгаа тул Батарей хуваалцах боломжгүй</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">Цэнэглэх үед Батарей хуваалцахыг ашиглах боломжгүй</string>
 
     <string name="reverse_charging_instructions_title">"Та Pixel-р бусад төхөөрөмжийг цэнэглэнэ үү.
 Утсаа дээш нь харуулан туршиж үзнэ үү."</string>
@@ -334,7 +412,7 @@
     <string name="reverse_charging_switch_title">Бусад төхөөрөмжийг Pixel-н ард байрлуулан цэнэглэх</string>
     <string name="reverse_charging_title">Батарей хуваалцах</string>
     <string name="reverse_charging_unplug_usb_cable_message">USB-C төхөөрөмжийг залгасан тул боломжгүй</string>
-    <string name="reverse_charging_warning_summary">Батарей %1$s-с бага байгаа тул боломжгүй</string>
+    <string name="reverse_charging_warning_summary">Батарейн цэнэг %1$s-иас бага байгаа тул боломжгүй</string>
     <string name="reverse_charging_warning_title">Батарей %1$s-с бага цэнэгтэй байгаа тул батарей хуваалцах боломжгүй</string>
     <string name="robust_open_close_detection_description">Таны Pixel Fold-д нээлттэй эсвэл хаалттай эсэхийг нь илүү зөв мэдэхэд тусалдаг. Батарей ашиглалтыг нэмэгдүүлнэ.</string>
     <string name="robust_open_close_detection_title">Нээлттэй/хаалттайг найдвартай илрүүлэх</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">Утас хэт халсан тул Царайгаар түгжээ тайлах онцлогийг тохируулж дуусгах боломжгүй. Утас хөрсний дараа дахин оролдоно уу.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Царайгаар түгжээ тайлах онцлогийг алгасах</string>
     <string name="security_settings_face_enroll_too_hot_title">Утас хэт халсан байна</string>
+    <string name="security_settings_fingerprint_description_no_face">Таны хурууны хээг зөвхөн төхөөрөмж дээр хадгалдаг ба Google рүү хэзээ ч илгээдэггүй.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Хүүхдийнхээ утасны түгжээг тайлах, аппыг хүүхэд тань ашиглаж байгааг баталгаажуулахын тулд хүүхдийнхээ хурууны хээг ашиглана уу</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">Танай хүүхдийн хурууны хээг зөвхөн төхөөрөмж дээр хадгалдаг бөгөөд Google-д хэзээ ч илгээдэггүй</string>
     <string name="setup_suggestion_summary">Ердөө цөөн хэдэн алхам үлдлээ</string>
@@ -390,6 +469,7 @@
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Та хөдөлгөөнт төхөөрөмж, Wi-Fi сүлжээнд холбогдох боломжгүй үедээ яаралтай тусламжийн үйлчилгээтэй мессеж бичнэ үү</string>
+    <string name="supervision_twa_warning">Chrome дээрх цаг гэж тооцогдоно</string>
     <string name="suw_limited_warranty_title">Хязгаарлагдмал баталгаа</string>
     <string name="suw_warranty_next_button_text">Дараах</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">Дэлгэц хамгаалагч горим</string>
     <string name="touch_sensitivity_title_v2">Нэмэгдүүлсэн мэдрэгшил</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Утсаа нүүрнийхээ урд барина уу</string>
+    <string name="unlock_with_account_toggle_summary">Хэрэв та ПИН, нууц үгээ мартвал холбоотой Google бүртгэлээ ашиглан төхөөрөмжийнхөө түгжээг тайлна уу.</string>
+    <string name="unlock_with_account_toggle_title">Google Бүртгэлээр түгжээг тайлах</string>
+    <string name="unsupported_language_both_message">TalkBack, Ярихаар сонгох онцлогийг %1$s-р ашиглах боломжгүй. Хэрэв та энэ хэлийг сонговол тэдгээрийг унтраана.</string>
+    <string name="unsupported_language_both_title">Дэлгэц уншигчийг унтраах уу?</string>
+    <string name="unsupported_language_dialog_cancel">Цуцлах</string>
+    <string name="unsupported_language_dialog_turn_off">Унтраах</string>
+    <string name="unsupported_language_select_to_speak_message">Ярихаар сонгох онцлогийг %1$s-р ашиглах боломжгүй. Хэрэв та энэ хэлийг сонговол Ярихаар сонгох онцлогийг унтраана.</string>
+    <string name="unsupported_language_select_to_speak_title">Ярихаар сонгох онцлогийг унтраах уу?</string>
+    <string name="unsupported_language_talkback_message">TalkBack-г %1$s-р ашиглах боломжгүй. Хэрэв та энэ хэлийг сонговол TalkBack-г унтраана.</string>
+    <string name="unsupported_language_talkback_title">Talkback-г унтраах уу?</string>
+    <string name="use_contextual_cursor_title">Magic Pointer-г ашиглах</string>
     <string name="vpn_app_bypass">Сонгосон аппуудыг хасах</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Одоогийн оператор компанийн аппууд</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">VPN-с оператор компанийн %1$d аппыг хасах уу?</string>

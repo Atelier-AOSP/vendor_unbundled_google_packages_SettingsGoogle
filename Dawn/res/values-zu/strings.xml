@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Faka i-akhawunti</string>
     <string name="onboarding_add_location">Faka indawo</string>
+    <string name="onboarding_add_specific_address_v2">Engeza ikheli elithile</string>
     <string name="onboarding_address_confirm_introduction">Qinisekisa ukuthi amakheli akho awakamuva nokuthi anembile, kuhlanganise nalawo ayelondolozwe ngaphambilini. Lokhu kuyadingeka ukuze ukwazi ukuthola izibuyekezo zoshintsho.</string>
     <string name="onboarding_address_error_dialog_message">Lokhu kuzokwenza ukuthi uthole izibuyekezo zoshintsho ezimayelana nohambo lwakho ngesikhathi lapho usasekhaya noma emsebenzini</string>
     <string name="onboarding_address_error_dialog_title">Setha izindawo zasekhaya nezasemsebenzini ukuze uqhubeke</string>
     <string name="onboarding_address_introduction">Lokhu kuzokwenza ukuthi uzithole ngesikhathi izibuyekezo zoshintsho mayelana nohambo lwakho lapho usasekhaya noma emsebenzini.</string>
     <string name="onboarding_address_introduction_link">Funda kabanzi mayelana namakheli akho asekhaya nawasemsebenzini</string>
+    <string name="onboarding_address_introduction_v2">Sebenzisa iGoogle Account efanayo neMaps kanye nekheli elithile ukuze uthole izibuyekezo zokuthutha ngesikhathi lapho usekhaya noma usemsebenzini.</string>
     <string name="onboarding_allset_introduction">Izaziso zesikrini sokukhiya zizoba usizo kakhulu njengoba zifunda uhambo lwakho lokuya emsebenzini.</string>
+    <string name="onboarding_allset_introduction_detailed">Izaziso zesikrini sokukhiya zizoba usizo kakhulu njengoba zifunda uhambo lwakho lokuya emsebenzini. Ungalungisa lawa masethingi noma nini Kumasethingi > Amamodi > Imodi yokuthutha.</string>
     <string name="onboarding_allset_title">Usumi ngomumo!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Funda kabanzi ngezimvume zezindawo</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Ukuze uthole imininingwane ebuyekeziwe yezokuthutha ngohambo olujwayelekile kudivayisi yakho, buyekeza amasethingi akho eGoogle Maps endawo engemuva ukuze athi \"Vumela zonke izikhathi\" nokuthi \"Sebenzisa indawo eqondile.\"</string>
@@ -27,6 +30,7 @@ Ukushintsha le sethingi kungathinta ezinye izakhi zeMaps."</string>
     <string name="onboarding_background_location_negative_title">Indawo engemuva ivuliwe</string>
     <string name="onboarding_background_location_positive_content">Kuvule kumasethingi ukuze uvumele iGoogle ukuba iyithumele ngesikhathi imininingwane yezokuthutha lapho usemsebenzini noma usekhaya.</string>
     <string name="onboarding_background_location_positive_title">Indawo engemuva ivaliwe</string>
+    <string name="onboarding_button_adjust_settings">Lungisa izilungiselelo</string>
     <string name="onboarding_button_close">Vala</string>
     <string name="onboarding_button_done">Kwenziwe</string>
     <string name="onboarding_button_next">Okulandelayo</string>
@@ -34,6 +38,7 @@ Ukushintsha le sethingi kungathinta ezinye izakhi zeMaps."</string>
     <string name="onboarding_button_skip">Yeqa</string>
     <string name="onboarding_button_to_google_wallet">Iya kuGoogle Wallet</string>
     <string name="onboarding_choose_account">Khetha i-akhawunti</string>
+    <string name="onboarding_choose_account_v2">Khetha i-akhawunti</string>
     <string name="onboarding_confirm_location">Qinisekisa ikhaya nendawo yomsebenzi</string>
     <string name="onboarding_confirm_permissions">Qinisekisa amasethingi endawo</string>
     <string name="onboarding_enable_location_dialog_message">Indawo yedivayisi yakho ivaliwe. Yivule ukuze iGoogle ikwazi ukufinyelela emininingwaneni yohambo lwakho olujwayelekile.</string>
@@ -47,6 +52,7 @@ Ukushintsha le sethingi kungathinta ezinye izakhi zeMaps."</string>
     <string name="onboarding_finish_title">Isungula iphrofayela</string>
     <string name="onboarding_get_started">Qala manje</string>
     <string name="onboarding_home_address">Ikheli lasekhaya</string>
+    <string name="onboarding_home_location_v2">Indawo yasekhaya</string>
     <string name="onboarding_introduction_alternative_sentence_content">Faka indawo yasekhaya neyomsebenzi ukuze uyithole ngesikhathi imininingwane ebuyekeziwe yezokuthutha ngohambo lwakho olujwayelekile</string>
     <string name="onboarding_introduction_first_sentence_content">Yenze ibe yinhle indlela ozolujabulela ngayo uhambo lwakho ngemininingwane ebuyekeziwe oyithola bukhoma eskrinini sakho sasekhaya noma esivaliwe</string>
     <string name="onboarding_introduction_first_sentence_title">Kuyashesha futhi akunazihibe</string>
@@ -85,6 +91,7 @@ Lokhu kungaba yinkinga yesikhashana. Zama futhi noma uxhume kwenye inethiwekhi y
     <string name="onboarding_transit_mode_vibrate_only">Ukudlidliza kuphela</string>
     <string name="onboarding_transit_mode_volume_introduction">Lungisa amasethingi evolumu lapho uhamba ngezokuthutha zomphakathi</string>
     <string name="onboarding_work_address">Ikheli lasemsebenzini</string>
+    <string name="onboarding_work_location_v2">Indawo yomsebenzi</string>
     <string name="transit_mode_connectivity_settings_category">Ukuxhumeka lapho ukwezokuthutha</string>
     <string name="transit_mode_footer_introduction">Thola izikhathi zohambo olujwayelekile ezibuyekeziwe ngaphambi kwesikhathi bukhoma, ukubambezeleka, neminye imizila.</string>
     <string name="transit_mode_footer_learn_more_text">Setha izaziso zohambo olujwayelekile</string>

@@ -135,6 +135,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ձայն, ձայնային կառավարում, շարժման խանգարումներ, ձեռք, խոսափող, ձայնային ներածում, թելադրում, խոսել, կառավարում</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Մարտկոց և լիցքավորում</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Ամփոփագիր</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Ամփոփագիր (%s)</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">ԱԲ գեներացրած բովանդակություն</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Մարտկոցի օգտագործման մասին ամփոփագրեր</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Մարտկոցի օգտագործումը և սարքի օգտագործման ժամանակը չեն չափվում, երբ հեռախոսը լիցքավորվում է։
+Մարտկոցի սովորական աշխատաժամանակը հաշվարկվում է վերջին 14 օրվա ձեր ակտիվության հիման վրա։
+Համակարգային հավելվածները կարևոր ծրագրեր են Pixel-ի աշխատանքի համար և չեն կարող անջատվել։ Ամփոփագրերում ներառված են միայն այն հավելվածները, որոնք դուք ակտիվորեն օգտագործում եք։"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Միացրեք «Հարմարվող մարտկոց» գործառույթը</string>
 

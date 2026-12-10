@@ -40,7 +40,7 @@
     <string name="security_settings_face_enroll_error_timeout_dialog_message">مهلت ثبت چهره به پایان رسید. دوباره امتحان کنید.</string>
 
     <!-- Message shown in face enrollment dialog once enrollment is completed -->
-    <string name="security_settings_face_enroll_finish_title">خوب به نظر می‌رسد!</string>
+    <string name="security_settings_face_enroll_finish_title">خوب است!</string>
 
     <!-- Description shown on face settings page. -->
     <string name="security_settings_face_description">‏برای راحتی بیشتر، «قفل‌گشایی با اثر انگشت» را به‌عنوان روش پشتیبان برای مواقعی که ماسک زده‌اید یا در محیط تاریک هستید راه‌اندازی کنید.\n\nچهره شما فقط در دستگاه ذخیره می‌شود و هرگز به Google ارسال نمی‌شود.</string>
@@ -109,7 +109,7 @@
     <string name="three_finger_tap_launch_gemini">‏راه‌اندازی Gemini</string>
 
     <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
-    <string name="accessibility_disability_support_title">‏تماس با «تیم پشتیبانی از ناتوانان در Google»</string>
+    <string name="accessibility_disability_support_title">‏تماس با «پشتیبانی توانیابان Google»</string>
 
     <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
     <string name="hac_disclaimer_message">ممکن است میزان صدا را برای بهبود سازگاری با تله‌کویل‌ها و کاهش نوفه ناخواسته افزایش دهد</string>
@@ -140,6 +140,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">گفتار، دستورات صوتی، حرکت، دست، میکروفون، میکروفون، تایپ صوتی، صحبت، کنترل</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">باتری و شارژ</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">خلاصه</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">خلاصه برای %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">محتوای هوشواره‌ای</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">خلاصه‌های مصرف باتری</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"‏وقتی که تلفن درحال شارژ شدن است، میزان مصرف باتری و مدت تماشای صفحه اندازه‌گیری نمی‌شوند.
+عمر معمول باتری براساس فعالیت ۱۴ روز گذشته شما محاسبه می‌شود.
+برنامه‌های سیستم برای Pixel شما نرم‌افزار ضروری هستند و نمی‌توان آن‌ها را خاموش کرد. برای ساده‌سازی، خلاصه‌ها فقط شامل برنامه‌هایی هستند که به‌طور فعال استفاده می‌کنید."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">روشن کردن «باتری تطبیق‌پذیر»</string>
@@ -224,7 +241,7 @@
     <string name="rtt_settings_title">‏نوشتار هم‌زمان (RTT)</string>
 
     <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
-    <string name="rtt_settings_no_visible">نمایان نیست</string>
+    <string name="rtt_settings_no_visible">غیرقابل‌رؤیت</string>
 
     <!-- Subtext for showing the option of RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_visible_during_call">نمایان درحین تماس</string>
@@ -242,22 +259,22 @@
     <string name="show_stylus_pointer_icon">اجازه دادن به برنامه‌ها برای نمایش اشاره‌گر درحین نگه داشتن اشاره‌گر</string>
 
     <!-- Title on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_watch_issue_card_title">‏«احراز هویت» و Pixel Watch</string>
+    <string name="identity_check_watch_issue_card_title">‏«بررسی هویت» و Pixel Watch</string>
 
     <!-- Summary on issue card for Identity Check in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_watch_issue_card_summary">‏اگر Pixel Watch را متصل کنید، «احراز هویت» روش‌های بیشتری برای درستی‌سنجی هویت شما اضافه می‌کند تا از دسترسی ناخواسته به برنامه‌ها جلوگیری شود</string>
+    <string name="identity_check_watch_issue_card_summary">‏اگر Pixel Watch را متصل کنید، «بررسی هویت» روش‌های بیشتری برای درستی‌سنجی هویت شما اضافه می‌کند تا از دسترسی ناخواسته به برنامه‌ها جلوگیری شود</string>
 
     <!-- Title for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_watch_promo_card_title">‏«احراز هویت» و Pixel Watch</string>
+    <string name="identity_check_watch_promo_card_title">‏«بررسی هویت» و Pixel Watch</string>
 
     <!-- Summary for Identity Check promo card in Safety Center (watch-specific) [CHAR LIMIT=NONE] -->
-    <string name="identity_check_promo_card_watch_summary">‏به‌روزرسانی‌ها: &lt;ul&gt;&lt;li&gt;با متصل کردن Pixel Watch 3 یا مدل‌های جدیدتر، می‌توانید وقتی‌که در جای مطمئنی نیستید از زیست‌سنجشی یا پین خود برای دسترسی به برنامه‌ها استفاده کنید. &lt;/li&gt;&lt;li&gt;به مرور زمان، «احراز هویت» ممکن است روش‌های بیشتری برای درستی‌سنجی کردن هویت شما و ایمن نگه داشتن برنامه‌ها در دستگاهتان اضافه کند. &lt;a href=https://support.google.com/android?p=identity_check&gt;درباره زمان و مکانی که محافظت می‌شوید بیشتر بدانید&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="identity_check_promo_card_watch_summary">‏به‌روزرسانی‌ها: &lt;ul>&lt;li>با متصل کردن Pixel Watch 3 یا مدل‌های جدیدتر، می‌توانید وقتی که در جای مطمئنی نیستید از زیست‌سنجشی یا پین خود برای دسترسی به برنامه‌ها استفاده کنید. &lt;/li>&lt;li>به مرور زمان، «بررسی هویت» ممکن است روش‌های بیشتری برای درستی‌سنجی کردن هویت شما و ایمن نگه داشتن برنامه‌ها در دستگاهتان اضافه کند. &lt;a href=https://support.google.com/android?p=identity_check>درباره زمان و مکانی که محافظت می‌شوید بیشتر بدانید&lt;/a>&lt;/li>&lt;/ul></string>
 
     <!-- Title for promo notification for Identity Check integration with watch ranging -->
-    <string name="identity_check_watch_notification_title">‏«احراز هویت» و Pixel Watch</string>
+    <string name="identity_check_watch_notification_title">‏«بررسی هویت» و Pixel Watch</string>
 
     <!-- Summary for promo notification for Identity Check integration with watch ranging -->
-    <string name="identity_check_watch_notification_summary">‏اگر Pixel Watch را متصل کنید، «احراز هویت» روش‌های بیشتری برای درستی‌سنجی هویت شما اضافه می‌کند تا از دسترسی ناخواسته به برنامه‌ها جلوگیری شود</string>
+    <string name="identity_check_watch_notification_summary">‏اگر Pixel Watch را متصل کنید، «بررسی هویت» روش‌های بیشتری برای درستی‌سنجی هویت شما اضافه می‌کند تا از دسترسی ناخواسته به برنامه‌ها جلوگیری شود</string>
 
     <!-- Safety Center app security subpage summary [CHAR LIMIT=NONE] -->
     <string name="safety_center_app_security_summary">‏اسکن «سپر ایمنی Play» روشن است</string>

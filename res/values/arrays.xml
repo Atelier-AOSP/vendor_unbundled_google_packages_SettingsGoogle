@@ -35,12 +35,6 @@
     <string-array name="config_preinstalled_dream_components"/>
     <array name="face_enroll_primary_buckets"/>
 
-    <string-array name="face_unlock_bypass">
-        <item>.surfaceContainer:@sud_system_surface_container_light</item>
-        <item>.primary:@sud_system_primary_light</item>
-        <item>.onSecondary:@sud_system_on_secondary_light</item>
-        <item>.outline:@sud_system_outline_light</item>
-    </string-array>
 
     <string-array name="global_locales" translatable="false">
         <item>en</item>

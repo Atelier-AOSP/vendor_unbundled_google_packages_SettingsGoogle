@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/end_icon"
+    android:layout_width="@dimen/app_bypass_end_button_size"
+    android:layout_height="@dimen/app_bypass_end_button_size"
+    android:layout_marginStart="@dimen/app_bypass_end_button_margin_start"
+    android:paddingStart="@dimen/app_bypass_end_button_icon_padding"
+    android:paddingEnd="@dimen/app_bypass_end_button_icon_padding"
+    android:clickable="true"
+    android:focusable="true"/>

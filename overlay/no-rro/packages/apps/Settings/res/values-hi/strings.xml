@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">अगली स्क्रीन पर, अपने चेहरे को हर तरफ़ से कैप्चर करने के लिए सिर घुमाएं</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">कमज़ोर नज़र या सिर हिलने की समस्या वाले लोगों के लिए सेट अप करें</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">कमज़ोर नज़र या गर्दन न घुमा पाने वालों के लिए</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">आंखें खुली रखना ज़रूरी है</string>
@@ -97,7 +97,7 @@
     <string name="wifi_subscription_summary">OpenRoaming की सदस्यता देखें या बदलें</string>
 
     <!-- Dark theme screen, description of Dark theme feature. [CHAR LIMIT=NONE] -->
-    <string name="dark_ui_text_force_invert">गहरे रंग वाले बैकग्राउंड का इस्तेमाल करें, ताकि बैटरी कम खर्च हो और स्क्रीन की तरफ़ देखने पर कोई परेशानी न हो. अगर आपने कोई शेड्यूल सेट किया है, तो स्क्रीन बंद होने पर उसके हिसाब से थीम बदलती रहेगी.</string>
+    <string name="dark_ui_text_force_invert">गहरे रंग वाले बैकग्राउंड का इस्तेमाल करें, ताकि बैटरी कम खर्च हो और स्क्रीन आसानी से देखी जा सके. अगर आपने कोई शेड्यूल सेट किया है, तो स्क्रीन बंद होने पर उस शेड्यूल के हिसाब से थीम बदल जाएगी.</string>
 
     <!-- Summary for the top level wallpapers settings [CHAR LIMIT=NONE]-->
     <string name="wallpaper_dashboard_summary">रंग, थीम वाले आइकॉन, ऐप्लिकेशन ग्रिड</string>
@@ -112,7 +112,7 @@
     <string name="three_finger_tap_launch_gemini">Gemini को लॉन्च करें</string>
 
     <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
-    <string name="accessibility_disability_support_title">दिव्यांगों के लिए Google सहायता टीम से संपर्क करें</string>
+    <string name="accessibility_disability_support_title">"'दिव्यांगों के लिए Google सहायता टीम' से संपर्क करें"</string>
 
     <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
     <string name="hac_disclaimer_message">टेलीकॉइल के साथ काम करने की सुविधा को बेहतर बनाने और आस-पास के शोर को कम करने के लिए, आवाज़ को बढ़ा सकता है</string>
@@ -140,6 +140,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">वॉइस, आवाज़ से कंट्रोल करना, मोटर, हाथ, माइक, माइक्रोफ़ोन, लिखवाना, बात करना, कंट्रोल</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">बैटरी और चार्ज की स्थिति</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">खास जानकारी</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s की खास जानकारी</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">एआई से बनाया गया कॉन्टेंट</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">बैटरी खर्च की खास जानकारी</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"फ़ोन चार्ज होने के दौरान, बैटरी खर्च और स्क्रीन टाइम का आकलन नहीं किया जाता.
+सामान्य बैटरी लाइफ़ का आकलन आपके पिछले 14 दिनों की गतिविधि के आधार पर किया जाता है.
+आपके Pixel के लिए सिस्टम ऐप्लिकेशन ज़रूरी हैं, इसलिए इन्हें बंद नहीं किया जा सकता. आसान शब्दों में कहें, तो खास जानकारी में सिर्फ़ वही ऐप्लिकेशन शामिल किए जाते हैं जिन्हें लगातार इस्तेमाल किया जाता है."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ज़रूरत के हिसाब से बैटरी के इस्तेमाल की सुविधा चालू करें</string>

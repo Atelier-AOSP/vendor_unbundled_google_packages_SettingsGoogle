@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Pievienot kontu</string>
     <string name="onboarding_add_location">Pievienot atrašanās vietu</string>
+    <string name="onboarding_add_specific_address_v2">Pievienot konkrētu adresi</string>
     <string name="onboarding_address_confirm_introduction">Apstipriniet, ka jūsu adreses ir aktuālas un precīzas, tostarp iepriekš saglabātās. Tas ir nepieciešams, lai sniegtu jums sabiedriskā transporta informāciju.</string>
     <string name="onboarding_address_error_dialog_message">Tādējādi varēsiet savlaicīgi saņemt informāciju par sabiedrisko transportu ikdienas braucieniem, kamēr vēl atradīsieties mājās vai darbā.</string>
     <string name="onboarding_address_error_dialog_title">Lai turpinātu, iestatiet mājas un darba atrašanās vietu</string>
     <string name="onboarding_address_introduction">Tādējādi varēsiet savlaicīgi saņemt informāciju par sabiedrisko transportu ikdienas braucieniem, kamēr vēl atradīsieties mājās vai darbā.</string>
     <string name="onboarding_address_introduction_link">Uzzināt vairāk par mājas un darbavietas adresi</string>
+    <string name="onboarding_address_introduction_v2">Izmantojiet to pašu Google kontu, ko izmantojat pakalpojumā Maps, un konkrētu adresi, lai saņemtu savlaicīgus atjauninājumus par sabiedrisko transportu, kad atrodaties mājās vai darbā.</string>
     <string name="onboarding_allset_introduction">Bloķēšanas ekrānā rādītie paziņojumi kļūs noderīgāki, jo tie apgūs informāciju par jūsu ikdienas braucieniem.</string>
+    <string name="onboarding_allset_introduction_detailed">Bloķēšanas ekrānā rādītie paziņojumi kļūs noderīgāki, jo tie apgūs informāciju par jūsu ikdienas braucieniem. Jebkurā laikā varat pielāgot šos iestatījumus sadaļā Iestatījumi > Režīmi > Sabiedriskā transporta režīms.</string>
     <string name="onboarding_allset_title">Gatavs!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Uzzināt vairāk par atrašanās vietas atļaujām</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Lai saņemtu sabiedriskā transporta maršrutu atjauninājumus savā ierīcē, atjauniniet Google Maps atrašanās vietas datu fonā iestatījumus, atlasot “Vienmēr atļaut” un “Izmantot precīzu atrašanās vietu”.</string>
@@ -27,6 +30,7 @@ Mainot šo iestatījumu, var tikt ietekmētas citas pakalpojuma Maps funkcijas."
     <string name="onboarding_background_location_negative_title">Piekļuve atrašanās vietas datiem fonā ir atļauta</string>
     <string name="onboarding_background_location_positive_content">Iestatījumos ieslēdziet šo iespēju, lai Google varētu laikus nosūtīt informāciju par sabiedrisko transportu, kad atradīsieties mājās vai darbā.</string>
     <string name="onboarding_background_location_positive_title">Piekļuve atrašanās vietas datiem fonā nav atļauta</string>
+    <string name="onboarding_button_adjust_settings">Pielāgot iestatījumus</string>
     <string name="onboarding_button_close">Aizvērt</string>
     <string name="onboarding_button_done">Gatavs</string>
     <string name="onboarding_button_next">Tālāk</string>
@@ -34,6 +38,7 @@ Mainot šo iestatījumu, var tikt ietekmētas citas pakalpojuma Maps funkcijas."
     <string name="onboarding_button_skip">Izlaist</string>
     <string name="onboarding_button_to_google_wallet">Pāriet uz lietotni Google maks</string>
     <string name="onboarding_choose_account">Izvēlieties kontu</string>
+    <string name="onboarding_choose_account_v2">Konta izvēle</string>
     <string name="onboarding_confirm_location">Apstipriniet mājas un darba atrašanās vietas</string>
     <string name="onboarding_confirm_permissions">Apstipriniet atrašanās vietas iestatījumus</string>
     <string name="onboarding_enable_location_dialog_message">Ierīces atrašanās vietas noteikšana ir izslēgta. Ieslēdziet to, lai Google varētu piekļūt jūsu ikdienas braucienu informācijai.</string>
@@ -47,6 +52,7 @@ Mainot šo iestatījumu, var tikt ietekmētas citas pakalpojuma Maps funkcijas."
     <string name="onboarding_finish_title">Notiek profila izveide</string>
     <string name="onboarding_get_started">Sākt darbu</string>
     <string name="onboarding_home_address">Mājas adrese</string>
+    <string name="onboarding_home_location_v2">Mājas atrašanās vieta</string>
     <string name="onboarding_introduction_alternative_sentence_content">Iestatiet mājas un darba atrašanās vietu, lai laikus saņemtu informāciju par saviem ikdienas braucieniem sabiedriskajā transportā.</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizējiet savu sabiedriskā transporta izmantošanas pieredzi, izmantojot reāllaika atjauninājumus sākuma ekrānā un bloķēšanas ekrānā.</string>
     <string name="onboarding_introduction_first_sentence_title">Ātri un vienkārši</string>
@@ -85,6 +91,7 @@ Tā varētu būt īslaicīga problēma. Mēģiniet vēlreiz vai izveidojiet savi
     <string name="onboarding_transit_mode_vibrate_only">Tikai vibrācija</string>
     <string name="onboarding_transit_mode_volume_introduction">Pielāgojiet skaļuma iestatījumus, atrodoties sabiedriskajā transportā.</string>
     <string name="onboarding_work_address">Darba adrese</string>
+    <string name="onboarding_work_location_v2">Darba atrašanās vieta</string>
     <string name="transit_mode_connectivity_settings_category">Savienojamība, atrodoties ceļā</string>
     <string name="transit_mode_footer_introduction">Sekojiet līdzi ikdienas braucienu informācijai, saņemot reāllaika atjauninājumus par izbraukšanas laikiem, kavējumiem un alternatīviem maršrutiem.</string>
     <string name="transit_mode_footer_learn_more_text">Iestatīt paziņojumus par ikdienas braucieniem</string>

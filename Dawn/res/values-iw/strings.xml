@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">הוספת חשבון</string>
     <string name="onboarding_add_location">הוספת מיקום</string>
+    <string name="onboarding_add_specific_address_v2">הוספת כתובת ספציפית</string>
     <string name="onboarding_address_confirm_introduction">כדי שנוכל לתת לך מידע מדויק על תחבורה ציבורית, חשוב לוודא שכל הכתובות ששמורות כאן עדכניות.</string>
     <string name="onboarding_address_error_dialog_message">כך נוכל לשלוח לך עדכונים בזמן אמת על הנסיעה היומית בתחבורה הציבורית, גם אם עוד לא יצאת לדרך</string>
     <string name="onboarding_address_error_dialog_title">כדי להמשיך, צריך להגדיר את מיקומי הבית והעבודה</string>
     <string name="onboarding_address_introduction">קבלת עדכונים בזמן אמת על הנסיעה היומית בתחבורה הציבורית — עוד לפני שיוצאים לדרך.</string>
     <string name="onboarding_address_introduction_link">מידע נוסף על כתובות הבית והעבודה</string>
+    <string name="onboarding_address_introduction_v2">‏כדי לקבל עדכונים בזמן אמת על תחבורה ציבורית כשנמצאים בבית או בעבודה, צריך להשתמש באותו חשבון Google כמו במפות Google ובכתובת ספציפית.</string>
     <string name="onboarding_allset_introduction">ההתראות במסך הנעילה יהיו שימושיות יותר ככל שהמערכת תלמד את אופי הנסיעה היומית שלך.</string>
+    <string name="onboarding_allset_introduction_detailed">‏ההתראות במסך הנעילה יהיו שימושיות יותר ככל שהמערכת תלמד את אופי הנסיעה היומית שלך. תמיד אפשר לשנות את ההגדרות האלה ב\"הגדרות\" > \"מצבים\" > \"מצב תחב\"צ\".</string>
     <string name="onboarding_allset_title">הכול מוכן!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">מידע נוסף על הרשאות המיקום</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">‏כדי לקבל עדכונים במכשיר שלך לגבי נסיעות יומיות בתחבורה ציבורית, צריך לעדכן את הגדרות המיקום ברקע של מפות Google ל\"כן, כל הזמן\" ול\"שימוש במיקום מדויק\".</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">המיקום מופעל ברקע</string>
     <string name="onboarding_background_location_positive_content">‏כדי לקבל מ-Google מידע בזמן אמת על תחבורה ציבורית לפני שיוצאים לדרך, צריך להפעיל את התכונה הזו בהגדרות.</string>
     <string name="onboarding_background_location_positive_title">המיקום ברקע מושבת</string>
+    <string name="onboarding_button_adjust_settings">התאמת ההגדרות</string>
     <string name="onboarding_button_close">סגירה</string>
     <string name="onboarding_button_done">סיום</string>
     <string name="onboarding_button_next">הבא</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">דילוג</string>
     <string name="onboarding_button_to_google_wallet">‏אל Google Wallet</string>
     <string name="onboarding_choose_account">בחירת חשבון</string>
+    <string name="onboarding_choose_account_v2">בחירת חשבון</string>
     <string name="onboarding_confirm_location">אישור המיקומים של הבית והעבודה</string>
     <string name="onboarding_confirm_permissions">אישור הגדרות המיקום</string>
     <string name="onboarding_enable_location_dialog_message">‏המיקום של המכשיר מושבת. עליך להפעיל אותו כדי ש-Google תוכל לגשת לפרטי הנסיעה היומית שלך.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">המערכת יוצרת פרופיל</string>
     <string name="onboarding_get_started">שנתחיל?</string>
     <string name="onboarding_home_address">כתובת מגורים</string>
+    <string name="onboarding_home_location_v2">מיקום הבית</string>
     <string name="onboarding_introduction_alternative_sentence_content">כדי לקבל עדכוני תחבורה ציבורית בזמן אמת צריך להגדיר את מיקומי הבית והעבודה.</string>
     <string name="onboarding_introduction_first_sentence_content">עדכונים בזמן אמת במסך הבית ובמסך הנעילה — לנסיעה נוחה יותר בתחבורה הציבורית</string>
     <string name="onboarding_introduction_first_sentence_title">מהירות ופשטות</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">רטט בלבד</string>
     <string name="onboarding_transit_mode_volume_introduction">הגדרות עוצמת הקול בזמן הנסיעה בתחבורה ציבורית</string>
     <string name="onboarding_work_address">כתובת בעבודה</string>
+    <string name="onboarding_work_location_v2">מיקום העבודה</string>
     <string name="transit_mode_connectivity_settings_category">קישוריות במהלך הנסיעה בתחבורה ציבורית</string>
     <string name="transit_mode_footer_introduction">רוצה להתעדכן בזמן אמת לגבי שעות יציאה, עיכובים ומסלולים חלופיים לנסיעה היומית?</string>
     <string name="transit_mode_footer_learn_more_text">הגדרת התראות לנסיעות יומיות</string>

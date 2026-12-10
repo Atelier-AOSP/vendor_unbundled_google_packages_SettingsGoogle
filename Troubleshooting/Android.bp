@@ -1,0 +1,15 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Wi-Fi auto connection and selection screens that Pixel Troubleshooting
+// starts, R package com.google.android.settings.troubleshooting.
+android_library {
+    name: "SettingsGoogle-Troubleshooting",
+    srcs: ["src/**/*.kt"],
+    use_resource_processor: true,
+    static_libs: [
+        "Settings-core",
+    ],
+    manifest: "AndroidManifest.xml",
+}

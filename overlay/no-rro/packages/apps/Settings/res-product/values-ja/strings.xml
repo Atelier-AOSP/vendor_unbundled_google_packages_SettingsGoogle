@@ -19,7 +19,7 @@
     <string name="security_settings_face_enroll_introduction_message" product="tablet">顔認証を使用して、タブレットのロック解除や本人確認（アプリへのログインや購入の承認など）を行います。</string>
 
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_looking" product="default">スマートフォンの画面を見た際に、意図していなくてもロックが解除されることがあります。よく似た人（双子など）であったり、あなたの顔にスマートフォンを近づけられたりした場合も、ロックが解除されることがあります。</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">スマートフォンの画面を見た際に、意図していなくてもロックが解除されることがあります。よく似た人（双子など）が操作した場合や、顔にスマートフォンを向けられた場合も、ロックが解除されることがあります。</string>
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">タブレットの画面を見た際に、意図していなくてもロックが解除されることがあります。よく似た人（双子など）であったり、あなたの顔にタブレットを近づけられたりした場合も、ロックが解除されることがあります。</string>
 
@@ -102,7 +102,7 @@
     <string name="smart_battery_summary" product="tablet">自動調整バッテリー機能は、タブレットの使用状況を認識して、アプリによるバッテリーの使用方法を継続的に最適化します。バッテリーを長持ちさせるために、パフォーマンスが制限されたり、通知が遅れたりすることがあります。</string>
 
     <!-- Title for Display settings [CHAR LIMIT=30] -->
-    <string name="display_settings" product="default">ディスプレイとタップ</string>
+    <string name="display_settings" product="default">ディスプレイとタッチ</string>
 
     <!-- Introduction title shown in face enrollment when when asking for parental consent for the face unlock feature [CHAR LIMIT=40] -->
     <string name="security_settings_face_enroll_consent_introduction_title" product="default">顔認証を許可する</string>
@@ -111,7 +111,7 @@
     <string name="security_settings_face_enroll_introduction_title" product="default">顔認証を設定する</string>
 
     <!-- Footer learn more description shown on face settings page. -->
-    <string name="security_settings_face_footer_learn_more_description" product="default">顔認証の詳細をご確認ください</string>
+    <string name="security_settings_face_footer_learn_more_description" product="default">顔認証の詳細</string>
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">指が濡れているときや冷たいときの代替手段として、顔認証を設定しておくと便利です。\n\n指紋はデバイスにのみ保存され、Google に送信されることはありません。</string>

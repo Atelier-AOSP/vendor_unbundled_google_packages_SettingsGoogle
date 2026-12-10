@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/ThemeOverlay.Material3.DynamicColors.DayNight"
+    android:id="@+id/circular_progress_loader"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:id="@+id/content_group"
+            android:focusable="true"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:importantForAccessibility="yes">
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:id="@+id/progress_preference_circular"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:tint="?android:attr/colorAccent"
+                android:indeterminate="true"
+                app:indicatorSize="40dp"
+                style="@style/Widget.Material3Expressive.CircularProgressIndicator"/>
+            <TextView
+                android:textAppearance="@style/TextAppearance.Material3.DisplaySmall"
+                android:textColor="?attr/colorOnSurface"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:id="@+id/progress_preference_text"
+                android:paddingTop="@dimen/progress_loader_padding_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="2"
+                android:fontFamily="google-sans"
+                android:paddingStart="@dimen/progress_loader_padding_start"
+                android:paddingEnd="@dimen/progress_loader_padding_end"
+                android:accessibilityLiveRegion="polite"/>
+        </LinearLayout>
+        <View
+            android:id="@+id/toolbar_spacer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

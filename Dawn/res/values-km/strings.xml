@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">បញ្ចូល​គណនី</string>
     <string name="onboarding_add_location">បញ្ចូលទីតាំង</string>
+    <string name="onboarding_add_specific_address_v2">បញ្ចូលអាសយដ្ឋានជាក់លាក់</string>
     <string name="onboarding_address_confirm_introduction">បញ្ជាក់ថាអាសយដ្ឋានរបស់អ្នកមានបច្ចុប្បន្នភាព និងត្រឹមត្រូវ រួមទាំងអាសយដ្ឋានដែលបានរក្សាទុកពីមុន។ ចាំបាច់ត្រូវធ្វើបែបនេះ ដើម្បីផ្ដល់ព័ត៌មានថ្មីៗអំពីមធ្យោបាយសាធារណៈដល់អ្នក។</string>
     <string name="onboarding_address_error_dialog_message">ទម្រង់នេះនឹងអាចឱ្យអ្នកទទួលបានព័ត៌មានថ្មីៗអំពីមធ្យោបាយសាធារណៈអំពីការធ្វើដំណើរជាប្រចាំរបស់អ្នកទាន់ពេលវេលា នៅពេលអ្នកនៅផ្ទះ ឬកន្លែងធ្វើការនៅឡើយ</string>
     <string name="onboarding_address_error_dialog_title">កំណត់ទីតាំងផ្ទះ និងទីតាំងធ្វើការ ដើម្បីបន្ត</string>
     <string name="onboarding_address_introduction">ទម្រង់នេះនឹងអាចឱ្យអ្នកទទួលបានព័ត៌មានថ្មីៗអំពីមធ្យោបាយសាធារណៈអំពីការធ្វើដំណើរជាប្រចាំរបស់អ្នកទាន់ពេលវេលា នៅពេលអ្នកនៅផ្ទះ ឬកន្លែងធ្វើការនៅឡើយ។</string>
     <string name="onboarding_address_introduction_link">ស្វែងយល់បន្ថែមអំពីអាសយដ្ឋានផ្ទះ និងកន្លែងធ្វើការរបស់អ្នក</string>
+    <string name="onboarding_address_introduction_v2">ប្រើគណនី Google តែមួយជាមួយកម្មវិធីផែនទី និងអាសយដ្ឋានជាក់លាក់ ដើម្បីទទួលបានព័ត៌មានថ្មីៗអំពីមធ្យោបាយសាធារណៈទាន់ពេលវេលា នៅពេលអ្នកនៅផ្ទះ ឬកន្លែងធ្វើការ។</string>
     <string name="onboarding_allset_introduction">ការជូនដំណឹងនៅលើអេក្រង់ចាក់សោនឹងកាន់តែមានប្រយោជន៍ នៅពេលដឹងអំពីការធ្វើដំណើរជាប្រចាំរបស់អ្នក។</string>
+    <string name="onboarding_allset_introduction_detailed">ការជូនដំណឹងនៅលើអេក្រង់ចាក់សោនឹងកាន់តែមានប្រយោជន៍ នៅពេលដឹងអំពីការធ្វើដំណើរជាប្រចាំរបស់អ្នក។ អ្នកអាចកែតម្រូវការកំណត់ទាំងនេះនៅពេលណាក៏បាននៅក្នុង ការកំណត់ > មធ្យោបាយ > មធ្យោបាយសាធារណៈ។</string>
     <string name="onboarding_allset_title">រួចរាល់​អស់ហើយ!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ស្វែងយល់បន្ថែមអំពីការអនុញ្ញាតឱ្យចូលប្រើទីតាំង</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">ដើម្បីទទួលបានព័ត៌មានថ្មីៗអំពីការធ្វើដំណើរជាប្រចាំតាមមធ្យោបាយសាធារណៈនៅលើឧបករណ៍របស់អ្នក សូមធ្វើបច្ចុប្បន្នភាពការ​កំណត់​ទីតាំង​នៅ​ផ្ទៃខាងក្រោយនៃ Google ផែនទីរបស់អ្នកទៅ \"អនុញ្ញាត​គ្រប់ពេល\" និង \"ប្រើទីតាំងជាក់លាក់\"។</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">ទីតាំងនៅ​ផ្ទៃខាងក្រោយត្រូវបានបើក</string>
     <string name="onboarding_background_location_positive_content">បើកនៅក្នុងការកំណត់ ដើម្បីអនុញ្ញាតឱ្យ Google ផ្ញើព័ត៌មានអំពីមធ្យោបាយសាធារណៈទាន់ពេលវេលា នៅពេលអ្នកនៅផ្ទះ ឬកន្លែងធ្វើការ។</string>
     <string name="onboarding_background_location_positive_title">ទីតាំងផ្ទៃខាងក្រោយត្រូវបានបិទ</string>
+    <string name="onboarding_button_adjust_settings">កែ​តម្រូវ​ការកំណត់</string>
     <string name="onboarding_button_close">បិទ</string>
     <string name="onboarding_button_done">រួចរាល់</string>
     <string name="onboarding_button_next">បន្ទាប់</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">រំលង</string>
     <string name="onboarding_button_to_google_wallet">ចូលទៅកាន់ Google Wallet</string>
     <string name="onboarding_choose_account">ជ្រើសរើសគណនី</string>
+    <string name="onboarding_choose_account_v2">ជ្រើសរើស​គណនី</string>
     <string name="onboarding_confirm_location">បញ្ជាក់ទីតាំង​ធ្វើការ និងទីតាំងផ្ទះ</string>
     <string name="onboarding_confirm_permissions">បញ្ជាក់ការ​កំណត់​ទីតាំង</string>
     <string name="onboarding_enable_location_dialog_message">ទីតាំងឧបករណ៍របស់អ្នកត្រូវបានបិទ។ សូមបើកវា ដើម្បីឱ្យ Google អាចចូលប្រើព័ត៌មានលម្អិតអំពីការធ្វើដំណើរជាប្រចាំរបស់អ្នក។</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">កំពុងបង្កើត​កម្រងព័ត៌មាន</string>
     <string name="onboarding_get_started">ចាប់ផ្ដើម</string>
     <string name="onboarding_home_address">អាសយដ្ឋានផ្ទះ</string>
+    <string name="onboarding_home_location_v2">ទីតាំង​ផ្ទះ</string>
     <string name="onboarding_introduction_alternative_sentence_content">កំណត់ទីតាំង​ធ្វើការ និងទីតាំងផ្ទះដើម្បីទទួលព័ត៌មានថ្មីៗអំពីមធ្យោបាយសាធារណៈទាន់ពេលវេលាពាក់ព័ន្ធនឹងការធ្វើដំណើរជាប្រចាំរបស់អ្នក</string>
     <string name="onboarding_introduction_first_sentence_content">បង្កើនប្រសិទ្ធភាពបទពិសោធមធ្យោបាយសាធារណៈរបស់អ្នកតាមរយៈព័ត៌មានថ្មីៗក្នុងពេលជាក់ស្ដែងនៅលើអេក្រង់ចាក់សោ និងអេក្រង់ដើមរបស់អ្នក</string>
     <string name="onboarding_introduction_first_sentence_title">លឿន និងរលូន</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">ញ័រតែប៉ុណ្ណោះ</string>
     <string name="onboarding_transit_mode_volume_introduction">កែតម្រូវការកំណត់កម្រិតសំឡេង ពេលអ្នកកំពុងធ្វើដំណើរតាមមធ្យោបាយសាធារណៈ</string>
     <string name="onboarding_work_address">អាសយដ្ឋាន​កន្លែង​ធ្វើការ</string>
+    <string name="onboarding_work_location_v2">ទីតាំង​ធ្វើការ</string>
     <string name="transit_mode_connectivity_settings_category">ការតភ្ជាប់នៅអំឡុងពេលធ្វើដំណើរ</string>
     <string name="transit_mode_footer_introduction">ទទួលបានដំណឹងជាមុនអំពីការធ្វើដំណើរជាប្រចាំរបស់អ្នកជាមួយនឹងព័ត៌មានថ្មីៗក្នុងពេលជាក់ស្ដែងពាក់ព័ន្ធនឹងពេលវេលាចេញដំណើរ ការពន្យារពេល និងផ្លូវជំនួស។</string>
     <string name="transit_mode_footer_learn_more_text">រៀបចំការ​ជូនដំណឹងអំពីការធ្វើដំណើរជាប្រចាំ</string>

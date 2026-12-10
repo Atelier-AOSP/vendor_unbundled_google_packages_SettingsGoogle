@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">Adaugă un cont</string>
     <string name="onboarding_add_location">Adaugă o locație</string>
+    <string name="onboarding_add_specific_address_v2">Adaugă o adresă specifică</string>
     <string name="onboarding_address_confirm_introduction">Confirmă că adresele sunt actuale și exacte, inclusiv cele salvate anterior. Acțiunea este necesară pentru a-ți trimite actualizări privind transportul public.</string>
     <string name="onboarding_address_error_dialog_message">Astfel, vei primi actualizări în timp util despre transportul public pentru navetă când ești încă acasă sau la serviciu</string>
     <string name="onboarding_address_error_dialog_title">Setează locațiile de acasă și de serviciu pentru a continua</string>
     <string name="onboarding_address_introduction">Astfel, vei primi actualizări în timp util despre transportul public pentru navetă când ești încă acasă sau la serviciu.</string>
     <string name="onboarding_address_introduction_link">Află mai multe despre adresele de acasă și de serviciu</string>
+    <string name="onboarding_address_introduction_v2">Folosește același Cont Google ca Maps și o anumită adresă pentru a primi actualizări la timp privind transportul public când ești acasă sau la serviciu.</string>
     <string name="onboarding_allset_introduction">Notificările de pe ecranul de blocare vor deveni mai utile pe măsură ce învață detalii despre naveta ta.</string>
+    <string name="onboarding_allset_introduction_detailed">Notificările de pe ecranul de blocare vor deveni mai utile pe măsură ce învață detalii despre naveta ta. Poți ajusta oricând aceste setări în Setări > Moduri > Modul Transport în comun.</string>
     <string name="onboarding_allset_title">Gata!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">Află mai multe despre permisiunile pentru locație</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">Pentru a primi actualizări privind naveta cu transportul public pe dispozitiv, actualizează setările de accesare a locației în fundal pentru Google Maps la Permite întotdeauna și Folosește locația exactă.</string>
@@ -27,6 +30,7 @@ Modificarea acestei setări poate afecta alte funcții Maps."</string>
     <string name="onboarding_background_location_negative_title">Accesarea locației în fundal este activată</string>
     <string name="onboarding_background_location_positive_content">Activează în Setări pentru a permite ca Google să-ți trimită la timp informații privind transportul public când ești acasă sau la serviciu.</string>
     <string name="onboarding_background_location_positive_title">Accesarea locației în fundal: dezactivată</string>
+    <string name="onboarding_button_adjust_settings">Modifică setările</string>
     <string name="onboarding_button_close">Închide</string>
     <string name="onboarding_button_done">Gata</string>
     <string name="onboarding_button_next">Înainte</string>
@@ -34,6 +38,7 @@ Modificarea acestei setări poate afecta alte funcții Maps."</string>
     <string name="onboarding_button_skip">Omite</string>
     <string name="onboarding_button_to_google_wallet">Accesează Portofelul Google</string>
     <string name="onboarding_choose_account">Alege un cont</string>
+    <string name="onboarding_choose_account_v2">Alege un cont</string>
     <string name="onboarding_confirm_location">Confirmă locațiile de acasă și de la serviciu</string>
     <string name="onboarding_confirm_permissions">Confirmă setările privind locația</string>
     <string name="onboarding_enable_location_dialog_message">Locația dispozitivului este dezactivată. Activeaz-o pentru ca Google să-ți poată accesa detaliile navetei.</string>
@@ -47,6 +52,7 @@ Modificarea acestei setări poate afecta alte funcții Maps."</string>
     <string name="onboarding_finish_title">Se creează profilul</string>
     <string name="onboarding_get_started">Începe</string>
     <string name="onboarding_home_address">Adresa de acasă</string>
+    <string name="onboarding_home_location_v2">Adresa de acasă</string>
     <string name="onboarding_introduction_alternative_sentence_content">Setează locațiile de acasă și de serviciu pentru a primi actualizări în timp util despre transportul public pentru navetă</string>
     <string name="onboarding_introduction_first_sentence_content">Optimizează-ți experiența cu transportul public cu actualizări în timp real pe ecranul de pornire și de blocare</string>
     <string name="onboarding_introduction_first_sentence_title">Rapid și fără probleme</string>
@@ -85,6 +91,7 @@ Poate fi o problemă temporară. Încearcă din nou sau conectează-te la altă 
     <string name="onboarding_transit_mode_vibrate_only">Doar vibrații</string>
     <string name="onboarding_transit_mode_volume_introduction">Ajustează setările de volum când ești în transport public</string>
     <string name="onboarding_work_address">Adresa de serviciu</string>
+    <string name="onboarding_work_location_v2">Adresa de serviciu</string>
     <string name="transit_mode_connectivity_settings_category">Conectivitatea în timpul transportului public</string>
     <string name="transit_mode_footer_introduction">Fii la curent cu naveta cu actualizări în timp real despre orele de plecare, întârzieri și traseele alternative.</string>
     <string name="transit_mode_footer_learn_more_text">Configurează notificările privind naveta</string>

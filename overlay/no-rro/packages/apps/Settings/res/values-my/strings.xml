@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">အသံ၊ အသံဖြင့် ထိန်းချုပ်ရန်၊ မော်တာ၊ လက်၊ မိုက်၊ မိုက်ခရိုဖုန်း၊ နှုတ်တိုက်ချပေးခြင်း၊ စကားပြောခြင်း၊ ထိန်းချုပ်ခြင်း</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ဘက်ထရီ၊ အားသွင်းခြင်း</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">အနှစ်ချုပ်</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s အတွက် အနှစ်ချုပ်</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-ထုတ်လုပ်သော အကြောင်းအရာ</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ဘက်ထရီအသုံးပြုမှု အနှစ်ချုပ်များ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ဖုန်းအားသွင်းထားစဉ် ဘက်ထရီ အသုံးပြုမှုနှင့် အသုံးပြုချိန်တို့ကို မတိုင်းတာပါ။
+ပုံမှန်ဘက်ထရီသက်တမ်းကို သင်၏ နောက်ဆုံး ၁၄ ရက်တာ လုပ်ဆောင်ချက်ပေါ် အခြေခံ၍ တွက်ချက်သည်။
+စနစ်အက်ပ်များသည် သင့် Pixel အတွက် မရှိမဖြစ်လိုအပ်သော ဆော့ဖ်ဝဲဖြစ်ပြီး ပိတ်၍မရပါ။ ရိုးရှင်းစေရန် အနှစ်ချုပ်များတွင် သင်သုံးလေ့ရှိသော အက်ပ်များသာ ပါဝင်သည်။"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">\'အလိုက်သင့် ဘက်ထရီအားထိန်း\' ကို ဖွင့်ပါ</string>
 

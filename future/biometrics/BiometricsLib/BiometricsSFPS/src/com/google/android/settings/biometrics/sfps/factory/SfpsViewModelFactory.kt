@@ -8,19 +8,21 @@ import android.content.Context
 import android.hardware.fingerprint.FingerprintEnrollOptions
 import android.hardware.fingerprint.FingerprintManager
 import android.util.Log
+import android.view.accessibility.AccessibilityManager
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.CreationExtras
 import com.android.settings.SettingsApplication
 import com.android.settings.Utils
 import com.google.android.settings.biometrics.R
+import com.google.android.settings.biometrics.combination.interactor.AccessibilityInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.factory.FingerprintRepositoryFactory
 import com.google.android.settings.biometrics.fingerprint.factory.FingerprintViewModelFactory.Companion.CREDENTIAL_MODEL_KEY
 import com.google.android.settings.biometrics.fingerprint.factory.FingerprintViewModelFactory.Companion.ENROLLMENT_REQUEST_KEY
 import com.google.android.settings.biometrics.fingerprint.interactor.FingerprintSensorTypeInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.PrivateProfileInteractorImpl
-import com.google.android.settings.biometrics.fingerprint.modules.sfps.viewmodel.EnrollSfpsViewModel
 import com.google.android.settings.biometrics.sfps.viewmodel.ConfirmSfpsViewModel
+import com.google.android.settings.biometrics.sfps.viewmodel.EnrollSfpsViewModel
 import com.google.android.settings.biometrics.sfps.viewmodel.FindSfpsViewModel
 
 open class SfpsViewModelFactory : ViewModelProvider.Factory {
@@ -58,7 +60,6 @@ open class SfpsViewModelFactory : ViewModelProvider.Factory {
                 biometricsEnvironment.createFingerprintEnrollInteractor(),
                 extras[CREDENTIAL_MODEL_KEY]!!,
                 biometricsEnvironment.createUserInteractor(),
-                biometricsEnvironment.createAccessibilityInteractor(),
                 FingerprintSensorTypeInteractorImpl(fingerprintsRepository),
                 options,
             )
@@ -78,7 +79,9 @@ open class SfpsViewModelFactory : ViewModelProvider.Factory {
                 enrollmentRequest.isFastEnroll,
                 biometricsEnvironment.foldStateInteractor,
                 biometricsEnvironment.orientationInteractor,
-                biometricsEnvironment.createAccessibilityInteractor(),
+                AccessibilityInteractorImpl(
+                    settingsApplication.getSystemService(AccessibilityManager::class.java)!!
+                ),
                 biometricsEnvironment.vibrationInteractor,
                 biometricsEnvironment.createFingerprintEnrollInteractor(),
                 enrollmentRequest,

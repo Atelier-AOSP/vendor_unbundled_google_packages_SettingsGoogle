@@ -48,8 +48,8 @@ import com.android.settings.biometrics.BiometricsOnboardingProto.OnboardingScree
 import com.android.settings.biometrics.fingerprint.FingerprintEnrollEnrolling
 import com.android.settings.biometrics.fingerprint2.lib.model.FingerEnrollState
 import com.google.android.settings.biometrics.R
+import com.google.android.settings.biometrics.fingerprint.factory.SfpsFingerprintExtSupplier
 import com.google.android.settings.biometrics.fingerprint.modules.sfps.model.SfpsStageModel
-import com.google.android.settings.biometrics.fingerprint.modules.sfps.viewmodel.EnrollSfpsViewModel
 import com.google.android.settings.biometrics.fingerprint.modules.sfps.widget.FingerprintTouchDialog
 import com.google.android.settings.biometrics.fingerprint.ui.view.GlifLayoutUseCase
 import com.google.android.settings.biometrics.fingerprint.ui.view.NavOptionsUseCase
@@ -59,9 +59,10 @@ import com.google.android.settings.biometrics.fingerprint.ui.viewmodel.SetEnroll
 import com.google.android.settings.biometrics.sfps.R as SfpsR
 import com.google.android.settings.biometrics.sfps.factory.SfpsViewModelFactory
 import com.google.android.settings.biometrics.sfps.model.EnrollOperationModel
+import com.google.android.settings.biometrics.sfps.viewmodel.EnrollSfpsViewModel
 import com.google.android.settings.biometrics.sfps.widget.FingerprintErrorDialog
-import com.google.android.settings.biometrics.sfps.widget.FingerprintExtUtils
 import com.google.android.settings.biometrics.sfps.widget.ImmobileHelpDialog
+import com.google.android.settings.biometrics.sfps.widget.PauseEnrollUseCase
 import com.google.android.settings.biometrics.sfps.widget.SfpsAnimation
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
@@ -85,7 +86,7 @@ class EnrollSfpsFragment : Fragment(SfpsR.layout.sfps_enroll) {
         ThemeHelper.shouldApplyGlifExpressiveStyle(requireContext())
     }
 
-    private val pauseEnrollThreshold: Int = FingerprintExtUtils.getPauseEnrollThreshold()
+    private var pauseEnrollThreshold = -1
 
     private val setEnrollResultViewModel: SetEnrollResultViewModel by activityViewModels()
     private val metricsViewModel: FingerprintMetricsViewModel by activityViewModels()
@@ -148,6 +149,13 @@ class EnrollSfpsFragment : Fragment(SfpsR.layout.sfps_enroll) {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        pauseEnrollThreshold =
+            PauseEnrollUseCase(
+                    SfpsFingerprintExtSupplier(
+                        requireContext().resources.getBoolean(R.bool.config_pixel_hal_features)
+                    )
+                )
+                .getPauseEnrollThreshold()
         immobileFpsCount = savedInstanceState?.getInt(KEY_IMMOBILE_DIALOG_COUNT, 0) ?: 0
         Log.d(TAG, "onViewCreated: immobile=$immobileFpsCount")
         shouldBackToPreviousPageWhenRestart =

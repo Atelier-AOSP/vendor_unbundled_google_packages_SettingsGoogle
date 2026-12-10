@@ -144,6 +144,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">глас, контрола гласом, моторика, шака, микрофон, диктирање, говор, контрола</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Батерија и пуњење</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Резиме</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Резиме за: %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Садржај који је генерисала вештачка интелигенција</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Резимеи потрошње батерије</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Потрошња батерије и време испред екрана се не мере док се телефон пуни.
+Уобичајено трајање батерије се израчунава на основу активности у последњих 14 дана.
+Системске апликације представљају основни софтвер за Pixel и не могу да се искључе. Да бисмо поједноставили, резимеи обухватају само апликације које активно користите."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Укључите прилагодљиву батерију</string>
 
@@ -264,7 +281,7 @@
     <string name="safety_center_app_security_summary">Скенирање у Play заштити је укључено</string>
 
     <!-- Safety Center app security subpage footer text [CHAR LIMIT=NONE] -->
-    <string name="safety_center_app_security_footer">Play Protect редовно проверава апликације и уређај да би открио да ли постоји штетно понашање. Добићете обавештење за све пронађене безбедносне ризике.</string>
+    <string name="safety_center_app_security_footer">Play заштита редовно проверава апликације и уређај да би открила да ли постоји штетно понашање. Добићете обавештење за све пронађене безбедносне ризике.</string>
 
     <!-- Safety Center app security source search terms [CHAR LIMIT=NONE] -->
     <string name="safety_center_app_security_search_terms">безбедност апликација, Play заштита, Google Play заштита</string>

@@ -7,7 +7,7 @@
     <string name="enroll_usudfps_fingertip_title_simple">Appuyez avec le bout de votre doigt</string>
     <string name="enroll_usudfps_left_edge_title_simple">Appuyez sur le bord gauche</string>
     <string name="enroll_usudfps_right_edge_title_simple">Appuyez sur le bord droit</string>
-    <string name="find_usudfps_subtitle_simple">Le capteur d\'empreintes digitales sera affiché à l\'écran suivant</string>
+    <string name="find_usudfps_subtitle_simple">"Le capteur d'empreintes digitales sera affiché sur l'écran suivant"</string>
     <string name="find_usudfps_with_sp_setup_sp_button">Configuration avec protecteur d\'écran</string>
     <string name="fingerprint_acquired_immobile_simple">Ajustez la position chaque fois</string>
     <string name="fingerprint_sp_qr_code_check_mark_unconfirmed">Code QR valide</string>
@@ -26,11 +26,14 @@ Appliquez-le avant de configurer la fonctionnalité Déverrouillage par empreint
     <string name="screen_protector_edu_scan_it_later">Le balayer plus tard</string>
     <string name="screen_protector_edu_scan_qr_code">Balayer le code QR</string>
     <string name="screen_protector_edu_title">Balayez le code QR sur l\'emballage du protecteur d\'écran</string>
-    <string name="screen_protector_no_qr_code_msg">Un protecteur d\'écran certifié Fait pour Google comprend un code QR sur l\'emballage. D\'autres protecteurs d\'écran peuvent interférer avec le capteur et l\'empêcher de fonctionner de manière fiable.\n\nPour en savoir plus, accéder à la page g.co/pixel/screenprotector</string>
+    <string name="screen_protector_no_qr_code_msg">"L'emballage d'un protecteur d'écran certifié Fait pour Google comprend un code QR. D'autres protecteurs d'écran peuvent interférer avec le capteur et l'empêcher de fonctionner de manière fiable.
+
+Pour en savoir plus, accéder à la page g.co/pixel/screenprotector"</string>
     <string name="screen_protector_no_qr_code_ok">OK</string>
     <string name="screen_protector_no_qr_code_title">Vous n\'avez pas vu de code QR?</string>
     <string name="security_settings_udfps_screen_protector_confirm_button">Confirmer</string>
     <string name="security_settings_udfps_screen_protector_description_none">Pas de protecteur d\'écran</string>
+    <string name="security_settings_udfps_screen_protector_description_on">Activé</string>
     <string name="security_settings_udfps_screen_protector_description_product_separated">%1$s %2$s</string>
     <string name="security_settings_udfps_screen_protector_keywords">Protecteur d\'écran</string>
     <string name="security_settings_udfps_screen_protector_remove_description">Pour améliorer la reconnaissance des empreintes digitales, retirez votre protecteur d\'écran avant de désactiver l\'optimisation du protecteur d\'écran</string>

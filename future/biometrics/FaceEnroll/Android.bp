@@ -10,7 +10,7 @@ android_app {
     name: "SettingsGoogleFutureFaceEnroll",
     srcs: [
         "src/**/*.java",
-        // biometrics.face.SquareFrameLayout, Utils and anim.Cutout, shared with SettingsGoogle.
+        // biometrics.face.SquareFrameLayout and Utils, shared with SettingsGoogle.
         ":SettingsGoogle-face-common-srcs",
     ],
     use_resource_processor: true,

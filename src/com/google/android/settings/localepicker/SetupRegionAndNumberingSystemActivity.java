@@ -7,6 +7,7 @@ package com.google.android.settings.localepicker;
 import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import android.view.ViewTreeObserver;
 
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -107,15 +108,16 @@ public class SetupRegionAndNumberingSystemActivity extends Activity {
                 };
         mFocusChangeListener =
                 (oldFocus, newFocus) -> {
-                    if (mRecyclerView == null
-                            || mAdapter == null
-                            || newFocus == null
-                            || newFocus.getParent() != mRecyclerView) {
+                    if (mRecyclerView == null || mAdapter == null || newFocus == null) {
+                        return;
+                    }
+                    View itemView = mRecyclerView.findContainingItemView(newFocus);
+                    if (itemView == null) {
                         return;
                     }
                     if (mRecyclerView.getLayoutManager()
                             instanceof LinearLayoutManager linearLayoutManager) {
-                        int position = mRecyclerView.getChildAdapterPosition(newFocus);
+                        int position = mRecyclerView.getChildAdapterPosition(itemView);
                         int itemCount = mAdapter.getItemCount();
                         if (position == RecyclerView.NO_POSITION || position >= itemCount) {
                             return;

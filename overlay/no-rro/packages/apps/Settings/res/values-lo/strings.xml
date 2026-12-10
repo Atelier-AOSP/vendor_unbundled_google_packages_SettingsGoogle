@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ສຽງ, ການຄວບຄຸມສຽງ, ມໍເຕີ, ມື, ໄມ, ໄມໂຄຣໂຟນ, ການປ້ອນຂໍ້ມູນດ້ວຍສຽງ, ລົມ, ຄວບຄຸມ</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ແບັດເຕີຣີ ແລະ ການສາກ</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">ສະຫຼຸບ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">ສະຫຼຸບສຳລັບ %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">ເນື້ອຫາທີ່ສ້າງຂຶ້ນໂດຍ AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ຂໍ້ມູນສະຫຼຸບການໃຊ້ແບັດເຕີຣີ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ລະບົບຈະບໍ່ວັດແທກການໃຊ້ແບັດເຕີຣີ ແລະ ເວລາໜ້າຈໍໃນລະຫວ່າງທີ່ກຳລັງສາກໂທລະສັບ.
+ລະບົບຈະຄິດໄລ່ອາຍຸແບັດເຕີຣີຕາມປົກກະຕິໂດຍອີງຕາມການເຄື່ອນໄຫວໃນໄລຍະ 14 ມື້ທີ່ຜ່ານມາຂອງທ່ານ.
+ແອັບຂອງລະບົບເປັນຊອບແວສຳຄັນສຳລັບ Pixel ຂອງທ່ານ ແລະ ບໍ່ສາມາດປິດໄດ້. ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍ, ສະຫຼຸບຈຶ່ງຮວມສະເພາະແອັບທີ່ທ່ານໃຊ້ຢູ່ເທົ່ານັ້ນ."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ເປີດໃຊ້ແບັດເຕີຣີແບບປັບຕົວໄດ້</string>
 

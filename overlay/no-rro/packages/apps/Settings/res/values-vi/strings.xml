@@ -138,6 +138,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">giọng nói, điều khiển bằng giọng nói, vận động, tay, mic, micrô, nhập bằng giọng nói, nói chuyện, điều khiển</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Pin và sạc pin</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Tóm tắt</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Bản tóm tắt cho %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Nội dung do AI tạo</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Tóm tắt mức sử dụng pin</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Mức sử dụng pin và thời gian sử dụng thiết bị không được đo lường trong khi sạc điện thoại.
+Thời lượng pin thông thường được tính dựa trên hoạt động của bạn trong 14 ngày qua.
+Các ứng dụng hệ thống là phần mềm thiết yếu dành cho Pixel và không thể tắt. Để đơn giản hoá, bản tóm tắt chỉ bao gồm những ứng dụng bạn hay dùng."</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Bật tùy chọn Pin thích ứng</string>
 
@@ -212,7 +229,7 @@
     <string name="my_device_info_account_preference_title">Tài khoản Google</string>
 
     <!-- Title of the 'Content Capture' feature toggle in the Settings -> Privacy screen [CHAR LIMIT=none]-->
-    <string name="content_capture">Cá nhân hóa bằng dữ liệu ứng dụng</string>
+    <string name="content_capture">Cá nhân hoá bằng dữ liệu ứng dụng</string>
 
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title">Tin nhắn theo thời gian thực (RTT)</string>

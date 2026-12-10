@@ -35,6 +35,39 @@ Als je de app toegang geeft, kan die "<b>automatisch bugrapporten verzamelen en 
 Als je de toegang van de app intrekt, word je bij elk gerapporteerd probleem om toestemming gevraagd om een bugrapport te verzamelen en te uploaden."</string>
     <string name="basic_battery_saver_summary">Beperkt visuele effecten en activiteit op de achtergrond. Zet het donkere thema aan als dit nog niet actief is.</string>
     <string name="basic_battery_saver_title">Standaard batterijbesparing</string>
+    <string name="battery_advance_info_battery_usage_data_error">Overzicht niet beschikbaar vanwege een probleem met je recente batterijgegevens. Hieronder vind je een algemeen overzicht van je gebruik.</string>
+    <string name="battery_advance_info_description">Bekijk een overzicht van je app- en batterijgebruik om de batterijduur te verbeteren. Je gegevens blijven privé en verlaten je apparaat nooit.</string>
+    <string name="battery_advance_info_disabled_error">Zet de %1$s-app aan om het overzicht te bekijken</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Overzichten van batterijgebruik gebruiken</string>
+    <string name="battery_advance_info_enabled_switch_title">Overzichten van batterijgebruik</string>
+    <string name="battery_advance_info_error_action">Aanzetten in Instellingen</string>
+    <string name="battery_advance_info_error_unavailable">Samenvatting niet beschikbaar. Kom later terug.</string>
+    <string name="battery_advance_info_feedback_done">Bedankt voor je feedback.</string>
+    <string name="battery_advance_info_feedback_hint">Deel je feedback met ons</string>
+    <string name="battery_advance_info_feedback_submit">Verzenden</string>
+    <string name="battery_advance_info_feedback_title">Waarom heb je deze beoordeling gekozen?</string>
+    <string name="battery_advance_info_feedback_type_other">Anders</string>
+    <string name="battery_advance_info_learn_more_description">Meer informatie over AI-gegenereerde content</string>
+    <string name="battery_advance_info_model_download_content">"Gemini Nano updaten...
+Het duurt een paar minuten voordat de samenvatting beschikbaar is"</string>
+    <string name="battery_advance_info_negative_feedback_description">Negatieve feedback</string>
+    <string name="battery_advance_info_negative_feedback_type_1">Onjuist</string>
+    <string name="battery_advance_info_negative_feedback_type_2">Niet verhelderend</string>
+    <string name="battery_advance_info_negative_feedback_type_3">Moeilijk te begrijpen</string>
+    <string name="battery_advance_info_negative_feedback_type_4">Slechte acties</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Ontbrekende informatie</string>
+    <string name="battery_advance_info_no_response_error">%1$s reageert niet. Probeer het later opnieuw.</string>
+    <string name="battery_advance_info_positive_feedback_description">Positieve feedback</string>
+    <string name="battery_advance_info_positive_feedback_type_1">Nauwkeurig</string>
+    <string name="battery_advance_info_positive_feedback_type_2">Geeft inzicht</string>
+    <string name="battery_advance_info_positive_feedback_type_3">Makkelijk te begrijpen</string>
+    <string name="battery_advance_info_positive_feedback_type_4">Nuttige acties</string>
+    <string name="battery_advance_info_settings_footer">"De normale batterijduur wordt berekend op basis van je activiteit in de afgelopen 14 dagen.
+Systeem-apps zijn essentiële software voor je Pixel en kunnen niet worden uitgezet. Kort gezegd: de overzichten bevatten alleen de apps die je actief gebruikt."</string>
+    <string name="battery_advance_info_since_last_full_charge">Overzicht sinds laatste volledige lading</string>
+    <string name="battery_advance_info_update_action">Updaten via de Google Play Store</string>
+    <string name="battery_advance_info_version_error">Update de %1$s-app om het overzicht te bekijken</string>
+    <string name="battery_advance_info_wifi_error">Maak verbinding met wifi om Gemini Nano te updaten en het overzicht te bekijken</string>
     <string name="battery_saver_reminder_category">Herinneringen</string>
     <string name="battery_saver_reminder_switch_summary">Krijg herinneringen als de batterij bijna leeg is</string>
     <string name="battery_saver_reminder_switch_title">Herinneringen voor Batterijbesparing</string>
@@ -70,6 +103,8 @@ Als je de toegang van de app intrekt, word je bij elk gerapporteerd probleem om 
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Gebruik Ontgrendelen met vingerafdruk in combinatie met Ontgrendelen via gezichtsherkenning om je apparaat makkelijker te ontgrendelen</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Ontgrendelen met vingerafdruk instellen</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Ontgrendelen met vingerafdruk instellen voor werkprofiel</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Stel Ontgrendelen via gezichtsherkenning in om je apparaat makkelijker te ontgrendelen</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Stel Ontgrendelen met vingerafdruk in om je apparaat makkelijker te ontgrendelen</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Annuleren</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Apparaatinstellingen</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Diagnose uitvoeren</string>
@@ -88,6 +123,10 @@ Als je de toegang van de app intrekt, word je bij elk gerapporteerd probleem om 
     <string name="charging_optimization_remaining_time_label">Helemaal opgeladen om %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Helemaal draadloos opgeladen •</string>
     <string name="charging_optimization_wireless_remaining_time_label">Helemaal draadloos opgeladen om %1$s •</string>
+    <string name="charging_string_battery_charging">Extreem opladen</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Extreem opladen</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Extreem opladen - Vol om %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Extreem opladen • Vol om %1$s</string>
     <string name="clear_calling_footer">"Ter bescherming van je privacy stuurt Helder gespreksgeluid geen audio of gesprekken naar Google.
 
 Helder gespreksgeluid werkt met bellen via wifi en de meeste netwerken, maar is niet beschikbaar voor 3G-netwerken."</string>
@@ -177,6 +216,16 @@ Helder gespreksgeluid werkt met bellen via wifi en de meeste netwerken, maar is 
     <string name="connectivity_helper_d2d_summary">Informeer de andere persoon als je telefoon verbindingsproblemen ondervindt tijdens gesprekken</string>
     <string name="connectivity_helper_d2d_title">Verbindingsgegevens delen</string>
     <string name="connectivity_helper_footnote">Je kunt verbindingsgegevens delen als de andere beller een ondersteund apparaat en netwerk gebruikt</string>
+    <string name="contextual_cursor_dashboard_summary">Richt je camera op het scherm, selecteer objecten en stel vragen, vergelijk en creëer met Gemini</string>
+    <string name="contextual_cursor_footer_text">Stel de Google-app in als <annotation key="url">standaard-app voor assistentie</annotation> om Magische cursor te gebruiken</string>
+    <string name="contextual_cursor_footer_u13_text">Magische cursor is niet beschikbaar voor accounts van gebruikers jonger dan 13 jaar. <annotation key="url">Meer informatie over Magische cursor</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Beweeg je cursor om Magische cursor te starten</string>
+    <string name="contextual_cursor_preferences_category">Voorkeuren</string>
+    <string name="contextual_cursor_shortcut_title">Sneltoets</string>
+    <string name="contextual_cursor_speed_summary">Pas aan hoe makkelijk je cursor moet bewegen om Magische cursor te starten</string>
+    <string name="contextual_cursor_speed_title">Gevoeligheid voor bewegende cursor</string>
+    <string name="contextual_cursor_summary">Richt je camera op het scherm, selecteer objecten en stel vragen, vergelijk en creëer met Gemini. LINK_BEGINMeer informatie over Magische cursorLINK_END</string>
+    <string name="contextual_cursor_title">Magische cursor</string>
     <string name="contextual_timeout_description">Zet je scherm automatisch uit als je het apparaat niet gebruikt</string>
     <string name="contextual_timeout_title">Aanpasbare time-out</string>
     <string name="debugging_data_title">Fouten in gegevens opsporen</string>
@@ -184,13 +233,12 @@ Helder gespreksgeluid werkt met bellen via wifi en de meeste netwerken, maar is 
  "<li>Maak verbinding met wifi</li>"
  "<li>Zet Bellen via wifi weer aan</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">Je telefoon probeert het later automatisch opnieuw.</string>
+    <string name="desktop_os_version_title">Desktopversie</string>
     <string name="device_hub_summary">Zorg dat je apparaat optimaal werkt</string>
     <string name="device_hub_title">Apparaatstatus en -support</string>
     <string name="discover_tips_button">Tips ontdekken</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Telefoon opladen</string>
-    <string name="double_tap_screen_to_sleep_summary">Dubbeltik op een leeg gedeelte van het vergrendelscherm om het scherm uit te zetten.</string>
-    <string name="double_tap_screen_to_sleep_title">Dubbeltik om het scherm uit te zetten</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Helder gespreksgeluid werkt met bellen via wifi en de meeste netwerken, maar is 
     <string name="keywords_battery_share_settings">batterij delen, omgekeerd draadloos opladen</string>
     <string name="keywords_comfort_filters">Comfortfilters, Oogcomfort, Comfortweergave, Nachtverlichting</string>
     <string name="keywords_contextual_screen_timeout">scherm, time-out, aanpasbaar, contextueel</string>
-    <string name="keywords_double_tap_screen_to_sleep">dubbeltikken voor slaapstand, vergrendelscherm</string>
     <string name="keywords_hearing_devices">slechthorend, gehoorverlies, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, lichten, effecten, gloed, meldingen, gesprekken, waarschuwingen, favoriete contacten</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, lichten, effecten, gloed, assistent</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, lichten, effecten, gloed, meldingen, gesprekken, waarschuwingen</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, lichten, effecten, gloed</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, lichten, lampjes, effecten, gloed, meldingen, gesprekken, waarschuwingen, favoriete contacten</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, gloeibalk, glowbar, lichtbalk, lichten, lampjes, effecten, gloed, meldingen, berichten, gesprekken, waarschuwingen, favoriete contacten</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, Gemini, lichten, lampjes, effecten, gloed, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, Gemini, lichten, lampjes, effecten, gloed, meldingen, gesprekken, waarschuwingen</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, lichten, lampjes, effecten, gloed</string>
     <string name="keywords_limited_warranty">garantie, garanties, beperkte garantie, toezegging, reparatie, rma, vervanging</string>
     <string name="keywords_magnifier">zoom, vergroting, slechtziend, vergroten, groter maken</string>
     <string name="keywords_notification_sound">geluid, haptische feedback, trillen, trilling, melding, waarschuwing</string>
@@ -258,22 +306,49 @@ Helder gespreksgeluid werkt met bellen via wifi en de meeste netwerken, maar is 
     <string name="keywords_satellite_sos">sos via satelliet, sos</string>
     <string name="keywords_touch_sensitivity">tikken, gevoeligheid, gevoelig, schermbeschermer, folie, responsief, responsiviteit</string>
     <string name="keywords_touch_sensitivity_settings">tikken, aanpasbaar, gevoeligheid, gevoelig, screenprotector, folie, responsief, responsiviteit</string>
+    <string name="keywords_unlock_with_google_account">reset, herstel, ontgrendelen met google-account, lskf-herstel, lskf-reset</string>
     <string name="language_picker_page">Pagina met taalkiezer</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Meer informatie</a></string>
     <string name="led_preference_title">Patronen van ledlampje</string>
     <string name="legal_source_code_description">In het Helpcentrum voor de Pixel vind je informatie over de broncode voor componenten die beschikbaar is als open source.</string>
     <string name="legal_source_code_title">Broncode</string>
+    <string name="light_animations_aria_color_blue">Blauw</string>
+    <string name="light_animations_aria_color_cyan">Cyaan</string>
+    <string name="light_animations_aria_color_green">Groen</string>
+    <string name="light_animations_aria_color_orange">Oranje</string>
+    <string name="light_animations_aria_color_pink">Roze</string>
+    <string name="light_animations_aria_color_purple">Paars</string>
+    <string name="light_animations_aria_color_red">Rood</string>
+    <string name="light_animations_aria_color_soft_red">Zachtrood</string>
+    <string name="light_animations_aria_color_teal">Blauwgroene</string>
+    <string name="light_animations_aria_color_white">Wit</string>
+    <string name="light_animations_aria_color_yellow">Geel</string>
+    <string name="light_animations_aria_none">Geen licht</string>
+    <string name="light_animations_btn_done">Klaar</string>
+    <string name="light_animations_btn_preview">Voorbeeld</string>
+    <string name="light_animations_calls_only">Alleen gesprekken</string>
+    <string name="light_animations_calls_title">Telefoongesprekken</string>
     <string name="light_animations_category_when_to_use">Functionaliteit beheren</string>
-    <string name="light_animations_description">Blijf in het moment zonder het contact te verliezen. [Pixel Glow] gebruikt subtiel licht en kleur op de achterkant van je apparaat om je op de hoogte te stellen van belangrijke activiteit als het apparaat met de voorkant naar beneden ligt.</string>
-    <string name="light_animations_favorite_calls_summary">Subtiele lichten als je favoriete contacten je bellen</string>
+    <string name="light_animations_description">Blijf in het moment zonder het contact te verliezen. HiLight gebruikt subtiel licht en kleur op de achterkant van je apparaat om je op de hoogte te stellen van belangrijke activiteit als het apparaat met de voorkant naar beneden ligt.</string>
+    <string name="light_animations_favorite_calls_summary">Licht op als je favoriete contacten je bellen</string>
     <string name="light_animations_favorite_calls_title">Gesprekken uit favorieten</string>
+    <string name="light_animations_favorite_message_summary">Licht op als je favoriete contacten je berichten sturen</string>
+    <string name="light_animations_favorite_message_title">Berichten van favorieten</string>
     <string name="light_animations_feedback_summary">Handsfree interacties met visuele feedback</string>
     <string name="light_animations_feedback_title">Praten met Gemini</string>
-    <string name="light_animations_footer_note">Wees voorzichtig met Pixel Glow als je gevoelig bent voor licht. Als je meldingen met flits hebt aangezet, zie je Pixel Glow niet voor inkomende gesprekken.</string>
-    <string name="light_animations_illustration_content_description">Voorbeeldanimatie van Pixel Glow</string>
+    <string name="light_animations_footer_note">Wees voorzichtig met HiLight als je gevoelig bent voor licht. Als je meldingen met flits hebt aangezet, zie je HiLight niet voor inkomende gesprekken.</string>
+    <string name="light_animations_illustration_content_description">Voorbeeldanimatie van HiLight</string>
+    <string name="light_animations_messages_title">Berichten</string>
+    <string name="light_animations_picker_subtitle">Selecteer een kleur voor %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Selecteer een kleur</string>
+    <string name="light_animations_picker_title">HiLight voor favorieten</string>
+    <string name="light_animations_picker_title_contact">HiLight voor %1$s</string>
+    <string name="light_animations_preview_enabled">Voorbeeld staat aan</string>
     <string name="light_animations_summary">Gebruik subtiel licht en kleur om op de hoogte te blijven als je apparaat met het scherm naar beneden ligt</string>
-    <string name="light_animations_switch_title">Pixel Glow gebruiken</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">HiLight gebruiken</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Aanzetten</string>
+    <string name="light_animations_turn_on_in_settings">Zet dit eerst aan in de HiLight-instellingen</string>
     <string name="limited_warranty_introduction">Tik op het land van aankoop om de garantie voor dit apparaat te bekijken. De garantie is ook beschikbaar op g.co/devicewarranty.</string>
     <string name="limited_warranty_title">Beperkte Garantie</string>
     <string name="night_light_intensity_title">Intensiteit</string>
@@ -302,11 +377,14 @@ Helder gespreksgeluid werkt met bellen via wifi en de meeste netwerken, maar is 
     <string name="phone_ringtone_title">Ringtone</string>
     <string name="play_application_detail_indication_summary">Zoek naar updates</string>
     <string name="play_application_update_entry_title">App-updates</string>
+    <string name="power_usage_battery_category">Batterij</string>
+    <string name="power_usage_charging_category">Opladen</string>
     <string name="repair_mode_active_summary">In reparatiemodus</string>
     <string name="repair_mode_summary">Beveiligde omgeving voor apparaatreparatie</string>
     <string name="repair_mode_title">Reparatiemodus</string>
     <string name="request_google_account_summary">Voeg een Google-account toe</string>
     <string name="reset_emoney_title">Gegevens voor Osaifu-Keitai-services wissen</string>
+    <string name="retail_demo_title">Demo voor de detailhandel</string>
     <string name="reverse_charging_auto_turn_on_title">Automatisch aanzetten</string>
     <string name="reverse_charging_charging_wirelessly_message">Niet beschikbaar omdat de telefoon draadloos wordt opgeladen</string>
     <string name="reverse_charging_detail_charging_overheat_message">Niet beschikbaar vanwege temperatuur. Wacht tot de telefoon is afgekoeld en probeer het opnieuw.</string>
@@ -358,6 +436,7 @@ Draai je telefoon om en probeer het uit."</string>
     <string name="security_settings_face_enroll_too_hot_message">Ontgrendelen via gezichtsherkenning kan niet worden ingesteld omdat de telefoon te heet is. Probeer het later opnieuw wanneer de telefoon is afgekoeld.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Ontgrendelen via gezicht overslaan</string>
     <string name="security_settings_face_enroll_too_hot_title">De telefoon is te heet</string>
+    <string name="security_settings_fingerprint_description_no_face">Je vingerafdrukken worden alleen op het apparaat opgeslagen en nooit naar Google gestuurd</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Gebruik de vingerafdruk van je kind om de telefoon te ontgrendelen of te laten verifiëren dat het je kind is in apps</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">De vingerafdrukken van je kind worden alleen op het apparaat opgeslagen en nooit naar Google gestuurd</string>
     <string name="setup_suggestion_summary">Nog een paar stappen</string>
@@ -390,6 +469,7 @@ Draai je telefoon om en probeer het uit."</string>
     <string name="speed_boost_title">Spectrum-snelheidsboost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Je kunt berichten naar de hulpdiensten sturen als je geen verbinding kunt maken met een mobiel of wifi-netwerk</string>
+    <string name="supervision_twa_warning">Telt als tijd in Chrome</string>
     <string name="suw_limited_warranty_title">Beperkte Garantie</string>
     <string name="suw_warranty_next_button_text">Volgende</string>
     <string name="suw_warranty_ok_button_text">OK</string>
@@ -407,6 +487,17 @@ Draai je telefoon om en probeer het uit."</string>
     <string name="touch_sensitivity_title">Modus voor screenprotector</string>
     <string name="touch_sensitivity_title_v2">Verhoogde gevoeligheid</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Houd de telefoon voor je gezicht</string>
+    <string name="unlock_with_account_toggle_summary">Als je je pincode of wachtwoord bent vergeten, ontgrendel je je apparaat met je gekoppelde Google-account.</string>
+    <string name="unlock_with_account_toggle_title">Ontgrendelen met Google-account</string>
+    <string name="unsupported_language_both_message">TalkBack en Selecteer om voor te lezen zijn niet beschikbaar in het %1$s. Als je deze taal selecteert, worden ze uitgezet.</string>
+    <string name="unsupported_language_both_title">Schermlezer uitzetten?</string>
+    <string name="unsupported_language_dialog_cancel">Annuleren</string>
+    <string name="unsupported_language_dialog_turn_off">Uitzetten</string>
+    <string name="unsupported_language_select_to_speak_message">Selecteer om voor te lezen is niet beschikbaar in het %1$s. Als je deze taal selecteert, wordt Selecteer om voor te lezen uitgezet.</string>
+    <string name="unsupported_language_select_to_speak_title">Selecteer om voor te lezen uitzetten?</string>
+    <string name="unsupported_language_talkback_message">TalkBack is niet beschikbaar in het %1$s. Als je deze taal selecteert, wordt TalkBack uitgezet.</string>
+    <string name="unsupported_language_talkback_title">TalkBack uitzetten?</string>
+    <string name="use_contextual_cursor_title">Magische cursor gebruiken</string>
     <string name="vpn_app_bypass">Geselecteerde apps uitsluiten</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Huidige provider-apps</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">%1$d provider-apps uitsluiten van VPN?</string>
@@ -422,7 +513,7 @@ Draai je telefoon om en probeer het uit."</string>
     <string name="vpn_bypass_carrier_app_toggle_description">Provider-apps uitsluiten AAN/UIT</string>
     <string name="vpn_bypass_carrier_description">Provider-apps uitsluiten</string>
     <string name="vpn_bypass_category_title">Apps uitgesloten van VPN</string>
-    <string name="vpn_bypass_description">Uitgesloten apps gebruiken geen VPN. Sommige apps van mobiele providers werken alleen op hun eigen netwerken zonder VPN.</string>
+    <string name="vpn_bypass_description">Uitgesloten apps gebruiken geen VPN. Apps van sommige mobiele providers werken alleen op hun eigen netwerk, zonder VPN.</string>
     <string name="vpn_bypass_exclude">Uitsluiten</string>
     <string name="vpn_exclude_ntf_content">Je hebt net geïnstalleerde provider-apps die misschien niet met het VPN werken</string>
     <string name="vpn_exclude_ntf_title">Nieuwe apps uitsluiten van VPN?</string>

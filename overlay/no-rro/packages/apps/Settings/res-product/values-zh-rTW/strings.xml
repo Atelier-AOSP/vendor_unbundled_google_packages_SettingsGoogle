@@ -49,7 +49,9 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">如果使用人臉解鎖功能，系統可能會要求孩子必須睜開雙眼才能解鎖平板電腦或驗證身分。你和孩子隨時可以前往「設定」開啟這個選項。</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">人臉解鎖功能會建立你專屬的臉部模型，用來驗證你的身分。在設定期間，你必須拍攝臉部的各個角度，才能建立臉部模型。\n\n你使用人臉解鎖功能時產生的圖像，會做為系統更新臉部模型的依據。系統不會儲存建立臉部模型時使用的圖像，只會將臉部模型安全存放在手機上，而且絕對不會外洩。整個處理過程都是在你的手機上進行，安全有保障。</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">"人臉解鎖功能會建立你專屬的臉部模型，用來驗證你的身分。在設定期間，你必須拍攝臉部的各個角度以建立模型。
+
+你使用人臉解鎖功能時產生的圖像，會做為系統更新臉部模型的依據。建立模型所需的影像一律不會留存，臉部模型則會安全儲存於手機內，絕不外洩。整個處理過程都是在你的手機上進行，安全有保障。"</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">人臉解鎖功能會建立你的專屬臉部模型，用來驗證你的身分。在設定期間，你必須拍攝臉部的各個角度，才能建立這個臉部模型。\n\n你使用人臉解鎖功能時產生的圖像會做為系統更新臉部模型的依據。系統不會儲存建立臉部模型時使用的圖像，只會將臉部模型安全儲存在平板電腦上，而且絕對不會傳送至他處。整個處理過程都是在平板電腦上進行，安全有保障。</string>
 
@@ -69,7 +71,15 @@
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet">你和孩子隨時可以前往「設定」刪除臉部模型或關閉人臉解鎖功能。臉部模型會儲存在平板電腦上，直到你或孩子刪除為止。&lt;br&gt;&lt;br&gt;詳情請參閱 &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;。</string>
 
     <!-- Footer description shown on face settings page. -->
-    <string name="security_settings_face_footer_description_class3" product="default">你可以用臉孔解鎖手機或驗證身分，以登入應用程式、核准購買交易等。\n\n注意事項：\n一次只能設定一張臉孔。如要新增其他臉孔，請刪除目前設定的臉孔。\n\n看著手機時，可能會讓手機意外解鎖。\n\n長相與你很相似的人 (例如孿生兄弟姐妹) 或許可以解鎖你的手機。\n</string>
+    <string name="security_settings_face_footer_description_class3" product="default">"你可以用臉孔解鎖裝置或驗證身分，以登入應用程式或核准購買交易等。
+
+注意事項：
+一次只能設定一張臉孔，如要新增，請刪除目前設定的臉孔。
+
+看著裝置時可能會意外解鎖。
+
+長相與你很相似的人 (例如孿生兄弟姐妹) 或許可以解鎖你的裝置。
+"</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3" product="default">你使用 Pixel Imprint 時產生的圖像會做為系統更新指紋模型的依據。系統不會儲存建立指紋模型時使用的圖像，只會將指紋模型安全儲存在手機上，而且絕對不會傳送至他處。整個處理過程都是在手機上進行，安全有保障。</string>

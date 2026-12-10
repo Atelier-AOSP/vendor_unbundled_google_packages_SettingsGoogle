@@ -59,8 +59,6 @@ public class AdaptiveTimeoutSetting implements Queryable {
     }
 
     private boolean isContextualTimeoutSupported(Context context) {
-        // ??? Stock then reads ContextualTimeoutPreferenceController's Supplier<Boolean>, which
-        // R8 folded to true.
         return context.getResources()
                 .getBoolean(R.bool.config_early_screen_timeout_detector_enabled);
     }

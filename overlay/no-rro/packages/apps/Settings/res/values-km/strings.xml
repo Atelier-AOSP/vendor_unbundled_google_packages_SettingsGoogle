@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">សំឡេង ការគ្រប់គ្រងដោយប្រើសំឡេង ម៉ូទ័រ ដៃ មីក្រូហ្វូន ការសរសេរតាមអាន និយាយ គ្រប់គ្រង</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ថ្ម និងការសាកថ្ម</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">សេចក្ដីសង្ខេប</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">សេចក្ដីសង្ខេប​សម្រាប់ %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">ខ្លឹមសារដែលបង្កើតដោយ AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ការសង្ខេបអំពីការប្រើប្រាស់ថ្ម</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ការប្រើប្រាស់ថ្ម និងរយៈពេលប្រើប្រាស់មិនត្រូវបានវាស់ស្ទង់ទេ ពេលទូរសព្ទកំពុងសាកថ្ម។
+រយៈពេលប្រើប្រាស់កម្រិតថាមពលថ្មត្រូវបានគណនាដោយផ្អែកលើសកម្មភាព 14 ថ្ងៃចុងក្រោយរបស់អ្នក។
+កម្មវិធីប្រព័ន្ធ គឺជាកម្មវិធីដែលសំខាន់សម្រាប់ Pixel របស់អ្នក និងមិនអាចបិទបានទេ។ ដើម្បីឱ្យកាន់តែសាមញ្ញ សេចក្ដីសង្ខេបរួមបញ្ចូលតែកម្មវិធីដែលអ្នកប្រើប្រាស់យ៉ាងសកម្មប៉ុណ្ណោះ។"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">បើក​កម្មវិធី​ថ្ម​មានភាពបត់បែន</string>
 

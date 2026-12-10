@@ -16,8 +16,8 @@
     <string name="adaptive_charging_time_estimate"><b>正在自动调节充电</b> • %1$s 前充满</string>
     <string name="adaptive_charging_title">自动调节充电</string>
     <string name="adaptive_touch_sensitivity_summary">系统将根据环境、活动和屏幕保护膜自动调整触控灵敏度</string>
-    <string name="adaptive_touch_sensitivity_title">自动调节触控</string>
-    <string name="adaptive_vibration_footer">系统会使用您设备的麦克风和其他传感器来确定音量和环境。所有麦克风音频均在设备本地处理，处理完毕后会立即删除。</string>
+    <string name="adaptive_touch_sensitivity_title">自动调节触控敏感度</string>
+    <string name="adaptive_vibration_footer">系统会通过您设备的麦克风及其他传感器来评估环境音量和场景。所有麦克风音频均在设备本地处理，并会随即删除。</string>
     <string name="adaptive_vibration_settings_summary">根据环境（例如手机放在口袋中或位于嘈杂场所）自动调节手机振动幅度</string>
     <string name="adaptive_vibration_summary_off">已关闭</string>
     <string name="adaptive_vibration_summary_on">已开启</string>
@@ -35,6 +35,39 @@
 如撤消其访问权限，则针对您提交的每份问题报告，此应用需要向您请求权限，获得授权后才能收集并上传错误报告。"</string>
     <string name="basic_battery_saver_summary">限制视觉效果和后台活动，并开启深色主题（如果尚未开启）。</string>
     <string name="basic_battery_saver_title">标准省电模式</string>
+    <string name="battery_advance_info_battery_usage_data_error">由于近期电池数据存在问题，无法提供摘要。请参阅下文，大致了解您的使用情况。</string>
+    <string name="battery_advance_info_description">查看应用和电池用量摘要，助您延长电池续航时间。您的数据将保持私密，绝不会离开设备。</string>
+    <string name="battery_advance_info_disabled_error">启用“%1$s”应用即可查看摘要</string>
+    <string name="battery_advance_info_enabled_main_switch_title">使用电池用量摘要</string>
+    <string name="battery_advance_info_enabled_switch_title">电池用量摘要</string>
+    <string name="battery_advance_info_error_action">在设置中启用</string>
+    <string name="battery_advance_info_error_unavailable">无法生成摘要，请稍后再回来查看。</string>
+    <string name="battery_advance_info_feedback_done">感谢您提供反馈</string>
+    <string name="battery_advance_info_feedback_hint">与我们分享您的反馈</string>
+    <string name="battery_advance_info_feedback_submit">提交</string>
+    <string name="battery_advance_info_feedback_title">您为何选择此评分？</string>
+    <string name="battery_advance_info_feedback_type_other">其他</string>
+    <string name="battery_advance_info_learn_more_description">详细了解 AI 生成的内容</string>
+    <string name="battery_advance_info_model_download_content">"正在更新 Gemini Nano…
+摘要将在几分钟后生成"</string>
+    <string name="battery_advance_info_negative_feedback_description">负面反馈</string>
+    <string name="battery_advance_info_negative_feedback_type_1">不准确</string>
+    <string name="battery_advance_info_negative_feedback_type_2">没有参考价值</string>
+    <string name="battery_advance_info_negative_feedback_type_3">难以理解</string>
+    <string name="battery_advance_info_negative_feedback_type_4">操作很糟糕</string>
+    <string name="battery_advance_info_negative_feedback_type_5">缺少信息</string>
+    <string name="battery_advance_info_no_response_error">“%1$s”无响应。请稍后再回来查看。</string>
+    <string name="battery_advance_info_positive_feedback_description">正面反馈</string>
+    <string name="battery_advance_info_positive_feedback_type_1">准确</string>
+    <string name="battery_advance_info_positive_feedback_type_2">富有参考价值</string>
+    <string name="battery_advance_info_positive_feedback_type_3">易于理解</string>
+    <string name="battery_advance_info_positive_feedback_type_4">操作很实用</string>
+    <string name="battery_advance_info_settings_footer">"常规电池续航时间是根据您过去 14 天的使用情况计算得出的。
+系统应用对 Pixel 至关重要，因此无法关闭。为简化起见，摘要仅包含您主动使用的应用。"</string>
+    <string name="battery_advance_info_since_last_full_charge">自上次充满电后的摘要</string>
+    <string name="battery_advance_info_update_action">在 Google Play 商店中更新</string>
+    <string name="battery_advance_info_version_error">更新“%1$s”应用即可查看摘要</string>
+    <string name="battery_advance_info_wifi_error">连接到 WLAN 才能更新 Gemini Nano 并查看摘要</string>
     <string name="battery_saver_reminder_category">提醒</string>
     <string name="battery_saver_reminder_switch_summary">电量低时，收到提醒</string>
     <string name="battery_saver_reminder_switch_title">省电模式提醒</string>
@@ -64,12 +97,14 @@
     <string name="biometric_safety_issue_setup_face_unlock_subtitle">将人脸解锁和指纹解锁搭配使用，解锁更方便</string>
     <string name="biometric_safety_issue_setup_face_unlock_title">设置人脸解锁</string>
     <string name="biometric_safety_issue_setup_face_unlock_title_for_work">设置用于工作资料的人脸解锁</string>
-    <string name="biometric_safety_issue_setup_fingerprint_face_unlock_subtitle">同时设置指纹解锁和人脸解锁，解锁更方便</string>
+    <string name="biometric_safety_issue_setup_fingerprint_face_unlock_subtitle">同时设置指纹和人脸解锁，解锁更方便</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title">设置指纹解锁和人脸解锁</string>
     <string name="biometric_safety_issue_setup_fingerprint_face_unlock_title_for_work">设置用于工作资料的指纹解锁和人脸解锁</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">将指纹解锁和人脸解锁搭配使用，解锁更方便</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">设置指纹解锁</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">设置用于工作资料的指纹解锁</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">设置人脸解锁，解锁更方便</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">设置指纹解锁，解锁更方便</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">取消</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">设备设置</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">运行诊断</string>
@@ -88,6 +123,10 @@
     <string name="charging_optimization_remaining_time_label">%1$s 前充满电</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">无线充电完成 •</string>
     <string name="charging_optimization_wireless_remaining_time_label">在%1$s 前完成无线充电 •</string>
+    <string name="charging_string_battery_charging">极速充电</string>
+    <string name="charging_string_battery_charging_summary">%1$s - 正在极速充电</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - 正在极速充电 - %2$s 前充满</string>
+    <string name="charging_string_battery_charging_with_time">正在极速充电 • %1$s 前充满</string>
     <string name="clear_calling_footer">"为保护您的隐私，“清晰通话”功能不会将音频或对话内容发送给 Google。
 
 “清晰通话”功能适用于 WLAN 通话和大多数网络，不适用于 3G 网络。"</string>
@@ -132,7 +171,7 @@
     <string name="columbus_setting_action_open_app_title">打开应用</string>
     <string name="columbus_setting_action_overview_title">查看最近用过的应用</string>
     <string name="columbus_setting_action_play_pause_title">播放或暂停媒体</string>
-    <string name="columbus_setting_action_screenshot_title">截取屏幕截图</string>
+    <string name="columbus_setting_action_screenshot_title">截屏</string>
     <string name="columbus_setting_actions_title">轻触手机背面两次时</string>
     <string name="columbus_setting_additional_settings_title">“快速轻触”的力道强度</string>
     <string name="columbus_setting_app_selection_help_text">选择轻触手机背面两次可打开的应用。如果您卸载了该应用，“快速轻触”将会停用，直到您选择了其他应用为止。</string>
@@ -176,7 +215,17 @@
     <string name="connectivity_helper_call_quality_title">接收通知</string>
     <string name="connectivity_helper_d2d_summary">当您的手机在通话期间出现连接问题时，通知对方</string>
     <string name="connectivity_helper_d2d_title">分享连接信息</string>
-    <string name="connectivity_helper_footnote">当通话对方使用受支持的设备和网络时，您可以分享连接信息</string>
+    <string name="connectivity_helper_footnote">当通话对象使用受支持的设备和网络时，您可以分享连接信息</string>
+    <string name="contextual_cursor_dashboard_summary">指向并选择屏幕上的对象，即可让 Gemini 答疑解惑、对比信息或开展创作</string>
+    <string name="contextual_cursor_footer_text">如需使用魔力指针，请将 Google 应用设置为<annotation key="url">默认辅助应用</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">未满 13 周岁用户的账号无法使用魔力指针。<annotation key="url">详细了解魔力指针</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">晃动光标即可启动魔力指针</string>
+    <string name="contextual_cursor_preferences_category">偏好设置</string>
+    <string name="contextual_cursor_shortcut_title">键盘快捷键</string>
+    <string name="contextual_cursor_speed_summary">调整光标晃动多大幅度才会启动魔力指针</string>
+    <string name="contextual_cursor_speed_title">光标晃动灵敏度</string>
+    <string name="contextual_cursor_summary">指向并选择屏幕上的对象，即可让 Gemini 答疑解惑、对比信息或开展创作。LINK_BEGIN详细了解魔力指针的工作原理LINK_END</string>
+    <string name="contextual_cursor_title">魔力指针</string>
     <string name="contextual_timeout_description">设备闲置时自动关闭屏幕</string>
     <string name="contextual_timeout_title">自动调节熄屏时间</string>
     <string name="debugging_data_title">调试数据</string>
@@ -184,13 +233,12 @@
  "<li>连接到 WLAN</li>"
  "<li>再次开启 WLAN 通话功能</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">手机稍后会自动重试。</string>
+    <string name="desktop_os_version_title">桌面版</string>
     <string name="device_hub_summary">确保设备以最佳状态运行</string>
     <string name="device_hub_title">设备健康状况和支持</string>
     <string name="discover_tips_button">浏览提示</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">正在为手机充电</string>
-    <string name="double_tap_screen_to_sleep_summary">在锁屏界面的空白区域点按两次即可关闭屏幕。</string>
-    <string name="double_tap_screen_to_sleep_title">点按两次即可关闭屏幕</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@
     <string name="keywords_battery_share_settings">电池共享，反向无线充电</string>
     <string name="keywords_comfort_filters">护眼滤镜, 眼部舒适, 护眼模式, 夜间光效, Comfort filters, Eye Comfort, Comfort View, Night Light</string>
     <string name="keywords_contextual_screen_timeout">自动, 熄屏, 自动调节, 情境, screen, timeout, adaptive, contextual</string>
-    <string name="keywords_double_tap_screen_to_sleep">点按两次即可休眠，锁定屏幕</string>
     <string name="keywords_hearing_devices">听障, 听力减退, 个人扩音产品, hard of hearing, hearing loss, PSAP</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, 灯光, 效果, 发光, 通知, 通话, 提醒, 常用联系人, Pixel Glow, lights, effects, glow, notifications, calls, alerts, favorite contacts</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, 灯光, 效果, 发光, 助理, Pixel Glow, Gemini, lights, effects, glow, assistant</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, 灯光, 效果, 发光, 通知, 通话, 提醒, Pixel Glow, Gemini, lights, effects, glow, notifications, calls, alerts</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, 灯光, 效果, 发光, Pixel Glow, lights, effects, glow</string>
+    <string name="keywords_light_animations_favorite_calls">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, 通知, 通话, 提醒, 常用联系人, HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow, notifications, calls, alerts, favorite contacts</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, Hi Light, 流光条, 光条, 亮条, 亮光条, 灯光, 效果, 发光, 通知, 消息, 对话, 提醒, 常用联系人, HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow, notifications, messages, conversations, alerts, favorite contacts</string>
+    <string name="keywords_light_animations_feedback">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, 助理, HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lights, effects, glow, assistant</string>
+    <string name="keywords_light_animations_settings">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, 通知, 通话, 提醒, HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lights, effects, glow, notifications, calls, alerts</string>
+    <string name="keywords_light_animations_toggle">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow</string>
     <string name="keywords_limited_warranty">保修, 保证, 有限保修, 承诺, 维修, 更换, warranty, guarantee, limited warranty, promise, repair, rma, replacement</string>
     <string name="keywords_magnifier">缩放, 放大, 低视力, 增大, 加大, Zoom, Magnification, Low vision, Enlarge, make bigger</string>
     <string name="keywords_notification_sound">声音, 触感反馈, 振动, 通知, 提醒, sound, haptics, vibrate, vibration, notification, alert</string>
@@ -257,23 +305,50 @@
     <string name="keywords_robust_open_close_detection">加强型, 打开, 关闭, 开合, 检测, robust, open, close, detection</string>
     <string name="keywords_satellite_sos">卫星紧急呼救, 紧急呼救, satellite sos, sos</string>
     <string name="keywords_touch_sensitivity">轻触, 灵敏度, 灵敏, 屏幕保护膜, 电影, 响应, 响应度</string>
-    <string name="keywords_touch_sensitivity_settings">轻触, 自适应, 灵敏度, 灵敏, 屏幕保护膜, 屏幕保护贴, 响应, 响应度, touch, adaptive, sensitivity, sensitive, screen protector, film, responsive, responsiveness</string>
+    <string name="keywords_touch_sensitivity_settings">触控, 自动调节, 灵敏度, 灵敏, 屏幕保护膜, 屏幕保护贴, 响应, 响应度, touch, adaptive, sensitivity, sensitive, screen protector, film, responsive, responsiveness</string>
+    <string name="keywords_unlock_with_google_account">重置, 恢复, 使用 Google 账号解锁, 恢复锁屏凭证, 重置锁屏凭证, reset, recovery, unlock with google account, lskf recovery, lskf reset</string>
     <string name="language_picker_page">语言选择器页面</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">了解详情</a></string>
     <string name="led_preference_title">LED 指示灯模式</string>
     <string name="legal_source_code_description">如需详细了解以开源方式提供的组件的源代码，您可前往 Pixel 帮助中心。</string>
     <string name="legal_source_code_title">源代码</string>
+    <string name="light_animations_aria_color_blue">蓝色</string>
+    <string name="light_animations_aria_color_cyan">蓝绿色</string>
+    <string name="light_animations_aria_color_green">绿色</string>
+    <string name="light_animations_aria_color_orange">橙色</string>
+    <string name="light_animations_aria_color_pink">粉红色</string>
+    <string name="light_animations_aria_color_purple">紫色</string>
+    <string name="light_animations_aria_color_red">红色</string>
+    <string name="light_animations_aria_color_soft_red">柔和红色</string>
+    <string name="light_animations_aria_color_teal">青色</string>
+    <string name="light_animations_aria_color_white">白色</string>
+    <string name="light_animations_aria_color_yellow">黄色</string>
+    <string name="light_animations_aria_none">无灯光效果</string>
+    <string name="light_animations_btn_done">完成</string>
+    <string name="light_animations_btn_preview">预览</string>
+    <string name="light_animations_calls_only">仅限通话</string>
+    <string name="light_animations_calls_title">电话</string>
     <string name="light_animations_category_when_to_use">管理体验</string>
-    <string name="light_animations_description">专注当下，不错过重要动态。当设备正面朝下时，[Pixel Glow] 会通过设备背面的柔和灯光和色彩，通知您有重要的活动。</string>
-    <string name="light_animations_favorite_calls_summary">当常用联系人给您打电话时，显示柔和的灯光效果</string>
-    <string name="light_animations_favorite_calls_title">常用联系人打来的电话</string>
+    <string name="light_animations_description">专注当下，也不漏过重要动态。当设备屏幕朝下倒扣时，HiLight 会通过设备背面的柔和灯光和色彩，通知您有重要的活动。</string>
+    <string name="light_animations_favorite_calls_summary">常用联系人来电时，显示发光效果</string>
+    <string name="light_animations_favorite_calls_title">常用联系人的来电</string>
+    <string name="light_animations_favorite_message_summary">常用联系人发来消息时，显示发光效果</string>
+    <string name="light_animations_favorite_message_title">常用联系人发来的消息</string>
     <string name="light_animations_feedback_summary">通过视觉反馈进行免触摸互动</string>
     <string name="light_animations_feedback_title">与 Gemini 对话</string>
-    <string name="light_animations_footer_note">如果您对光敏感，请谨慎使用 Pixel Glow。如果您已开启闪烁通知，那么有来电时将无法看到 Pixel Glow 效果。</string>
-    <string name="light_animations_illustration_content_description">Pixel Glow 预览动画</string>
-    <string name="light_animations_summary">当设备正面朝下时，可通过柔和的灯光和颜色掌握最新消息</string>
-    <string name="light_animations_switch_title">使用 Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_footer_note">如果光会令您不适，请谨慎使用 HiLight。若已开启闪烁通知功能，您将看不到 HiLight 来电通知。</string>
+    <string name="light_animations_illustration_content_description">HiLight 预览动画</string>
+    <string name="light_animations_messages_title">信息</string>
+    <string name="light_animations_picker_subtitle">为%1$s选择颜色</string>
+    <string name="light_animations_picker_subtitle_no_contact">选择颜色</string>
+    <string name="light_animations_picker_title">常用联系人的 HiLight 效果</string>
+    <string name="light_animations_picker_title_contact">%1$s的 HiLight 效果</string>
+    <string name="light_animations_preview_enabled">预览已启用</string>
+    <string name="light_animations_summary">当设备屏幕朝下倒扣时，若有任何重要动态，会以柔和的灯光和色彩及时通知您</string>
+    <string name="light_animations_switch_title">使用 HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">开启</string>
+    <string name="light_animations_turn_on_in_settings">请先在 HiLight 设置中开启</string>
     <string name="limited_warranty_introduction">点按购买地所在国家/地区即可查看此设备的保修信息，还可前往 g.co/devicewarranty 查看</string>
     <string name="limited_warranty_title">有限保修</string>
     <string name="night_light_intensity_title">强度</string>
@@ -302,11 +377,14 @@
     <string name="phone_ringtone_title">铃声</string>
     <string name="play_application_detail_indication_summary">检查更新</string>
     <string name="play_application_update_entry_title">应用更新</string>
+    <string name="power_usage_battery_category">电池</string>
+    <string name="power_usage_charging_category">充电</string>
     <string name="repair_mode_active_summary">处于维修模式</string>
     <string name="repair_mode_summary">适合设备维修的安全环境</string>
     <string name="repair_mode_title">维修模式</string>
     <string name="request_google_account_summary">添加 Google 账号</string>
     <string name="reset_emoney_title">清除 Osaifu-keitai 服务的数据</string>
+    <string name="retail_demo_title">零售演示模式</string>
     <string name="reverse_charging_auto_turn_on_title">自动开启</string>
     <string name="reverse_charging_charging_wirelessly_message">该功能无法使用，因为手机正在无线充电</string>
     <string name="reverse_charging_detail_charging_overheat_message">温度过高，因此无法使用。请等待手机降温，然后重试</string>
@@ -318,7 +396,7 @@
 使用此功能时，手机耗电速度将变快。如果系统未检测到其他设备，电池共享功能会在几分钟后自动关闭。为提升充电效率，请取下手机保护套以及其他可能会干扰充电的物品，例如金属物体。"</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">已开启省电模式，无法使用电池共享功能</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">电池共享功能无法使用，因为手机已连接 USB-C 设备</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">电池共享功能无法使用，因为已连接 USB-C 设备</string>
     <string name="reverse_charging_detail_unsupported_charger_message">充电期间无法使用电池共享功能</string>
 
     <string name="reverse_charging_instructions_title">"您可使用 Pixel 为其他设备充电。
@@ -333,7 +411,7 @@
     <string name="reverse_charging_sharing_level_message">该功能无法使用，因为电池电量低于可共享的水平</string>
     <string name="reverse_charging_switch_title">将其他设备放在 Pixel 的背面，即可为这些设备充电</string>
     <string name="reverse_charging_title">电池共享</string>
-    <string name="reverse_charging_unplug_usb_cable_message">该功能无法使用，因为手机已连接 USB-C 设备</string>
+    <string name="reverse_charging_unplug_usb_cable_message">该功能无法使用，因为已连接 USB-C 设备</string>
     <string name="reverse_charging_warning_summary">该功能无法使用，因为电池电量低于 %1$s</string>
     <string name="reverse_charging_warning_title">电池共享功能无法使用，因为电池电量低于 %1$s</string>
     <string name="robust_open_close_detection_description">帮助 Pixel Fold 更准确地检测打开/关闭状态，但会增加电池用量。</string>
@@ -358,6 +436,7 @@
     <string name="security_settings_face_enroll_too_hot_message">手机过热，无法完成人脸解锁设置。请先让手机降温，然后再重试。</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">跳过人脸解锁</string>
     <string name="security_settings_face_enroll_too_hot_title">手机过热</string>
+    <string name="security_settings_fingerprint_description_no_face">您的指纹信息只会存储在设备上，绝不会发送给 Google。</string>
     <string name="security_settings_fingerprint_enroll_consent_message">使用孩子的指纹解锁其手机或在应用内验证孩子的身份</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">孩子的指纹信息只会存储在设备上，绝不会发送给 Google</string>
     <string name="setup_suggestion_summary">就差几步即可完成</string>
@@ -383,13 +462,14 @@
     <string name="software_update_up_to_specific_date_summary">更新日期：%1$s</string>
     <string name="software_update_update_available_summary">有可用的更新</string>
     <string name="sound_vibration_patterns_category_title">提示音和振动模式</string>
-    <string name="spatial_audio_head_tracking_available">头部跟踪功能可用</string>
-    <string name="spatial_audio_head_tracking_unavailable">头部跟踪功能不可用</string>
+    <string name="spatial_audio_head_tracking_available">头部追踪功能可用</string>
+    <string name="spatial_audio_head_tracking_unavailable">头部追踪功能不可用</string>
     <string name="speed_boost_summary_off">已关闭</string>
     <string name="speed_boost_summary_on">已开启</string>
     <string name="speed_boost_title">Spectrum Speed Boost</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">当无法连接到移动网络或 WLAN 网络时，您可与应急服务互发消息</string>
+    <string name="supervision_twa_warning">计入 Chrome 使用时长</string>
     <string name="suw_limited_warranty_title">有限保修</string>
     <string name="suw_warranty_next_button_text">继续</string>
     <string name="suw_warranty_ok_button_text">确定</string>
@@ -407,6 +487,17 @@
     <string name="touch_sensitivity_title">屏幕保护膜模式</string>
     <string name="touch_sensitivity_title_v2">高灵敏度</string>
     <string name="traffic_light_face_enrolling_title_accessibility">请将手机举到脸部正前方</string>
+    <string name="unlock_with_account_toggle_summary">如果您忘记了 PIN 码或密码，可以使用关联的 Google 账号解锁设备。</string>
+    <string name="unlock_with_account_toggle_title">使用 Google 账号解锁</string>
+    <string name="unsupported_language_both_message">TalkBack 和“随选朗读”不支持%1$s。如果您选择此语言，这些功能将关闭。</string>
+    <string name="unsupported_language_both_title">要关闭屏幕阅读器吗？</string>
+    <string name="unsupported_language_dialog_cancel">取消</string>
+    <string name="unsupported_language_dialog_turn_off">关闭</string>
+    <string name="unsupported_language_select_to_speak_message">“随选朗读”不支持%1$s。如果您选择此语言，“随选朗读”将关闭。</string>
+    <string name="unsupported_language_select_to_speak_title">关闭“随选朗读”？</string>
+    <string name="unsupported_language_talkback_message">TalkBack 不支持%1$s。如果您选择此语言，TalkBack 将关闭。</string>
+    <string name="unsupported_language_talkback_title">要关闭 TalkBack 吗？</string>
+    <string name="use_contextual_cursor_title">使用魔力指针</string>
     <string name="vpn_app_bypass">排除所选应用</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">当前运营商应用</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">要从 VPN 中排除 %1$d 个运营商应用吗？</string>

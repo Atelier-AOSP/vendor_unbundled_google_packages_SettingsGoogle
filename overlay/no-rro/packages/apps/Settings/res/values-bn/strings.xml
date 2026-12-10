@@ -13,7 +13,7 @@
     <string name="security_settings_face_enroll_education_message">পরের স্ক্রিনে, সবদিক থেকে আপনার ফেসের ছবি তুলতে আপনার মাথাটি ঘোরান</string>
 
     <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">সীমিত দৃষ্টিশক্তি বা হেড মোশন (মাথা ঘোরানোর ক্ষমতা)-এর জন্য সেট-আপ</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">সীমিত দৃষ্টিশক্তি থাকা বা মাথা ঘোরাতে না পারা ব্যক্তিদের জন্য সেট-আপ</string>
 
     <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_accessibility_vision">চোখ খোলা থাকা জরুরী</string>
@@ -127,7 +127,7 @@
     <string name="keywords_sound_notifications">কম শুনতে পাওয়া, শুনতে সমস্যা হওয়া, বিজ্ঞপ্তি পাঠান</string>
 
     <!-- List of synonyms used in the settings search bar to find the “Sound Amplifier”. [CHAR LIMIT=NONE] -->
-    <string name="keywords_sound_amplifier">PSAP,  অ্যাম্পলিফাই, সাউন্ড অ্যামপ্লিফিকেশন, কম শুনতে পাওয়া, শুনতে সমস্যা হওয়া, অ্যামপ্লিফিকেশন</string>
+    <string name="keywords_sound_amplifier">"PSAP,  অ্যাম্পলিফাই, সাউন্ড অ্যামপ্লিফিকেশন, কম শুনতে পাওয়া, শুনতে সমস্যা হওয়া, অ্যামপ্লিফিকেশন"</string>
 
     <!-- List of synonyms used in the settings search bar to find the “Select to Speak”. [CHAR LIMIT=NONE] -->
     <string name="keywords_select_to_speak">টেক্সট শোনা, \'জোরে পড়ো\' ফিচার, স্ক্রিনে পড়ার সুবিধা, ডিজলেক্সিয়া, \'বাছুন ও শুনুন\' ফিচার</string>
@@ -140,6 +140,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ভয়েস, ভয়েস কন্ট্রোল, মোটর, হাত, মাইক, মাইক্রোফোন, ডিকটেশন, কথা বলা, কন্ট্রোল</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ব্যাটারি ও চার্জিং</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">সারাংশ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s-এর সারাংশ</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-জেনারেটেড কন্টেন্ট</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ব্যাটারি ব্যবহারের সারসংক্ষেপ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ফোন চার্জ হওয়ার সময় ব্যাটারির ব্যবহার ও স্ক্রিন টাইম পরিমাপ করা হয় না।
+আপনার গত ১৪ দিনের অ্যাক্টিভিটির উপর ভিত্তি করে সাধারণত ব্যাটারির আয়ু কতক্ষণ হতে পারে তা হিসেব করা হয়।
+সিস্টেম অ্যাপ আপনার Pixel-এর জন্য প্রয়োজনীয় সফ্টওয়্যার এবং তা বন্ধ করা যায় না। সহজ করে বললে, সারসংক্ষেপে শুধুমাত্র আপনার অ্যাক্টিভভাবে ব্যবহার করা অ্যাপ অন্তর্ভুক্ত থাকে।"</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">অ্যাডাপটিভ ব্যাটারি চালু করুন</string>

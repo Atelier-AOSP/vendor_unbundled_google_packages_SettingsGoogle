@@ -35,6 +35,39 @@ Ao conceder o acceso, esta aplicación poderá "<b>recompilar e cargar de forma 
 Se revogas o acceso, a aplicación terá que pedirche permiso para recompilar e cargar un informe de erros cada vez que informes dun fallo."</string>
     <string name="basic_battery_saver_summary">Reduce os efectos visuais e a actividade en segundo plano. Activa o tema escuro se non está activado.</string>
     <string name="basic_battery_saver_title">Aforro de batería estándar</string>
+    <string name="battery_advance_info_battery_usage_data_error">O resumo non está dispoñible debido a un problema cos teus datos recentes da batería. A continuación, podes consultar unha vista xeral do teu uso.</string>
+    <string name="battery_advance_info_description">Consulta un resumo do uso das aplicacións e da batería para mellorar a duración da carga. Os teus datos seguirán sendo privados e nunca sairán do dispositivo.</string>
+    <string name="battery_advance_info_disabled_error">Activa a aplicación %1$s para ver o resumo</string>
+    <string name="battery_advance_info_enabled_main_switch_title">Usar resumos de uso da batería</string>
+    <string name="battery_advance_info_enabled_switch_title">Resumos do uso da batería</string>
+    <string name="battery_advance_info_error_action">Activar na configuración</string>
+    <string name="battery_advance_info_error_unavailable">O resumo non está dispoñible. Volve máis tarde.</string>
+    <string name="battery_advance_info_feedback_done">Grazas polos teus comentarios</string>
+    <string name="battery_advance_info_feedback_hint">Comparte con nós os teus comentarios</string>
+    <string name="battery_advance_info_feedback_submit">Enviar</string>
+    <string name="battery_advance_info_feedback_title">Por que escolliches esta valoración?</string>
+    <string name="battery_advance_info_feedback_type_other">Outro motivo</string>
+    <string name="battery_advance_info_learn_more_description">Máis información sobre o contido xerado por IA</string>
+    <string name="battery_advance_info_model_download_content">"Actualizando Gemini Nano...
+O resumo estará dispoñible dentro duns minutos"</string>
+    <string name="battery_advance_info_negative_feedback_description">Comentarios negativos</string>
+    <string name="battery_advance_info_negative_feedback_type_1">A información non é precisa</string>
+    <string name="battery_advance_info_negative_feedback_type_2">A información non é detallada</string>
+    <string name="battery_advance_info_negative_feedback_type_3">A información é difícil de entender</string>
+    <string name="battery_advance_info_negative_feedback_type_4">As accións non son útiles</string>
+    <string name="battery_advance_info_negative_feedback_type_5">Falta información</string>
+    <string name="battery_advance_info_no_response_error">%1$s non responde. Proba de novo máis tarde.</string>
+    <string name="battery_advance_info_positive_feedback_description">Comentarios positivos</string>
+    <string name="battery_advance_info_positive_feedback_type_1">A información é precisa</string>
+    <string name="battery_advance_info_positive_feedback_type_2">A información é detallada</string>
+    <string name="battery_advance_info_positive_feedback_type_3">A información é fácil de entender</string>
+    <string name="battery_advance_info_positive_feedback_type_4">As accións son útiles</string>
+    <string name="battery_advance_info_settings_footer">"A duración habitual da batería calcúlase en función da túa actividade dos últimos 14 días.
+As aplicacións do sistema son software esencial para o teu Pixel e non se poden desactivar. Para facelo máis sinxelo, os resumos só inclúen as aplicacións que usas de forma activa."</string>
+    <string name="battery_advance_info_since_last_full_charge">Resumo desde a última carga completa</string>
+    <string name="battery_advance_info_update_action">Actualizar en Google Play Store</string>
+    <string name="battery_advance_info_version_error">Actualiza a aplicación %1$s para ver o resumo</string>
+    <string name="battery_advance_info_wifi_error">Conéctate á wifi para actualizar Gemini Nano e ver o resumo</string>
     <string name="battery_saver_reminder_category">Recordatorios</string>
     <string name="battery_saver_reminder_switch_summary">Recibe recordatorios cando quede pouca batería</string>
     <string name="battery_saver_reminder_switch_title">Recordatorios de Aforro de batería</string>
@@ -70,6 +103,8 @@ Se revogas o acceso, a aplicación terá que pedirche permiso para recompilar e 
     <string name="biometric_safety_issue_setup_fingerprint_unlock_subtitle">Para que sexa máis doado desbloquear o dispositivo, usa o desbloqueo dactilar canda o facial</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title">Configurar o desbloqueo dactilar</string>
     <string name="biometric_safety_issue_setup_fingerprint_unlock_title_for_work">Configurar o desbloqueo dactilar para o perfil de traballo</string>
+    <string name="biometric_safety_issue_setup_only_face_unlock_subtitle">Para que sexa máis doado desbloquear o dispositivo, configura o desbloqueo facial</string>
+    <string name="biometric_safety_issue_setup_only_fingerprint_unlock_subtitle">Para que sexa máis doado desbloquear o dispositivo, configura o desbloqueo dactilar</string>
     <string name="bluetooth_diagnosis_alert_dialog_cancel">Cancelar</string>
     <string name="bluetooth_diagnosis_alert_dialog_device_settings">Configuración do dispositivo</string>
     <string name="bluetooth_diagnosis_alert_dialog_run_test">Executar diagnóstico</string>
@@ -88,6 +123,10 @@ Se revogas o acceso, a aplicación terá que pedirche permiso para recompilar e 
     <string name="charging_optimization_remaining_time_label">A carga finalizará á/s %1$s</string>
     <string name="charging_optimization_wireless_reach_limit_remaining_time_label">Finalizou a carga sen fíos •</string>
     <string name="charging_optimization_wireless_remaining_time_label">A carga sen fíos finalizará á/s %1$s •</string>
+    <string name="charging_string_battery_charging">Carga extrema</string>
+    <string name="charging_string_battery_charging_summary">%1$s - Carga extrema</string>
+    <string name="charging_string_battery_charging_summary_with_time">%1$s - Carga extrema - Hora á que se completará: %2$s</string>
+    <string name="charging_string_battery_charging_with_time">Carga extrema • Hora á que se completará: %1$s</string>
     <string name="clear_calling_footer">"Para protexer a túa privacidade, coa función Chamadas nítidas non se lle envían a Google conversas nin audio.
 
 Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría das redes. Non está dispoñible para redes 3G."</string>
@@ -176,7 +215,17 @@ Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría da
     <string name="connectivity_helper_call_quality_title">Recibir notificacións</string>
     <string name="connectivity_helper_d2d_summary">Cando o teu teléfono teña problemas de conexión durante unha chamada, notifícallo a quen estea falando contigo</string>
     <string name="connectivity_helper_d2d_title">Compartir datos sobre a conexión</string>
-    <string name="connectivity_helper_footnote">Podes compartir información sobre a conexión cando a persoa que estea falando contigo use unha rede e un dispositivo compatible</string>
+    <string name="connectivity_helper_footnote">Podes compartir información sobre a conexión cando o emisor da chamada use unha rede e un dispositivo compatible</string>
+    <string name="contextual_cursor_dashboard_summary">Sinala e selecciona obxectos na pantalla para facer preguntas sobre eles, comparalos ou crear contido con Gemini</string>
+    <string name="contextual_cursor_footer_text">Para usar o punteiro máxico, configura a aplicación Google como a <annotation key="url">aplicación de asistencia predeterminada</annotation></string>
+    <string name="contextual_cursor_footer_u13_text">O punteiro máxico non está dispoñible para as contas de menores de 13 anos. <annotation key="url">Máis información sobre o punteiro máxico</annotation></string>
+    <string name="contextual_cursor_mouse_entrypoint">Abanea o cursor para comezar a usar o punteiro máxico</string>
+    <string name="contextual_cursor_preferences_category">Preferencias</string>
+    <string name="contextual_cursor_shortcut_title">Atallo de teclado</string>
+    <string name="contextual_cursor_speed_summary">Axusta a facilidade coa que se move o cursor para iniciar o punteiro máxico</string>
+    <string name="contextual_cursor_speed_title">Sensibilidade do movemento do cursor</string>
+    <string name="contextual_cursor_summary">Sinala e selecciona obxectos na pantalla para facer preguntas sobre eles, comparalos ou crear contido con Gemini. LINK_BEGINMáis información sobre como funciona o punteiro máxicoLINK_END</string>
+    <string name="contextual_cursor_title">Punteiro máxico</string>
     <string name="contextual_timeout_description">Desactiva automaticamente a pantalla se non estás usando o dispositivo</string>
     <string name="contextual_timeout_title">Tempo de espera intelixente</string>
     <string name="debugging_data_title">Datos de depuración</string>
@@ -184,13 +233,12 @@ Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría da
  "<li>Conéctate a unha wifi</li>"
  "<li>Volve activar a opción de chamadas por wifi</li> </ul></string>
     <string name="description_wfc_assistance_try_again_later">O teu teléfono tentará activar a función automaticamente máis tarde.</string>
+    <string name="desktop_os_version_title">Versión para ordenadores</string>
     <string name="device_hub_summary">Asegúrate de que o funcionamento do teu dispositivo sexa óptimo</string>
     <string name="device_hub_title">Estado e asistencia</string>
     <string name="discover_tips_button">Descubrir consellos</string>
     <string name="dock_setup_notification_text" />
     <string name="dock_summary_charging_phone">Cargando teléfono</string>
-    <string name="double_tap_screen_to_sleep_summary">Toca dúas veces un lugar baleiro na pantalla de bloqueo para desactivar a pantalla.</string>
-    <string name="double_tap_screen_to_sleep_title">Tocar dúas veces para desactivar a pantalla</string>
     <string name="dream_no_screen_saver_caption" />
     <string name="dream_no_screen_saver_description" />
     <string name="dream_no_screen_saver_preview_caption" />
@@ -243,12 +291,12 @@ Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría da
     <string name="keywords_battery_share_settings">compartir batería, carga sen fíos inversa</string>
     <string name="keywords_comfort_filters">Filtros de confort, descanso ocular, vista confort, Luz nocturna</string>
     <string name="keywords_contextual_screen_timeout">pantalla, tempo de espera, intelixente, contextual</string>
-    <string name="keywords_double_tap_screen_to_sleep">tocar dúas veces para suspender, bloquear pantalla</string>
     <string name="keywords_hearing_devices">problemas auditivos, perda de audición, amplificador de sons</string>
-    <string name="keywords_light_animations_favorite_calls">Pixel Glow, luces, efectos, brillo, notificacións, chamadas, alertas, contactos favoritos</string>
-    <string name="keywords_light_animations_feedback">Pixel Glow, Gemini, luces, efectos, brillo, asistente</string>
-    <string name="keywords_light_animations_settings">Pixel Glow, Gemini, luces, efectos, brillo, notificacións, chamadas, alertas</string>
-    <string name="keywords_light_animations_toggle">Pixel Glow, luces, efectos, brillo</string>
+    <string name="keywords_light_animations_favorite_calls">HiLight, barra luminosa, barra de luz, luces, efectos, brillo, notificacións, chamadas, alertas, contactos favoritos</string>
+    <string name="keywords_light_animations_favorite_messages">HiLight, barra luminosa, barra de luz, luces, efectos, brillo, notificacións, mensaxes, conversas, alertas, contactos favoritos</string>
+    <string name="keywords_light_animations_feedback">HiLight, barra luminosa, barra de luz, Gemini, luces, efectos, brillo, asistente</string>
+    <string name="keywords_light_animations_settings">HiLight, barra luminosa, barra de luz, Gemini, luces, efectos, brillo, notificacións, chamadas, alertas</string>
+    <string name="keywords_light_animations_toggle">HiLight, barra luminosa, barra de luz, luces, efectos, brillo</string>
     <string name="keywords_limited_warranty">garantía, garantía limitada, promesa, reparación, autorización de devolución de mercadoría, substitución</string>
     <string name="keywords_magnifier">Zoom, ampliación, visión reducida, aumentar tamaño, agrandar</string>
     <string name="keywords_notification_sound">son, tecnoloxía háptica, vibrar, vibración, notificación, alerta</string>
@@ -258,22 +306,49 @@ Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría da
     <string name="keywords_satellite_sos">SOS por satélite, SOS</string>
     <string name="keywords_touch_sensitivity">tocar, sensibilidade, sensible, protector de pantalla, película, resposta, capacidade de resposta</string>
     <string name="keywords_touch_sensitivity_settings">tocar, adaptable, sensibilidade, sensible, protector de pantalla, película, resposta, capacidade de resposta</string>
+    <string name="keywords_unlock_with_google_account">restablecer, recuperación, desbloquear con conta de google, recuperación de lskf, restablecer lskf</string>
     <string name="language_picker_page">Páxina de selector de idioma</string>
     <string name="learnMore_help_url_connectivity_helper"><a href="https://support.google.com/pixelphone?p=connectivity_helper">Máis información</a></string>
     <string name="led_preference_title">Padróns do indicador LED</string>
     <string name="legal_source_code_description">Os detalles sobre o código fonte dos compoñentes dispoñibles como código aberto poden consultarse no Centro de axuda de Pixel.</string>
     <string name="legal_source_code_title">Código fonte</string>
+    <string name="light_animations_aria_color_blue">Azul</string>
+    <string name="light_animations_aria_color_cyan">Ciano</string>
+    <string name="light_animations_aria_color_green">Verde</string>
+    <string name="light_animations_aria_color_orange">Laranxa</string>
+    <string name="light_animations_aria_color_pink">Rosa</string>
+    <string name="light_animations_aria_color_purple">Violeta</string>
+    <string name="light_animations_aria_color_red">Vermello</string>
+    <string name="light_animations_aria_color_soft_red">Vermello suave</string>
+    <string name="light_animations_aria_color_teal">Verde azulado</string>
+    <string name="light_animations_aria_color_white">Branco</string>
+    <string name="light_animations_aria_color_yellow">Amarelo</string>
+    <string name="light_animations_aria_none">Sen luz</string>
+    <string name="light_animations_btn_done">Feito</string>
+    <string name="light_animations_btn_preview">Previsualizar</string>
+    <string name="light_animations_calls_only">Só chamadas</string>
+    <string name="light_animations_calls_title">Chamadas telefónicas</string>
     <string name="light_animations_category_when_to_use">Xestionar experiencias</string>
-    <string name="light_animations_description">Vive o momento sen perder nada. [Pixel Glow] usa luces e cores sutís na parte traseira do dispositivo para informarte de actividades importantes cando o teñas boca abaixo.</string>
-    <string name="light_animations_favorite_calls_summary">Luces sutís cando te chamen os teus contactos favoritos</string>
+    <string name="light_animations_description">Vive o momento sen perder nada. HiLight usa luces e cores sutís na parte traseira do dispositivo para informarte de actividades importantes cando o teñas boca abaixo.</string>
+    <string name="light_animations_favorite_calls_summary">Brilla cando te chaman os teus contactos favoritos</string>
     <string name="light_animations_favorite_calls_title">Chamadas de favoritos</string>
+    <string name="light_animations_favorite_message_summary">Brilla cando os teus contactos favoritos che envían mensaxes</string>
+    <string name="light_animations_favorite_message_title">Mensaxes de favoritos</string>
     <string name="light_animations_feedback_summary">Interaccións sen usar as mans mediante sinais visuais</string>
     <string name="light_animations_feedback_title">Falar con Gemini</string>
-    <string name="light_animations_footer_note">Se es sensible á luz, ten coidado ao usar Pixel Glow. Se tes activadas as notificacións con luz, non verás Pixel Glow nas chamadas entrantes.</string>
-    <string name="light_animations_illustration_content_description">Animación de vista previa de Pixel Glow</string>
+    <string name="light_animations_footer_note">Se es sensible á luz, ten coidado ao usar HiLight. No caso de teres activadas as notificacións con luz, HiLight non se usará para as chamadas entrantes.</string>
+    <string name="light_animations_illustration_content_description">Animación da vista previa de HiLight</string>
+    <string name="light_animations_messages_title">Mensaxes</string>
+    <string name="light_animations_picker_subtitle">Escolle unha cor para %1$s</string>
+    <string name="light_animations_picker_subtitle_no_contact">Escolle unha cor</string>
+    <string name="light_animations_picker_title">HiLight para favoritos</string>
+    <string name="light_animations_picker_title_contact">HiLight para %1$s</string>
+    <string name="light_animations_preview_enabled">Vista previa activada</string>
     <string name="light_animations_summary">Usa cores e luces sutís para estar ao tanto cando o dispositivo estea cara abaixo</string>
-    <string name="light_animations_switch_title">Usar Pixel Glow</string>
-    <string name="light_animations_title">Pixel Glow</string>
+    <string name="light_animations_switch_title">Usar HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+    <string name="light_animations_turn_on">Activar</string>
+    <string name="light_animations_turn_on_in_settings">Actívao primeiro na configuración de HiLight</string>
     <string name="limited_warranty_introduction">Toca o país onde se realizou a compra para consultar a garantía deste dispositivo. A garantía tamén está dispoñible en g.co/devicewarranty</string>
     <string name="limited_warranty_title">Garantía limitada</string>
     <string name="night_light_intensity_title">Intensidade</string>
@@ -302,11 +377,14 @@ Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría da
     <string name="phone_ringtone_title">Ton de chamada</string>
     <string name="play_application_detail_indication_summary">Busca actualizacións</string>
     <string name="play_application_update_entry_title">Actualizacións de aplicacións</string>
+    <string name="power_usage_battery_category">Batería</string>
+    <string name="power_usage_charging_category">Cargando</string>
     <string name="repair_mode_active_summary">En modo de reparación</string>
     <string name="repair_mode_summary">Contorno seguro para a reparación do dispositivo</string>
     <string name="repair_mode_title">Modo de reparación</string>
     <string name="request_google_account_summary">Engade unha conta de Google</string>
     <string name="reset_emoney_title">Borrar datos dos servizos de Osaifu-keitai</string>
+    <string name="retail_demo_title">Demostración comercial</string>
     <string name="reverse_charging_auto_turn_on_title">Activar automaticamente</string>
     <string name="reverse_charging_charging_wirelessly_message">Non está dispoñible porque o teléfono está cargando sen fíos</string>
     <string name="reverse_charging_detail_charging_overheat_message">Non está dispoñible por exceso de temperatura. Agarda a que arrefríe o teléfono e téntao de novo</string>
@@ -318,8 +396,8 @@ Chamadas nítidas é compatible coa función Chamadas por wifi e coa maioría da
 Esta función, malia que se desactiva automaticamente ao pasar uns minutos sen que se detecte outro dispositivo, fará que a batería do teu teléfono se esgote máis rápido. Para que a carga funcione mellor, quita a funda do teléfono e outros elementos que poidan interferir (por exemplo, obxectos metálicos)."</string>
 
     <string name="reverse_charging_detail_power_save_mode_is_on_message">A función de compartir batería non está dispoñible porque está activada a opción Aforro de batería</string>
-    <string name="reverse_charging_detail_unplug_usb_cable_message">A función de compartir batería non está dispoñible porque o dispositivo USB‑C está conectado</string>
-    <string name="reverse_charging_detail_unsupported_charger_message">A función Compartir batería non está dispoñible durante a carga</string>
+    <string name="reverse_charging_detail_unplug_usb_cable_message">Compartir batería non está dispoñible porque o dispositivo USB‑C está conectado</string>
+    <string name="reverse_charging_detail_unsupported_charger_message">Compartir batería non está dispoñible durante a carga</string>
 
     <string name="reverse_charging_instructions_title">"Carga outros dispositivos co Pixel.
 Voltea o teléfono para probar a función."</string>
@@ -334,7 +412,7 @@ Voltea o teléfono para probar a función."</string>
     <string name="reverse_charging_switch_title">Cargar outros dispositivos colocándoos na parte traseira do teu Pixel</string>
     <string name="reverse_charging_title">Compartir batería</string>
     <string name="reverse_charging_unplug_usb_cable_message">Non está dispoñible porque o dispositivo USB‑C está conectado</string>
-    <string name="reverse_charging_warning_summary">Non está dispoñible porque o nivel de batería é inferior ao %1$s</string>
+    <string name="reverse_charging_warning_summary">Non está dispoñible porque o nivel de batería está por debaixo do %1$s</string>
     <string name="reverse_charging_warning_title">A función de compartir batería non está dispoñible porque o nivel de batería é inferior ao %1$s</string>
     <string name="robust_open_close_detection_description">Con esta opción, o Pixel Fold pode detectar con máis precisión se está aberto ou pechado. Aumenta o uso da batería.</string>
     <string name="robust_open_close_detection_title">Detección de apertura/peche</string>
@@ -358,6 +436,7 @@ Voltea o teléfono para probar a función."</string>
     <string name="security_settings_face_enroll_too_hot_message">Non se pode completar a configuración do desbloqueo facial porque a temperatura do teléfono subiu demasiado. Téntao de novo máis tarde, cando o teléfono arrefríe.</string>
     <string name="security_settings_face_enroll_too_hot_skip_face_unlock">Omitir desbloqueo facial</string>
     <string name="security_settings_face_enroll_too_hot_title">O teléfono está demasiado quente</string>
+    <string name="security_settings_fingerprint_description_no_face">As túas impresións dixitais só se almacenan no dispositivo, non se envían nunca a Google.</string>
     <string name="security_settings_fingerprint_enroll_consent_message">Usa a impresión dixital da túa filla ou fillo para desbloquear o teléfono ou verificar a súa identidade nas aplicacións</string>
     <string name="security_settings_fingerprint_enroll_consent_secure_and_helpful_message_1">As impresións dixitais da túa filla ou fillo só se almacenan no dispositivo; non se envían nunca a Google</string>
     <string name="setup_suggestion_summary">Só faltan uns poucos pasos máis</string>
@@ -390,6 +469,7 @@ Voltea o teléfono para probar a función."</string>
     <string name="speed_boost_title">Speed Boost de Spectrum</string>
     <string name="speed_boost_title_xfinity">Xfinity WifiPowerBoost</string>
     <string name="summary_for_satellite_sos_entry">Intercambia mensaxes cos servizos de emerxencia cando non teñas conexión a unha rede móbil ou wifi</string>
+    <string name="supervision_twa_warning">Conta como tempo en Chrome</string>
     <string name="suw_limited_warranty_title">Garantía limitada</string>
     <string name="suw_warranty_next_button_text">Seguinte</string>
     <string name="suw_warranty_ok_button_text">Aceptar</string>
@@ -407,6 +487,17 @@ Voltea o teléfono para probar a función."</string>
     <string name="touch_sensitivity_title">Modo de protector de pantalla</string>
     <string name="touch_sensitivity_title_v2">Sensibilidade aumentada</string>
     <string name="traffic_light_face_enrolling_title_accessibility">Coloca o teléfono diante da cara</string>
+    <string name="unlock_with_account_toggle_summary">Se esqueces o PIN ou o contrasinal, desbloquea o dispositivo coa túa conta de Google vinculada.</string>
+    <string name="unlock_with_account_toggle_title">Desbloquear coa Conta de Google</string>
+    <string name="unsupported_language_both_message">TalkBack e Escoitar selección non están dispoñibles en %1$s. Se seleccionas este idioma, desactivaranse.</string>
+    <string name="unsupported_language_both_title">Queres desactivar o lector de pantalla?</string>
+    <string name="unsupported_language_dialog_cancel">Cancelar</string>
+    <string name="unsupported_language_dialog_turn_off">Desactivar</string>
+    <string name="unsupported_language_select_to_speak_message">Escoitar selección non está dispoñible en %1$s. Se seleccionas este idioma, desactivarase a función.</string>
+    <string name="unsupported_language_select_to_speak_title">Queres desactivar Escoitar selección?</string>
+    <string name="unsupported_language_talkback_message">TalkBack non está dispoñible en %1$s. Se seleccionas este idioma, desactivarase a función.</string>
+    <string name="unsupported_language_talkback_title">Queres desactivar TalkBack?</string>
+    <string name="use_contextual_cursor_title">Usar punteiro máxico</string>
     <string name="vpn_app_bypass">Excluír certas aplicacións</string>
     <string name="vpn_bypass_bottom_sheet_current_carrier_app">Aplicacións actuais do operador</string>
     <string name="vpn_bypass_bottom_sheet_more_than_one_carrier_app_title">Queres excluír da VPN %1$d aplicacións de operadores?</string>
@@ -420,7 +511,7 @@ Voltea o teléfono para probar a función."</string>
     <string name="vpn_bypass_carrier_app_bottom_sheet_description">Ao darlles permiso ás aplicacións do operador para que ignoren a VPN e usen a conexión de rede habitual do teléfono, é posible que se evite un mal funcionamento destas aplicacións.</string>
     <string name="vpn_bypass_carrier_app_suggestion_text">Revisa as aplicacións do operador instaladas recentemente</string>
     <string name="vpn_bypass_carrier_app_toggle_description">Excluír aplicacións de operadores ACTIVAR/DESACTIVAR</string>
-    <string name="vpn_bypass_carrier_description">Exclúe as aplicacións do operador</string>
+    <string name="vpn_bypass_carrier_description">Excluír as aplicacións do operador</string>
     <string name="vpn_bypass_category_title">Aplicacións excluídas da VPN</string>
     <string name="vpn_bypass_description">As aplicacións excluídas non usarán a VPN. Algunhas aplicacións de operadores móbiles só funcionan nas súas propias redes sen VPN.</string>
     <string name="vpn_bypass_exclude">Excluír</string>

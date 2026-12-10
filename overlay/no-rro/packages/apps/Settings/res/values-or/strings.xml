@@ -141,6 +141,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ଭଏସ୍, ଭଏସ୍ ନିୟନ୍ତ୍ରଣ, ମୋଟର, ହାତ, ମାଇକ୍, ମାଇକ୍ରୋଫୋନ୍, ଡିକ୍ଟେସନ୍, କଥା କହିବା, ନିୟନ୍ତ୍ରଣ</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">ବେଟେରୀ ଏବଂ ଚାର୍ଜିଂ</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">ସାରାଂଶ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%s ପାଇଁ ସାରାଂଶ</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI ଜେନେରେଟ କରିଥିବା ବିଷୟବସ୍ତୁ</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">ବେଟେରୀ ବ୍ୟବହାର ସାରାଂଶ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ଫୋନ ଚାର୍ଜ ହେଉଥିବା ସମୟରେ ବେଟେରୀ ବ୍ୟବହାର ଏବଂ ସ୍କ୍ରିନ ଟାଇମକୁ ମାପ କରାଯାଏ ନାହିଁ।
+ଆପଣଙ୍କ ଗତ 14 ଦିନର କାର୍ଯ୍ୟକଳାପ ଆଧାରରେ ସାଧାରଣ ବେଟେରୀ ଲାଇଫ ଗଣନା କରାଯାଏ।
+ସିଷ୍ଟମ ଆପ୍ସ ଆପଣଙ୍କ Pixel ପାଇଁ ଅତ୍ୟାବଶ୍ୟକ ଅଟେ ଏବଂ ଏହାକୁ ବନ୍ଦ କରାଯାଇପାରିବ ନାହିଁ। ସରଳ କରିବା ପାଇଁ ସାରାଂଶରେ କେବଳ ଆପଣ ସକ୍ରିୟ ଭାବେ ବ୍ୟବହାର କରୁଥିବା ଆପ୍ସ ଅନ୍ତର୍ଭୁକ୍ତ ଅଟେ।"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ଆଡେପ୍ଟିଭ୍ ବ୍ୟାଟେରୀ ଚାଲୁ କରନ୍ତୁ</string>
 

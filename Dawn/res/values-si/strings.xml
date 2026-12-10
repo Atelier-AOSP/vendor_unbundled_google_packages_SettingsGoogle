@@ -5,12 +5,15 @@
 <resources>
     <string name="onboarding_add_account">ගිණුම එක් කරන්න</string>
     <string name="onboarding_add_location">ස්ථානයක් එක් කරන්න</string>
+    <string name="onboarding_add_specific_address_v2">නිශ්චිත ලිපිනයක් එක් කරන්න</string>
     <string name="onboarding_address_confirm_introduction">ඔබේ ලිපින වත්මන් සහ නිවැරදි බව, කලින් සුරකින ලද ඒවා ඇතුළුව තහවුරු කරන්න. ඔබට ගමනාගමන යාවත්කාලීන ලබා දීමට මෙය අවශ්‍ය වේ.</string>
     <string name="onboarding_address_error_dialog_message">ඔබ නිවසේ හෝ රැකියාවේ සිටින විට ඔබේ ගමනාගමනය පිළිබඳ කාලෝචිත ගමනාගමන යාවත්කාලීන කිරීම් ලබා ගැනීමට මෙය ඔබට ඉඩ දෙයි</string>
     <string name="onboarding_address_error_dialog_title">ඉදිරියට යාමට නිවස සහ රැකියා ස්ථාන සකසන්න</string>
     <string name="onboarding_address_introduction">ඔබ නිවසේ හෝ රැකියාවේ සිටින විට ඔබේ ගමනාගමනය පිළිබඳ කාලෝචිත ගමනාගමන යාවත්කාලීන කිරීම් ලබා ගැනීමට මෙය ඔබට ඉඩ දෙයි.</string>
     <string name="onboarding_address_introduction_link">ඔබේ නිවසේ සහ කාර්යාල ලිපින ගැන තව දැන ගන්න</string>
+    <string name="onboarding_address_introduction_v2">ඔබ නිවසේ හෝ රැකියා ස්ථානයේ සිටින විට කාලීන ගමනාගමන යාවත්කාලීන ලබා ගැනීමට සිතියම් සඳහා ඇති Google ගිණුම ම සහ නිශ්චිත ලිපිනයක් භාවිතා කරන්න.</string>
     <string name="onboarding_allset_introduction">අගුළු තිර දැනුම්දීම් ඔබේ ගමනාගමනය ඉගෙන ගන්නා විට වඩාත් ප්‍රයෝජනවත් වනු ඇත.</string>
+    <string name="onboarding_allset_introduction_detailed">අගුළු තිර දැනුම්දීම් ඔබේ ගමනාගමනය ඉගෙන ගන්නා විට වඩාත් ප්‍රයෝජනවත් වනු ඇත. ඔබට මෙම සැකසීම් ඕනෑම වේලාවක සැකසීම් > ප්‍රකාර > සංක්‍රමණ මාදිලිය තුළ ගැළපුම් කළ හැක.</string>
     <string name="onboarding_allset_title">ඔබ සියල්ල සකසා ඇත!</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_learn_more">ස්ථාන අවසර ගැන තව දැන ගන්න</string>
     <string name="onboarding_background_location_bottom_sheet_dialog_message">ඔබේ උපාංගයෙහි ගමනාගමන ක්‍රමික ගමන යාවත්කාලීන ලබා ගැනීමට, ඔබේ Google සිතියම් පසුබිම් ස්ථාන සැකසීම් \"සැම විටම ඉඩ දෙන්න\" සහ \"ඉතා නිවැරදි ස්ථානය භාවිත කරන්න\" ලෙස යාවත්කාලීන කරන්න.</string>
@@ -27,6 +30,7 @@
     <string name="onboarding_background_location_negative_title">පසුබිම් ස්ථානය ක්‍රියාත්මකයි</string>
     <string name="onboarding_background_location_positive_content">ඔබ නිවසේ හෝ රැකියාවේ සිටින විට Google හට කාලෝචිත ගමනාගමන තොරතුරු යැවීමට ඉඩ දීමට සැකසීම් තුළ ක්‍රියාත්මක කරන්න.</string>
     <string name="onboarding_background_location_positive_title">පසුබිම් ස්ථානය ක්‍රියාවිරහිතයි</string>
+    <string name="onboarding_button_adjust_settings">සැකසීම් සීරුමාරු කරන්න</string>
     <string name="onboarding_button_close">වසන්න</string>
     <string name="onboarding_button_done">නිමයි</string>
     <string name="onboarding_button_next">මීළඟ</string>
@@ -34,6 +38,7 @@
     <string name="onboarding_button_skip">මඟ හරින්න</string>
     <string name="onboarding_button_to_google_wallet">Google Wallet වෙත යන්න</string>
     <string name="onboarding_choose_account">ගිණුමක් තෝරා ගන්න</string>
+    <string name="onboarding_choose_account_v2">ගිණුම තෝරා ගන්න</string>
     <string name="onboarding_confirm_location">නිවස සහ රැකියා ස්ථාන තහවුරු කරන්න</string>
     <string name="onboarding_confirm_permissions">ස්ථාන සැකසීම් තහවුරු කරන්න</string>
     <string name="onboarding_enable_location_dialog_message">ඔබේ උපාංගයේ ස්ථානය ක්‍රියාවිරහිතයි. Google හට ඔබේ ක්‍රමික ගමන් විස්තර වෙත ප්‍රවේශ විය හැකි වන පරිදි එය ක්‍රියාත්මක කරන්න.</string>
@@ -47,6 +52,7 @@
     <string name="onboarding_finish_title">පැතිකඩ තනමින්</string>
     <string name="onboarding_get_started">පටන් ගන්න</string>
     <string name="onboarding_home_address">නිවෙස් ලිපිනය</string>
+    <string name="onboarding_home_location_v2">නිවසේ ස්ථානය</string>
     <string name="onboarding_introduction_alternative_sentence_content">ඔබේ ක්‍රමික ගමනය පිළිබඳ කාලෝචිත ගමනාගමන යාවත්කාලීන ලබා ගැනීමට නිවස සහ වැඩ කරන ස්ථාන සකසන්න</string>
     <string name="onboarding_introduction_first_sentence_content">ඔබේ නිවසේ සහ අගුළු තිරයේ තත්‍ය කාලීන යාවත්කාලීන කිරීම් සමග ඔබේ ගමනාගමන අත්දැකීම ප්‍රශස්ත කරන්න</string>
     <string name="onboarding_introduction_first_sentence_title">වේගවත් සහ බාධාවකින් තොරව</string>
@@ -85,6 +91,7 @@
     <string name="onboarding_transit_mode_vibrate_only">කම්පනය පමණි</string>
     <string name="onboarding_transit_mode_volume_introduction">ඔබ පොදු ප්‍රවාහනයේ සිටින අතරතුර ශබ්ද සැකසීම් සකසන්න</string>
     <string name="onboarding_work_address">කාර්යාල ලිපිනය</string>
+    <string name="onboarding_work_location_v2">වැඩ කරන ස්ථානය</string>
     <string name="transit_mode_connectivity_settings_category">ගමනාගමනය අතරතුර සබැඳුම් හැකියාව</string>
     <string name="transit_mode_footer_introduction">පිටත්වීමේ වේලාවන්, ප්‍රමාදයන් සහ විකල්ප මාර්ග පිළිබඳ තත්‍ය කාලීන යාවත්කාලීන කිරීම් සමග ඔබේ ගමනාගමනයට පෙර සිටින්න.</string>
     <string name="transit_mode_footer_learn_more_text">ක්‍රමික ගමන් දැනුම්දීම් පිහිටුවන්න</string>

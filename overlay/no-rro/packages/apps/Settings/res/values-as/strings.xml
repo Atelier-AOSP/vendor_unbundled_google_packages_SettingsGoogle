@@ -147,6 +147,23 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">কণ্ঠধ্বনি, কণ্ঠধ্বনিৰ নিয়ন্ত্ৰণ, মটৰ, হাত, মাইক, মাইক্ৰ’ফ’ন, শ্ৰুতিলিখন, কথা কোৱা, নিয়ন্ত্ৰণ</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">বেটাৰী আৰু চাৰ্জিং</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">সাৰাংশ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%sৰ সাৰাংশ</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-সৃষ্ট সমল</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">বেটাৰীৰ ব্যৱহাৰ সম্পৰ্কীয় সাৰাংশ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"ফ’নটো চাৰ্জ হৈ থকাৰ সময়ত বেটাৰীৰ ব্যৱহাৰ আৰু ডিভাইচত অতিবাহিত কৰা সময় গণনা কৰা নহয়।
+যোৱা ১৪ দিনত আপুনি কৰা কাৰ্যকলাপৰ ভিত্তিত সচৰাচৰ বেটাৰীৰ অৱস্থা গণনা কৰা হয়।
+আপোনাৰ Pixelৰ বাবে ছিষ্টেম এপ্‌সমূহ আৱশ্যকীয় ছফ্টৱেৰ আৰু সেইসমূহ অফ কৰিব নোৱাৰি। সহজ কৰিবলৈ, কেৱল আপুনি সক্ৰিয়ভাৱে ব্যৱহাৰ কৰা এপ্‌সমূহ সাৰাংশত অন্তৰ্ভুক্ত কৰা হয়।"</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">অভিযোজিত বেটাৰী অন কৰক</string>
 
@@ -203,7 +220,7 @@
     <string name="automatic_storage_manager_settings">স্মাৰ্ট ষ্ট’ৰেজ</string>
 
     <!-- Used as wall of text to describe the feature. [CHAR LIMIT=NONE] -->
-    <string name="automatic_storage_manager_text">ষ্ট\'ৰেজ প্ৰায় পূর্ণ হ\'লে বেক আপ লৈ থোৱা ফট\' আৰু ভিডিঅ\'সমূহ আঁতৰাওক৷ আপুনি সেইবোৰ আঁতৰালেও Google  Photosত বিচাৰি পাব৷</string>
+    <string name="automatic_storage_manager_text">"ষ্ট'ৰেজ প্ৰায় পূর্ণ হ'লে বেক আপ লৈ থোৱা ফট' আৰু ভিডিঅ'সমূহ আঁতৰাওক৷ আপুনি সেইবোৰ আঁতৰালেও Google  Photosত বিচাৰি পাব৷"</string>
 
     <!-- Dropdown preference title for dropdown describing how many days of data to retain.-->
     <string name="automatic_storage_manager_days_title">বেক আপ লোৱা ফট\' আৰু ভিডিঅ\'সমূহ আঁতৰাওক</string>

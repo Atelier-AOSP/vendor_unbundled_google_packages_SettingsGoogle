@@ -112,7 +112,7 @@
     <string name="three_finger_tap_launch_gemini">Стартувај го Gemini</string>
 
     <!-- Title for button preference to start disability support [CHAR LIMIT=NONE] -->
-    <string name="accessibility_disability_support_title">Контактирајте со службата за поддршка за лица со попреченост на Google</string>
+    <string name="accessibility_disability_support_title">Контактирајте со службата на Google за поддршка за лица со попреченост</string>
 
     <!-- Message for the Hearing Aid Compatibility disclaimer dialog. The dialog will not show if this string is empty. [CHAR LIMIT=NONE] -->
     <string name="hac_disclaimer_message">Може да ја зголемува јачината на звукот за да ја подобри компатибилноста со телекалемите и да го намалува несаканиот шум</string>
@@ -143,6 +143,23 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">глас, гласовна контрола, моторна, рака, микрофон, диктирање, зборување, контрола</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Батерија и полнење</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Резиме</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Резиме за %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">Содржини генерирани од AI</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Резимеа на користењето на батеријата</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">"Користењето на батеријата и времето поминато на уредот не се мерат додека се полни телефонот.
+Вообичаеното траење на батеријата се пресметува според вашата активност во минатите 14 дена.
+Системските апликации се неопходен софтвер за вашиот Pixel и не може да се исклучат. Поедноставно кажано, резимеата ги опфаќаат само апликациите што активно ги користите."</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Вклучете „Адаптивна батерија“</string>

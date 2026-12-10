@@ -4,7 +4,7 @@
 -->
 <resources>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Sur l\'écran suivant, tenez votre téléphone à la hauteur des yeux.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">"Sur l'écran suivant, tenez votre téléphone à la hauteur des yeux"</string>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Sur l\'écran suivant, tenez votre tablette à la hauteur des yeux</string>
 
@@ -19,7 +19,7 @@
     <string name="security_settings_face_enroll_introduction_message" product="tablet">Utilisez votre visage pour déverrouiller votre tablette ou vérifier qu\'il s\'agit bien de vous, par exemple pour vous connecter à des applis ou approuver un achat.</string>
 
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_looking" product="default">Le téléphone peut être déverrouillé si vous le regardez, même si ce n\'est pas votre intention. Il peut être déverrouillé par une personne qui vous ressemble beaucoup, comme un jumeau identique, ou si quelqu\'un le tient devant votre visage.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking" product="default">"Le téléphone peut être déverrouillé si vous le regardez, même si ce n'est pas votre intention. Il peut également être déverrouillé par une personne qui vous ressemble beaucoup, comme un jumeau identique, ou si quelqu'un le tient devant votre visage."</string>
     <!-- Message on the face enrollment introduction page that provides information about what could cause the phone to unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_looking" product="tablet">Vous pouvez déverrouiller la tablette en la regardant, même si ce n\'est pas votre intention. Elle peut être déverrouillée par une personne qui vous ressemble beaucoup, comme un jumeau identique, ou si quelqu\'un la tient devant votre visage.</string>
 
@@ -96,7 +96,7 @@
     <string name="display_settings" product="default">Affichage et toucher</string>
 
     <!-- Introduction title shown in face enrollment to introduce the face unlock feature [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_title" product="default">Configurer Déverr. par reconn. faciale</string>
+    <string name="security_settings_face_enroll_introduction_title" product="default">Configurer le Déverrouillage par reconnaissance faciale</string>
 
     <!-- Footer learn more description shown on face settings page. -->
     <string name="security_settings_face_footer_learn_more_description" product="default">En savoir plus sur le Déverrouillage par reconnaissance faciale</string>
