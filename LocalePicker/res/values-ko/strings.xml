@@ -7,4 +7,12 @@
     <string name="language_picker_page">언어 선택 도구 페이지</string>
     <string name="search_region">지역 검색</string>
     <string name="search_region_page">검색 지역 페이지</string>
+    <string name="unsupported_language_both_message">TalkBack 및 텍스트 읽어주기는 %1$s로 사용할 수 없습니다. 이 언어를 선택하면 해당 기능이 사용 중지됩니다.</string>
+    <string name="unsupported_language_both_title">스크린 리더를 사용 중지하시겠습니까?</string>
+    <string name="unsupported_language_dialog_cancel">취소</string>
+    <string name="unsupported_language_dialog_turn_off">사용 중지</string>
+    <string name="unsupported_language_select_to_speak_message">텍스트 읽어주기는 %1$s로 사용할 수 없습니다. 이 언어를 선택하면 텍스트 읽어주기가 사용 중지됩니다.</string>
+    <string name="unsupported_language_select_to_speak_title">텍스트 읽어주기를 사용 중지하시겠습니까?</string>
+    <string name="unsupported_language_talkback_message">TalkBack은 %1$s로 사용할 수 없습니다. 이 언어를 선택하면 TalkBack이 사용 중지됩니다.</string>
+    <string name="unsupported_language_talkback_title">TalkBack을 사용 중지하시겠습니까?</string>
 </resources>

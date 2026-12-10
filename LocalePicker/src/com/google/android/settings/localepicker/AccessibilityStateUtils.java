@@ -10,7 +10,9 @@ import android.text.TextUtils;
 
 import com.google.common.base.Splitter;
 
+import java.util.ArrayList;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 
 public abstract class AccessibilityStateUtils {
@@ -41,5 +43,40 @@ public abstract class AccessibilityStateUtils {
         Set<String> services = new HashSet<>();
         setEnabledAccessibilityServices(contentResolver, services);
         return services.contains(TALKBACK_SERVICE) || services.contains(SELECT_TO_SPEAK_SERVICE);
+    }
+
+    public static boolean isTalkBackEnabled(ContentResolver contentResolver) {
+        Set<String> services = new HashSet<>();
+        setEnabledAccessibilityServices(contentResolver, services);
+        return services.contains(TALKBACK_SERVICE);
+    }
+
+    public static boolean isSelectToSpeakEnabled(ContentResolver contentResolver) {
+        Set<String> services = new HashSet<>();
+        setEnabledAccessibilityServices(contentResolver, services);
+        return services.contains(SELECT_TO_SPEAK_SERVICE);
+    }
+
+    /** Removes Google's TalkBack and Select to Speak from the enabled accessibility services. */
+    public static void disableTtsServices(ContentResolver contentResolver) {
+        String enabledServices =
+                Settings.Secure.getString(
+                        contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
+        if (TextUtils.isEmpty(enabledServices)) {
+            return;
+        }
+        List<String> remainingServices = new ArrayList<>();
+        for (String service : Splitter.on(':').split(enabledServices)) {
+            if ((service.startsWith("com.google.") || service.startsWith("com.googlecode."))
+                    && (service.endsWith(TALKBACK_SERVICE)
+                            || service.endsWith(SELECT_TO_SPEAK_SERVICE))) {
+                continue;
+            }
+            remainingServices.add(service);
+        }
+        Settings.Secure.putString(
+                contentResolver,
+                Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES,
+                String.join(":", remainingServices));
     }
 }

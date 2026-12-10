@@ -68,6 +68,12 @@
     <!-- Battery usage -->
     <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES"/>
 
+    <!-- eMoney: country check -->
+    <uses-permission android:name="com.google.android.apps.pixel.countrydetectionproxy.permission.ACCESS_COUNTRY_PROXY"/>
+
+    <!-- Light animations color picker -->
+    <uses-permission android:name="android.permission.CONTROL_DEVICE_LIGHTS"/>
+
     <!-- Search -->
     <protected-broadcast android:name="com.google.android.settings.PRE_INDEX_SEARCH"/>
 
@@ -282,11 +288,18 @@
                 android:value="com.android.settings.fuelgauge.batteryusage.PowerUsageAdvanced"/>
         </activity>
 
+        <activity
+            android:name="com.google.android.settings.fuelgauge.batteryadvanceinfo.BatteryAdvanceInfoFeedbackActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.BottomSheetDialog"/>
+
         <provider
             android:name="com.google.android.settings.fuelgauge.CommandContentProvider"
             android:authorities="com.android.settings.fuelgauge.provider.command"
             android:exported="true"
-            android:multiprocess="false"/>
+            android:multiprocess="false"
+            android:permission="android.permission.POWER_SAVER"/>
 
         <provider
             android:name="com.google.android.settings.fuelgauge.EnterpriseContentProvider"
@@ -524,6 +537,26 @@
             android:launchMode="singleTop"
             android:theme="@style/GlifV4Theme.DayNight"/>
 
+        <receiver
+            android:name="com.google.android.settings.biometrics.metrics.SetupWizardFinishedReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.setupwizard.SETUP_WIZARD_FINISHED"/>
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="com.google.android.settings.tasks.SettingsTasksService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.onboarding.task.RUN_ONBOARDING_TASK"/>
+                <category android:name="google"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.onboarding.task.RUN_ONBOARDING_TASK/google"/>
+            </intent-filter>
+        </service>
+
         <!-- Quick Tap -->
         <activity
             android:name="com.google.android.settings.gestures.columbus.ColumbusGestureTrainingIntroActivity"
@@ -722,6 +755,10 @@
                 android:name="com.android.settings.TOP_LEVEL_HEADER_KEY"
                 android:value="system_dashboard_screen"/>
         </activity>
+        <activity
+            android:name="com.google.android.settings.system.lights.color.LightAnimationsColorPickerActivity"
+            android:exported="true"
+            android:theme="@style/Theme.LightAnimations.Transparent"/>
 
         <!-- Sound -->
         <activity
@@ -758,6 +795,22 @@
             android:label="@string/phone_notification_title">
             <intent-filter>
                 <action android:name="com.google.android.settings.NOTIFICATION_SOUND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_sound"/>
+            <meta-data
+                android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                android:value="true"/>
+        </activity>
+
+        <activity
+            android:name="com.google.android.settings.sound.AlarmSoundTrampoline"
+            android:exported="true"
+            android:label="@string/phone_alarm_title">
+            <intent-filter>
+                <action android:name="com.google.android.settings.ALARM_SOUND"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
             <meta-data

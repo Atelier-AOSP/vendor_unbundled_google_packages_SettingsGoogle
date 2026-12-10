@@ -7,4 +7,12 @@
     <string name="language_picker_page">صفحة أداة اختيار اللغة</string>
     <string name="search_region">البحث عن المناطق</string>
     <string name="search_region_page">صفحة البحث عن المنطقة</string>
+    <string name="unsupported_language_both_message">‏لا تتوفّر ميزتا TalkBack و\"سماع الاختيار\" باللغة %1$s، وسيتم إيقافهما في حال اختيارها.</string>
+    <string name="unsupported_language_both_title">إيقاف قارئ الشاشة؟</string>
+    <string name="unsupported_language_dialog_cancel">إلغاء</string>
+    <string name="unsupported_language_dialog_turn_off">إيقاف</string>
+    <string name="unsupported_language_select_to_speak_message">‏لا تتوفّر ميزة \"سماع الاختيار\" باللغة %1$s، وسيتم إيقافها في حال اختيار هذه اللغة.</string>
+    <string name="unsupported_language_select_to_speak_title">إيقاف ميزة \"سماع الاختيار\"؟</string>
+    <string name="unsupported_language_talkback_message">‏لا تتوفّر ميزة TalkBack باللغة %1$s، وسيتم إيقافها في حال اختيار هذه اللغة.</string>
+    <string name="unsupported_language_talkback_title">‏إيقاف ميزة TalkBack؟</string>
 </resources>

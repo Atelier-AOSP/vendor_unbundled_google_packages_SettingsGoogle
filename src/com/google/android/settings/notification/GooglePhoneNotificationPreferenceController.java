@@ -32,7 +32,7 @@ public class GooglePhoneNotificationPreferenceController extends BaseRingtonePre
 
     @Override
     public boolean isVibrationSupported() {
-        // ???: stock always returns false here; the check R8 folded away is unknown.
-        return false;
+        return mContext.getResources()
+                .getBoolean(com.android.internal.R.bool.config_ringtoneVibrationSettingsSupported);
     }
 }

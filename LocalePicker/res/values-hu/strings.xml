@@ -7,4 +7,12 @@
     <string name="language_picker_page">Nyelvválasztó oldal</string>
     <string name="search_region">Régiók keresése</string>
     <string name="search_region_page">Keresés régiója oldal</string>
+    <string name="unsupported_language_both_message">A TalkBack és a Felolvasás nem használható %1$s nyelven. Ha ezt a nyelvet választja, akkor ezek a funkciók ki lesznek kapcsolva.</string>
+    <string name="unsupported_language_both_title">Kikapcsolja a képernyőolvasót?</string>
+    <string name="unsupported_language_dialog_cancel">Mégse</string>
+    <string name="unsupported_language_dialog_turn_off">Kikapcsolás</string>
+    <string name="unsupported_language_select_to_speak_message">A Felolvasás nem használható %1$s nyelven. Ha ezt a nyelvet választja, a Felolvasás funkció ki lesz kapcsolva.</string>
+    <string name="unsupported_language_select_to_speak_title">Kikapcsolja a Felolvasás funkciót?</string>
+    <string name="unsupported_language_talkback_message">A TalkBack nem áll használható %1$s nyelven. Ha ezt a nyelvet választja, a TalkBack ki lesz kapcsolva.</string>
+    <string name="unsupported_language_talkback_title">Kikapcsolja a TalkBacket?</string>
 </resources>

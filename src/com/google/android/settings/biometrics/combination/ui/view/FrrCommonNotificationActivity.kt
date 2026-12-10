@@ -31,7 +31,6 @@ import com.google.android.settings.biometrics.fingerprint.ui.view.ThemeUseCase
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
-import com.google.android.setupdesign.util.ThemeHelper
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.launch
 
@@ -78,10 +77,6 @@ class FrrCommonNotificationActivity : FragmentActivity() {
 
     private var mIsClickable = true
 
-    private val useExpressiveUi: Boolean by lazy {
-        ThemeHelper.shouldApplyGlifExpressiveStyle(this)
-    }
-
     fun isClickable(): Boolean = mIsClickable
 
     fun setClickable(clickable: Boolean) {
@@ -99,13 +94,7 @@ class FrrCommonNotificationActivity : FragmentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(
-            if (useExpressiveUi) {
-                R.layout.frr_common_notification_expressive
-            } else {
-                R.layout.frr_common_notification
-            }
-        )
+        setContentView(R.layout.frr_common_notification_expressive)
         ThemeUseCase(this).applyTheme()
         val glifLayout = requireViewById<GlifLayout>(R.id.setup_wizard_layout)
         val glifLayoutUseCase = GlifLayoutUseCase(glifLayout)
@@ -146,10 +135,8 @@ class FrrCommonNotificationActivity : FragmentActivity() {
                     updateFaceViews()
                     updateSpViews()
                     updateFingerprintViews()
-                    if (useExpressiveUi) {
-                        val frrEntries = requireViewById<LinearLayout>(R.id.frr_entries)
-                        FrrActivityUseCase().updateExpressViews(frrEntries)
-                    }
+                    val frrEntries = requireViewById<LinearLayout>(R.id.frr_entries)
+                    FrrActivityUseCase().updateExpressViews(frrEntries)
                     Log.d(
                         TAG,
                         "onStart() - LA:" +

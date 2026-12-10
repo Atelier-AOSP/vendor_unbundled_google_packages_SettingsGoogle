@@ -16,15 +16,34 @@ class LightAvailabilityChecker(private val context: Context) {
         context.getSystemService(Context.LIGHTS_SERVICE) as? LightsManager
     }
 
-    fun deviceHasLights(): Boolean = hasLightAnimationFeedbackLights() || hasFavoriteCallsLights()
+    fun deviceHasLights(): Boolean =
+        hasLightAnimationFeedbackLights() || hasFavoriteCallsLights() || hasFavoriteMessageLights()
 
     fun hasLightAnimationFeedbackLights(): Boolean =
-        lightsManager?.lights?.any { it.type == Light.LIGHT_TYPE_APPLICATION } ?: false
+        isLightAnimationsEnabled() &&
+            lightsManager?.lights?.any { it.type == Light.LIGHT_TYPE_APPLICATION } ?: false
 
-    fun hasFavoriteCallsLights(): Boolean {
-        // ???: stock evaluates this and then always returns false; the condition R8 folded away
-        // is unknown.
-        DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)
-        return false
+    fun hasFavoriteCallsLights(): Boolean =
+        !DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context) &&
+            isFavoritesIncomingCallLightsEnabled() &&
+            hasLightAnimationFeedbackLights()
+
+    fun hasFavoriteMessageLights(): Boolean =
+        !DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context) &&
+            isFavoritesMessageLightsEnabled() &&
+            hasLightAnimationFeedbackLights()
+
+    companion object {
+        // ???: stock returns constants from these three; the flags R8 folded them from are
+        // unknown.
+        private fun isLightAnimationsEnabled() = true
+
+        private fun isFavoritesIncomingCallLightsEnabled() = true
+
+        fun isFavoritesMessageLightsEnabled() = true
+
+        fun isFeatureEnabled(): Boolean =
+            isLightAnimationsEnabled() &&
+                (isFavoritesIncomingCallLightsEnabled() || isFavoritesMessageLightsEnabled())
     }
 }

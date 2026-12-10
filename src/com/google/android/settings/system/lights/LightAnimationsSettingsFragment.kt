@@ -26,6 +26,7 @@ class LightAnimationsSettingsFragment : DashboardFragment() {
         use(LightAnimationsSwitchController::class.java)?.setUserHandle(userHandle)
         use(LightAnimationsFeedbackController::class.java)?.setUserHandle(userHandle)
         use(LightAnimationsFavoriteCallsController::class.java)?.setUserHandle(userHandle)
+        use(LightAnimationsFavoriteMessagesController::class.java)?.setUserHandle(userHandle)
     }
 
     override fun getPreferenceScreenResId() = R.xml.light_animations_settings

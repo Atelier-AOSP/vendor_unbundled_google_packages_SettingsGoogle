@@ -8,7 +8,7 @@
     <string name="delete_all_fps_dialog_title">要设置指纹解锁吗？</string>
     <string name="fingerprint_enroll_finish_footer_button_add">添加其他指纹</string>
     <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">指纹解锁功能的使用频率越高，效果就越好。您还可以添加更多指纹。</string>
-    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">指纹解锁功能的使用频率越高，效果就越好。您还可以添加更多指纹，解锁更方便。</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">指纹解锁功能，越用效果越好，还可添加更多指纹，解锁更方便。</string>
     <string name="fingerprint_enroll_finish_title">大功告成！</string>
     <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">已添加 1 个指纹</string>
     <string name="fingerprint_udfps_enroll_find_sensor_description">指纹传感器将在下一个界面中显示。为方便操作，建议为每只手至少设置 1 根手指的指纹。</string>
@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">因手指潮湿等原因导致系统无法识别指纹时，可以使用人脸解锁</string>
     <string name="frr_notification_set_face_unlock_title">设置人脸解锁</string>
     <string name="frr_notification_title">指纹解锁功能有问题？</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">完成指纹解锁设置后，请返回查看</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">如需了解详情，请访问 &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
-    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">您的面孔信息只会存储在您的设备上，绝不会发送给 Google</string>
+    <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">面孔信息只会存储在您的设备上，绝不会发送给 Google</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">同时设置人脸解锁和指纹解锁，使用体验会更好</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">安全且实用</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">如果您有屏幕保护膜，请先贴膜，然后再设置指纹，这样效果更好。\n\n为了获得最佳效果，请使用获得 Made For Google 认证的屏幕保护膜。如果使用其他屏幕保护膜，系统可能无法识别您的指纹。</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">您的指纹信息只会存储在您的设备上，绝不会发送给 Google</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">为获得最佳体验，请至少添加 2 个指纹并设置人脸解锁</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">指纹信息只会存储在您的设备上，绝不会发送给 Google</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">至少添加 2 个指纹并设置人脸解锁，使用体验会更好</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">如需了解详情，请访问 &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">为获得最佳体验，请至少添加 2 个指纹</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s。进度条。点按两次即可%2$s。</string>
     <string name="security_settings_udfps_enroll_start_message_new">将手指平放在传感器上，直到感觉到振动。一次只能设置一根手指。</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">将手指平放在传感器上，直到进度条填满。一次只能设置一个手指。</string>

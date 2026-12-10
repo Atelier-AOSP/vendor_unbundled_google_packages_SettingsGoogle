@@ -11,13 +11,15 @@ import android.view.View;
 
 import androidx.fragment.app.FragmentActivity;
 import androidx.lifecycle.ViewModelProvider;
-import androidx.preference.PreferenceCategory;
+import androidx.preference.Preference;
 
 import com.android.settingslib.widget.BulletPreference;
 
+import com.google.android.settings.dawn.MetricEventProperties.ONBOARDING_SOURCE_TYPE;
+
 public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseFragment {
     private static final String TAG = "OnboardingIntroductionFragment";
-    private static final String KEY_CATEGORY = "onboarding_introduction_category";
+    private static final String KEY_PREVIEW = "onboarding_introduction_preview";
     private static final String KEY_COMMUTE = "commute_preference_key";
     private static final String KEY_LOCATION = "location_preference_key";
     private static final String KEY_PERMISSION = "permission_preference_key";
@@ -28,10 +30,10 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
     private DataStoreViewModel mDataStoreViewModel;
     private EntrySourceViewModel mEntrySourceViewModel;
     private LocationHistoryViewModel mLocationHistoryViewModel;
-    private PreferenceCategory mPreferenceCategory;
     private UserAddressesViewModel mUserAddressesViewModel;
     private Boolean mPermissionsEnabled = null;
     private Boolean mIsTransitLaunched = null;
+    private boolean mIsNetworkAvailable = true;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -43,13 +45,21 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         Log.d(TAG, "onCreatePreferences");
         addPreferencesFromResource(R.xml.onboarding_introduction);
-        mPreferenceCategory = getPreferenceScreen().findPreference(KEY_CATEGORY);
+        setPreviewVisible(false);
     }
 
     @Override
     public void onViewCreated(View view, Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
         Log.d(TAG, "onViewCreated");
+        if (mIsNetworkAvailable) {
+            Log.d(TAG, "onViewCreated: showing progress (network available)");
+            setProgressVisible(true);
+            setFooterVisible(false);
+            setPreviewVisible(false);
+        } else {
+            Log.d(TAG, "onViewCreated: skipping progress show (network unavailable)");
+        }
         ViewModelProvider provider = new ViewModelProvider(requireActivity());
         mUserAddressesViewModel = provider.get(UserAddressesViewModel.class);
         mLocationHistoryViewModel = provider.get(LocationHistoryViewModel.class);
@@ -103,7 +113,11 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
     private void tryUpdateBulletPreferences() {
         if (mPermissionsEnabled != null && mIsTransitLaunched != null) {
             Log.d(TAG, "Both data sources received. Updating bullet preferences.");
-            updateBulletPreferences(mPermissionsEnabled, mIsTransitLaunched);
+            boolean fromNotification =
+                    mEntrySourceViewModel != null
+                            && mEntrySourceViewModel.getEntrySourceValue()
+                                    == ONBOARDING_SOURCE_TYPE.NOTIFICATION.getValue();
+            updateBulletPreferences(mPermissionsEnabled, !fromNotification && mIsTransitLaunched);
             return;
         }
         Log.d(
@@ -114,7 +128,18 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
                         + mIsTransitLaunched);
     }
 
+    private void setPreviewVisible(boolean visible) {
+        Preference preview = findPreference(KEY_PREVIEW);
+        if (preview != null) {
+            preview.setVisible(visible);
+        }
+    }
+
     private void updateBulletPreferences(boolean permissionsEnabled, boolean transitLaunched) {
+        Log.d(TAG, "updateBulletPreferences: hiding progress");
+        setProgressVisible(false);
+        setFooterVisible(true);
+        setPreviewVisible(true);
         if (findPreference(KEY_COMMUTE) == null) {
             BulletPreference preference = new BulletPreference(requireContext(), null, 0, 0);
             preference.setKey(KEY_COMMUTE);
@@ -122,7 +147,7 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
             preference.setTitle(R.string.onboarding_introduction_first_sentence_title);
             preference.setSummary(R.string.onboarding_introduction_first_sentence_content);
             preference.setSelectable(false);
-            mPreferenceCategory.addPreference(preference);
+            getPreferenceScreen().addPreference(preference);
         }
         BulletPreference location = findPreference(KEY_LOCATION);
         BulletPreference permission = findPreference(KEY_PERMISSION);
@@ -130,10 +155,10 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
         if (permissionsEnabled && (transitLaunched || isWorkProfile())) {
             Log.d(TAG, "skip both");
             if (permission != null) {
-                mPreferenceCategory.removePreference(permission);
+                getPreferenceScreen().removePreference(permission);
             }
             if (transit != null) {
-                mPreferenceCategory.removePreference(transit);
+                getPreferenceScreen().removePreference(transit);
             }
             if (location == null) {
                 BulletPreference preference = new BulletPreference(requireContext(), null, 0, 0);
@@ -143,15 +168,15 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
                 preference.setSummary(
                         R.string.onboarding_introduction_alternative_sentence_content);
                 preference.setSelectable(false);
-                mPreferenceCategory.addPreference(preference);
+                getPreferenceScreen().addPreference(preference);
             }
         } else if (permissionsEnabled) {
             Log.d(TAG, "skip permissions");
             if (permission != null) {
-                mPreferenceCategory.removePreference(permission);
+                getPreferenceScreen().removePreference(permission);
             }
             if (location != null) {
-                mPreferenceCategory.removePreference(location);
+                getPreferenceScreen().removePreference(location);
             }
             if (transit == null) {
                 BulletPreference preference = new BulletPreference(requireContext(), null, 0, 0);
@@ -160,15 +185,15 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
                 preference.setTitle(R.string.onboarding_introduction_third_sentence_title);
                 preference.setSummary(R.string.onboarding_introduction_third_sentence_content);
                 preference.setSelectable(false);
-                mPreferenceCategory.addPreference(preference);
+                getPreferenceScreen().addPreference(preference);
             }
         } else if (transitLaunched || isWorkProfile()) {
             Log.d(TAG, "skip transit");
             if (transit != null) {
-                mPreferenceCategory.removePreference(transit);
+                getPreferenceScreen().removePreference(transit);
             }
             if (location != null) {
-                mPreferenceCategory.removePreference(location);
+                getPreferenceScreen().removePreference(location);
             }
             if (permission == null) {
                 BulletPreference preference = new BulletPreference(requireContext(), null, 0, 0);
@@ -177,12 +202,12 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
                 preference.setTitle(R.string.onboarding_introduction_second_sentence_title);
                 preference.setSummary(R.string.onboarding_introduction_second_sentence_content);
                 preference.setSelectable(false);
-                mPreferenceCategory.addPreference(preference);
+                getPreferenceScreen().addPreference(preference);
             }
         } else {
             Log.d(TAG, "skip none");
             if (location != null) {
-                mPreferenceCategory.removePreference(location);
+                getPreferenceScreen().removePreference(location);
             }
             if (permission == null) {
                 BulletPreference preference = new BulletPreference(requireContext(), null, 0, 0);
@@ -191,7 +216,7 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
                 preference.setTitle(R.string.onboarding_introduction_second_sentence_title);
                 preference.setSummary(R.string.onboarding_introduction_second_sentence_content);
                 preference.setSelectable(false);
-                mPreferenceCategory.addPreference(preference);
+                getPreferenceScreen().addPreference(preference);
             }
             if (transit == null) {
                 BulletPreference preference = new BulletPreference(requireContext(), null, 0, 0);
@@ -200,7 +225,7 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
                 preference.setTitle(R.string.onboarding_introduction_third_sentence_title);
                 preference.setSummary(R.string.onboarding_introduction_third_sentence_content);
                 preference.setSelectable(false);
-                mPreferenceCategory.addPreference(preference);
+                getPreferenceScreen().addPreference(preference);
             }
         }
     }
@@ -217,6 +242,7 @@ public class OnboardingIntroductionFragment extends CollapsingToolbarFooterBaseF
     @Override
     protected void onNetworkAvailable(boolean available) {
         Log.d(TAG, "onNetworkAvailable: " + available);
+        mIsNetworkAvailable = available;
         getFooterButton().setEnabled(available);
         if (!available) {
             updateBulletPreferences(false, false);

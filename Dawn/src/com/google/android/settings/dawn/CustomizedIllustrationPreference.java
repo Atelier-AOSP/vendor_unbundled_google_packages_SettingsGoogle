@@ -6,10 +6,13 @@ package com.google.android.settings.dawn;
 
 import android.content.Context;
 import android.util.AttributeSet;
+import android.util.Log;
 
 import com.android.settingslib.widget.IllustrationPreference;
 
 public class CustomizedIllustrationPreference extends IllustrationPreference {
+    private static final String TAG = "CustomizedIllPref";
+
     public CustomizedIllustrationPreference(Context context) {
         super(context);
         init();
@@ -32,6 +35,7 @@ public class CustomizedIllustrationPreference extends IllustrationPreference {
     }
 
     private void init() {
+        Log.d(TAG, "init called");
         setLayoutResource(R.layout.customized_illustration_preference);
     }
 }

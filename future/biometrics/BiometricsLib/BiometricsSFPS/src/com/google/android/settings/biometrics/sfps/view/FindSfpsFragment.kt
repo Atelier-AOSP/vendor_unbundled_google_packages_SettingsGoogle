@@ -10,15 +10,13 @@ import android.hardware.biometrics.fingerprint.SensorLocationData
 import android.os.Bundle
 import android.view.Surface
 import android.view.View
-import androidx.core.view.AccessibilityDelegateCompat
-import androidx.core.view.ViewCompat
-import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
-import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
 import androidx.fragment.app.setFragmentResultListener
 import androidx.fragment.app.viewModels
+import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
@@ -41,8 +39,10 @@ import com.google.android.settings.biometrics.sfps.factory.SfpsViewModelFactory
 import com.google.android.settings.biometrics.sfps.model.EnrollOperationModel
 import com.google.android.settings.biometrics.sfps.viewmodel.FindSfpsViewModel
 import com.google.android.settings.biometrics.sfps.widget.FingerprintErrorDialog
+import com.google.android.settings.biometrics.ui.view.LottiePlayPauseUseCase
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
+import com.google.android.setupcompat.util.DelightHelper
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.util.LottieAnimationHelper
 import com.google.android.setupdesign.util.ThemeHelper
@@ -62,6 +62,8 @@ class FindSfpsFragment : Fragment(R.layout.sfps_education) {
     private val setEnrollResultViewModel: SetEnrollResultViewModel by activityViewModels()
     private val metricsViewModel: FingerprintMetricsViewModel by activityViewModels()
 
+    private var lottiePlayPauseUseCase: LottiePlayPauseUseCase? = null
+
     private val skipClickListener = View.OnClickListener {
         lifecycleScope.launch {
             if (!viewModel.isSuw) {
@@ -72,27 +74,6 @@ class FindSfpsFragment : Fragment(R.layout.sfps_education) {
             }
         }
     }
-
-    private val pauseDelegate = actionDelegate(AR.string.pause_animation)
-
-    private val resumeDelegate = actionDelegate(AR.string.resume_animation)
-
-    private fun actionDelegate(labelResId: Int) =
-        object : AccessibilityDelegateCompat() {
-            override fun onInitializeAccessibilityNodeInfo(
-                host: View,
-                info: AccessibilityNodeInfoCompat,
-            ) {
-                super.onInitializeAccessibilityNodeInfo(host, info)
-                info.className = null
-                info.addAction(
-                    AccessibilityActionCompat(
-                        AccessibilityNodeInfoCompat.ACTION_CLICK,
-                        view?.context?.getString(labelResId),
-                    )
-                )
-            }
-        }
 
     // Stock gates the sensor-location based illustrations behind a flag that is compiled out
     // (always false) in the reference build.
@@ -161,6 +142,25 @@ class FindSfpsFragment : Fragment(R.layout.sfps_education) {
                 }
             }
         }
+        viewLifecycleOwner.lifecycle.addObserver(
+            object : DefaultLifecycleObserver {
+                override fun onStart(owner: LifecycleOwner) {
+                    lottiePlayPauseUseCase =
+                        LottiePlayPauseUseCase(view.requireViewById(AR.id.illustration_lottie))
+                    val applyAnimatedIcon = DelightHelper.shouldApplyAnimatedIcon(requireContext())
+                    lifecycleScope.launch {
+                        lottiePlayPauseUseCase?.startAnimAndSetAccessibilityWithDelightCase(
+                            applyAnimatedIcon
+                        )
+                    }
+                }
+
+                override fun onStop(owner: LifecycleOwner) {
+                    lottiePlayPauseUseCase?.clearResources()
+                    lottiePlayPauseUseCase = null
+                }
+            }
+        )
     }
 
     override fun onStart() {
@@ -263,22 +263,9 @@ class FindSfpsFragment : Fragment(R.layout.sfps_education) {
     private fun setupLottie(view: View, lottieResId: Int) {
         val lottieView = view.requireViewById<LottieAnimationView>(AR.id.illustration_lottie)
         lottieView.setAnimation(lottieResId)
-        lottieView.playAnimation()
         lottieView.visibility = View.VISIBLE
-        lottieView.setOnClickListener { viewModel.didTouchLottie() }
-        lottieView.repeatCount = LottieDrawable.INFINITE
-        viewLifecycleOwner.lifecycleScope.launch {
-            viewModel.shouldAnimateLottie.collect { shouldAnimate ->
-                if (shouldAnimate) {
-                    lottieView.resumeAnimation()
-                    ViewCompat.setAccessibilityDelegate(lottieView, pauseDelegate)
-                } else {
-                    lottieView.pauseAnimation()
-                    ViewCompat.setAccessibilityDelegate(lottieView, resumeDelegate)
-                }
-            }
-        }
         if (isDesktopFingerprintSensorLocationEnabled()) {
+            lottieView.repeatCount = LottieDrawable.INFINITE
             LottieColorUtils.applyIlloColors(requireContext(), lottieView)
         } else {
             LottieColorUtils.applyDynamicColors(requireContext(), lottieView)

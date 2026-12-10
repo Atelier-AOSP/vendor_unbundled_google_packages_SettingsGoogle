@@ -10,7 +10,6 @@ import android.hardware.fingerprint.FingerprintEnrollOptions
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.android.settings.biometrics.fingerprint2.domain.interactor.AccessibilityInteractor
 import com.android.settings.biometrics.fingerprint2.domain.interactor.FoldStateInteractor
 import com.android.settings.biometrics.fingerprint2.domain.interactor.OrientationInteractor
 import com.android.settings.biometrics.fingerprint2.lib.domain.interactor.EnrollFingerprintInteractor
@@ -29,7 +28,6 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.combineTransform
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.emitAll
@@ -37,7 +35,6 @@ import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.merge
-import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.shareIn
 import kotlinx.coroutines.flow.update
 
@@ -49,7 +46,6 @@ class FindSfpsViewModel(
     private val enrollInteractor: EnrollFingerprintInteractor,
     private val credentialModel: CredentialModel,
     private val userInteractor: UserInteractor,
-    private val accessibilityInteractor: AccessibilityInteractor,
     private val sensorTypeInteractor: FingerprintSensorTypeInteractor,
     private val options: FingerprintEnrollOptions,
     private val scope: CoroutineScope? = null,
@@ -84,15 +80,6 @@ class FindSfpsViewModel(
                 }
             }
             .shareIn(getScope(), SharingStarted.Lazily, 0)
-
-    val shouldAnimateLottie: Flow<Boolean> =
-        combine(accessibilityInteractor.isEnabledFlow(viewModelScope), _pauseLottieAnimation) {
-                _,
-                isPaused ->
-                !isPaused
-            }
-            .onStart { emit(true) }
-            .distinctUntilChanged()
 
     private val _orientationCombined =
         merge(_orientation.filterNotNull(), orientationInteractor.rotationFromDefault)
@@ -130,10 +117,6 @@ class FindSfpsViewModel(
     fun finishEnrollment() {
         Log.d(TAG, "finishEnrollment()")
         _enrollOperationState.update { EnrollOperationModel.Idle }
-    }
-
-    fun didTouchLottie() {
-        _pauseLottieAnimation.update { !it }
     }
 
     companion object {

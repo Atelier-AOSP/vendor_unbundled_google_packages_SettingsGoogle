@@ -21,8 +21,9 @@ import com.android.settings.biometrics.fingerprint.feature.ChallengeGeneratedInv
 import com.android.settings.biometrics.fingerprint.feature.FingerprintExtPreferencesProvider;
 import com.android.settings.biometrics.fingerprint.feature.SfpsEnrollmentFeature;
 
-import com.google.android.settings.R;
+import com.google.android.settings.biometrics.R;
 import com.google.android.settings.biometrics.fingerprint.factory.DynamicClassLoader;
+import com.google.android.settings.biometrics.fingerprint.factory.UdfpsFingerprintExtSupplier;
 import com.google.android.settings.biometrics.fingerprint.feature.FingerprintActivityProviderWithoutFastEnroll;
 import com.google.android.settings.biometrics.fingerprint.feature.FingerprintEnrollActivityClassProviderGoogleImpl;
 import com.google.android.settings.biometrics.fingerprint.feature.SfpsEnrollmentFeatureGoogleImpl;
@@ -50,11 +51,12 @@ public class FingerprintFeatureProviderGoogleImpl implements FingerprintFeatureP
     @Override
     public UdfpsEnrollCalibrator getUdfpsEnrollCalibrator(
             Context context, Bundle savedInstanceState, Intent intent) {
-        if (context.getResources().getBoolean(R.bool.config_fingerprint_enroll_calibration)) {
-            return UdfpsEnrollCalibratorImpl.getInstance(
-                    context.getMainThreadHandler(), savedInstanceState, intent);
-        }
-        return null;
+        return UdfpsEnrollCalibratorImpl.getInstance(
+                new UdfpsFingerprintExtSupplier(
+                        context.getResources().getBoolean(R.bool.config_pixel_hal_features)),
+                context.getMainThreadHandler(),
+                savedInstanceState,
+                intent);
     }
 
     @Override

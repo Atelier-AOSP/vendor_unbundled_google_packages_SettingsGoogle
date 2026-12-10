@@ -21,6 +21,7 @@ public abstract class AccountAvatarHelper {
             "content://com.google.android.settings.intelligence.modules.accounts.provider";
     private static final String METHOD_GET_OWNER_ACCOUNTS = "getOwnerAccounts";
     private static final String KEY_RESULT = "result";
+    private static final String KEY_DISPLAY_NAMES = "displayNames";
 
     public interface OnAccountsLoadedListener {
         void onAccountsLoadFailed(String error);
@@ -48,12 +49,21 @@ public abstract class AccountAvatarHelper {
         }
         if (result != null) {
             ArrayList<String> names = result.getStringArrayList(KEY_RESULT);
+            ArrayList<String> displayNames = result.getStringArrayList(KEY_DISPLAY_NAMES);
             List<AccountItem> accounts = new ArrayList<>();
             if (names != null && !names.isEmpty()) {
-                for (String name : names) {
+                for (int i = 0; i < names.size(); i++) {
+                    String name = names.get(i);
+                    String displayName =
+                            displayNames != null && displayNames.size() > i
+                                    ? displayNames.get(i)
+                                    : null;
                     String avatarUri = result.getString(name);
                     accounts.add(
-                            new AccountItem(name, avatarUri != null ? Uri.parse(avatarUri) : null));
+                            new AccountItem(
+                                    name,
+                                    displayName,
+                                    avatarUri != null ? Uri.parse(avatarUri) : null));
                 }
                 Log.d(TAG, "Fetched " + accounts.size() + " accounts.");
                 if (listener != null) {

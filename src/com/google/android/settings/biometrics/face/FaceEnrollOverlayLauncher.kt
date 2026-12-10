@@ -10,9 +10,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.UserHandle
-import android.os.UserManager
 import android.util.Log
-import androidx.core.content.ContextCompat
 import com.google.android.settings.R.string.config_face_enroll_traffic_light_package
 
 private const val TAG = "FaceEnrollTrampoline"
@@ -38,18 +36,20 @@ class FaceEnrollOverlayLauncher(private val activity: Activity) {
                     activity.getString(config_face_enroll_traffic_light_package),
                 )
                 .putExtras(intent)
-        val preferredUserHandle = getPreferredUserHandle(activity.packageManager, overlayIntent)
-        if (preferredUserHandle == null) {
-            Log.i(TAG, "No matches; can't use Overlay for new participation flow")
+        if (activity.launchedFromPackage != activity.packageName) {
+            overlayIntent.removeExtra(Intent.EXTRA_USER_ID)
+        }
+        val userHandle = activity.user
+        if (!doesProfileResolveIntent(activity, activity.packageManager, overlayIntent, userHandle)) {
+            Log.i(
+                TAG,
+                "No matches; can't use Overlay for new participation flow in profile $userHandle",
+            )
             return false
         }
-        Log.i(TAG, "Found match; launching Overlay participation flow as user $preferredUserHandle")
+        Log.i(TAG, "Found match; launching Overlay participation flow in profile $userHandle")
         return try {
-            activity.startActivityForResultAsUser(
-                overlayIntent,
-                REQUEST_CODE_PARTICIPATION,
-                preferredUserHandle,
-            )
+            activity.startActivityForResult(overlayIntent, REQUEST_CODE_PARTICIPATION)
             Log.i(TAG, "Overlay launched successfully")
             true
         } catch (e: Exception) {
@@ -58,48 +58,10 @@ class FaceEnrollOverlayLauncher(private val activity: Activity) {
         }
     }
 
-    private fun getPreferredUserHandle(
-        packageManager: PackageManager,
-        intent: Intent,
-    ): UserHandle? {
-        for (userHandle in getSortedUserHandles()) {
-            Log.d(TAG, "Checking if Overlay participation flow can be launched in $userHandle")
-            val matched = doesProfileResolveIntent(activity, packageManager, intent, userHandle)
-            Log.d(TAG, "Profile with handle $userHandle matched = $matched")
-            if (matched) {
-                return userHandle
-            }
-        }
-        return null
-    }
-
-    private fun getSortedUserHandles(): List<UserHandle> {
-        val userManager = ContextCompat.getSystemService(activity, UserManager::class.java)
-        if (userManager != null) {
-            val sortedProfiles = userProfilesSortedByPreferredProfile(userManager)
-            Log.d(TAG, "All user profiles (sorted): $sortedProfiles")
-            return sortedProfiles
-        }
-        Log.w(TAG, "Unable to get UserManager; will just check the current user")
-        return listOf(UserHandle.CURRENT)
-    }
-
     companion object {
         private const val REQUEST_CODE_PARTICIPATION = 2
     }
 }
-
-private fun userProfilesSortedByPreferredProfile(userManager: UserManager): List<UserHandle> =
-    userManager.userProfiles.sortedBy { userHandle ->
-        when {
-            userManager.isManagedProfile(userHandle.identifier) -> 1
-            isMainUser(userManager, userHandle) -> 2
-            else -> 3
-        }
-    }
-
-private fun isMainUser(userManager: UserManager, userHandle: UserHandle): Boolean =
-    userManager.getUserInfo(userHandle.identifier)?.isMain == true
 
 private fun doesProfileResolveIntent(
     context: Context,

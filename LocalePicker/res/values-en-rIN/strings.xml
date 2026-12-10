@@ -7,4 +7,12 @@
     <string name="language_picker_page">Language picker page</string>
     <string name="search_region">Search regions</string>
     <string name="search_region_page">Search region page</string>
+    <string name="unsupported_language_both_message">TalkBack and Select to Speak aren\'t available in %1$s. If you select this language, they will be turned off.</string>
+    <string name="unsupported_language_both_title">Turn off screen reader?</string>
+    <string name="unsupported_language_dialog_cancel">Cancel</string>
+    <string name="unsupported_language_dialog_turn_off">Turn off</string>
+    <string name="unsupported_language_select_to_speak_message">Select to Speak isn\'t available in %1$s. If you select this language, Select to Speak will be turned off.</string>
+    <string name="unsupported_language_select_to_speak_title">Turn off Select to Speak?</string>
+    <string name="unsupported_language_talkback_message">TalkBack isn\'t available in %1$s. If you select this language, TalkBack will be turned off.</string>
+    <string name="unsupported_language_talkback_title">Turn off TalkBack?</string>
 </resources>

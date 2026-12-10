@@ -7,7 +7,7 @@ package com.google.android.settings.fuelgauge.reversecharging
 import android.content.Context
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceMetadata
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.TopIntroPreference
 import com.google.android.settings.R
@@ -34,8 +34,7 @@ class ReverseChargingTopIntroPreference :
     override val availabilityDescription: String
         get() = "ui_only_preference"
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability(): Stability = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         ReverseChargingManager.getInstance(context).isSupportedReverseCharging()

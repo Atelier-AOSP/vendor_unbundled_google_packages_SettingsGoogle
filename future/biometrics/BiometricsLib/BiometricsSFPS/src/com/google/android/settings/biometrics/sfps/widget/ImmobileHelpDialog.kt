@@ -20,12 +20,21 @@ import androidx.fragment.app.DialogFragment
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 // Stock uses the SFPS R; these resources live in BiometricsCommonLib.
 import com.google.android.settings.biometrics.R
+import com.google.android.settings.biometrics.fingerprint.factory.SfpsFingerprintExtSupplier
 import com.google.android.settings.biometrics.sfps.R as SfpsR
 import com.google.android.setupdesign.util.ThemeHelper
 
 class ImmobileHelpDialog : DialogFragment() {
 
+    private var pauseEnrollUseCase: PauseEnrollUseCase? = null
+
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+        pauseEnrollUseCase =
+            PauseEnrollUseCase(
+                SfpsFingerprintExtSupplier(
+                    requireContext().resources.getBoolean(R.bool.config_pixel_hal_features)
+                )
+            )
         val builder =
             if (ThemeHelper.shouldApplyGlifExpressiveStyle(requireContext())) {
                 MaterialAlertDialogBuilder(requireContext())
@@ -49,7 +58,7 @@ class ImmobileHelpDialog : DialogFragment() {
             if (which != DialogInterface.BUTTON_POSITIVE) {
                 return@setPositiveButton
             }
-            FingerprintExtUtils.resumeEnroll()
+            pauseEnrollUseCase?.resumeEnroll()
             dialog.dismiss()
         }
         val dialog = builder.create()
@@ -58,7 +67,7 @@ class ImmobileHelpDialog : DialogFragment() {
         dialog.onBackPressedDispatcher.addCallback(
             object : OnBackPressedCallback(true) {
                 override fun handleOnBackPressed() {
-                    FingerprintExtUtils.resumeEnroll()
+                    pauseEnrollUseCase?.resumeEnroll()
                     dialog.dismiss()
                 }
             }
@@ -75,7 +84,7 @@ class ImmobileHelpDialog : DialogFragment() {
         }
             ?: {
                 Log.w(TAG, "No dialog created!")
-                FingerprintExtUtils.resumeEnroll()
+                pauseEnrollUseCase?.resumeEnroll()
             }
         super.onResume()
     }

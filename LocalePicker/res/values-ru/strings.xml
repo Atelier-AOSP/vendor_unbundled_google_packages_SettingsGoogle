@@ -7,4 +7,12 @@
     <string name="language_picker_page">Страница выбора языка</string>
     <string name="search_region">Поиск региона</string>
     <string name="search_region_page">Страница настройки региона поиска</string>
+    <string name="unsupported_language_both_message">Озвучивание при нажатии и TalkBack недоступны на этом языке (%1$s). Если вы выберете его, эти функции будут отключены.</string>
+    <string name="unsupported_language_both_title">Отключить программу чтения с экрана?</string>
+    <string name="unsupported_language_dialog_cancel">Отмена</string>
+    <string name="unsupported_language_dialog_turn_off">Отключить</string>
+    <string name="unsupported_language_select_to_speak_message">Озвучивание при нажатии недоступно на этом языке (%1$s). Если вы выберете его, функция будет отключена.</string>
+    <string name="unsupported_language_select_to_speak_title">Отключить озвучивание при нажатии?</string>
+    <string name="unsupported_language_talkback_message">TalkBack недоступен на этом языке (%1$s). Если вы выберете его, функция будет отключена.</string>
+    <string name="unsupported_language_talkback_title">Отключить TalkBack?</string>
 </resources>

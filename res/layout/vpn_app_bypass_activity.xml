@@ -104,6 +104,7 @@
             android:overScrollMode="never"
             android:layout_marginStart="@dimen/app_bypass_default_margin_start"/>
         <View
+            android:id="@+id/candidate_apps_divider"
             android:background="?android:attr/listDivider"
             android:layout_width="match_parent"
             android:layout_height="1dp"/>

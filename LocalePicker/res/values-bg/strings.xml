@@ -7,4 +7,12 @@
     <string name="language_picker_page">Страница за избор на език</string>
     <string name="search_region">Търсете региони</string>
     <string name="search_region_page">Страница за региона на търсенето</string>
+    <string name="unsupported_language_both_message">Функциите TalkBack и „Прочитане на глас“ не са налице на %1$s. Ако изберете този език, те ще бъдат изключени.</string>
+    <string name="unsupported_language_both_title">Да се изключи ли екранният четец?</string>
+    <string name="unsupported_language_dialog_cancel">Отказ</string>
+    <string name="unsupported_language_dialog_turn_off">Изключване</string>
+    <string name="unsupported_language_select_to_speak_message">Функцията „Прочитане на глас“ не е налице на %1$s. Ако изберете този език, тя ще бъде изключена.</string>
+    <string name="unsupported_language_select_to_speak_title">Искате ли да изключите „Прочитане на глас“?</string>
+    <string name="unsupported_language_talkback_message">TalkBack не е налице на %1$s. Ако изберете този език, функцията TalkBack ще бъде изключена.</string>
+    <string name="unsupported_language_talkback_title">Искате ли да изключите TalkBack?</string>
 </resources>

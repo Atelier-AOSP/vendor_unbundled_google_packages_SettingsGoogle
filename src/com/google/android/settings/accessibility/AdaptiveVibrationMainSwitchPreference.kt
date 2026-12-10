@@ -22,7 +22,7 @@ import com.android.settingslib.metadata.BooleanValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 import com.google.android.settings.R
 
@@ -56,8 +56,8 @@ class AdaptiveVibrationMainSwitchPreference(
 
     override val supportsWrite: Boolean = true
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability(): Stability =
+        Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         context.resources.getBoolean(R.bool.config_adaptive_alert_vibration_enabled)

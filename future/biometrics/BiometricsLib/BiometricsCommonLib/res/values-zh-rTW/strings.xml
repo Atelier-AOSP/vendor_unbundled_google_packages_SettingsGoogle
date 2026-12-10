@@ -27,14 +27,16 @@
     <string name="frr_notification_set_face_unlock_description">無法辨識指紋時 (例如手指溼溼的)，可改用人臉解鎖</string>
     <string name="frr_notification_set_face_unlock_title">設定人臉解鎖</string>
     <string name="frr_notification_title">無法使用指紋解鎖嗎？</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">完成指紋解鎖設定後再回來查看</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">詳情請參閱 &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">臉部資料只會儲存在裝置上，絕對不會傳送給 Google。</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">同時設定人臉解鎖和指紋解鎖功能，使用體驗會更好。</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_3">安全又實用</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6_2">如要使用螢幕保護貼，請先貼上再設定指紋，這樣指紋辨識的效果最好。\n\n建議使用 Made For Google 認證的螢幕保護貼。如果使用其他螢幕保護貼，系統可能無法辨識你的指紋。</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">指紋資料只會儲存在裝置上，絕對不會傳送給 Google</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">加入 2 枚以上指紋並設定人臉解鎖功能，使用體驗會更好</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">指紋資料只會儲存在裝置上，絕對不會傳送給 Google。</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">加入 2 枚以上指紋並設定人臉解鎖功能，使用體驗會更好。</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">詳情請參閱 &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">加入 2 枚以上指紋，使用體驗最好</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">「%1$s」進度列。輕觸兩下即可%2$s。</string>
     <string name="security_settings_udfps_enroll_start_message_new">請將手指平放在感應器上，感覺到震動後再放開。一次只能設定 1 指。</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">請將手指平放在感應器上，直到進度列填滿為止。一次只能設定一指。</string>

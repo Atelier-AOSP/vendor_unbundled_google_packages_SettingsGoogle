@@ -118,18 +118,20 @@ class WifiTroubleshootingPreferenceController(context: Context, preferenceKey: S
         troubleshootingPreference?.setOnPreferenceClickListener {
             val activity = wifiNetworkDetailsFragment?.activity
             val ssid = wifiEntry?.ssid
+            val networkId = wifiEntry?.wifiConfiguration?.networkId
             Log.d(
                 TAG,
                 "preference click - package name: $packageName, class name: $className, " +
                     "action: $action",
             )
-            if (activity != null && ssid != null) {
+            if (activity != null && ssid != null && networkId != null) {
                 TroubleshootingUtils.startWifiTroubleShootingActivity(
                     activity,
                     packageName,
                     className,
                     action,
                     ssid,
+                    networkId,
                 )
             }
             true
@@ -148,9 +150,15 @@ class WifiTroubleshootingPreferenceController(context: Context, preferenceKey: S
             setPositiveButtonOnClickListener {
                 val activity = wifiNetworkDetailsFragment?.activity
                 val ssid = wifiEntry?.ssid
-                Log.d(TAG, "bundle: $bundle, ssid: $ssid, ")
-                if (activity != null && ssid != null) {
-                    TroubleshootingUtils.startWifiTroubleShootingActivity(activity, bundle, ssid)
+                val networkId = wifiEntry?.wifiConfiguration?.networkId
+                Log.d(TAG, "bundle: $bundle, ssid: $ssid, networkId: $networkId")
+                if (activity != null && ssid != null && networkId != null) {
+                    TroubleshootingUtils.startWifiTroubleShootingActivity(
+                        activity,
+                        bundle,
+                        ssid,
+                        networkId,
+                    )
                 }
             }
             setPositiveButtonVisible(true)

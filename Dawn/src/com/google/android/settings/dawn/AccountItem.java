@@ -8,10 +8,12 @@ import android.net.Uri;
 
 public class AccountItem {
     private Uri mAvatarUri;
+    private String mDisplayName;
     private String mName;
 
-    public AccountItem(String name, Uri avatarUri) {
+    public AccountItem(String name, String displayName, Uri avatarUri) {
         mName = name;
+        mDisplayName = displayName;
         mAvatarUri = avatarUri;
     }
 
@@ -21,5 +23,9 @@ public class AccountItem {
 
     public Uri getAvatarUri() {
         return mAvatarUri;
+    }
+
+    public String getDisplayName() {
+        return mDisplayName;
     }
 }

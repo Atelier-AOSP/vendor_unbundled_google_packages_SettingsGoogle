@@ -30,9 +30,13 @@
 
     <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="default">En ansigtsoplåsning kan være mindre sikker end et stærkt mønster eller en stærk pin- eller adgangskode</string>
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure" product="tablet">En ansigtsoplåsning kan være mindre sikker end et stærkt mønster eller en stærk pin- eller adgangskode</string>
 
     <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_less_secure" product="default">En ansigtsoplåsning kan være mindre sikker end et stærkt mønster eller en stærk pin- eller adgangskode</string>
+    <!-- Message on the face enrollment introduction page that provides information about the relative security of face for unlocking the phone for parental consent. [CHAR LIMIT=NONE] -->
+    <string name="security_settings_face_enroll_introduction_info_less_secure" product="tablet">En ansigtsoplåsning kan være mindre sikker end et stærkt mønster eller en stærk pin- eller adgangskode</string>
 
     <!-- Message on the face enrollment introduction page that provides information about how to require eyes to be open for Face Unlock. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_info_gaze" product="default">Ansigtsoplåsning kan kræve, at dine øjne skal være åbne for at låse telefonen op eller verificere din identitet. Du kan til enhver tid aktivere denne valgmulighed under Indstillinger.</string>

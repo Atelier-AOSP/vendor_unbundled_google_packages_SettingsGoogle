@@ -7,4 +7,12 @@
     <string name="language_picker_page">言語選択ツールのページ</string>
     <string name="search_region">地域を検索できます</string>
     <string name="search_region_page">地域の検索のページ</string>
+    <string name="unsupported_language_both_message">TalkBack と「選択して読み上げ」は %1$s ではご利用いただけません。この言語を選択すると、OFF になります。</string>
+    <string name="unsupported_language_both_title">スクリーン リーダーを OFF にしますか？</string>
+    <string name="unsupported_language_dialog_cancel">キャンセル</string>
+    <string name="unsupported_language_dialog_turn_off">OFF にする</string>
+    <string name="unsupported_language_select_to_speak_message">「選択して読み上げ」は %1$s ではご利用いただけません。この言語を選択すると、「選択して読み上げ」は OFF になります。</string>
+    <string name="unsupported_language_select_to_speak_title">「選択して読み上げ」をオフにしますか？</string>
+    <string name="unsupported_language_talkback_message">TalkBack は %1$s ではご利用いただけません。この言語を選択すると、TalkBack は OFF になります。</string>
+    <string name="unsupported_language_talkback_title">TalkBack を OFF にしますか？</string>
 </resources>

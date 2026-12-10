@@ -25,15 +25,16 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
 import android.os.UserHandle;
+import android.text.Layout;
 import android.text.TextUtils;
 import android.util.Log;
 import android.util.Pair;
 import android.view.SurfaceHolder;
 import android.view.View;
-import android.view.ViewAnimationUtils;
 import android.view.WindowManager;
 import android.view.animation.LinearInterpolator;
 import android.widget.ImageView;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.OnBackPressedCallback;
@@ -53,6 +54,7 @@ import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupcompat.template.FooterButton;
 import com.google.android.setupcompat.util.WizardManagerHelper;
 import com.google.android.setupdesign.GlifLayout;
+import com.google.android.setupdesign.template.FloatingSetupProgressIndicatorMixin;
 import com.google.android.setupdesign.util.ThemeHelper;
 
 import java.util.ArrayList;
@@ -266,9 +268,10 @@ public class EnrollActivity extends AppCompatActivity {
         mIsSingleAngle = !intent.getBooleanExtra(EXTRA_KEY_REQUIRE_DIVERSITY, true);
         mIsRetry = false;
 
-        getLayout()
-                .getHeaderTextView()
-                .setMaxLines(getResources().getInteger(R.integer.face_enroll_title_max_lines));
+        final TextView headerTextView = getLayout().getHeaderTextView();
+        headerTextView.setMaxLines(getResources().getInteger(R.integer.face_enroll_title_max_lines));
+        headerTextView.setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
+        headerTextView.setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE);
         setHeader(
                 mIsSingleAngle
                         ? getText(R.string.face_enrolling_title_accessibility)
@@ -301,6 +304,14 @@ public class EnrollActivity extends AppCompatActivity {
                         .build());
         footerBarMixin.getSecondaryButton().setVisibility(View.VISIBLE);
 
+        final FloatingSetupProgressIndicatorMixin progressIndicatorMixin =
+                getLayout().getMixin(FloatingSetupProgressIndicatorMixin.class);
+        if (progressIndicatorMixin != null) {
+            Log.d(TAG, "disableIndicatorClick() as custom string");
+            progressIndicatorMixin.disableIndicatorClick(
+                    getString(R.string.restore_snackbar_msg_during_face_unlock_enrolling));
+        }
+
         mEnrollStateController =
                 new EnrollStateController(
                         this,
@@ -317,11 +328,6 @@ public class EnrollActivity extends AppCompatActivity {
                         new OnBackPressedCallback(true) {
                             @Override
                             public void handleOnBackPressed() {
-                                final PreviewSurfaceView surfaceView =
-                                        findViewById(R.id.surface_view);
-                                if (surfaceView != null) {
-                                    surfaceView.setVisibility(View.GONE);
-                                }
                                 updateOnboardingScreenInfoActions(
                                         OnboardingAction.ACTION_CANCEL_VALUE);
                                 cancelWithResult(RESULT_CANCELED, CANCEL_REASON_BACK);
@@ -422,15 +428,13 @@ public class EnrollActivity extends AppCompatActivity {
         if (isChangingConfigurations()
                 || isEnrollmentComplete
                 || mIsRetry
-                || isPostureGuidanceShowing(mDevicePostureState, mLaunchedPostureGuidance)
-                || isFinishing()) {
+                || isPostureGuidanceShowing(mDevicePostureState, mLaunchedPostureGuidance)) {
             return;
         }
-        if (!mIsFromSetupWizard) {
+        if (!mIsFromSetupWizard && !isFinishing()) {
             setResult(RESULT_TIMEOUT, newResultIntent());
         }
-        cancelEnrollment();
-        finish();
+        cancelEnrollment(this::finish);
     }
 
     @Override
@@ -478,8 +482,7 @@ public class EnrollActivity extends AppCompatActivity {
                 }
                 mEnrollStateController.ensureCanceled();
                 setResult(resultCode, data);
-                cancelEnrollment();
-                finish();
+                cancelEnrollment(this::finish);
                 return;
             }
             restartEnrollment(false);
@@ -494,10 +497,6 @@ public class EnrollActivity extends AppCompatActivity {
 
     @Override
     public void onBackPressed() {
-        final PreviewSurfaceView surfaceView = findViewById(R.id.surface_view);
-        if (surfaceView != null) {
-            surfaceView.setVisibility(View.GONE);
-        }
         updateOnboardingScreenInfoActions(OnboardingAction.ACTION_CANCEL_VALUE);
         cancelWithResult(RESULT_CANCELED, CANCEL_REASON_BACK);
     }
@@ -512,14 +511,15 @@ public class EnrollActivity extends AppCompatActivity {
         }
         mEnrollStateController.ensureCanceled();
         setResult(resultCode, newResultIntent());
-        cancelEnrollment();
-        if (reason == CANCEL_REASON_POSTURE_CHANGED) {
-            final View decorView = getWindow().getDecorView();
-            if (decorView != null) {
-                decorView.setVisibility(View.GONE);
+        cancelEnrollment(() -> {
+            if (reason == CANCEL_REASON_POSTURE_CHANGED) {
+                final View decorView = getWindow().getDecorView();
+                if (decorView != null) {
+                    decorView.setVisibility(View.GONE);
+                }
             }
-        }
-        finish();
+            finish();
+        });
     }
 
     void showPostureChangeMessage() {
@@ -688,7 +688,8 @@ public class EnrollActivity extends AppCompatActivity {
         }
     }
 
-    private void cancelEnrollment() {
+    private void cancelEnrollment(Runnable endAction) {
+        fadeOutSurfaceWithAlpha(endAction);
         if (mSurfaceHolder != null) {
             mSurfaceHolder.removeCallback(mSurfaceHolderCallback);
             mSurfaceHolder = null;
@@ -709,8 +710,7 @@ public class EnrollActivity extends AppCompatActivity {
                         ? RESULT_SKIP
                         : RESULT_FINISHED,
                 newResultIntent());
-        cancelEnrollment();
-        finish();
+        cancelEnrollment(this::finish);
     }
 
     private GlifLayout getLayout() {
@@ -758,31 +758,37 @@ public class EnrollActivity extends AppCompatActivity {
     }
 
     private void fadeOutSurfaceWithAlpha() {
+        fadeOutSurfaceWithAlpha(null);
+    }
+
+    private void fadeOutSurfaceWithAlpha(Runnable endAction) {
         final PreviewSurfaceView surfaceView = findViewById(R.id.surface_view);
-        if (surfaceView == null) {
-            return;
+        if (surfaceView != null) {
+            if (surfaceView.isAttachedToWindow()) {
+                final ValueAnimator alphaAnimator = ValueAnimator.ofFloat(1, 0);
+                alphaAnimator.setDuration(163);
+                alphaAnimator.setInterpolator(new LinearInterpolator());
+                alphaAnimator.addUpdateListener(
+                        animation -> surfaceView.setAlpha((float) animation.getAnimatedValue()));
+                alphaAnimator.addListener(
+                        new AnimatorListenerAdapter() {
+                            @Override
+                            public void onAnimationEnd(Animator animation) {
+                                super.onAnimationEnd(animation);
+                                surfaceView.setVisibility(View.GONE);
+                                if (endAction != null) {
+                                    endAction.run();
+                                }
+                            }
+                        });
+                alphaAnimator.start();
+                return;
+            }
+            surfaceView.setVisibility(View.GONE);
         }
-        final int centerX = surfaceView.getWidth() / 2;
-        final int centerY = surfaceView.getHeight() / 2;
-        final float radius = (float) Math.hypot(centerX, centerY);
-        final Animator reveal =
-                ViewAnimationUtils.createCircularReveal(
-                        surfaceView, centerX, centerY, radius, radius);
-        reveal.addListener(
-                new AnimatorListenerAdapter() {
-                    @Override
-                    public void onAnimationEnd(Animator animation) {
-                        super.onAnimationEnd(animation);
-                        surfaceView.setVisibility(View.GONE);
-                    }
-                });
-        final ValueAnimator alphaAnimator = ValueAnimator.ofFloat(1, 0);
-        alphaAnimator.setDuration(163);
-        alphaAnimator.setInterpolator(new LinearInterpolator());
-        alphaAnimator.addUpdateListener(
-                animation -> surfaceView.setAlpha((float) animation.getAnimatedValue()));
-        reveal.start();
-        alphaAnimator.start();
+        if (endAction != null) {
+            endAction.run();
+        }
     }
 
     private Pair<CharSequence, CharSequence> getDefaultHelpMessages() {

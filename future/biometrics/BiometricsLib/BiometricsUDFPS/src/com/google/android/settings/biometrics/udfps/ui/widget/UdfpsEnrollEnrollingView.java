@@ -16,6 +16,7 @@ import android.os.Handler;
 import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
+import android.util.Log;
 import android.util.TypedValue;
 import android.view.Display;
 import android.view.DisplayInfo;
@@ -47,6 +48,8 @@ import com.google.android.setupdesign.view.BottomScrollView;
 import java.util.Locale;
 
 public class UdfpsEnrollEnrollingView extends GlifLayout {
+    private static final String TAG = "UdfpsEnrollEnrolling";
+
     private final AccessibilityManager mAccessibilityManager;
     private int mDefaultHeaderScrollViewIndicator;
     private ObjectAnimator mHeaderScrollAnimator;
@@ -62,6 +65,20 @@ public class UdfpsEnrollEnrollingView extends GlifLayout {
     private FingerprintSensor mUdfpsProps;
     private final UdfpsUtils mUdfpsUtils;
     private WindowManager mWindowManager;
+    private final ViewTreeObserver.OnGlobalLayoutListener mOnFooterLayoutListener =
+            () -> {
+                if (!isAttachedToWindow()) {
+                    return;
+                }
+                if (mIsLandscape && isLargeDisplaySizeOrFontSize()) {
+                    return;
+                }
+                int[] location = new int[2];
+                getMixin(FooterBarMixin.class).getButtonContainer().getLocationOnScreen(location);
+                if (mUdfpsEnrollView != null) {
+                    mUdfpsEnrollView.onFooterBarTop(location[1]);
+                }
+            };
 
     public UdfpsEnrollEnrollingView(Context context, AttributeSet attrs) {
         super(context, attrs);
@@ -99,12 +116,6 @@ public class UdfpsEnrollEnrollingView extends GlifLayout {
             template = com.android.settings.R.layout.biometrics_glif_compact;
         }
         return super.onInflateTemplate(inflater, template);
-    }
-
-    void setDecreasePadding(int decrease) {
-        if (mUdfpsEnrollView != null) {
-            mUdfpsEnrollView.setDecreasePadding(decrease);
-        }
     }
 
     void onUdfpsSensorRectUpdated() {
@@ -154,7 +165,14 @@ public class UdfpsEnrollEnrollingView extends GlifLayout {
 
     public void adjustScrollableHeaderHeight(ScrollView scrollView, boolean showLottie) {
         ViewGroup.LayoutParams params = scrollView.getLayoutParams();
+        int oldActualHeight = scrollView.getHeight();
         params.height = getScrollableGlifHeaderHeight(showLottie);
+        Log.d(
+                TAG,
+                "adjustScrollableHeaderHeight(), oldActualHeight:"
+                        + oldActualHeight
+                        + ", newHeight:"
+                        + params.height);
         scrollView.setLayoutParams(params);
     }
 
@@ -171,45 +189,29 @@ public class UdfpsEnrollEnrollingView extends GlifLayout {
 
     public void adjustProgressBarView() {
         if (mUdfpsEnrollView != null) {
-            mUdfpsEnrollView.postDelayed(this::adjustUdfpsViewWithFooterBar, 100L);
+            mUdfpsEnrollView.post(this::adjustUdfpsViewWithFooterBar);
         }
+    }
+
+    @Override
+    protected void onDetachedFromWindow() {
+        LinearLayout buttonContainer = getMixin(FooterBarMixin.class).getButtonContainer();
+        if (buttonContainer != null) {
+            buttonContainer
+                    .getViewTreeObserver()
+                    .removeOnGlobalLayoutListener(mOnFooterLayoutListener);
+        }
+        super.onDetachedFromWindow();
     }
 
     public void adjustUdfpsViewWithFooterBar() {
         updateSensorOverlayParams(mUdfpsProps, mUdfpsEnrollHelper);
-        ImageView progressView = findViewById(R.id.udfps_enroll_animation_fp_progress_view);
-        final int onScreenPositionTop =
-                ((getOnScreenPositionTop(progressView)
-                                        + progressView.getDrawable().getBounds().height())
-                                - progressView.getPaddingBottom())
-                        + 2;
-        final LinearLayout buttonContainer = getMixin(FooterBarMixin.class).getButtonContainer();
-        buttonContainer.requestLayout();
-        final Rect rect = new Rect();
-        buttonContainer
-                .getViewTreeObserver()
-                .addOnGlobalLayoutListener(
-                        new ViewTreeObserver.OnGlobalLayoutListener() {
-                            @Override
-                            public void onGlobalLayout() {
-                                buttonContainer.getGlobalVisibleRect(rect);
-                                int top = rect.top;
-                                if (onScreenPositionTop > top
-                                        && (!mIsLandscape || !isLargeDisplaySizeOrFontSize())) {
-                                    setDecreasePadding(onScreenPositionTop - top);
-                                }
-                                buttonContainer
-                                        .getViewTreeObserver()
-                                        .removeOnGlobalLayoutListener(this);
-                            }
-                        });
+        mOnFooterLayoutListener.onGlobalLayout();
+        ViewTreeObserver viewTreeObserver =
+                getMixin(FooterBarMixin.class).getButtonContainer().getViewTreeObserver();
+        viewTreeObserver.removeOnGlobalLayoutListener(mOnFooterLayoutListener);
+        viewTreeObserver.addOnGlobalLayoutListener(mOnFooterLayoutListener);
         onUdfpsSensorRectUpdated();
-    }
-
-    private int getOnScreenPositionTop(View view) {
-        int[] location = new int[2];
-        view.getLocationOnScreen(location);
-        return location[1];
     }
 
     public void headerVerticalScrolling(final ScrollView scrollView, final long duration) {

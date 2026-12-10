@@ -165,7 +165,7 @@ class ConfirmUdfpsFragment : Fragment(AR.layout.fingerprint_enroll_finish) {
             }
         }
         val colors =
-            requireContext().resources.getStringArray(R.array.add_fingerprint_success).toList()
+            requireContext().resources.getStringArray(R.array.expressive_color_mapping).toList()
         LottieAnimationHelper.get().applyColor(requireContext(), lottieView, colors)
     }
 }

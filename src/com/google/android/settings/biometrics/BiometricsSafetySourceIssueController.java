@@ -5,6 +5,7 @@
 package com.google.android.settings.biometrics;
 
 import android.app.PendingIntent;
+import android.app.admin.EnforcingAdmin;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -20,11 +21,15 @@ import android.safetycenter.SafetySourceIssue;
 import android.text.format.DateUtils;
 import android.util.Log;
 
+import androidx.annotation.Nullable;
+
 import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollActivity;
 import com.android.settings.biometrics.combination.CombinedBiometricStatusUtils;
 import com.android.settings.biometrics.face.FaceEnroll;
+import com.android.settings.biometrics.face.FaceStatusUtils;
 import com.android.settings.biometrics.fingerprint.FingerprintEnroll;
+import com.android.settings.biometrics.fingerprint.FingerprintStatusUtils;
 import com.android.settings.security.ScreenLockPreferenceDetailsUtils;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
@@ -171,7 +176,10 @@ public class BiometricsSafetySourceIssueController {
             actionTitleResId =
                     com.android.settings.R.string.biometric_safety_issue_setup_action_title;
             enrollActivityClass = BiometricEnrollActivity.class;
-        } else if (isFpEnrollNeeded && !isFaceEnrollNeeded && isFingerprintSource) {
+        } else if (isFpEnrollNeeded
+                && hasFaceHardware
+                && faceManagerOrNull.hasEnrolledTemplates(userId)
+                && isFingerprintSource) {
             titleResId =
                     isManagedProfile
                             ? R.string
@@ -181,7 +189,10 @@ public class BiometricsSafetySourceIssueController {
             actionTitleResId =
                     com.android.settings.R.string.biometric_safety_issue_setup_action_title;
             enrollActivityClass = FingerprintEnroll.class;
-        } else if (!isFpEnrollNeeded && isFaceEnrollNeeded && isFaceSource) {
+        } else if (hasFingerprintHardware
+                && fingerprintManagerOrNull.hasEnrolledFingerprints(userId)
+                && isFaceEnrollNeeded
+                && isFaceSource) {
             titleResId =
                     isManagedProfile
                             ? R.string.biometric_safety_issue_setup_face_unlock_title_for_work
@@ -198,6 +209,25 @@ public class BiometricsSafetySourceIssueController {
             subtitleResId = R.string.biometric_safety_issue_add_more_fingerprints_subtitle;
             actionTitleResId = R.string.biometric_safety_issue_add_more_action_title;
             enrollActivityClass = FingerprintEnroll.class;
+        } else if (isFpEnrollNeeded && !hasFaceHardware && isFingerprintSource) {
+            titleResId =
+                    isManagedProfile
+                            ? R.string
+                                    .biometric_safety_issue_setup_fingerprint_unlock_title_for_work
+                            : R.string.biometric_safety_issue_setup_fingerprint_unlock_title;
+            subtitleResId = R.string.biometric_safety_issue_setup_only_fingerprint_unlock_subtitle;
+            actionTitleResId =
+                    com.android.settings.R.string.biometric_safety_issue_setup_action_title;
+            enrollActivityClass = FingerprintEnroll.class;
+        } else if (isFaceEnrollNeeded && !hasFingerprintHardware && isFaceSource) {
+            titleResId =
+                    isManagedProfile
+                            ? R.string.biometric_safety_issue_setup_face_unlock_title_for_work
+                            : R.string.biometric_safety_issue_setup_face_unlock_title;
+            subtitleResId = R.string.biometric_safety_issue_setup_only_face_unlock_subtitle;
+            actionTitleResId =
+                    com.android.settings.R.string.biometric_safety_issue_setup_action_title;
+            enrollActivityClass = FaceEnroll.class;
         } else {
             return null;
         }
@@ -213,11 +243,32 @@ public class BiometricsSafetySourceIssueController {
                         new SafetySourceIssue.Action.Builder(
                                         "SetBiometricUnlockActionId",
                                         mContext.getString(actionTitleResId),
-                                        createActionPendingIntent(enrollActivityClass, 0, userId))
+                                        createActionPendingIntent(
+                                                enrollActivityClass, null, userId))
                                 .build())
                 .setIssueActionability(SafetySourceIssue.ISSUE_ACTIONABILITY_MANUAL)
                 .setOnDismissPendingIntent(createOnDismissPendingIntent())
                 .build();
+    }
+
+    protected FingerprintStatusUtils getFingerprintStatusUtils(
+            FingerprintManager fingerprintManager, int userId) {
+        return new FingerprintStatusUtils(mContext, fingerprintManager, userId);
+    }
+
+    protected FaceStatusUtils getFaceStatusUtils(FaceManager faceManager, int userId) {
+        return new FaceStatusUtils(mContext, faceManager, userId);
+    }
+
+    protected CombinedBiometricStatusUtils getCombinedBiometricStatusUtils(int userId) {
+        return new CombinedBiometricStatusUtils(mContext, userId);
+    }
+
+    // ??? Every stock caller passes a null admin and the overload ignores it. Whatever used the
+    // admin and the status utils above was removed by R8 and can't be recovered.
+    private PendingIntent createActionPendingIntent(
+            Class<?> cls, @Nullable EnforcingAdmin admin, int userId) {
+        return createActionPendingIntent(cls, 0, userId);
     }
 
     private PendingIntent createActionPendingIntent(Class<?> cls, int requestCode, int userId) {

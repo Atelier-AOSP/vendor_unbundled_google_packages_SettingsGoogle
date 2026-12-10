@@ -38,24 +38,25 @@ constructor(
     }
 
     fun setAppInactive(context: Context, bundle: Bundle) {
-        val packageName = bundle.getString(EXTRA_PACKAGE_NAME, null)
+        val packageNames = bundle.getStringArrayList(EXTRA_PACKAGE_NAMES)
         val inactive = bundle.getBoolean(EXTRA_INACTIVE, false)
         val userId = bundle.getInt(EXTRA_USER_ID, context.userId)
-        if (packageName.isNullOrEmpty()) {
+        if (packageNames.isNullOrEmpty()) {
             Log.w(TAG, "invalid data in the provided bundle $bundle")
             return
         }
-        try {
-            usageStatsManager.setAppInactive(packageName, inactive, userId)
-        } catch (e: Exception) {
-            Log.e(TAG, "setAppInactive() failed for $packageName", e)
+        for (packageName in packageNames) {
+            try {
+                usageStatsManager.setAppInactive(packageName, inactive, userId)
+            } catch (e: Exception) {
+                Log.e(TAG, "setAppInactive() failed for $packageName", e)
+            }
         }
     }
 
     companion object {
         private const val TAG = "AppStandbyUtils"
         private const val EXTRA_PACKAGE_NAMES = "package_names"
-        private const val EXTRA_PACKAGE_NAME = "package_name"
         private const val EXTRA_STANDBY_BUCKET = "standby_bucket"
         private const val EXTRA_INACTIVE = "inactive"
         private const val EXTRA_USER_ID = "user_id"

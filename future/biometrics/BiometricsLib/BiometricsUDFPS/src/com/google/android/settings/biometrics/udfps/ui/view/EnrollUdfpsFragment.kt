@@ -97,7 +97,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
             if (enrollProgress != null && enrollProgress.totalStepsRequired >= 0) {
                 updateProgress(isFromFlow = true, enrollProgress = enrollProgress)
                 updateTitleAndDescription()
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     val totalSteps = enrollProgress.totalStepsRequired
                     val percent =
                         ((totalSteps - enrollProgress.remainingSteps).toFloat() / totalSteps * 100f)
@@ -391,7 +391,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                 if (useExpressStyle && lottieView != null) {
                     setupIllustrationAnim(getIllustrationLottieView(), animRes)
                 }
-                if (viewModel.isAccessibilityEnabled() || lottieView == null) {
+                if (viewModel.isScreenReaderEnabled() || lottieView == null) {
                     val msgRes =
                         if (mVibratorViewModel.isVibratorEnabled().value) {
                             R.string.security_settings_udfps_enroll_start_message_new
@@ -406,7 +406,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                         animRes,
                     )
                 }
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
                 }
                 adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
@@ -420,7 +420,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                 if (useExpressStyle && lottieView != null) {
                     setupIllustrationAnim(getIllustrationLottieView(), animRes)
                 }
-                if (viewModel.isAccessibilityEnabled() || lottieView == null) {
+                if (viewModel.isScreenReaderEnabled() || lottieView == null) {
                     subTitleText.setText(
                         AR.string.security_settings_udfps_enroll_repeat_a11y_message
                     )
@@ -431,7 +431,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                         animRes,
                     )
                 }
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
                 }
                 adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
@@ -452,7 +452,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                         animRes,
                     )
                 }
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
                 }
                 adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
@@ -481,7 +481,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                         }
                     subTitleText.setText(msgRes)
                 }
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
                 }
                 adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
@@ -510,7 +510,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
                         }
                     subTitleText.setText(msgRes)
                 }
-                if (viewModel.isAccessibilityEnabled()) {
+                if (viewModel.isScreenReaderEnabled()) {
                     (view as UdfpsEnrollEnrollingView?)?.setFocusOnDescription()
                 }
                 adjustScrollableHeaderIfNeeded(view as UdfpsEnrollEnrollingView)
@@ -538,7 +538,8 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
 
     private fun setupIllustrationAnim(lottieAnimationView: LottieAnimationView?, animRes: Int) {
         lottieAnimationView?.setAnimation(animRes)
-        val colorTokens = requireContext().resources.getStringArray(R.array.udfps_enroll_enrolling)
+        val colorTokens =
+            requireContext().resources.getStringArray(R.array.expressive_color_mapping)
         LottieAnimationHelper.get()
             .applyColor(requireContext(), lottieAnimationView, colorTokens.toList())
     }
@@ -548,7 +549,7 @@ class EnrollUdfpsFragment : Fragment(UdfpsR.layout.enroll_udfps_fragment) {
         descRes: Int,
         animRes: Int,
     ) {
-        if (viewModel.isAccessibilityEnabled()) {
+        if (viewModel.isScreenReaderEnabled()) {
             return
         }
         lottieAnimationView.contentDescription = getString(descRes)
