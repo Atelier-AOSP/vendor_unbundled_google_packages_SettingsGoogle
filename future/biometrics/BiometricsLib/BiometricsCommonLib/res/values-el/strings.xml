@@ -11,7 +11,7 @@
     <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">Όσο περισσότερο χρησιμοποιείτε τη λειτουργία Ξεκλείδωμα με δακτυλικό αποτύπωμα, τόσο πιο αποτελεσματική γίνεται. Μπορείτε να προσθέσετε ακόμη περισσότερα δακτυλικά αποτυπώματα για μεγαλύτερη ευκολία.</string>
     <string name="fingerprint_enroll_finish_title">Όλα εντάξει!</string>
     <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">Προστέθηκε 1 δακτυλικό αποτύπωμα</string>
-    <string name="fingerprint_udfps_enroll_find_sensor_description">Στην επόμενη οθόνη θα βρείτε τον αισθητήρα δακτυλικών αποτυπωμάτων. Για τη μέγιστη ευελιξία, ρυθμίστε τουλάχιστον 1 δάχτυλο σε κάθε χέρι.</string>
+    <string name="fingerprint_udfps_enroll_find_sensor_description">Στην επόμενη οθόνη θα βρείτε τον αισθητήρα δακτυλικών αποτυπωμάτων. Για τη μέγιστη ευελιξία, καταχωρίστε τουλάχιστον 1 δάχτυλο από κάθε χέρι.</string>
     <string name="fingerprint_udfps_pre_enroll_runner_dialog_message">Καθαρίστε την οθόνη σας για να αφαιρέσετε σημάδια, μουτζούρες ή λεκέδες. Έτσι, θα καταγράφονται πιο καθαρά οι εικόνες των δακτυλικών αποτυπωμάτων.</string>
     <string name="fingerprint_udfps_pre_enroll_runner_dialog_title">Καθαρίστε την οθόνη πριν συνεχίσετε</string>
     <string name="frr_notification_button_got_it">Το κατάλαβα</string>
@@ -27,6 +27,7 @@
     <string name="frr_notification_set_face_unlock_description">Χρησιμοποιήστε τη λειτουργία Ξεκλείδωμα με το πρόσωπο όταν δεν αναγνωρίζεται το δακτυλικό αποτύπωμά σας, όπως όταν τα δάχτυλά σας είναι βρεγμένα</string>
     <string name="frr_notification_set_face_unlock_title">Ρύθμιση λειτουργίας Ξεκλείδωμα με το πρόσωπο</string>
     <string name="frr_notification_title">Αντιμετωπίζετε προβλήματα με τη λειτουργία Ξεκλείδωμα με δακτυλικό αποτύπωμα;</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Ελέγξτε ξανά αφού ολοκληρώσετε τη ρύθμιση της λειτουργίας Ξεκλείδωμα με δακτυλικό αποτύπωμα</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Μάθετε περισσότερα στη διεύθυνση &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Το πρόσωπό σας αποθηκεύεται μόνο στη συσκευή και δεν αποστέλλεται ποτέ στην Google</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Για την καλύτερη δυνατή εμπειρία, ρυθμίστε το Ξεκλείδωμα με το πρόσωπο μαζί με το Ξεκλείδωμα με δακτυλικό αποτύπωμα</string>
@@ -35,6 +36,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Τα δακτυλικά αποτυπώματα αποθηκεύονται μόνο στη συσκευή και δεν αποστέλλονται ποτέ στην Google</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Για την καλύτερη δυνατή εμπειρία, προσθέστε 2 ή περισσότερα δακτυλικά αποτυπώματα και ρυθμίστε το Ξεκλείδωμα με το πρόσωπο</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Μάθετε περισσότερα στη διεύθυνση &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Για την καλύτερη δυνατή εμπειρία, προσθέστε 2 ή περισσότερα δακτυλικά αποτυπώματα</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Γραμμή προόδου. Πατήστε δύο φορές για %2$s.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Καλύψτε τον αισθητήρα με το δάχτυλό σας, μέχρι να νιώσετε μια δόνηση. Ρυθμίστε μόνο 1 δάχτυλο κάθε φορά.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Κρατήστε το δάχτυλό σας στον αισθητήρα μέχρι να γεμίσει η γραμμή προόδου. Ρυθμίστε μόνο 1 δάχτυλο κάθε φορά.</string>

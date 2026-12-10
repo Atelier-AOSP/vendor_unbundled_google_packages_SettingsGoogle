@@ -14,9 +14,10 @@ import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceCategory
+import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.preferenceHierarchy
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.IllustrationPreference
@@ -31,13 +32,28 @@ class LightAnimationsSettingsScreen : PreferenceScreenMixin, PreferenceAvailabil
         get() = KEY
 
     override val title: Int
-        get() = R.string.light_animations_title
+        get() =
+            if (LightAvailabilityChecker.isFeatureEnabled()) {
+                R.string.light_animations_title
+            } else {
+                R.string.disabled_purpose
+            }
 
     override val summary: Int
-        get() = R.string.light_animations_summary
+        get() =
+            if (LightAvailabilityChecker.isFeatureEnabled()) {
+                R.string.light_animations_summary
+            } else {
+                R.string.disabled_purpose
+            }
 
     override val purpose: Int
-        get() = R.string.light_animations_purpose
+        get() =
+            if (LightAvailabilityChecker.isFeatureEnabled()) {
+                R.string.light_animations_purpose
+            } else {
+                R.string.disabled_purpose
+            }
 
     override val highlightMenuKey: Int
         get() = AR.string.menu_key_system
@@ -52,17 +68,22 @@ class LightAnimationsSettingsScreen : PreferenceScreenMixin, PreferenceAvailabil
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent? =
         makeLaunchIntent(context, LightAnimationsSettingsActivity::class.java, metadata?.key)
 
-    override fun isAvailable(context: Context) = LightAvailabilityChecker(context).deviceHasLights()
+    override fun isAvailable(context: Context) =
+        LightAvailabilityChecker.isFeatureEnabled() &&
+            LightAvailabilityChecker(context).deviceHasLights()
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun fragmentClass() = LightAnimationsSettingsProfileSelectFragment::class.java
 
-    override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
-        preferenceHierarchy(context) {
-            val userId =
-                arguments?.getParcelable(Intent.EXTRA_USER, UserHandle::class.java)?.identifier
-            val isDesktop = DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)
+    override fun getPreferenceHierarchy(
+        context: Context,
+        coroutineScope: CoroutineScope,
+    ): PreferenceHierarchy {
+        val userId = arguments?.getParcelable(Intent.EXTRA_USER, UserHandle::class.java)?.identifier
+        val isDesktop = DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)
+        if (!LightAvailabilityChecker.isFeatureEnabled()) return preferenceHierarchy(context) {}
+        return preferenceHierarchy(context) {
             +LightAnimationsTopIntroPreference()
             +LightAnimationsMainSwitchPreference(userId)
             if (!isDesktop) +LightAnimationsIllustrationPreference()
@@ -77,10 +98,14 @@ class LightAnimationsSettingsScreen : PreferenceScreenMixin, PreferenceAvailabil
                     {
                         +LightAnimationsFeedbackPreference(userId)
                         +LightAnimationsFavoriteCallsPreference(userId)
+                        if (LightAvailabilityChecker(context).hasFavoriteMessageLights()) {
+                            +LightAnimationsFavoriteMessagesPreference(userId)
+                        }
                     }
             }
             +LightAnimationsFooterPreference()
         }
+    }
 
     companion object {
         const val KEY = "light_animations_settings"
@@ -116,7 +141,7 @@ class LightAnimationsIllustrationPreference : PreferenceMetadata, PreferenceBind
 
     override fun createWidget(context: Context) =
         IllustrationPreference(context).apply {
-            setImageDrawable(context.getDrawable(R.drawable.clear_calling))
+            setLottieAnimationResId(R.raw.light_animations_main_illustration)
             setContentDescription(R.string.light_animations_illustration_content_description)
         }
 }

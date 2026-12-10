@@ -8,7 +8,6 @@ import android.hardware.fingerprint.FingerprintEnrollOptions
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.android.settings.biometrics.fingerprint2.domain.interactor.AccessibilityInteractor
 import com.android.settings.biometrics.fingerprint2.domain.interactor.FingerprintSensorInteractor
 import com.android.settings.biometrics.fingerprint2.domain.interactor.OrientationInteractor
 import com.android.settings.biometrics.fingerprint2.lib.domain.interactor.CanEnrollFingerprintsInteractor
@@ -18,6 +17,7 @@ import com.android.settings.biometrics.fingerprint2.lib.domain.interactor.UserIn
 import com.android.settings.biometrics.fingerprint2.lib.model.EnrollReason
 import com.android.settings.biometrics.fingerprint2.lib.model.FingerEnrollState
 import com.android.systemui.biometrics.shared.model.FingerprintSensor
+import com.google.android.settings.biometrics.combination.interactor.AccessibilityInteractor
 import com.google.android.settings.biometrics.fingerprint.interactor.FingerprintEnrollStageThresholdInteractor
 import com.google.android.settings.biometrics.fingerprint.interactor.SafetySourceUpdater
 import com.google.android.settings.biometrics.fingerprint.ui.model.CredentialModel
@@ -61,7 +61,7 @@ abstract class EnrollUdfpsViewModel : ViewModel() {
 
     abstract suspend fun getSensorProp(): FingerprintSensor
 
-    abstract fun isAccessibilityEnabled(): Boolean
+    abstract fun isScreenReaderEnabled(): Boolean
 
     abstract suspend fun isEnrollable(): Boolean
 }
@@ -218,8 +218,8 @@ class EnrollUdfpsViewModelImpl(
         return sensorInteractor.fingerprintSensor.first()
     }
 
-    override fun isAccessibilityEnabled(): Boolean {
-        return accessibilityInteractor.isEnabled
+    override fun isScreenReaderEnabled(): Boolean {
+        return accessibilityInteractor.isScreenReaderEnabled()
     }
 
     override suspend fun isEnrollable(): Boolean {

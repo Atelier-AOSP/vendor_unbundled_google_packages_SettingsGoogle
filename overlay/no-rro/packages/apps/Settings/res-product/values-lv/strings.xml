@@ -4,7 +4,7 @@
 -->
 <resources>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Pēc pāriešanas uz nākamo ekrānu turiet tālruni acu līmenī</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Pēc pāriešanas uz nākamo ekrānu turiet tālruni acu līmenī.</string>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Pēc pāriešanas uz nākamo ekrānu turiet planšetdatoru acu līmenī</string>
 
@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Ērtības labad iestatiet autorizāciju pēc sejas kā rezerves iespēju, ja pirksti ir mitri vai auksti.\n\nJūsu pirkstu nospiedumi tiek glabāti tikai ierīcē un nekad netiek nosūtīti uzņēmumam Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Jūsu pirkstu nospiedumi tiek glabāti tikai ierīcē un nekad netiek nosūtīti uzņēmumam Google.</string>
 </resources>

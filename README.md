@@ -19,6 +19,7 @@ Tree path: `vendor/unbundled_google/packages/SettingsGoogle`
 | `SettingsGoogle-HardwareInfo` | library | Hardware info feature provider |
 | `SettingsGoogle-LocalePicker` | library | Setup wizard language and region picker, own R package |
 | `SettingsGoogle-RobustOpenCloseDetection` | library | Robust open/close detection preference |
+| `SettingsGoogle-Troubleshooting` | library | Wi-Fi screens for Pixel Troubleshooting, own R package |
 | `BiometricsCommonLib` | library | Shared fingerprint settings code |
 | `UDFPSLib`, `UsUDFPSLib`, `SFPSLib` | library | Optical UDFPS, ultrasonic UDFPS and side fingerprint |
 | `PixelDisplaySettingsLib` | library | Pixel display settings (`libs/`) |
@@ -33,7 +34,7 @@ SettingsGoogle/
 ├── AndroidManifest-res.xml    SettingsGoogle-core manifest
 ├── src/                       Google code
 ├── res/, res-product/         Google-added resources only
-├── proto/                     wakelock stats, power monitor, feature availability
+├── proto/                     wakelock stats, battery info, power monitor, feature availability
 │
 ├── Dawn/                      commute onboarding
 ├── Emoney/                    e-money reset entry
@@ -42,6 +43,7 @@ SettingsGoogle/
 ├── LocalePicker/              setup wizard language and region picker
 ├── RobustOpenCloseDetection/  open/close detection preference
 ├── SimpleMode/                Simple View
+├── Troubleshooting/           Wi-Fi screens for Pixel Troubleshooting
 │
 ├── future/biometrics/
 │   ├── BiometricsLib/         fingerprint: common, SFPS, UDFPS, USUDFPS

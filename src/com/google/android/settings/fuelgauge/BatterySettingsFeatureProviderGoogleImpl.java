@@ -13,6 +13,7 @@ import android.os.Build;
 import android.os.SystemProperties;
 import android.provider.Settings;
 import android.text.TextUtils;
+import android.text.format.DateUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -40,6 +41,9 @@ import java.util.Optional;
 
 public class BatterySettingsFeatureProviderGoogleImpl extends BatterySettingsFeatureProviderImpl {
     private static final String TAG = "BatterySettingsFeatureProviderGoogleImpl";
+    static final String BODEGA_ENABLED_TIMESTAMP_MS_KEY = "bodega_enabled_timestamp_ms";
+    static final long BODEGA_TTF_SUPPRESSION_DELAY_DEFAULT_MS = DateUtils.MINUTE_IN_MILLIS;
+    static final String BODEGA_TTF_SUPPRESSION_DELAY_MS_KEY = "bodega_ttf_suppression_delay_ms";
     static final int CHARGE_LIMIT_PERCENTAGE = 80;
     static final int CHARGE_OPTIMIZATION_CHARGE_LIMIT = 1;
     static final int CHARGE_OPTIMIZATION_OFF = 0;
@@ -56,20 +60,83 @@ public class BatterySettingsFeatureProviderGoogleImpl extends BatterySettingsFea
     @Nullable
     public CharSequence getBatteryStatusLabel(
             @NonNull Context context, @NonNull BatteryInfo batteryInfo) {
-        return null;
+        if (!isBatteryChargingEnabled(context)) {
+            return null;
+        }
+        long timeToFullMs = getTimeToFullMs(context);
+        if (timeToFullMs <= 0) {
+            return context.getString(R.string.charging_string_battery_charging);
+        }
+        return context.getString(
+                R.string.charging_string_battery_charging_with_time,
+                getTargetTime(context, timeToFullMs));
     }
 
     @Override
     @Nullable
     public CharSequence getBatteryStatusShortLabel(
             @NonNull Context context, @NonNull BatteryInfo batteryInfo) {
-        return null;
+        if (!isBatteryChargingEnabled(context)) {
+            return null;
+        }
+        long timeToFullMs = getTimeToFullMs(context);
+        if (timeToFullMs <= 0) {
+            return context.getString(
+                    R.string.charging_string_battery_charging_summary,
+                    batteryInfo.batteryPercentString);
+        }
+        return context.getString(
+                R.string.charging_string_battery_charging_summary_with_time,
+                batteryInfo.batteryPercentString,
+                getTargetTime(context, timeToFullMs));
     }
 
     @Override
     @Nullable
     public Uri getBatteryStatusUri() {
-        return null;
+        return Settings.Global.getUriFor("bodega_enabled");
+    }
+
+    private boolean isBatteryChargingTTFSuppressed(Context context) {
+        long enabledTimestampMs =
+                Settings.Global.getLong(
+                        context.getContentResolver(), BODEGA_ENABLED_TIMESTAMP_MS_KEY, 0L);
+        if (enabledTimestampMs <= 0) {
+            return false;
+        }
+        long delayMs =
+                Settings.Global.getLong(
+                        context.getContentResolver(),
+                        BODEGA_TTF_SUPPRESSION_DELAY_MS_KEY,
+                        BODEGA_TTF_SUPPRESSION_DELAY_DEFAULT_MS);
+        long elapsedMs = System.currentTimeMillis() - enabledTimestampMs;
+        boolean suppressed = elapsedMs >= 0 && elapsedMs < delayMs;
+        if (suppressed) {
+            Log.d(
+                    TAG,
+                    "Battery charging TTF is suppressed (elapsed: "
+                            + elapsedMs
+                            + " ms, delay: "
+                            + delayMs
+                            + " ms)");
+        }
+        return suppressed;
+    }
+
+    private boolean isBatteryChargingEnabled(Context context) {
+        return Settings.Global.getInt(context.getContentResolver(), "bodega_enabled", 0) == 1;
+    }
+
+    private long getTimeToFullMs(Context context) {
+        if (isBatteryChargingTTFSuppressed(context)) {
+            return -1L;
+        }
+        return Settings.Global.getLong(context.getContentResolver(), "time_to_full_millis", -1L);
+    }
+
+    private String getTargetTime(Context context, long timeToFullMs) {
+        return PowerUtil.getTargetTimeShortString(
+                context, timeToFullMs, System.currentTimeMillis());
     }
 
     @Override

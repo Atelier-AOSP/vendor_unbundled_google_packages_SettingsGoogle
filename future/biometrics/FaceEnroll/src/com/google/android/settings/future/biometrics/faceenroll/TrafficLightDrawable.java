@@ -5,8 +5,8 @@
 package com.google.android.settings.future.biometrics.faceenroll;
 
 import android.animation.TimeAnimator;
+import android.animation.ValueAnimator;
 import android.content.Context;
-import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.ColorFilter;
 import android.graphics.PixelFormat;
@@ -16,9 +16,6 @@ import android.hardware.face.FaceEnrollStages;
 import android.media.AudioAttributes;
 import android.os.VibrationEffect;
 import android.os.Vibrator;
-
-import com.google.android.settings.biometrics.face.Utils;
-import com.google.android.settings.biometrics.face.anim.Cutout;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -76,7 +73,6 @@ public class TrafficLightDrawable extends Drawable {
     private final ArrowController mArrowController;
     private final int[] mStates;
     private final Vibrator mVibrator;
-    private Bitmap mInverseCutoutBitmap;
     private TimeAnimator mTimeAnimator;
     private boolean mIsIgnoringVibrate;
 
@@ -146,7 +142,6 @@ public class TrafficLightDrawable extends Drawable {
     @Override
     public void draw(Canvas canvas) {
         canvas.save();
-        canvas.drawBitmap(mInverseCutoutBitmap, 0, 0, null);
         for (Listener listener : mListeners) {
             listener.onDraw(canvas);
         }
@@ -155,17 +150,15 @@ public class TrafficLightDrawable extends Drawable {
 
     @Override
     public void onBoundsChange(Rect bounds) {
-        final int size = bounds.width();
-        mInverseCutoutBitmap =
-                Cutout.createCutoutBitmap(
-                        mContext, size, size / 2 - (int) Utils.dpToPx(mContext, CUTOUT_PADDING_DP));
         if (mTimeAnimator == null) {
             mTimeAnimator = new TimeAnimator();
             mTimeAnimator.setTimeListener((animation, totalTime, deltaTime) -> {
                 onAnimationUpdate(totalTime, deltaTime);
                 invalidateSelf();
             });
-            mTimeAnimator.start();
+            if (ValueAnimator.areAnimatorsEnabled()) {
+                mTimeAnimator.start();
+            }
         }
     }
 

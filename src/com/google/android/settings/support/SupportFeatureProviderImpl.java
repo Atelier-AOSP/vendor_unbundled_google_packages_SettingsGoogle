@@ -7,17 +7,16 @@ package com.google.android.settings.support;
 import android.accounts.Account;
 import android.accounts.AccountManager;
 import android.app.Activity;
-import android.app.ActivityManager;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import android.os.SystemClock;
 import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
 
 import com.android.settings.Utils;
+import com.android.settings.activityembedding.ActivityEmbeddingRulesController;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.overlay.SupportFeatureProvider;
 import com.android.settingslib.search.SearchIndexableRaw;
@@ -37,13 +36,13 @@ public class SupportFeatureProviderImpl implements SupportFeatureProvider {
     private static final String EXTRA_PSD_KEYS = "psdKeys";
     private static final String EXTRA_PSD_VALUES = "psdValues";
     private static final String EXTRA_ACCOUNT = "account";
-    private static final long DEBOUNCE_MS = 500;
+    private static final int REQUEST_CODE_SUPPORT = 0;
     private static final long YOUNG_DEVICE_MAX_AGE_DAYS = 30;
 
     static final String ACCOUNT_TYPE = "com.google";
     static final String HUB_FEATURE_FLAG = "Hub__enable_hub_preference";
 
-    private long mLastSupportStartTime = 0;
+    private Boolean mHubEnabled;
 
     @VisibleForTesting
     Account[] getSupportEligibleAccounts(Context context) {
@@ -52,35 +51,21 @@ public class SupportFeatureProviderImpl implements SupportFeatureProvider {
 
     @Override
     public void startSupport(Activity activity) {
-        long now = SystemClock.elapsedRealtime();
-        if (mLastSupportStartTime != 0 && now - mLastSupportStartTime < DEBOUNCE_MS) {
-            Log.d(TAG, "startSupport: debounced");
-            return;
-        }
-        mLastSupportStartTime = now;
         if (activity == null) {
             return;
         }
-        if (isSupportAppOnTop(activity)) {
-            Log.d(TAG, "startSupport: Support app is already on top, ignoring click.");
-            return;
-        }
-        Account[] accounts = getSupportEligibleAccounts(activity);
-        Account account = accounts.length != 0 ? accounts[0] : null;
         if (isHubEnabled(activity)) {
             try {
-                Intent intent =
-                        new Intent(ACTION_PIXEL_SUPPORT)
-                                .addFlags(
-                                        Intent.FLAG_ACTIVITY_SINGLE_TOP
-                                                | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-                Log.d(TAG, "startSupport: launching hub with SINGLE_TOP and CLEAR_TOP");
-                activity.startActivity(intent);
+                activity.startActivityForResult(
+                        new Intent(ACTION_PIXEL_SUPPORT).setPackage(PIXEL_SUPPORT_PACKAGE),
+                        REQUEST_CODE_SUPPORT);
                 return;
             } catch (Exception e) {
                 Log.e(TAG, "Failed to start Pixel Support activity", e);
             }
         }
+        Account[] accounts = getSupportEligibleAccounts(activity);
+        Account account = accounts.length != 0 ? accounts[0] : null;
         Intent intent = new Intent(ACTION_LAUNCH_HELP);
         String settingsIntelligencePackage =
                 FeatureFactory.getFeatureFactory()
@@ -103,37 +88,12 @@ public class SupportFeatureProviderImpl implements SupportFeatureProvider {
             intent.putExtra(EXTRA_PSD_VALUES, psdBundle.getValues());
             intent.putExtra(EXTRA_ACCOUNT, account);
         }
-        intent.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-        Log.d(TAG, "startSupport: launching legacy help with SINGLE_TOP and CLEAR_TOP");
-        activity.startActivity(intent);
+        activity.startActivityForResult(intent, REQUEST_CODE_SUPPORT);
     }
 
-    private boolean isSupportAppOnTop(Activity activity) {
-        ActivityManager activityManager = activity.getSystemService(ActivityManager.class);
-        if (activityManager == null) {
-            return false;
-        }
-        for (ActivityManager.AppTask task : activityManager.getAppTasks()) {
-            ActivityManager.RecentTaskInfo taskInfo = task.getTaskInfo();
-            if (taskInfo == null || taskInfo.taskId != activity.getTaskId()) {
-                continue;
-            }
-            ComponentName topActivity = taskInfo.topActivity;
-            if (topActivity == null) {
-                continue;
-            }
-            String packageName = topActivity.getPackageName();
-            String settingsIntelligencePackage =
-                    FeatureFactory.getFeatureFactory()
-                            .getSearchFeatureProvider()
-                            .getSettingsIntelligencePkgName(activity);
-            if (PIXEL_SUPPORT_PACKAGE.equals(packageName)
-                    || (settingsIntelligencePackage != null
-                            && settingsIntelligencePackage.equals(packageName))) {
-                return true;
-            }
-        }
-        return false;
+    @Override
+    public boolean isSupportTwoPane(Context context) {
+        return isHubEnabled(context);
     }
 
     @Override
@@ -147,6 +107,11 @@ public class SupportFeatureProviderImpl implements SupportFeatureProvider {
                 SettingsThemeHelper.isExpressiveTheme(context)
                         ? R.drawable.ic_device_hub_expressive
                         : R.drawable.ic_device_hub);
+        ActivityEmbeddingRulesController.registerTwoPanePairRuleForSettingsHome(
+                context,
+                new ComponentName(PIXEL_SUPPORT_PACKAGE, "*"),
+                ACTION_PIXEL_SUPPORT,
+                /* clearTop= */ true);
     }
 
     @Override
@@ -160,11 +125,16 @@ public class SupportFeatureProviderImpl implements SupportFeatureProvider {
     }
 
     private boolean isHubEnabled(Context context) {
-        return PhenotypeProxy.getBooleanFlagByPackageAndKey(
-                context,
-                context.getString(
-                        com.android.settings.R.string.config_settingsintelligence_package_name),
-                HUB_FEATURE_FLAG,
-                false);
+        if (mHubEnabled == null) {
+            mHubEnabled =
+                    PhenotypeProxy.getBooleanFlagByPackageAndKey(
+                            context,
+                            context.getString(
+                                    com.android.settings.R.string
+                                            .config_settingsintelligence_package_name),
+                            HUB_FEATURE_FLAG,
+                            false);
+        }
+        return mHubEnabled;
     }
 }

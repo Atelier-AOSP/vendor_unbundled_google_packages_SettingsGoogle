@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Þú getur sett upp andlitskenni til að nota til vara fyrir aukin þægindi ef fingurnir þínir eru blautir eða kaldir.\n\nFingraförin þín eru aðeins vistuð í tækinu og aldrei send til Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Fingraförin þín eru eingöngu vistuð í tækinu og verða aldrei send til Google.</string>
 </resources>

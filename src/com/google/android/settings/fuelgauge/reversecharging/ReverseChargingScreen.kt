@@ -9,12 +9,17 @@ import android.content.Context
 import androidx.fragment.app.Fragment
 import com.android.settings.R as AR
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_BATTERY
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.google.android.settings.R
 import kotlinx.coroutines.CoroutineScope
 
-class ReverseChargingScreen : PreferenceScreenMixin {
+class ReverseChargingScreen : PreferenceScreenMixin, PreferenceAvailabilityProvider {
+
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_BATTERY)
 
     override val key: String
         get() = KEY
@@ -31,9 +36,16 @@ class ReverseChargingScreen : PreferenceScreenMixin {
     override val highlightMenuKey: Int
         get() = AR.string.menu_key_battery
 
+    override val availabilityDescription = "The device must support reverse charging."
+
     override fun getMetricsCategory(): Int = SettingsEnums.OPEN_BATTERY_SHARE
 
-    override fun isFlagEnabled(context: Context): Boolean = false
+    override fun isFlagEnabled(context: Context): Boolean = true
+
+    override fun isAvailable(context: Context): Boolean =
+        ReverseChargingManager.getInstance(context).isSupportedReverseCharging()
+
+    override fun getAvailabilityStability(): Stability = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun hasCompleteHierarchy(): Boolean = false
 

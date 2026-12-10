@@ -145,9 +145,8 @@ public abstract class SimpleModeUtils {
     }
 
     private static int getSimpleViewTouchTime(Context context) {
-        return Integer.parseInt(
-                context.getResources()
-                        .getStringArray(R.array.long_press_timeout_selector_values)[1]);
+        return context.getResources()
+                .getIntArray(R.array.long_press_timeout_selector_int_values)[1];
     }
 
     private static Uri getUriForSetDefaultGrid() {
@@ -265,8 +264,8 @@ public abstract class SimpleModeUtils {
         String[] fontSizeArray =
                 context.getResources()
                         .getStringArray(com.android.settingslib.R.array.entryvalues_font_size);
-        String[] touchTimeArray =
-                context.getResources().getStringArray(R.array.long_press_timeout_selector_values);
+        int[] touchTimeArray =
+                context.getResources().getIntArray(R.array.long_press_timeout_selector_int_values);
         final int displaySize = displayDensityUtils.getCurrentIndex();
         final float fontSize =
                 Settings.System.getFloat(
@@ -279,7 +278,7 @@ public abstract class SimpleModeUtils {
                 Settings.Secure.getInt(
                         contentResolver,
                         Settings.Secure.LONG_PRESS_TIMEOUT,
-                        Integer.parseInt(touchTimeArray[0]));
+                        touchTimeArray[0]);
         final String gridOption = getGridOption(context);
         final long initTime = System.currentTimeMillis();
         rxDataStore
@@ -410,7 +409,8 @@ public abstract class SimpleModeUtils {
                 context,
                 new ComponentName(
                         "com.android.settings",
-                        "com.android.settings.TextReadingForSetupWizardActivity"),
+                        "com.android.settings.accessibility.setupwizard"
+                                + ".TextReadingSetupWizardActivity"),
                 enabled);
     }
 
@@ -483,8 +483,8 @@ public abstract class SimpleModeUtils {
         String[] fontSizeArray =
                 context.getResources()
                         .getStringArray(com.android.settingslib.R.array.entryvalues_font_size);
-        String[] touchTimeArray =
-                context.getResources().getStringArray(R.array.long_press_timeout_selector_values);
+        int[] touchTimeArray =
+                context.getResources().getIntArray(R.array.long_press_timeout_selector_int_values);
         boolean isSimpleViewEnabled = isSimpleViewEnabled(context);
         int displaySize = displayDensityUtils.getCurrentIndex();
         float fontSize =
@@ -498,7 +498,7 @@ public abstract class SimpleModeUtils {
                 Settings.Secure.getInt(
                         contentResolver,
                         Settings.Secure.LONG_PRESS_TIMEOUT,
-                        Integer.parseInt(touchTimeArray[0]));
+                        touchTimeArray[0]);
         return String.valueOf(isSimpleViewEnabled)
                 + ","
                 + String.valueOf(displaySize)
@@ -609,11 +609,11 @@ public abstract class SimpleModeUtils {
         return duration > FIVE_MINUTES ? 2 : 1;
     }
 
-    private static boolean isOneGridOption(String gridOption) {
+    protected static boolean isOneGridOption(String gridOption) {
         return ONE_GRID_OPTION.contains(gridOption);
     }
 
-    private static String remapToOneGridOption(String gridOption) {
+    protected static String remapToOneGridOption(String gridOption) {
         switch (gridOption) {
             case "crazy_big":
                 return "xl";

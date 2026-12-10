@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Để thuận tiện hơn, hãy thiết lập tính năng Mở khoá bằng khuôn mặt làm phương thức dự phòng khi ngón tay bạn bị ướt hoặc lạnh.\n\nVân tay của bạn chỉ được lưu trữ trên thiết bị và không bao giờ được gửi cho Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Vân tay của bạn chỉ được lưu trữ trên thiết bị và không bao giờ được gửi cho Google.</string>
 </resources>

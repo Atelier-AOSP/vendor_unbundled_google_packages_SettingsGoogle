@@ -11,10 +11,10 @@ import com.android.settingslib.spaprivileged.framework.common.userManager
 import com.google.android.settings.biometrics.combination.data.repository.AccessRepositoryImpl
 import com.google.android.settings.biometrics.fingerprint.data.repository.FrrRepositoryImpl
 import com.google.android.settings.biometrics.fingerprint.data.repository.Sp001AllowListRepositoryImpl
-import com.google.android.settings.biometrics.fingerprint.factory.UdfpsFingerprintExtSupplier
 import com.google.android.settings.biometrics.fingerprint.interactor.ScreenProtectorInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.Sp001AllowListInteractor
 import com.google.android.settings.biometrics.fingerprint.interactor.Sp001AllowListInteractorImpl
+import com.google.android.settings.biometrics.R as BiometricsR
 import com.google.android.settings.biometrics.usudfps.R
 import com.google.android.settings.biometrics.usudfps.preference.ScreenProtectorDataStoreImpl
 
@@ -41,7 +41,11 @@ class FrrExtPreferencesProvider(context: Context) : FingerprintExtPreferencesPro
                 context,
                 sp001AllowListInteractor,
                 ScreenProtectorInteractorImpl(
-                    FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier),
+                    FrrRepositoryImpl.getInstance(
+                        context.applicationContext.resources.getBoolean(
+                            BiometricsR.bool.config_pixel_hal_features
+                        )
+                    ),
                     AccessRepositoryImpl.getInstance(context.userManager),
                 ),
             )

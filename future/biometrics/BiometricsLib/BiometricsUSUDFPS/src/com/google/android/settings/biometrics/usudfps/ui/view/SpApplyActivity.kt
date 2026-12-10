@@ -22,7 +22,6 @@ import androidx.lifecycle.viewmodel.MutableCreationExtras
 import com.airbnb.lottie.LottieAnimationView
 import com.android.settings.R as AR
 import com.android.settings.biometrics.fingerprint.FingerprintSettings
-import com.android.settingslib.widget.LottieColorUtils
 import com.google.android.settings.biometrics.fingerprint.ui.model.SpQrCode
 import com.google.android.settings.biometrics.fingerprint.ui.view.GlifLayoutUseCase
 import com.google.android.settings.biometrics.fingerprint.ui.view.ThemeUseCase
@@ -35,17 +34,12 @@ import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.util.LottieAnimationHelper
-import com.google.android.setupdesign.util.ThemeHelper
 
-class SpApplyActivity : ComponentActivity(R.layout.sp_apply) {
+class SpApplyActivity : ComponentActivity() {
 
     private val viewModel: SpApplyViewModel by viewModels()
 
     private var lottiePlayPauseUseCase: LottiePlayPauseUseCase? = null
-
-    private val useExpressive: Boolean by lazy {
-        ThemeHelper.shouldApplyGlifExpressiveStyle(applicationContext)
-    }
 
     private val onApplyClickListener: View.OnClickListener by lazy {
         object : View.OnClickListener {
@@ -129,6 +123,7 @@ class SpApplyActivity : ComponentActivity(R.layout.sp_apply) {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         ThemeUseCase(this).applyTheme()
+        setContentView(R.layout.sp_apply)
         val productInfo = viewModel.firstPartySpProductInfo
         if (!viewModel.isSpEnabled()) {
             showLearnMoreDialog()
@@ -148,16 +143,10 @@ class SpApplyActivity : ComponentActivity(R.layout.sp_apply) {
         }
         val glifLayout = requireViewById<GlifLayout>(R.id.setup_wizard_layout)
         val lottieView = glifLayout.requireViewById<LottieAnimationView>(R.id.illustration_lottie)
-        if (useExpressive) {
-            lottieView.setAnimation(R.raw.fingerprint_sp_expressive)
-            val colors =
-                applicationContext.resources
-                    .getStringArray(R.array.touch_sensor_screen_protector)
-                    .toList()
-            LottieAnimationHelper.get().applyColor(applicationContext, lottieView, colors)
-        } else {
-            LottieColorUtils.applyDynamicColors(applicationContext, lottieView)
-        }
+        lottieView.setAnimation(R.raw.fingerprint_sp_expressive)
+        val colors =
+            applicationContext.resources.getStringArray(R.array.touch_sensor_screen_protector).toList()
+        LottieAnimationHelper.get().applyColor(applicationContext, lottieView, colors)
         lottieView.visibility = View.VISIBLE
         glifLayout.requireViewById<View>(R.id.icon_apply).visibility = View.VISIBLE
         glifLayout.requireViewById<View>(R.id.msg_apply).visibility = View.VISIBLE

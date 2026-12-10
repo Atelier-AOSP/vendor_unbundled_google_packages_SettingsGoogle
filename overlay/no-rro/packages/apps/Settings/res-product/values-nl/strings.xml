@@ -4,7 +4,7 @@
 -->
 <resources>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Op het volgende scherm houd je je telefoon op ooghoogte</string>
+    <string name="security_settings_face_enroll_education_message_accessibility" product="default">Houd op het volgende scherm je telefoon op ooghoogte</string>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_education_message_accessibility" product="tablet">Op het volgende scherm houd je je tablet op ooghoogte</string>
 
@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Stel Ontgrendelen via gezichtsherkenning in als back-up voor als je vingers nat of koud zijn.\n\nJe vingerafdrukken worden alleen op het apparaat opgeslagen en nooit naar Google gestuurd.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Je vingerafdrukken worden alleen op het apparaat opgeslagen en nooit naar Google gestuurd</string>
 </resources>

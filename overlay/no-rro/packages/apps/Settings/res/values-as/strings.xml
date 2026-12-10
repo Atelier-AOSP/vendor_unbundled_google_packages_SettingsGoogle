@@ -147,6 +147,24 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">কণ্ঠধ্বনি, কণ্ঠধ্বনিৰ নিয়ন্ত্ৰণ, মটৰ, হাত, মাইক, মাইক্ৰ’ফ’ন, শ্ৰুতিলিখন, কথা কোৱা, নিয়ন্ত্ৰণ</string>
 
+    <!-- Keywords for printing settings search [CHAR LIMIT=NONE] -->
+    <string name="keywords_printing_accessories">প্ৰিণ্ট কৰক, প্ৰিণ্টিং, প্ৰিণ্টাৰ</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">বেটাৰী আৰু চাৰ্জিং</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">সাৰাংশ</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">%sৰ সাৰাংশ</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-সৃষ্ট সমল</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">বেটাৰীৰ ব্যৱহাৰ সম্পৰ্কীয় সাৰাংশ</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">ফ’নটো চাৰ্জ হৈ থকাৰ সময়ত বেটাৰীৰ ব্যৱহাৰ আৰু ডিভাইচত অতিবাহিত কৰা সময় গণনা কৰা নহয়।\nযোৱা ১৪ দিনত আপুনি কৰা কাৰ্যকলাপৰ ভিত্তিত সচৰাচৰ বেটাৰীৰ অৱস্থা গণনা কৰা হয়।\nআপোনাৰ Pixelৰ বাবে ছিষ্টেম এপ্‌সমূহ আৱশ্যকীয় ছফ্টৱেৰ আৰু সেইসমূহ অফ কৰিব নোৱাৰি। সহজ কৰিবলৈ, কেৱল আপুনি সক্ৰিয়ভাৱে ব্যৱহাৰ কৰা এপ্‌সমূহ সাৰাংশত অন্তৰ্ভুক্ত কৰা হয়।</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">অভিযোজিত বেটাৰী অন কৰক</string>
 

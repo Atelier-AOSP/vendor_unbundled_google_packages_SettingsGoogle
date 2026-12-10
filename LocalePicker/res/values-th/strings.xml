@@ -7,4 +7,12 @@
     <string name="language_picker_page">หน้าเครื่องมือเลือกภาษา</string>
     <string name="search_region">ค้นหาภูมิภาค</string>
     <string name="search_region_page">หน้าค้นหาภูมิภาค</string>
+    <string name="unsupported_language_both_message">TalkBack และฟีเจอร์เลือกเพื่อให้อ่านไม่พร้อมใช้งานในภาษา %1$s หากเลือกภาษานี้ ฟีเจอร์ดังกล่าวจะปิด</string>
+    <string name="unsupported_language_both_title">ปิดโปรแกรมอ่านหน้าจอไหม</string>
+    <string name="unsupported_language_dialog_cancel">ยกเลิก</string>
+    <string name="unsupported_language_dialog_turn_off">ปิด</string>
+    <string name="unsupported_language_select_to_speak_message">ฟีเจอร์เลือกเพื่อให้อ่านไม่พร้อมใช้งานในภาษา %1$s หากเลือกภาษานี้ ระบบจะปิดฟีเจอร์เลือกเพื่อให้อ่าน</string>
+    <string name="unsupported_language_select_to_speak_title">ปิดฟีเจอร์เลือกเพื่อให้อ่านไหม</string>
+    <string name="unsupported_language_talkback_message">TalkBack ไม่พร้อมใช้งานในภาษา %1$s หากเลือกภาษานี้ ระบบจะปิด TalkBack</string>
+    <string name="unsupported_language_talkback_title">ปิด TalkBack ไหม</string>
 </resources>

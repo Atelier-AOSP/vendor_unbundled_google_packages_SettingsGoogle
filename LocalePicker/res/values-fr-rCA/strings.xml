@@ -7,4 +7,12 @@
     <string name="language_picker_page">Page du sélecteur de langue</string>
     <string name="search_region">Recherchez des régions</string>
     <string name="search_region_page">Page de recherche régionale</string>
+    <string name="unsupported_language_both_message">Les fonctionnalités TalkBack et Sélectionner pour énoncer ne sont pas accessibles en %1$s. Si vous sélectionnez cette langue, les fonctionnalités seront désactivées.</string>
+    <string name="unsupported_language_both_title">Désactiver le lecteur d\'écran?</string>
+    <string name="unsupported_language_dialog_cancel">Annuler</string>
+    <string name="unsupported_language_dialog_turn_off">Désactiver</string>
+    <string name="unsupported_language_select_to_speak_message">La fonctionnalité Sélectionner pour énoncer n\'est pas offerte en %1$s. Si vous sélectionnez cette langue, la fonctionnalité Sélectionner pour énoncer sera désactivée.</string>
+    <string name="unsupported_language_select_to_speak_title">Désactiver la fonctionnalité Sélectionner pour énoncer?</string>
+    <string name="unsupported_language_talkback_message">La fonctionnalité TalkBack n\'est pas accessible en %1$s. Si vous sélectionnez cette langue, la fonctionnalité TalkBack sera désactivée.</string>
+    <string name="unsupported_language_talkback_title">Désactiver la fonctionnalité TalkBack?</string>
 </resources>

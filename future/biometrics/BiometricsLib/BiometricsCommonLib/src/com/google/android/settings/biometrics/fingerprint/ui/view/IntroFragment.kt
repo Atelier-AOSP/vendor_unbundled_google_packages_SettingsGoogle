@@ -150,6 +150,7 @@ open class IntroFragment : Fragment(AR.layout.fingerprint_enroll_introduction) {
                 learnMoreText,
                 colorFilter,
                 isUdfps,
+                viewModel.isFaceUnlockAvailable,
                 viewModel.isFingerprintUnlockDisabledByAdmin,
                 viewModel.isParentalConsentRequired,
                 {
@@ -314,6 +315,7 @@ open class IntroFragment : Fragment(AR.layout.fingerprint_enroll_introduction) {
             learnMoreText: String,
             colorFilter: PorterDuffColorFilter,
             isUdfps: Boolean,
+            isFaceUnlockAvailable: Boolean,
             disabledByAdmin: Boolean,
             parentalConsentRequired: Boolean,
             unlockDisabledMessage: Supplier<String?>,
@@ -350,6 +352,19 @@ open class IntroFragment : Fragment(AR.layout.fingerprint_enroll_introduction) {
                 footer6.visibility = View.GONE
                 iconShield.visibility = View.GONE
             }
+            glifLayout
+                .findViewById<TextView>(R.id.footer_message_8)
+                ?.setText(
+                    activity.getString(
+                        if (isFaceUnlockAvailable) {
+                            R.string
+                                .security_settings_fingerprint_v2_enroll_introduction_footer_message_8
+                        } else {
+                            R.string
+                                .security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8
+                        }
+                    )
+                )
 
             val glifLayoutUseCase = GlifLayoutUseCase(glifLayout)
             if (disabledByAdmin && !parentalConsentRequired) {

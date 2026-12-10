@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Para mayor comodidad, configura el Desbloqueo facial como método alternativo para cuando tus dedos estén mojados o fríos.\n\nLas huellas dactilares se almacenan únicamente en el dispositivo y nunca se envían a Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Las huellas dactilares solo se almacenan en el dispositivo y nunca se envían a Google.</string>
 </resources>

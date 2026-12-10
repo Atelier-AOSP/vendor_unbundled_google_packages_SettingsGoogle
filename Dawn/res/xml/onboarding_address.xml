@@ -15,6 +15,7 @@
         android:title="@string/onboarding_address_introduction"
         android:key="onboarding_address_introduction"/>
     <PreferenceCategory
+        android:layout="@layout/dawn_preference_category_small_padding"
         android:key="onboarding_location_category"
         settings:selectable="false">
         <Preference

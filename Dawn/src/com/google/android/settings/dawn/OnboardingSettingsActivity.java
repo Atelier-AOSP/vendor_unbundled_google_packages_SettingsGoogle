@@ -4,12 +4,15 @@
 
 package com.google.android.settings.dawn;
 
+import android.Manifest;
 import android.accounts.Account;
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
+import android.content.BroadcastReceiver;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
+import android.content.IntentFilter;
 import android.content.ServiceConnection;
 import android.os.Build;
 import android.os.Bundle;
@@ -49,6 +52,8 @@ public class OnboardingSettingsActivity extends FragmentActivity
         implements OnboardingEventInterface, MainServiceRequester {
     private static final String TAG = "OnboardingSettingsActivity";
     static final String ACTION_ONBOARDING = "com.google.android.settings.dawn.action.ONBOARDING";
+    private static final String ACTION_ONBOARDING_COMPLETED =
+            "com.google.android.settings.dawn.ACTION_ONBOARDING_COMPLETED";
     private static final String SETTINGS_INTELLIGENCE_PACKAGE =
             "com.google.android.settings.intelligence";
     private static final String DATA_ACCESS_SERVICE =
@@ -56,6 +61,9 @@ public class OnboardingSettingsActivity extends FragmentActivity
     private static final String GMS_PACKAGE = "com.google.android.gms";
     private static final String TIPS_PACKAGE = "com.google.android.apps.tips";
     private static final String EXTRA_ACCOUNT_TYPES = "account_types";
+    private static final String EXTRA_ONBOARDING_ENTRY_SOURCE = "extra_onboarding_entry_source";
+    private static final String ENTRY_SOURCE_NOTIFICATION = "notification";
+    private static final String EXTRA_START_FROM_FIRST_PAGE = "extra_start_from_first_page";
     private static final String ACTION_GET_ACCOUNT_INDEX = "GET_ACCOUNT_INDEX";
     private static final String ACTION_GET_LH_ELIGIBILITY = "GET_LH_ELIGIBILITY";
     private static final String ACTION_RECORD_CONSENT_IMPRESSION = "RECORD_CONSENT_IMPRESSION";
@@ -81,13 +89,14 @@ public class OnboardingSettingsActivity extends FragmentActivity
 
     private AccountInfoViewModel mAccountInfoViewModel;
     private ActivityResultLauncher<Intent> mAddAccountActivityResultLauncher;
-    private String mCurrentUserGaiaId;
+    private BroadcastReceiver mCompletionReceiver;
     private IDataAccessService mDataAccessService;
     private DataStoreViewModel mDataStoreViewModel;
     private EntrySourceViewModel mEntrySourceViewModel;
     private LocationHistoryViewModel mLocationHistoryViewModel;
     private MetricsFeatureProvider mMetricsFeatureProvider;
     private OnboardingStateViewModel mOnboardingStateViewModel;
+    private Bundle mSavedState;
     private TransitCardViewModel mTransitCardViewModel;
     private UserAddressesViewModel mUserAddressesViewModel;
     private boolean mKeepDataStorePrefs = false;
@@ -268,6 +277,7 @@ public class OnboardingSettingsActivity extends FragmentActivity
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        mSavedState = savedInstanceState;
         Log.d(TAG, "onCreate");
         String callingPackage = getCallingPackage();
         if (callingPackage == null) {
@@ -300,14 +310,32 @@ public class OnboardingSettingsActivity extends FragmentActivity
             if (savedInstanceState != null) {
                 Log.d(TAG, "onCreate: Activity recreated with accounts.");
             }
-            return;
-        }
-        if (savedInstanceState == null) {
+        } else if (savedInstanceState == null) {
             Log.d(TAG, "onCreate: no accounts. Launching add account screen.");
             launchAddAccountScreen();
         } else {
             Log.w(TAG, "Finishing because no accounts exist after Activity recreation.");
             finish();
+        }
+        if (OnboardingUtils.isUiRefreshV2Enabled(this)) {
+            mCompletionReceiver =
+                    new BroadcastReceiver() {
+                        @Override
+                        public void onReceive(Context context, Intent intent) {
+                            Log.d(TAG, "Onboarding completed broadcast received.");
+                            Account activeAccount = OnboardingUtils.getActiveAccount(context);
+                            String accountName = activeAccount != null ? activeAccount.name : null;
+                            if (accountName != null) {
+                                mOnboardingStateViewModel.recordOnboardingCompletion(accountName);
+                            }
+                        }
+                    };
+            registerReceiver(
+                    mCompletionReceiver,
+                    new IntentFilter(ACTION_ONBOARDING_COMPLETED),
+                    Manifest.permission.WRITE_SECURE_SETTINGS,
+                    null,
+                    Context.RECEIVER_EXPORTED);
         }
     }
 
@@ -544,6 +572,10 @@ public class OnboardingSettingsActivity extends FragmentActivity
     public void onDestroy() {
         super.onDestroy();
         Log.d(TAG, "onDestroy");
+        if (mCompletionReceiver != null) {
+            unregisterReceiver(mCompletionReceiver);
+            Log.d(TAG, "Unregistered completion receiver.");
+        }
         if (mHasAttemptedToBind && mServiceConnection != null) {
             try {
                 unbindService(mServiceConnection);
@@ -629,7 +661,11 @@ public class OnboardingSettingsActivity extends FragmentActivity
         } else if (callingPackage.equalsIgnoreCase(TIPS_PACKAGE)) {
             sourceType = ONBOARDING_SOURCE_TYPE.TIPS;
         } else if (callingPackage.equalsIgnoreCase(SETTINGS_INTELLIGENCE_PACKAGE)) {
-            sourceType = ONBOARDING_SOURCE_TYPE.MODES;
+            sourceType =
+                    ENTRY_SOURCE_NOTIFICATION.equalsIgnoreCase(
+                                    getIntent().getStringExtra(EXTRA_ONBOARDING_ENTRY_SOURCE))
+                            ? ONBOARDING_SOURCE_TYPE.NOTIFICATION
+                            : ONBOARDING_SOURCE_TYPE.MODES;
         } else {
             sourceType = ONBOARDING_SOURCE_TYPE.UNKNOWN;
         }
@@ -719,7 +755,9 @@ public class OnboardingSettingsActivity extends FragmentActivity
 
     @Override
     public void finishOnboarding() {
-        mOnboardingStateViewModel.recordOnboardingCompletion(mCurrentUserGaiaId);
+        Account activeAccount = OnboardingUtils.getActiveAccount(this);
+        mOnboardingStateViewModel.recordOnboardingCompletion(
+                activeAccount != null ? activeAccount.name : null);
         Log.d(TAG, "New state has been saved.");
         mKeepDataStorePrefs = true;
         setResult(Activity.RESULT_OK);
@@ -747,7 +785,19 @@ public class OnboardingSettingsActivity extends FragmentActivity
     }
 
     private void setupInitialFragment() {
-        if (mOnboardingStateViewModel.hasCompletedOnboarding(mCurrentUserGaiaId)) {
+        if (mSavedState != null) {
+            Log.d(
+                    TAG,
+                    "Activity recreated, skipping initial fragment setup to let FragmentManager"
+                            + " restore state.");
+            return;
+        }
+        boolean startFromFirstPage =
+                getIntent().getBooleanExtra(EXTRA_START_FROM_FIRST_PAGE, false);
+        Account activeAccount = OnboardingUtils.getActiveAccount(this);
+        if (mOnboardingStateViewModel.hasCompletedOnboarding(
+                        activeAccount != null ? activeAccount.name : null)
+                && !startFromFirstPage) {
             showAllSetFragment();
         } else {
             showIntroductionFragment();
@@ -755,7 +805,6 @@ public class OnboardingSettingsActivity extends FragmentActivity
     }
 
     private void setupOnboardingFlow(Account[] accounts, int accountIndex) {
-        mCurrentUserGaiaId = accounts[accountIndex].name;
         mOnboardingStateViewModel
                 .isInitialLoadComplete()
                 .observe(

@@ -106,4 +106,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">ເພື່ອຄວາມສະດວກຍິ່ງຂຶ້ນ, ໃຫ້ຕັ້ງຄ່າການປົດລັອກດ້ວຍໜ້າເປັນວິທີສຳຮອງໄວ້ເມື່ອນິ້ວມືຂອງທ່ານປຽກ ຫຼື ເຢັນ.\n\nລະບົບຈະຈັດເກັບລາຍນິ້ວມືຂອງທ່ານໄວ້ໃນອຸປະກອນເທົ່ານັ້ນ ແລະ ຈະບໍ່ສົ່ງໄປໃຫ້ Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">ລະບົບຈະຈັດເກັບລາຍນິ້ວມືຂອງທ່ານໄວ້ໃນອຸປະກອນເທົ່ານັ້ນ ແລະ ຈະບໍ່ສົ່ງໄປໃຫ້ Google.</string>
 </resources>

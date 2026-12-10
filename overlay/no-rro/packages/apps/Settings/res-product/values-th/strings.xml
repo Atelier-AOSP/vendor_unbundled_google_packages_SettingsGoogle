@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">ตั้งค่าฟีเจอร์ปลดล็อกด้วยใบหน้าเป็นวิธีสำรองไว้ใช้ตอนที่นิ้วมือเปียกหรือเย็นเพื่อความสะดวกยิ่งขึ้น\n\nระบบจะเก็บลายนิ้วมือของคุณไว้ในอุปกรณ์เท่านั้นและจะไม่ส่งไปยัง Google</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">ระบบจะเก็บลายนิ้วมือของคุณไว้ในอุปกรณ์เท่านั้นและจะไม่ส่งไปยัง Google</string>
 </resources>

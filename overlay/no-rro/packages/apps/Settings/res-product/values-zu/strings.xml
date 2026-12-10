@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Ukuze kube lula kakhudlwana, setha Ukuvula Ngobuso kube ikhophi yasenqolobaneni ukuze usebenzise kona uma iminwe imanzi noma ibanda.\n\nIsigxivizo somunwe wakho silondolozwa kudivayisi yakho kuphela futhi akwenzeki nhlobo sithunyelwe kuGoogle.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Izigxivizo zakho zeminwe zigcinwa kuphela kudivayisi futhi azithunyelwa kuGoogle.</string>
 </resources>

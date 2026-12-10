@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Per a més comoditat, configura Desbloqueig facial com a opció alternativa en cas que tinguis els dits molls o freds.\n\nLes teves empremtes digitals només s\'emmagatzemen al dispositiu i no s\'envien mai a Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Les teves empremtes digitals només s\'emmagatzemen al dispositiu i no s\'envien mai a Google.</string>
 </resources>

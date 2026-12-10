@@ -26,5 +26,10 @@ class FaceManagerRepositoryImpl(private val userId: Int, private val faceManager
         @Synchronized
         fun getInstance(userId: Int, faceManager: FaceManager?): FaceManagerRepository =
             instances.getOrPut(userId) { FaceManagerRepositoryImpl(userId, faceManager) }
+
+        @Synchronized
+        fun resetInstancesForTesting() {
+            instances.clear()
+        }
     }
 }

@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Для удобства настройте фейсконтроль на случай, если ваши пальцы будут влажными или холодными.\n\nОтпечатки пальцев хранятся только на устройстве и никогда не отправляются в Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Ваши отпечатки хранятся только на устройстве и никогда не отправляются в Google.</string>
 </resources>

@@ -49,7 +49,7 @@
     <string name="security_settings_face_enroll_introduction_info_consent_gaze" product="tablet">Näoga avamise funktsioon võib tahvelarvuti avamiseks või isiku kinnitamiseks nõuda, et teie lapse silmad oleksid lahti. Selle valiku saate (või saab laps) seadetes alati sisse lülitada.</string>
 
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_how_message" product="default">Näoga avamise funktsioon loob teie näost kordumatu mudeli, mille abil teie isik kinnitada. Näomudeli loomiseks jäädvustatakse seadistamise ajal kujutised teie näost eri nurkade all.\n\nKui kasutate näoga avamist, kasutatakse kujutisi teie näomudeli värskendamiseks. Näomudeli loomiseks kasutatavaid pilte ei salvestata mitte kunagi, kuid näomudel salvestatakse turvaliselt teie telefoni, kust seda välja ei saadeta. Kogu töötlus toimub turvaliselt teie telefonis.</string>
+    <string name="security_settings_face_enroll_introduction_how_message" product="default">Näoga avamise funktsioon loob teie näost kordumatu mudeli, mille abil teie isik kinnitada. Näomudeli loomiseks jäädvustatakse seadistamise ajal pildid teie näost eri nurkade all.\n\nKui kasutate näoga avamist, kasutatakse pilte teie näomudeli värskendamiseks. Näomudeli loomiseks kasutatavaid pilte ei salvestata mitte kunagi, kuid näomudel salvestatakse turvaliselt teie telefoni, kust seda välja ei saadeta. Kogu töötlus toimub turvaliselt teie telefonis.</string>
     <!-- Message on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_how_message" product="tablet">Näoga avamise funktsioon loob teie näost kordumatu mudeli, mille abil teie isik kinnitada. Näomudeli loomiseks jäädvustatakse seadistamise ajal kujutised teie näost eri nurkade all.\n\nKui kasutate näoga avamist, kasutatakse kujutisi teie näomudeli värskendamiseks. Näomudeli loomiseks kasutatavaid kujutisi ei salvestata kunagi, kuid näomudel salvestatakse turvaliselt teie tahvelarvutisse, kust seda välja ei saadeta. Kogu töötlus toimub turvaliselt teie tahvelarvutis.</string>
 
@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Lisamugavuse huvides seadistage varuvariandina funktsioon Näoga avamine juhuks, kui teie sõrmed on märjad või külmad.\n\nTeie sõrmejäljed salvestatakse ainult seadmesse ja neid ei saadeta kunagi Google\'ile.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Teie sõrmejäljed salvestatakse ainult seadmesse ja neid ei saadeta kunagi Google’ile.</string>
 </resources>

@@ -12,6 +12,4 @@ class LockScreenGooglePreferenceScreen(context: Context) : LockScreenPreferenceS
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         super.getPreferenceHierarchy(context, coroutineScope)
-
-    override fun isFlagEnabled(context: Context) = true
 }

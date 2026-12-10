@@ -109,4 +109,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Untuk kemudahan tambahan, sediakan Buka Kunci Wajah sebagai sandaran apabila jari anda basah atau sejuk.\n\nCap jari anda hanya disimpan pada peranti dan tidak akan dihantar kepada Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Cap jari anda hanya disimpan pada peranti dan tidak akan sekali-kali dihantar kepada Google.</string>
 </resources>

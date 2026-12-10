@@ -11,6 +11,7 @@ import com.android.settings.fuelgauge.batterysaver.BatterySaverSchedulePreferenc
 import com.android.settings.fuelgauge.batterysaver.BatterySaverScreen;
 import com.android.settings.fuelgauge.batteryusage.PowerUsageSummaryScreen;
 import com.android.settings.security.LockScreenPreferenceScreen;
+import com.android.settings.supervision.applimits.view.SupervisionManageAllAppsScreen;
 import com.android.settingslib.metadata.FixedArrayMap;
 import com.android.settingslib.metadata.PreferenceScreenMetadataFactory;
 
@@ -26,6 +27,7 @@ import com.google.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSc
 import com.google.android.settings.fuelgauge.batteryusage.PowerUsageSummaryGoogleScreen;
 import com.google.android.settings.fuelgauge.reversecharging.ReverseChargingScreen;
 import com.google.android.settings.security.LockScreenGooglePreferenceScreen;
+import com.google.android.settings.supervision.applimits.SupervisionManageAllAppsGoogleScreen;
 import com.google.android.settings.system.lights.LightAnimationsSettingsScreen;
 import com.google.android.settings.touch.TouchSensitivityScreen;
 import com.google.android.settings.update.SoftwareUpdateScreen;
@@ -33,7 +35,7 @@ import com.google.android.settings.update.SoftwareUpdateScreen;
 public abstract class SettingsGoogleScreenCollector {
 
     public static FixedArrayMap<String, PreferenceScreenMetadataFactory> get() {
-        return new FixedArrayMap<>(15, SettingsGoogleScreenCollector::init);
+        return new FixedArrayMap<>(16, SettingsGoogleScreenCollector::init);
     }
 
     private static void init(
@@ -59,6 +61,9 @@ public abstract class SettingsGoogleScreenCollector {
         orderedInitializer.put(ReverseChargingScreen.KEY, context -> new ReverseChargingScreen());
         orderedInitializer.put(ScreenTimeoutScreen.KEY, context -> new ScreenTimeoutGoogleScreen());
         orderedInitializer.put(SoftwareUpdateScreen.KEY, context -> new SoftwareUpdateScreen());
+        orderedInitializer.put(
+                SupervisionManageAllAppsScreen.KEY,
+                context -> new SupervisionManageAllAppsGoogleScreen());
         orderedInitializer.put(TouchSensitivityScreen.KEY, context -> new TouchSensitivityScreen());
         orderedInitializer.put(
                 VibrationIntensityScreen.KEY, context -> new VibrationIntensityGoogleScreen());

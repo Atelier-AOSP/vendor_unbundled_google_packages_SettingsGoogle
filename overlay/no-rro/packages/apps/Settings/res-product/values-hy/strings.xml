@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Էկրանի ապակողպման համար ընտրեք դեմքով ապակողպումը այնպիսի դեպքերի համար, երբ մատները սառած կամ թաց լինեն։\n\nՁեր մատնահետքերը պահվում են միայն սարքում և չեն փոխանցվում Google-ին։</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Ձեր մատնահետքերը պահվում են սարքում և երբեք չեն ուղարկվում Google-ին։</string>
 </resources>

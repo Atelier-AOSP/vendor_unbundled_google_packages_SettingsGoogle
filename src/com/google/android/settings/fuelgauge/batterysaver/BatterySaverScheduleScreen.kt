@@ -17,10 +17,13 @@ import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_BATTERY
 import com.google.android.settings.R
 import kotlinx.coroutines.CoroutineScope
 
 class BatterySaverScheduleScreen : PreferenceScreenMixin {
+
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_BATTERY)
 
     override val key: String
         get() = BatterySaverSchedulePreferenceController.KEY_BATTERY_SAVER_SCHEDULE

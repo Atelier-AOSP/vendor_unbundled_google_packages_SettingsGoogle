@@ -3,6 +3,30 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Help article URL for private DNS -->
+    <string name="help_uri_private_dns" translatable="false" product="default">https://support.google.com/pixelphone/answer/2819583</string>
+
+    <!-- Help article URL for a11y color correction [DO NOT TRANSLATE] -->
+    <string name="help_url_color_correction" translatable="false" product="default">https://support.google.com/talkback/answer/6151850</string>
+
+    <!-- Help URL, Accessibility Color Inversion [DO NOT TRANSLATE] -->
+    <string name="help_url_color_inversion" translatable="false" product="default">https://support.google.com/accessibility/android/answer/6151800</string>
+
+    <!-- Help URL, Expanded Dark Theme [DO NOT TRANSLATE] -->
+    <string name="help_url_dark_theme_link" translatable="false" product="default">https://support.google.com/accessibility/android/answer/6151800</string>
+
+    <!-- Help URL, Accessibility magnification [DO NOT TRANSLATE] -->
+    <string name="help_url_magnification" translatable="false" product="default">https://support.google.com/talkback/answer/6006949</string>
+
+    <!-- Help URL, Accessibility Timeout [DO NOT TRANSLATE] -->
+    <string name="help_url_timeout" translatable="false" product="default">https://support.google.com/accessibility/android/answer/9426889</string>
+
+    <!-- Help URL, Accessibility autoclick [DO NOT TRANSLATE] -->
+    <string name="help_url_autoclick" translatable="false" product="default">https://support.google.com/accessibility/android/answer/7071579</string>
+
+    <!-- Help URL, Accessibility caption preferences [DO NOT TRANSLATE] -->
+    <string name="help_url_caption" translatable="false" product="default">https://support.google.com/accessibility/android/answer/6006554</string>
+
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_education_message_accessibility" product="default">On the next screen, hold your phone at eye level</string>
     <!-- Introduction detail message shown in face education for accessibility [CHAR LIMIT=NONE] -->
@@ -113,6 +137,8 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">For extra convenience, set up Face Unlock as a backup for when your fingers are wet or cold.\n\nYour fingerprints are only stored on device and never sent to Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Your fingerprints are only stored on device and never sent to Google.</string>
 
     <!-- Footer learn more URL shown on face settings page  [DO NOT TRANSLATE] -->
     <string name="security_settings_face_footer_learn_more_url" product="default" translatable="false">http://g.co/pixel/faceunlock</string>

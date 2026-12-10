@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Kwa urahisi wa ziada, weka kipengele cha Kufungua kwa Uso kama njia mbadala ili ukitumie wakati vidole vyako vina majimaji au baridi.\n\nData ya alama zako za vidole huhifadhiwa tu kwenye kifaa na haitumwi kwa Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Alama zako za vidole huhifadhiwa tu kwenye kifaa na hazitumwi kwa Google.</string>
 </resources>

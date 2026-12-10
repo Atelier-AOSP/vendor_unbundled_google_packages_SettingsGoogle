@@ -46,3 +46,6 @@ class NotificationSoundTrampoline :
         RingtoneManager.TYPE_NOTIFICATION,
         R.string.phone_notification_title,
     )
+
+class AlarmSoundTrampoline :
+    SoundPatternTrampolineActivity(RingtoneManager.TYPE_ALARM, R.string.phone_alarm_title)

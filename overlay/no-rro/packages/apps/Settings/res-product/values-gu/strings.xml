@@ -106,4 +106,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">વધારાની સુવિધા માટે, જ્યારે તમારી આંગળીઓ ભીની કે ઠંડી હોય ત્યારે બૅકઅપ તરીકે ઉપયોગ કરવા માટે ફેસ અનલૉકનું સેટઅપ કરો.\n\nતમારી ફિંગરપ્રિન્ટ માત્ર ડિવાઇસ પર સ્ટોર કરવામાં આવે છે અને ક્યારેય તે Googleને મોકલવામાં આવતી નથી.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">તમારી ફિંગરપ્રિન્ટ માત્ર ડિવાઇસ પર જ સ્ટોર કરવામાં આવે છે અને તેને ક્યારેય Googleને મોકલવામાં આવતી નથી.</string>
 </resources>

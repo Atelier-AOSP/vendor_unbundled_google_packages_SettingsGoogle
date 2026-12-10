@@ -13,6 +13,7 @@ import android.text.Html;
 import android.text.Spanned;
 import android.text.method.LinkMovementMethod;
 import android.util.Log;
+import android.util.TimeUtils;
 import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -36,7 +37,6 @@ import com.google.android.setupdesign.template.RecyclerMixin;
 import com.google.android.setupdesign.util.ThemeHelper;
 
 import java.util.List;
-import java.util.concurrent.TimeUnit;
 
 /** Setup wizard page that shows the warranties of this device. */
 public class SuwWarrantyActivity extends FragmentActivity
@@ -247,7 +247,7 @@ public class SuwWarrantyActivity extends FragmentActivity
     }
 
     private static long calculateDurationInMillisUnitNow(long startTimeNano) {
-        return TimeUnit.NANOSECONDS.toMillis(System.nanoTime() - startTimeNano);
+        return (System.nanoTime() - startTimeNano) / TimeUtils.NANOS_PER_MS;
     }
 
     private void cleanupDialog() {

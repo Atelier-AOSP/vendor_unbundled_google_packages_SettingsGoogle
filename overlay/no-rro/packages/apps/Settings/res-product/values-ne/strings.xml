@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">तपाईंका औँला ओसिलो वा चिसो भएका बेला फोन अनलक गर्न सजिलो होस् भन्नाका लागि ब्याकअपका रूपमा फेस अनलक सेटअप गर्नुहोस्।\n\nतपाईंका फिंगरप्रिन्ट डिभाइसमा मात्र भण्डारण गरिन्छन् र कहिल्यै पनि Google मा पठाइँदैनन्।</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">तपाईंका फिंगरप्रिन्टसम्बन्धी जानकारी डिभाइसमा मात्र भण्डारण गरिन्छ र कहिल्यै पनि Google मा पठाइँदैन।</string>
 </resources>

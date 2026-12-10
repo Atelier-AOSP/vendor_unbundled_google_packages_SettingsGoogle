@@ -3,6 +3,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <integer name="config_surface_pixel_format">4</integer>
     <integer name="face_enroll_title_max_lines">4</integer>
     <integer name="face_preview_height">1080</integer>
     <integer name="face_preview_width">1080</integer>

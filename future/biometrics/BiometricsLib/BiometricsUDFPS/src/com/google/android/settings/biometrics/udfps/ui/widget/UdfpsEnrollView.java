@@ -12,6 +12,7 @@ import android.hardware.fingerprint.FingerprintSensorProperties;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.AttributeSet;
+import android.util.Log;
 import android.util.RotationUtils;
 import android.view.Gravity;
 import android.view.Surface;
@@ -23,6 +24,9 @@ import com.android.settings.R;
 import com.android.systemui.biometrics.shared.model.UdfpsOverlayParams;
 
 public class UdfpsEnrollView extends FrameLayout implements UdfpsEnrollHelper.Listener {
+    private static final String TAG = "UdfpsEnrollView";
+
+    private int mDecreasePadding = 0;
     private int mDefaultProgressBarRadius;
     private final UdfpsEnrollDrawable mFingerprintDrawable;
     private final UdfpsEnrollProgressBarDrawable mFingerprintProgressDrawable;
@@ -45,6 +49,7 @@ public class UdfpsEnrollView extends FrameLayout implements UdfpsEnrollHelper.Li
                 .setImageDrawable(mFingerprintDrawable);
         mFingerprintProgressView = findViewById(R.id.udfps_enroll_animation_fp_progress_view);
         mFingerprintProgressView.setImageDrawable(mFingerprintProgressDrawable);
+        super.onFinishInflate();
     }
 
     @Override
@@ -107,16 +112,40 @@ public class UdfpsEnrollView extends FrameLayout implements UdfpsEnrollHelper.Li
         helper.setListener(this);
     }
 
-    void setDecreasePadding(int decrease) {
-        mProgressBarRadius -= decrease;
-        onSensorRectUpdated();
+    void onFooterBarTop(int footerTop) {
+        if (!isAttachedToWindow()) {
+            return;
+        }
+        int[] location = new int[2];
+        mFingerprintProgressView.getLocationOnScreen(location);
+        int progressBottom =
+                location[1]
+                        + mFingerprintProgressView.getDrawable().getBounds().height()
+                        - mFingerprintProgressView.getPaddingBottom()
+                        + 2;
+        int overlap = progressBottom - footerTop;
+        int decreasePadding = Math.max(0, Math.min(mDecreasePadding + overlap, mProgressBarRadius));
+        if (decreasePadding != mDecreasePadding) {
+            Log.d(
+                    TAG,
+                    String.format(
+                            "onFooterBarTop: Adjusting padding. FooterTop: %d, ProgressBottom: %d,"
+                                    + " Overlap: %d, DecreasePadding: %d -> %d",
+                            footerTop,
+                            progressBottom,
+                            overlap,
+                            mDecreasePadding,
+                            decreasePadding));
+            mDecreasePadding = decreasePadding;
+            onSensorRectUpdated();
+        }
     }
 
     Drawable getFingerprintProgressDrawable() {
         return mFingerprintProgressDrawable;
     }
 
-    private void onSensorRectUpdated() {
+    void onSensorRectUpdated() {
         updateDimensions();
         mSensorRect.set(
                 getPaddingX(),
@@ -187,10 +216,10 @@ public class UdfpsEnrollView extends FrameLayout implements UdfpsEnrollHelper.Li
     }
 
     private int getPaddingX() {
-        return mProgressBarRadius;
+        return mProgressBarRadius - mDecreasePadding;
     }
 
     private int getPaddingY() {
-        return mProgressBarRadius;
+        return mProgressBarRadius - mDecreasePadding;
     }
 }

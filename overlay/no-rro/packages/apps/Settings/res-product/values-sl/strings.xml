@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Za večjo priročnost nastavite odklepanje z obrazom kot nadomestno možnost za primere, ko imate mokre ali hladne prste.\n\nVaši prstni odtisi so shranjeni samo v napravi in se nikoli ne pošljejo Googlu.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Vaši prstni odtisi so shranjeni samo v napravi in se nikoli ne pošljejo Googlu.</string>
 </resources>

@@ -9,6 +9,7 @@
 
     <com.android.settingslib.widget.BannerMessagePreference
         android:key="key_troubleshooting_banner"
+        settings:attentionLevel="normal"
         settings:controller="com.google.android.settings.wifi.details.WifiTroubleshootingPreferenceController"
         settings:isPreferenceVisible="false"/>
 

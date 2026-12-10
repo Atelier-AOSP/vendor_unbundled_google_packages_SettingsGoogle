@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">손가락이 젖었거나 차가울 때를 대비해 얼굴을 보조 잠금 해제 수단으로 설정해 두면 더욱 편리합니다.\n\n지문은 기기에만 저장되며 Google로 전송되지 않습니다.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">지문은 기기에만 저장되며, Google로 전송되지 않습니다.</string>
 </resources>

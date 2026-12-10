@@ -8,7 +8,7 @@
     <string name="delete_all_fps_dialog_title">கைரேகை அன்லாக் அம்சத்தை அமைக்கவா?</string>
     <string name="fingerprint_enroll_finish_footer_button_add">மற்றொரு கைரேகையைச் சேருங்கள்</string>
     <string name="fingerprint_enroll_finish_subtitle_three_and_more_fingerprints_enrolled">கைரேகை அன்லாக் அம்சத்தை நீங்கள் எவ்வளவு அதிகமாகப் பயன்படுத்துகிறீர்களோ அவ்வளவு சிறப்பாக இருக்கும். அத்துடன், நீங்கள் இன்னும் பல கைரேகைகளையும் சேர்க்கலாம்.</string>
-    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">கைரேகை அன்லாக் அம்சத்தை நீங்கள் எவ்வளவு அதிகமாகப் பயன்படுத்துகிறீர்களோ அவ்வளவு சிறப்பாக இருக்கும். அத்துடன், கூடுதல் வசதிக்காக நீங்கள் இன்னும் பல கைரேகைகளையும் சேர்க்கலாம்.</string>
+    <string name="fingerprint_enroll_finish_subtitle_two_fingerprints_enrolled">"கைரேகை அன்லாக் அம்சத்தை நீங்கள் அதிகமாகப் பயன்படுத்திவர, அது  அந்தளவு சிறப்பாகச் செயல்படும். அத்துடன், கூடுதல் வசதிக்காக நீங்கள் இன்னும் பல கைரேகைகளையும் சேர்க்கலாம்."</string>
     <string name="fingerprint_enroll_finish_title">சரியாக உள்ளது!</string>
     <string name="fingerprint_enroll_finish_title_one_fingerprint_enrolled">1 கைரேகை சேர்க்கப்பட்டது</string>
     <string name="fingerprint_udfps_enroll_find_sensor_description">அடுத்தத் திரையில் கைரேகை சென்சார் இருக்கும். மிகவும் எளிதாக அன்லாக் செய்ய, ஒவ்வொரு கையிலும் குறைந்தது 1 விரலையாவது அமைக்கவும்.</string>
@@ -27,6 +27,7 @@
     <string name="frr_notification_set_face_unlock_description">உங்கள் கைரேகையை அடையாளங்காண முடியாதபோது முகம் காட்டித் திறத்தல் அம்சத்தைப் பயன்படுத்தலாம் (உதாரணமாக, உங்கள் விரல்கள் ஈரமாக இருக்கும்போது)</string>
     <string name="frr_notification_set_face_unlock_title">முகம் காட்டித் திறத்தல் அம்சத்தை அமையுங்கள்</string>
     <string name="frr_notification_title">கைரேகை அன்லாக் அம்சத்தைப் பயன்படுத்தும்போது ஏதேனும் சிக்கலை எதிர்கொள்கிறீர்களா?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">கைரேகை அன்லாக்கை அமைத்தவுடன் மீண்டும் வந்து பாருங்கள்</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">&lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt; பக்கத்தில் மேலும் அறிந்துகொள்ளுங்கள்</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">உங்கள் முகம் சாதனத்தில் மட்டுமே சேமிக்கப்படும், ஒருபோதும் அது Googleளுக்கு அனுப்பப்படாது</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">சிறந்த அனுபவத்தைப் பெற, கைரேகை அன்லாக்குடன் முகம் காட்டித் திறத்தல் அம்சத்தையும் அமையுங்கள்</string>
@@ -35,6 +36,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">உங்கள் கைரேகைகள் சாதனத்தில் மட்டுமே சேமிக்கப்படும், ஒருபோதும் அவை Googleளுக்கு அனுப்பப்படாது</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">சிறந்த அனுபவத்தைப் பெற, 2 அல்லது அதற்கு மேற்பட்ட கைரேகைகளைச் சேர்த்து முகம் காட்டித் திறத்தல் அம்சத்தை அமையுங்கள்</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">மேலும் தெரிந்துகொள்ள &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt; இணைப்பிற்குச் செல்லுங்கள்</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">சிறந்த அனுபவத்திற்கு, 2 அல்லது அதற்கு மேற்பட்ட கைரேகைகளைச் சேருங்கள்</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. செயல்நிலைப் பட்டி. %2$s இருமுறை தட்டவும்.</string>
     <string name="security_settings_udfps_enroll_start_message_new">அதிர்வை உணரும்வரை சென்சார் மீது உங்கள் விரலைத் தட்டையாக வைத்திருக்கவும். ஒரு நேரத்தில் 1 விரலை மட்டும் அமைக்கவும்.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">செயல்நிலைப் பட்டி முழுமையாகும் வரை சென்சார் மீது உங்கள் விரலைத் தட்டையாக வைத்திருக்கவும். ஒரு நேரத்தில் 1 விரலை மட்டும் அமைக்கவும்.</string>

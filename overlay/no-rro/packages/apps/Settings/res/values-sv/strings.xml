@@ -72,6 +72,9 @@
     <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
     <string name="private_space_retry_summary">Logga in på ett Google-konto för att använda det med ditt privata utrymme</string>
 
+    <!-- Generic Action label to set up biometrics [CHAR LIMIT=50] -->
+    <string name="biometric_safety_issue_setup_action_title">Konfigurera</string>
+
     <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
     <string name="suggested_fingerprint_lock_settings_title">Använd Pixel Imprint</string>
 
@@ -134,6 +137,21 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">röst, röststyrning, motorik, hand, mickdiktering, mikrofon, prata, styra</string>
+
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Batteri och laddning</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Sammanfattning</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Sammanfattning för %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-genererat innehåll</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Sammanfattningar av batteriförbrukningen</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">Batteriförbrukningen och skärmtiden mäts inte medan telefonen laddas.\nDen vanliga batteritiden beräknas utifrån din aktivitet under de senaste 14 dagarna.\nSystemappar är viktig mjukvara på Pixel och går inte att inaktivera. För enkelhetens skull omfattar sammanfattningarna bara de appar du aktivt använder.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aktivera Smart batteri</string>

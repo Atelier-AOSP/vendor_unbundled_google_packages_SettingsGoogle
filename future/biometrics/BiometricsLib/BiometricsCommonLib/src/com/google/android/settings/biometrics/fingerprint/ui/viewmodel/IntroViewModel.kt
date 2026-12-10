@@ -22,6 +22,7 @@ class IntroViewModel(
     private val sensorTypeInteractor: FingerprintSensorTypeInteractor,
     private val numOfEnrolledInteractor: FingerprintNumOfEnrolledInteractor,
     val request: EnrollmentRequest,
+    val isFaceUnlockAvailable: Boolean,
 ) : ViewModel() {
 
     private val hasScrolledToBottomFlow = MutableStateFlow(false)

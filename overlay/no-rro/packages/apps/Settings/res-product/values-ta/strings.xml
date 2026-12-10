@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">கூடுதல் சௌகரியத்திற்கு, உங்கள் விரல்கள் ஈரமாக/குளிர்ச்சியாக இருக்கும்போது பயன்படுத்துவதற்கான மாற்று முறையாக முகம் காட்டித் திறத்தல் அம்சத்தை அமைத்துக்கொள்ளலாம்.\n\nஉங்கள் கைரேகைகள் சாதனத்தில் மட்டுமே சேமிக்கப்படும், ஒருபோதும் Googleளுக்கு அனுப்பப்படாது.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">சாதனத்தில் மட்டுமே உங்கள் கைரேகைகள் சேமிக்கப்படும், ஒருபோதும் அவை Googleளுக்கு அனுப்பப்படாது.</string>
 </resources>

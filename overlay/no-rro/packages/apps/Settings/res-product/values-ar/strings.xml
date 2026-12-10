@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">‏لمزيد من الراحة، يمكن إعداد ميزة \"فتح الجهاز ببصمة الوجه\" كخيار احتياطي إذا كانت أصابعك مبتلة أو باردة.\n\nيتم تخزين بصمات الأصابع على الجهاز فقط، ولا يتم إرسالها إلى Google مطلقًا.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">‏يتم تخزين بصمات أصابعك على الجهاز فقط ولا يتم إرسالها إلى Google مطلقًا.</string>
 </resources>

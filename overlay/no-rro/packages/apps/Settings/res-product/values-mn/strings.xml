@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Илүү дөхөм хэрэглэх үүднээс таны хуруу нойтон эсвэл хүйтэн байх үед Царайгаар түгжээ тайлах онцлогийг ашиглах нөөцөөр тохируулна уу.\n\nТаны хурууны хээг зөвхөн төхөөрөмж дээр хадгалдаг бөгөөд Google рүү хэзээ ч илгээхгүй.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Таны хурууны хээг зөвхөн төхөөрөмж дээр хадгалдаг ба Google рүү хэзээ ч илгээдэггүй.</string>
 </resources>

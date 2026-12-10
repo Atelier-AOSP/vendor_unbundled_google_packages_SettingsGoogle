@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">A nagyobb kényelem érdekében állítsa be az Arcalapú feloldást tartalék megoldásként arra az esetre, ha nedvesek vagy hidegek az ujjai.\n\nAz ujjlenyomatait csak az eszköz tárolja, és soha nem küldi el a Google-nak.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Az ujjlenyomatait csak az eszköz tárolja, és soha nem küldi el a Google-nak.</string>
 </resources>

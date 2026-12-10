@@ -70,12 +70,38 @@ class LightAnimationSettingStore(private val context: Context) {
         return result
     }
 
+    fun isFavoriteMessagesEnabled(userId: Int): Boolean =
+        if (isMainSwitchEnabled(userId)) {
+            Settings.Secure.getIntForUser(
+                context.contentResolver,
+                KEY_FAVORITE_MESSAGES,
+                OFF,
+                userId,
+            ) == ON
+        } else {
+            getSharedPreferences(userId).getBoolean(KEY_FAVORITE_MESSAGES_PREVIOUS, false)
+        }
+
+    fun setFavoriteMessagesEnabled(enabled: Boolean, userId: Int): Boolean {
+        val result =
+            Settings.Secure.putIntForUser(
+                context.contentResolver,
+                KEY_FAVORITE_MESSAGES,
+                if (enabled) ON else OFF,
+                userId,
+            )
+        if (result) logSettingChange(SETTING_FAVORITE_MESSAGES_ENABLED, enabled)
+        return result
+    }
+
     private fun saveAndDisableSubSettings(userId: Int) {
         getSharedPreferences(userId)
             .edit()
             .putBoolean(KEY_FEEDBACK_PREVIOUS, isLightAnimationFeedbackEnabled(userId))
             .putBoolean(KEY_FAVORITE_CALLS_PREVIOUS, isFavoriteCallsEnabled(userId))
+            .putBoolean(KEY_FAVORITE_MESSAGES_PREVIOUS, isFavoriteMessagesEnabled(userId))
             .apply()
+        setFavoriteMessagesEnabled(false, userId)
         setLightAnimationFeedbackEnabled(false, userId)
         setFavoriteCallsEnabled(false, userId)
     }
@@ -88,6 +114,10 @@ class LightAnimationSettingStore(private val context: Context) {
         )
         setFavoriteCallsEnabled(
             sharedPreferences.getBoolean(KEY_FAVORITE_CALLS_PREVIOUS, true),
+            userId,
+        )
+        setFavoriteMessagesEnabled(
+            sharedPreferences.getBoolean(KEY_FAVORITE_MESSAGES_PREVIOUS, false),
             userId,
         )
     }
@@ -113,8 +143,11 @@ class LightAnimationSettingStore(private val context: Context) {
         private const val KEY_MAIN_SWITCH = "light_animation_main_switch"
         private const val KEY_FEEDBACK = "light_animation_feedback_enabled"
         private const val KEY_FAVORITE_CALLS = "light_animation_favorite_calls_enabled"
+        private const val KEY_FAVORITE_MESSAGES = "light_animation_favorite_messages_enabled"
         private const val KEY_FEEDBACK_PREVIOUS = "$KEY_FEEDBACK.previous"
         private const val KEY_FAVORITE_CALLS_PREVIOUS = "$KEY_FAVORITE_CALLS.previous"
+        private const val KEY_FAVORITE_MESSAGES_PREVIOUS =
+            "light_animation_favorite_message_enabled.previous"
         private const val ON = 1
         private const val OFF = 0
 
@@ -125,5 +158,6 @@ class LightAnimationSettingStore(private val context: Context) {
         private const val SETTING_ORBIT_ENABLED = 1
         private const val SETTING_FAVORITE_CALLS_ENABLED = 2
         private const val SETTING_MAIN_SWITCH_ENABLED = 3
+        private const val SETTING_FAVORITE_MESSAGES_ENABLED = 4
     }
 }

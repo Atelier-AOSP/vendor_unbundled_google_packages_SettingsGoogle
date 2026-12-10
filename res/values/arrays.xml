@@ -28,12 +28,6 @@
     </integer-array>
     <string-array name="config_preinstalled_dream_components"/>
     <array name="face_enroll_primary_buckets"/>
-    <string-array name="face_unlock_bypass">
-        <item>.surfaceContainer:@sud_system_surface_container_light</item>
-        <item>.primary:@sud_system_primary_light</item>
-        <item>.onSecondary:@sud_system_on_secondary_light</item>
-        <item>.outline:@sud_system_outline_light</item>
-    </string-array>
     <string-array name="vibration_provider_known_signers">
         <item>0309056598995FD5C6297B4D45052ABC7E690D20D4DF732237D05A5115DEB68F</item>
         <item>D20FAD18F8D6D2AAC1C46C74B8CE8E29E7269F3677FEF9CE5BB27D8E8171F2B6</item>

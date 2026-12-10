@@ -16,6 +16,7 @@ import androidx.lifecycle.MutableLiveData;
 
 import com.android.settingslib.utils.ThreadUtils;
 
+import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
@@ -97,7 +98,7 @@ public class AccountInfoViewModel extends AndroidViewModel {
                 if (input != null) {
                     bitmap = BitmapFactory.decodeStream(input);
                 }
-            } catch (Exception e) {
+            } catch (IOException e) {
                 Log.e(TAG, "Error decoding bitmap from URI: " + uri + ", " + e.getMessage());
             }
             mSelectedAccountAvatarBitmap.postValue(bitmap);
@@ -111,5 +112,31 @@ public class AccountInfoViewModel extends AndroidViewModel {
             }
         }
         return null;
+    }
+
+    public List<AccountItem> getAccountCache() {
+        return mAccountCache;
+    }
+
+    /** Decodes the avatar on the calling thread. */
+    public Bitmap getBitmapFromUri(Uri uri) {
+        try (InputStream input =
+                getApplication()
+                        .getApplicationContext()
+                        .getContentResolver()
+                        .openInputStream(uri)) {
+            if (input == null) {
+                return null;
+            }
+            return BitmapFactory.decodeStream(input);
+        } catch (IOException e) {
+            Log.e(
+                    TAG,
+                    "Error decoding bitmap from URI synchronously: "
+                            + uri
+                            + ", "
+                            + e.getMessage());
+            return null;
+        }
     }
 }

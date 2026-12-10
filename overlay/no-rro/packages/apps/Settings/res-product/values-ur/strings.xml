@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">‏اضافی سہولت کیلئے، آپ کی انگلیوں کی گیلے یا سرد ہونے کی صورت میں بیک اپ کیلئے فیس اَنلاک سیٹ اپ کریں۔\n\nآپ کے فنگر پرنٹس صرف آلے پر اسٹور ہوتے ہیں اور کبھی بھی Google کو نہیں بھیجے جاتے۔</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">‏آپ کے فنگر پرنٹس صرف آلہ پر اسٹور کیے جاتے ہیں اور کبھی بھی Google کو نہیں بھیجے جاتے ہیں۔</string>
 </resources>

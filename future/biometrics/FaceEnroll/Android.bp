@@ -10,7 +10,7 @@ android_app {
     name: "SettingsGoogleFutureFaceEnroll",
     srcs: [
         "src/**/*.java",
-        // biometrics.face.SquareFrameLayout, Utils and anim.Cutout, shared with SettingsGoogle.
+        // biometrics.face.SquareFrameLayout and Utils, shared with SettingsGoogle.
         ":SettingsGoogle-face-common-srcs",
     ],
     use_resource_processor: true,
@@ -28,13 +28,5 @@ android_app {
     privileged: true,
     required: [
         "TrafficLightFaceOverlay",
-        "preinstalled-packages-tuscany.xml",
     ],
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-tuscany.xml",
-    src: "preinstalled-packages-tuscany.xml",
-    sub_dir: "sysconfig",
-    system_ext_specific: true,
 }

@@ -5,6 +5,7 @@
 package com.google.android.settings.biometrics.usudfps.factory
 
 import android.os.UserManager
+import android.view.accessibility.AccessibilityManager
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
@@ -12,6 +13,8 @@ import androidx.lifecycle.viewmodel.CreationExtras
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.SettingsApplication
 import com.android.settings.biometrics.GatekeeperPasswordProvider
+import com.google.android.settings.biometrics.R
+import com.google.android.settings.biometrics.combination.interactor.AccessibilityInteractorImpl
 import com.google.android.settings.biometrics.combination.data.repository.AccessRepositoryImpl
 import com.google.android.settings.biometrics.fingerprint.data.repository.FingerprintsRepositoryImpl
 import com.google.android.settings.biometrics.fingerprint.data.repository.FrrRepositoryImpl
@@ -20,6 +23,7 @@ import com.google.android.settings.biometrics.fingerprint.data.repository.Sp001A
 import com.google.android.settings.biometrics.fingerprint.factory.FingerprintDataSourceFactory
 import com.google.android.settings.biometrics.fingerprint.factory.FingerprintViewModelFactory
 import com.google.android.settings.biometrics.fingerprint.factory.UdfpsFingerprintExtSupplier
+import com.google.android.settings.biometrics.fingerprint.feature.UdfpsEnrollCalibratorImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.FingerprintEnrollStageThresholdInteractorImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.HareModeGetterImpl
 import com.google.android.settings.biometrics.fingerprint.interactor.SafetySourceUpdaterImpl
@@ -45,6 +49,8 @@ import com.google.android.settings.biometrics.usudfps.ui.viewmodel.SpSetupResult
 import com.google.android.settings.biometrics.usudfps.ui.viewmodel.SpSetupResultViewModelImpl
 import com.google.android.settings.biometrics.usudfps.ui.viewmodel.SpSetupViewModel
 import com.google.android.settings.biometrics.usudfps.ui.viewmodel.SpSetupViewModelImpl
+import com.google.android.settings.biometrics.usudfps.ui.viewmodel.UsUdfpsCalibratorViewModel
+import com.google.android.settings.biometrics.usudfps.ui.viewmodel.UsUdfpsCalibratorViewModelImpl
 import kotlinx.coroutines.Dispatchers
 
 open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
@@ -56,6 +62,7 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
             Log.w(TAG, "create(), null application")
             return super.create(modelClass, extras)
         }
+        val isHalFeature = application.resources.getBoolean(R.bool.config_pixel_hal_features)
         when {
             modelClass.isAssignableFrom(FindUsUdfpsViewModel::class.java) -> {
                 val enrollmentRequest = extras[ENROLLMENT_REQUEST_KEY]
@@ -97,13 +104,15 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                             )
                         ),
                         biometricsEnvironment.orientationInteractor,
-                        biometricsEnvironment.createAccessibilityInteractor(),
+                        AccessibilityInteractorImpl(
+                            settingsApplication.getSystemService(AccessibilityManager::class.java)!!
+                        ),
                         biometricsEnvironment.createFingerprintEnrollInteractor(),
                         biometricsEnvironment.createFingerprintsEnrolledInteractor(),
                         biometricsEnvironment.createCanEnrollFingerprintsInteractor(),
                         HareModeGetterImpl(
                             HareRepositoryImpl.getInstance(
-                                UdfpsFingerprintExtSupplier,
+                                UdfpsFingerprintExtSupplier(isHalFeature),
                                 appScope,
                                 Dispatchers.IO,
                             )
@@ -130,7 +139,7 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                         biometricsEnvironment.createCanEnrollFingerprintsInteractor(),
                         HareModeGetterImpl(
                             HareRepositoryImpl.getInstance(
-                                UdfpsFingerprintExtSupplier,
+                                UdfpsFingerprintExtSupplier(isHalFeature),
                                 appScope,
                                 Dispatchers.IO,
                             )
@@ -149,7 +158,7 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                     return SpQrCodeScannerViewModelImpl(
                         isEnrolling,
                         ScreenProtectorInteractorImpl(
-                            FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier),
+                            FrrRepositoryImpl.getInstance(isHalFeature),
                             AccessRepositoryImpl.getInstance(userManager),
                         ),
                         Sp001AllowListInteractorImpl(
@@ -174,7 +183,7 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                         ),
                         SpAccessPolicyImpl(accessRepository),
                         ScreenProtectorInteractorImpl(
-                            FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier),
+                            FrrRepositoryImpl.getInstance(isHalFeature),
                             accessRepository,
                         ),
                         Sp001AllowListInteractorImpl(
@@ -205,7 +214,7 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                     return SpEduViewModelImpl(
                         isEnrolling,
                         ScreenProtectorInteractorImpl(
-                            FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier),
+                            FrrRepositoryImpl.getInstance(isHalFeature),
                             AccessRepositoryImpl.getInstance(userManager),
                         ),
                         Sp001AllowListInteractorImpl(
@@ -226,7 +235,7 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                         isSuw,
                         SpAccessPolicyImpl(accessRepository),
                         ScreenProtectorInteractorImpl(
-                            FrrRepositoryImpl.getInstance(UdfpsFingerprintExtSupplier),
+                            FrrRepositoryImpl.getInstance(isHalFeature),
                             accessRepository,
                         ),
                         Sp001AllowListInteractorImpl(
@@ -234,11 +243,27 @@ open class UsudfpsViewModelFactory : FingerprintViewModelFactory() {
                         ),
                         HareModeGetterImpl(
                             HareRepositoryImpl.getInstance(
-                                UdfpsFingerprintExtSupplier,
+                                UdfpsFingerprintExtSupplier(isHalFeature),
                                 appScope,
                                 Dispatchers.IO,
                             )
                         ),
+                    )
+                        as T
+                }
+            }
+            modelClass.isAssignableFrom(UsUdfpsCalibratorViewModel::class.java) -> {
+                val enrollmentRequest = extras[ENROLLMENT_REQUEST_KEY]
+                if (enrollmentRequest != null) {
+                    return UsUdfpsCalibratorViewModelImpl(
+                        UdfpsEnrollCalibratorImpl.getInstance(
+                            UdfpsFingerprintExtSupplier(
+                                application.resources.getBoolean(R.bool.config_pixel_hal_features)
+                            ),
+                            application.mainThreadHandler,
+                            enrollmentRequest.calibratorUuid,
+                        ),
+                        enrollmentRequest,
                     )
                         as T
                 }

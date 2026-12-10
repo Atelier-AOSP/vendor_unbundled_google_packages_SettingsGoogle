@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">ለተጨማሪ ምቾት፣ ጣቶችዎ እርጥብ ወይም ቀዝቃዛ በሚሆኑበት ጊዜ በመልክ መክፈትን እንደ ምትኬ ያዋቅሩ።\n\nየእርስዎ የጣት አሻራዎች በመሣሪያ ላይ ብቻ ተከማችተዋል እና መቼም ወደ Google አይላኩም።</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">የጣት አሻራዎችዎ በመሣሪያ ላይ ብቻ ይከማቻሉ እና ወደ Google በፍፁም አይላኩም</string>
 </resources>

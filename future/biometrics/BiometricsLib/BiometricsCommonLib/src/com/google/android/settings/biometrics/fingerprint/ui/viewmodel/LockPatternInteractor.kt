@@ -22,10 +22,8 @@ class LockPatternInteractorImpl(
     private val gatekeeperPasswordProvider: GatekeeperPasswordProvider,
 ) : LockPatternInteractor {
 
-    private val isUnspecifiedPassword: Boolean =
+    override fun isUnspecifiedPassword(): Boolean =
         lockPatternUtils.getActivePasswordQuality(userId) == PASSWORD_QUALITY_UNSPECIFIED
-
-    override fun isUnspecifiedPassword(): Boolean = isUnspecifiedPassword
 
     override fun getGkHat(gkPwHandle: Long, challenge: Long): ByteArray {
         return gatekeeperPasswordProvider.requestGatekeeperHat(gkPwHandle, challenge, userId)

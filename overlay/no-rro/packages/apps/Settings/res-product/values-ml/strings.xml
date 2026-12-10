@@ -109,4 +109,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">അധിക സൗകര്യത്തിനായി, നിങ്ങളുടെ വിരലുകൾ നനഞ്ഞിരിക്കുമ്പോഴോ തണുത്തിരിക്കുമ്പോഴോ ഒരു ബാക്കപ്പായി ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരിക്കുക.\n\nനിങ്ങളുടെ ഫിംഗർപ്രിന്റുകൾ ഉപകരണത്തിൽ മാത്രമേ സംഭരിക്കൂ, അവ ഒരിക്കലും Google-ലേക്ക് അയയ്‌ക്കില്ല.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">നിങ്ങളുടെ ഫിംഗർപ്രിന്റുകൾ ഉപകരണത്തിൽ മാത്രമേ സംഭരിക്കുകയുള്ളൂ, ഒരിക്കലും Google-ലേക്ക് അയയ്ക്കില്ല.</string>
 </resources>

@@ -4,12 +4,17 @@
 
 package com.google.android.settings.biometrics.fingerprint
 
+import android.content.pm.PackageManager
 import com.android.settings.R as AR
 import com.android.settings.biometrics.fingerprint.FingerprintSettingsFeatureProvider
+import com.android.settings.overlay.FeatureFactory
 
 object FingerprintSettingsFeatureProviderGoogle : FingerprintSettingsFeatureProvider() {
     override fun getSettingPageDescription(): Int {
-        return AR.string.security_settings_fingerprint_description
+        if (FeatureFactory.appContext.packageManager.hasSystemFeature(PackageManager.FEATURE_FACE)) {
+            return AR.string.security_settings_fingerprint_description
+        }
+        return AR.string.security_settings_fingerprint_description_no_face
     }
 
     override fun getSettingPageFooterLearnMoreDescription(): Int {

@@ -109,4 +109,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">अधिक सोयीसाठी, तुमची बोटे ओली किंवा थंड असताना बॅकअप म्हणून फेस अनलॉक सेट करा.\n\nतुमच्या फिंगरप्रिंट फक्त डिव्हाइसवर स्टोअर केल्या जातात आणि कधीही Google ला पाठवल्या जात नाहीत.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">तुमच्या फिंगरप्रिंट फक्त डिव्हाइसवर स्टोअर केल्या जातात आणि कधीही Google ला पाठवल्या जात नाहीत</string>
 </resources>

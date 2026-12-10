@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/device_unlock_subpage_title">
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="device_unlock_illustration"
+        android:order="10"
+        android:selectable="false" />
+
+    <com.android.settingslib.widget.BannerMessagePreferenceGroup
+        android:key="device_unlock_issues_banner_group"
+        android:order="20"
+        settings:showDismissedPreferences="true"
+        settings:expandDismissedTitle="@string/safety_center_expand_dismissed_issues"
+        settings:collapseDismissedTitle="@string/safety_center_collapse_dismissed_issues" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_lock_screen"
+        android:order="30"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_android_lock_screen_search_terms"
+        settings:safetySource="AndroidLockScreen"
+        settings:profile="personal_profile" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_fingerprint_unlock_personal"
+        android:order="40"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_fingerprint_unlock_search_terms"
+        settings:safetySource="AndroidFingerprintUnlock"
+        settings:profile="personal_profile" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_fingerprint_unlock_work"
+        android:order="50"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_fingerprint_unlock_search_terms"
+        settings:safetySource="AndroidFingerprintUnlock"
+        settings:profile="work_profile" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_face_unlock_personal"
+        android:order="60"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_face_unlock_search_terms"
+        settings:safetySource="AndroidFaceUnlock"
+        settings:profile="personal_profile" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_face_unlock_work"
+        android:order="70"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_face_unlock_search_terms"
+        settings:safetySource="AndroidFaceUnlock"
+        settings:profile="work_profile" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_wear_unlock_personal"
+        android:order="80"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_wear_unlock_search_terms"
+        settings:safetySource="AndroidWearUnlock"
+        settings:profile="personal_profile" />
+
+    <com.android.settingslib.safetycenter.SafetySourcePreference
+        android:key="android_wear_unlock_work"
+        android:order="90"
+        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
+        settings:keywords="@string/safety_center_wear_unlock_search_terms"
+        settings:safetySource="AndroidWearUnlock"
+        settings:profile="work_profile" />
+
+    <SwitchPreferenceCompat
+        android:key="unlock_with_google_account_toggle"
+        android:order="100"
+        android:persistent="false"
+        android:title="@string/unlock_with_account_toggle_title"
+        android:summary="@string/unlock_with_account_toggle_summary"
+        settings:keywords="@string/keywords_unlock_with_google_account"
+        settings:controller="com.google.android.settings.security.UnlockWithGoogleAccountPreferenceController"/>
+
+    <com.android.settingslib.RestrictedSwitchPreference
+        android:key="lockscreen_privacy_tiles_switch"
+        android:featureFlag="com.android.settingslib.flags.qs_global_lock"
+        android:title="@string/lockscreen_privacy_tiles_switch_title"
+        android:summary="@string/lockscreen_privacy_tiles_switch_summary"
+        android:order="120"
+        settings:controller="com.android.settings.display.LockscreenTileAccessPreferenceController" />
+
+</PreferenceScreen>

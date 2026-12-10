@@ -74,7 +74,7 @@ class FindUdfpsFragment : Fragment(UdfpsR.layout.find_udfps) {
             val colors =
                 requireContext()
                     .resources
-                    .getStringArray(R.array.fingerprint_udfps_education_illustration)
+                    .getStringArray(R.array.expressive_color_mapping)
                     .toList()
             LottieAnimationHelper.get().applyColor(requireContext(), lottieView, colors)
         }

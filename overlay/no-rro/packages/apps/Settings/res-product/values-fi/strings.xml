@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Voit tehdä käytöstä helpompaa lisäämällä kasvojentunnistusavauksen varavaihtoehdoksi, kun sormesi ovat kastuneet tai kylmät.\n\nSormenjälkesi tallennetaan vain laitteelle, eikä sormenjälkiäsi lähetetä koskaan Googlelle.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Sormenjälkesi tallennetaan vain laitteelle, eikä sormenjälkiäsi lähetetä koskaan Googlelle.</string>
 </resources>

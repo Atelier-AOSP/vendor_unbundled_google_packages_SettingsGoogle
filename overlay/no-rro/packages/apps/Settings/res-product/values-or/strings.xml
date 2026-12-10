@@ -109,4 +109,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">ଅତିରିକ୍ତ ସୁବିଧା ପାଇଁ, ଆପଣଙ୍କ ଆଙ୍ଗୁଠି ଓଦା କିମ୍ବା ଥଣ୍ଡା ଥିବା ସମୟରେ ବେକଅପ ଭାବରେ ଫେସ ଅନଲକ ସେଟ ଅପ କରନ୍ତୁ।\n\nଆପଣଙ୍କ ଟିପଚିହ୍ନ କେବଳ ଡିଭାଇସରେ ଷ୍ଟୋର କରାଯାଇଥାଏ ଏବଂ କେବେ ବି Googleକୁ ପଠାଯାଏ ନାହିଁ।</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">ଆପଣଙ୍କ ଟିପଚିହ୍ନ କେବଳ ଡିଭାଇସରେ ଷ୍ଟୋର ହୋଇ ରହିଥାଏ ଏବଂ କେବେ ବି Googleକୁ ପଠାଯାଏ ନାହିଁ।</string>
 </resources>

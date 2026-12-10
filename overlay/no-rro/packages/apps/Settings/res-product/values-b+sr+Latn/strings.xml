@@ -109,4 +109,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Radi dodatne praktičnosti, podesite otključavanje licem kao rezervni način za situacije kada su vam prsti mokri ili hladni.\n\nOtisci prsta se čuvaju samo na uređaju i nikada se ne šalju Google-u.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Otisci prstiju se čuvaju samo na uređaju i nikada se ne šalju Google-u.</string>
 </resources>

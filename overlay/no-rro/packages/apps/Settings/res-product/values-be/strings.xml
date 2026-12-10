@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Для большай зручнасці наладзьце функцыю распазнавання твару, якая будзе выкарыстоўвацца як рэзервовы спосаб спраўджання, калі пальцы мокрыя ці халодныя.\n\nАдбіткі пальцаў захоўваюцца толькі на прыладзе і ніколі не адпраўляюцца ў Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Адбіткі пальцаў захоўваюцца толькі на прыладзе і ніколі не адпраўляюцца ў Google.</string>
 </resources>

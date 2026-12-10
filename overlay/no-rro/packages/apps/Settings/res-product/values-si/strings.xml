@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">අමතර පහසුව සඳහා, ඔබේ ඇඟිලි තෙත් වූ විට හෝ සීතල වූ විට භාවිත කිරීමට උපස්ථයක් ලෙස මුහුණෙන් අගුළු හැරීම සකසන්න. \n\nඔබේ ඇඟිලි සලකුණු උපාංගයේ පමණක් ගබඩා කර ඇති අතර කිසි විටෙක Google වෙත යවනු නොලැබේ.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">ඔබේ ඇඟිලි සලකුණු උපාංගයේ පමණක් ගබඩා කර ඇති අතර කිසි විටෙක Google වෙත යවනු නොලැබේ.</string>
 </resources>

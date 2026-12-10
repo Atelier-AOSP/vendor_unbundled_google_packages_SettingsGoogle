@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">For extra convenience, set up Face Unlock as a backup for when your fingers are wet or cold.\n\nYour fingerprints are only stored on device and never sent to Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Your fingerprints are only stored on device and never sent to Google.</string>
 </resources>

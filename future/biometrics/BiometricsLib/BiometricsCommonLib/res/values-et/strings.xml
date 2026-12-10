@@ -27,6 +27,7 @@
     <string name="frr_notification_set_face_unlock_description">Kasutage näoga avamist, kui teie sõrmejälge ei tuvastata, näiteks kui sõrmed on märjad</string>
     <string name="frr_notification_set_face_unlock_title">Näoga avamise funktsiooni seadistamine</string>
     <string name="frr_notification_title">Kas teil on sõrmejäljega avamisega probleeme?</string>
+    <string name="restore_snackbar_msg_during_fingerprint_enrolling">Tulge tagasi, kui olete sõrmejäljega avamise seadistamise lõpetanud.</string>
     <string name="security_settings_face_enroll_introduction_learn_more_message">Lisateavet leiate aadressilt &lt;a href=\'http://g.co/pixel/faceunlock\'&gt;g.co/pixel/faceunlock&lt;/a&gt;</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_1">Teie näo andmed salvestatakse ainult teie seadmesse ja neid ei saadeta kunagi Google\'ile.</string>
     <string name="security_settings_face_enroll_introduction_secure_and_helpful_message_2">Parima kasutuskogemuse saamiseks seadistage nii näoga avamine kui ka sõrmejäljega avamine.</string>
@@ -35,6 +36,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_7">Teie sõrmejäljed salvestatakse ainult seadmesse ja neid ei saadeta kunagi Google\'ile.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_8">Parima kasutuskogemuse saamiseks lisage vähemalt kaks sõrmejälge ja seadistage ka näoga avamine.</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more_2">Vaadake lisateavet aadressilt &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_no_face_unlock_footer_message_8">Parima kasutuskogemuse saamiseks lisage vähemalt kaks sõrmejälge.</string>
     <string name="security_settings_fps_enroll_progress_animation_a11y_label">%1$s. Edenemisriba. Toimingu %2$s jaoks topeltpuudutage.</string>
     <string name="security_settings_udfps_enroll_start_message_new">Hoidke sõrme sirgelt anduril, kuni tunnete vibreerimist. Seadistage korraga ainult üks sõrm.</string>
     <string name="security_settings_udfps_enroll_start_message_without_haptic">Hoidke sõrme sirgelt anduril, kuni edenemisriba saab täiesti täis. Seadistage korraga ainult üks sõrm.</string>

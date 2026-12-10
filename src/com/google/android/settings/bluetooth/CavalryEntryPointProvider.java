@@ -5,7 +5,9 @@
 package com.google.android.settings.bluetooth;
 
 import android.app.settings.SettingsEnums;
+import android.content.ActivityNotFoundException;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
@@ -133,24 +135,31 @@ public class CavalryEntryPointProvider {
                         final Intent intent =
                                 getTroubleshooterIntent(
                                         response, FeatureType.FEATURE_TYPE_BLUETOOTH_CANNOT_PAIR);
-                        if (intent == null) {
+                        if (intent == null
+                                || intent.resolveActivity(context.getPackageManager()) == null) {
                             onDialogBuilt.accept(null);
                             return;
                         }
+                        final DialogInterface.OnClickListener onClickListener =
+                                (d, which) -> {
+                                    d.dismiss();
+                                    try {
+                                        context.startActivity(intent);
+                                    } catch (ActivityNotFoundException e) {
+                                        Log.e(TAG, "Failed to start Cavalry", e);
+                                    }
+                                };
                         context.getMainExecutor()
                                 .execute(() -> {
                                     final AlertDialog dialog =
                                             getBasicAlertDialog(context, title, message)
                                                     .setPositiveButton(
-                                                            positiveButtonResId,
-                                                            (d, which) -> {
-                                                                d.dismiss();
-                                                                context.startActivity(intent);
-                                                            })
+                                                            positiveButtonResId, onClickListener)
                                                     .create();
                                     Log.d(
                                             TAG,
-                                            "Built can-not-pair dialog for " + device.getAddress());
+                                            "Built can-not-pair dialog for "
+                                                    + getAnonymizedAddress(device));
                                     onDialogBuilt.accept(dialog);
                                 });
                     }
@@ -227,7 +236,7 @@ public class CavalryEntryPointProvider {
                                     Log.d(
                                             TAG,
                                             "Built can-not-connect dialog for "
-                                                    + device.getAddress());
+                                                    + getAnonymizedAddress(device));
                                     onDialogBuilt.accept(dialog);
                                 });
                     }
@@ -242,6 +251,10 @@ public class CavalryEntryPointProvider {
                     }
                 },
                 mExecutor);
+    }
+
+    private static String getAnonymizedAddress(CachedBluetoothDevice device) {
+        return device.getDevice() != null ? device.getDevice().getAnonymizedAddress() : null;
     }
 
     private static Intent getTroubleshooterIntent(

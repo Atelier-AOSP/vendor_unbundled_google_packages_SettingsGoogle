@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2017 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="power_usage_advanced_screen"
+    android:title="@string/advanced_battery_title"
+    settings:keywords="@string/keywords_battery_usage">
+
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="battery_advance_info_category"
+        settings:controller=
+            "com.google.android.settings.fuelgauge.batteryadvanceinfo.BatteryAdvanceInfoGoogleController">
+
+        <com.google.android.settings.fuelgauge.batteryadvanceinfo.BatteryAdvanceInfoPreference
+            android:key="battery_advance_info_pref"
+            settings:selectable="false" />
+
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="battery_tips_category">
+
+        <com.android.settingslib.widget.BannerMessagePreference
+            android:key="battery_tips_card"
+            settings:controller=
+                "com.android.settings.fuelgauge.batteryusage.BatteryTipsController"
+            settings:isPreferenceVisible="false" />
+
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
+    <com.android.settings.fuelgauge.batteryusage.BatteryHistoryPreference
+        android:key="battery_chart"
+        settings:controller=
+            "com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController" />
+
+    <PreferenceCategory
+        android:key="screen_on_time_category"
+        settings:controller=
+            "com.android.settings.fuelgauge.batteryusage.ScreenOnTimeController"
+        settings:isPreferenceVisible="false">
+
+        <com.android.settings.fuelgauge.batteryusage.TextViewPreference
+            android:key="screen_on_time_text"
+            settings:isPreferenceVisible="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="battery_usage_breakdown"
+        settings:controller=
+            "com.android.settings.fuelgauge.batteryusage.BatteryUsageBreakdownController"
+        settings:isPreferenceVisible="false">
+
+        <com.android.settingslib.widget.SettingsSpinnerPreference
+            android:key="battery_usage_spinner"
+            android:order="0"
+            settings:isPreferenceVisible="false" />
+
+        <!-- App usage preference list will be added here with the order in range [100, 1000). -->
+
+        <com.android.settingslib.widget.FooterPreference
+            android:key="battery_usage_footer"
+            android:order="1000"
+            settings:isPreferenceVisible="false"
+            settings:searchable="false" />
+
+    </PreferenceCategory>
+</PreferenceScreen>

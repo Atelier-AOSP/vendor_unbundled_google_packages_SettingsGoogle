@@ -7,4 +7,12 @@
     <string name="language_picker_page">Página del selector de idioma</string>
     <string name="search_region">Buscar regiones</string>
     <string name="search_region_page">Página de búsqueda por región</string>
+    <string name="unsupported_language_both_message">TalkBack y Enunciar selección no están disponibles en %1$s. Si seleccionas este idioma, se desactivarán.</string>
+    <string name="unsupported_language_both_title">¿Desactivar lector de pantalla?</string>
+    <string name="unsupported_language_dialog_cancel">Cancelar</string>
+    <string name="unsupported_language_dialog_turn_off">Desactivar</string>
+    <string name="unsupported_language_select_to_speak_message">Enunciar selección no está disponible en %1$s. Si seleccionas este idioma, Enunciar selección se desactivará.</string>
+    <string name="unsupported_language_select_to_speak_title">¿Desactivar Enunciar selección?</string>
+    <string name="unsupported_language_talkback_message">TalkBack no está disponible en %1$s. Si seleccionas este idioma, TalkBack se desactivará.</string>
+    <string name="unsupported_language_talkback_title">¿Desactivar TalkBack?</string>
 </resources>

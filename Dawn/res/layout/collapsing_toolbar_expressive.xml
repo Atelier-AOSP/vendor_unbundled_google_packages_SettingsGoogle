@@ -28,9 +28,20 @@
                 android:id="@+id/action_bar"
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
                 android:transitionName="shared_element_view"
+                android:contentInsetStart="8dp"
+                android:contentInsetStartWithNavigation="56dp"
                 app:layout_collapseMode="pin"/>
         </com.google.android.material.appbar.CollapsingToolbarLayout>
+        <include
+            android:theme="@style/ProgressHeaderThemeOverlay"
+            android:id="@+id/progress_indicator"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/progress_header"/>
     </com.google.android.material.appbar.AppBarLayout>
     <LinearLayout
         android:orientation="horizontal"

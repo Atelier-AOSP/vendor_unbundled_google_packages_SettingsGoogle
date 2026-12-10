@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Nastavte si odomknutie tvárou ako zálohu pre prípady, keď budete mať mokré alebo studené prsty.\n\nVaše odtlačky prstov sa ukladajú iba v zariadení a nikdy sa neposielajú Googlu.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Vaše odtlačky prstov sa ukladajú iba v zariadení a nikdy sa neposielajú Googlu.</string>
 </resources>

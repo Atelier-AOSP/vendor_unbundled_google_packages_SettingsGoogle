@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">অতিৰিক্ত সুবিধাৰ বাবে, আপোনাৰ আঙুলি তিতি থাকিলে বা ঠাণ্ডা হৈ থাকিলে বেকআপ হিচাপে ফে’চ আনলক ছেট আপ কৰক।\n\nআপোনাৰ ফিংগাৰপ্ৰিণ্ট কেৱল ডিভাইচত ষ্ট’ৰ কৰা হয় আৰু Googleলৈ পঠিওৱা নহয়।</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">আপোনাৰ ফিংগাৰপ্ৰিণ্ট কেৱল ডিভাইচত ষ্ট’ৰ কৰা হয় আৰু সেয়া কেতিয়াও Googleলৈ পঠিওৱা নহয়।</string>
 </resources>

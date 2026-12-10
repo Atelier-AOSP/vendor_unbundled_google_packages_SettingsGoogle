@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">За дополнителна практичност, поставете ја „Отклучување со лик“ како резервна опција кога прстите ви се влажни или ладни.\n\nВашите отпечатоци се складираат само на уредот и никогаш не се испраќаат до Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Вашите отпечатоци се зачувуваат само на уредот и никогаш не се испраќаат до Google.</string>
 </resources>

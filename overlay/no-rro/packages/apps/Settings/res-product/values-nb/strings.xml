@@ -100,4 +100,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">For å gjøre det enda enklere kan du konfigurere ansiktslås som reserveløsning når du har våte eller kalde fingre.\n\nFingeravtrykkene lagres bare på enheten og sendes aldri til Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Fingeravtrykkene lagres bare på enheten og sendes aldri til Google.</string>
 </resources>

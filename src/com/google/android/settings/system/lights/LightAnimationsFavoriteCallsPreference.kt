@@ -6,13 +6,14 @@ package com.google.android.settings.system.lights
 
 import android.content.Context
 import android.provider.Settings
+import com.android.settings.R as AR
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.NoOpKeyedObservable
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.google.android.settings.R
 import com.google.android.settings.system.lights.domain.LightAnimationSettingStore
 import com.google.android.settings.system.lights.domain.LightAvailabilityChecker
@@ -25,6 +26,8 @@ class LightAnimationsFavoriteCallsPreference(private val userId: Int?) :
         R.string.light_animations_favorite_calls_summary,
     ),
     PreferenceAvailabilityProvider {
+
+    override val icon = AR.drawable.ic_phone
 
     override val keywords: Int
         get() = R.string.keywords_light_animations_favorite_calls
@@ -50,7 +53,7 @@ class LightAnimationsFavoriteCallsPreference(private val userId: Int?) :
     override fun isAvailable(context: Context) =
         LightAvailabilityChecker(context).hasFavoriteCallsLights()
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     private class SettingsSecureIntAsBooleanStore(
         private val context: Context,

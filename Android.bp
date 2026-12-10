@@ -4,21 +4,19 @@
 
 // Stock enables these com.google.android.settings flags and R8 folds the checks, so src/
 // uses the enabled paths without declaring the flags:
+// - battery_advanced_info_enabled
 // - battery_advanced_info_resources_enabled
-// - catalyst_adaptive_vibration
-// - catalyst_lockscreen_from_display_settings
 // - catalyst_touch_sensitivity_settings_page
-// - dismissible_suggestions
 // - em_value
 // - enable_focus_ring_in_setup_wizard_read_only
-// - enable_prism_qr_for_wifi_sharing
+// - enable_power_manager_battery_estimates_v2
 // - exp
 // - face_enroll_dim_dialog
-// - hide_hd_audio_toggle
 // - owl_enabled
 // - pixel_face_enrollment_text_responsiveness
 // - pixel_fingerprint_confirm_lottie
-// - safe_boot_policy_enabled
+// - pixel_udfps_icon_size
+// - show_desktop_version
 android_library {
     name: "SettingsGoogle-core",
     defaults: [
@@ -29,6 +27,7 @@ android_library {
         "src/**/*.java",
         "src/**/*.kt",
         "proto/app_wakelock_stats.proto",
+        "proto/battery_advance_info.proto",
         "proto/power_monitor_metrics.proto",
     ],
     proto: {
@@ -50,6 +49,19 @@ android_library {
         "SettingsGoogle-featureavailability-proto-lite",
         "SettingsGoogleLib",
         "android.frameworks.stats-V2-java",
+        "android_onboarding.common",
+        "android_onboarding.common.refs",
+        "android_onboarding.contracts",
+        "android_onboarding.contracts.annotations",
+        "android_onboarding.control",
+        "android_onboarding.control.annotations",
+        "android_onboarding.process",
+        "android_onboarding.tasks.security",
+        "android_onboarding.tasks.server",
+        "android_onboarding.utils.LazyBuilder",
+        "android_onboarding.utils.persistable",
+        "android_onboarding.wizardmanager.actions",
+        "androidx.datastore_datastore-preferences",
         "columbus-lib",
         "com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-java",
         "googlebattery-lib",
@@ -74,6 +86,7 @@ android_app {
         "SettingsGoogle-Emoney",
         "SettingsGoogle-GeneralAccess",
         "SettingsGoogle-LocalePicker",
+        "SettingsGoogle-Troubleshooting",
     ] + select(soong_config_variable("settings_google", "fingerprint_sensor"), {
         // Stock links only the sensor library of the device. Set it from the
         // product: $(call soong_config_set,settings_google,fingerprint_sensor,<value>).
@@ -112,7 +125,6 @@ filegroup {
     srcs: [
         "src/com/google/android/settings/biometrics/face/SquareFrameLayout.java",
         "src/com/google/android/settings/biometrics/face/Utils.java",
-        "src/com/google/android/settings/biometrics/face/anim/Cutout.java",
     ],
 }
 

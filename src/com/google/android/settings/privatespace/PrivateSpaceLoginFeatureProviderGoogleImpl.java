@@ -44,7 +44,10 @@ public class PrivateSpaceLoginFeatureProviderGoogleImpl
                         } else {
                             mAddAccountToPrivateProfile.launch(intent);
                         }
-                    } catch (IOException | AuthenticatorException | OperationCanceledException e) {
+                    } catch (IllegalStateException
+                            | IOException
+                            | AuthenticatorException
+                            | OperationCanceledException e) {
                         Log.e(TAG, "Failed to get add account intent Activity:  ", e);
                     }
                 }

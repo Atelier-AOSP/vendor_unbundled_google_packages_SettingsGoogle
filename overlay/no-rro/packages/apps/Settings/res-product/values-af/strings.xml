@@ -103,4 +103,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Jy kan vir meer gerief Gesigslot opstel as ’n rugsteun vir wanneer jou vingers nat of koud is.\n\nJou vingerafdrukke word net op die toestel gestoor en nooit na Google toe gestuur nie.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Jou vingerafdrukke word net op die toestel gestoor en word nooit na Google toe gestuur nie.</string>
 </resources>

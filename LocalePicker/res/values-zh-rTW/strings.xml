@@ -7,4 +7,12 @@
     <string name="language_picker_page">語言選單頁面</string>
     <string name="search_region">搜尋地區</string>
     <string name="search_region_page">搜尋區域頁面</string>
+    <string name="unsupported_language_both_message">TalkBack 和隨選朗讀功能不支援%1$s。如果選取這個語言，系統會關閉這些功能。</string>
+    <string name="unsupported_language_both_title">要關閉螢幕閱讀器嗎？</string>
+    <string name="unsupported_language_dialog_cancel">取消</string>
+    <string name="unsupported_language_dialog_turn_off">關閉</string>
+    <string name="unsupported_language_select_to_speak_message">隨選朗讀功能不支援%1$s。如果選取這個語言，系統會關閉隨選朗讀功能。</string>
+    <string name="unsupported_language_select_to_speak_title">要關閉隨選朗讀嗎？</string>
+    <string name="unsupported_language_talkback_message">TalkBack 不支援%1$s。如果選取這個語言，系統會關閉 TalkBack。</string>
+    <string name="unsupported_language_talkback_title">要關閉 TalkBack 嗎？</string>
 </resources>

@@ -115,4 +115,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Саусақтарыңыз су болғанда немесе суық кезде, қосымша әдіс ретінде бет тану функциясын орнатып қойған өте ыңғайлы.\n\nСаусағыңыздың іздері тек құрылғыда сақталады, еш уақытта Google-ға жіберілмейді.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Саусағыңыздың іздері тек құрылғыда сақталады және ешқашан Google-ға жіберілмейді.</string>
 </resources>

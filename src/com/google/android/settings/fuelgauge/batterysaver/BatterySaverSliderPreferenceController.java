@@ -30,7 +30,7 @@ class BatterySaverSliderPreferenceController implements Preference.OnPreferenceC
         mSliderPreference.setSliderIncrement(1);
         mSliderPreference.setTickVisible(false);
         mSliderPreference.setHapticFeedbackMode(SliderPreference.HAPTIC_FEEDBACK_MODE_ON_TICKS);
-        mSliderPreference.setUpdatesContinuously(true);
+        mSliderPreference.setUpdatesContinuously(false);
         mSliderPreference.setOnPreferenceChangeListener(this);
     }
 

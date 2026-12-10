@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Për më shumë lehtësi, konfiguro \"Shkyçjen me fytyrë\" si rezervë për rastet kur i ke gishtat të lagur ose të ftohtë.\n\nGjurmët e tua të gishtave ruhen vetëm në pajisje dhe nuk i dërgohen asnjëherë Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Gjurmët e tua të gishtave ruhen vetëm në pajisje dhe nuk i dërgohen asnjëherë Google.</string>
 </resources>

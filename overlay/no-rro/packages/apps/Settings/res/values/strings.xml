@@ -132,6 +132,21 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">voice, voice control, motor, hand, mic, microphone, dictation, talk, control</string>
 
+    <!-- Activity title for App Fuel Gauge summary -->
+    <string name="power_usage_summary_title">Battery &amp; charging</string>
+
+    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info">Summary</string>
+    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_for_slot">Summary for %s</string>
+    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI generated content</a></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu">Battery usage summaries</string>
+
+    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
+    <string name="battery_usage_screen_advance_footer">Battery usage and screen time are not measured while the phone is charging.\nUsual battery life is calculated based on your last 14 days of activity.\nSystem apps are essential software for your Pixel and can’t be turned off. To simplify, summaries only include the apps you actively use.</string>
+
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Turn on Adaptive Battery</string>
 
@@ -327,9 +342,6 @@
     <string name="help_url_night_display" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_night_display;end</string>
     <string name="help_url_dark_theme" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_dark_theme;S.EXTRA_BACKUP_URI=https%3A%2F%2Fsupport.google.com%2Fpixelphone%3Fp%3Dandroid_dark_theme;end</string>
 
-    <!-- Help URL, Expanded Dark Theme [DO NOT TRANSLATE] -->
-    <string name="help_url_dark_theme_link" translatable="false">https://support.google.com/accessibility/android/answer/6151800</string>
-
     <string name="help_url_screen_saver" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_screen_saver;end</string>
     <string name="help_url_pickup_gesture" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_pickup_gesture;end</string>
     <string name="help_url_storage_dashboard" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_storage_dashboard;end</string>
@@ -340,33 +352,12 @@
     <string name="help_url_user_and_account_dashboard" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_user_and_account_dashboard;end</string>
     <string name="help_url_accessibility_shortcut" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_accessibility_shortcut;end</string>
 
-    <!-- Help URL, Accessibility magnification [DO NOT TRANSLATE] -->
-    <string name="help_url_magnification" translatable="false">https://support.google.com/talkback/answer/6006949</string>
-
-    <!-- Help article URL for a11y color correction [DO NOT TRANSLATE] -->
-    <string name="help_url_color_correction" translatable="false">https://support.google.com/talkback/answer/6151850</string>
-
-    <!-- Help URL, Accessibility autoclick [DO NOT TRANSLATE] -->
-    <string name="help_url_autoclick" translatable="false">https://support.google.com/accessibility/android/answer/7071579</string>
-
-    <!-- Help URL, Accessibility caption preferences [DO NOT TRANSLATE] -->
-    <string name="help_url_caption" translatable="false">https://support.google.com/accessibility/android/answer/6006554</string>
-
-    <!-- Help URL, Accessibility Timeout [DO NOT TRANSLATE] -->
-    <string name="help_url_timeout" translatable="false">https://support.google.com/accessibility/android/answer/9426889</string>
-
-    <!-- Help URL, Accessibility Color Inversion [DO NOT TRANSLATE] -->
-    <string name="help_url_color_inversion" translatable="false">https://support.google.com/accessibility/android/answer/6151800</string>
-
     <string name="help_url_system_dashboard" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_system_dashboard;end</string>
     <string name="help_url_double_tap_screen" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_double_tap_screen;end</string>
     <string name="help_url_account_detail" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_account_detail;end</string>
     <string name="help_url_icc_lock" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_icc_lock;end</string>
     <string name="help_uri_process_stats_summary" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_process_stats_summary;end</string>
     <string name="help_uri_process_stats_apps" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_process_stats_apps;end</string>
-
-    <!-- Help article URL for private DNS -->
-    <string name="help_uri_private_dns" translatable="false">https://support.google.com/pixelphone/answer/2819583</string>
     <string name="help_uri_about_phone_v2" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_about_device;end</string>
     <string name="help_uri_wifi_calling" translatable="false">intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=wifi_calling_settings;end</string>
 

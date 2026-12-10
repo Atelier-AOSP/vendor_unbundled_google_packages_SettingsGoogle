@@ -109,4 +109,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Pentru confort sporit, configurează Deblocarea facială ca opțiune de rezervă pentru când ai degetele ude sau reci.\n\nAmprentele tale sunt stocate numai pe dispozitiv și nu sunt trimise niciodată la Google.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Amprentele tale sunt stocate numai pe dispozitiv și nu sunt trimise niciodată la Google.</string>
 </resources>

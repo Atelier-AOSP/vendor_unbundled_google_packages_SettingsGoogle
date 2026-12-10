@@ -112,4 +112,6 @@
 
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="default">Kad būtų patogiau, nustatykite atrakinimą pagal veidą kaip atsarginį metodą, kai pirštai šlapi arba sušalę.\n\nPirštų atspaudai saugomi tik įrenginyje ir niekada nesiunčiami „Google“.</string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face">Pirštų atspaudai saugomi tik įrenginyje ir niekada nesiunčiami „Google“.</string>
 </resources>
